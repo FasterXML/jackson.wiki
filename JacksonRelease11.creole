@@ -1,4 +1,3 @@
-## page was renamed from JacksonFeatures11
 == Jackson 1.1 features ==
 
 Version 1.1 of [[JacksonHome | Jackson]] was released June 22, 2009. It is classified as a "minor" update over the first official release, [[JacksonRelease10 | 1.0]]: this means that it is fully backwards compatible with code written for 1.0, but contains new or improved functionality, not just bug fixes (bug fix releases are called "patches").
