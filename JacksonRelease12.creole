@@ -1,4 +1,3 @@
-## page was renamed from JacksonFeatures12
 == Jackson Release: 1.2 ==
 
 Version 1.2 of [[JacksonHome | Jackson]] was released 02-Aug-2009.
