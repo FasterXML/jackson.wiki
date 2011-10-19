@@ -24,7 +24,7 @@ Instantiator is allowed to return null, in which case default instantiation is u
 
 === Usage ===
 
-{{{
+{{{#!java
     ObjectMapper mapper = new ObjectMapper();
     mapper.setHandlerInstantiator(new MyHandlerInstantiator());
     // and from here on, instances of classes defined via annotations are constructed by calling "MyHandlerInstantiator"
@@ -34,3 +34,4 @@ Instantiator is allowed to return null, in which case default instantiation is u
 
 Back to [[JacksonTermGlossary | Jackson Term Glossary]]
 ----
+CategoryJackson

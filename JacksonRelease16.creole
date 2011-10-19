@@ -37,3 +37,4 @@ Following features were considered for inclusion, but deferred due to time const
  * [[http://jira.codehaus.org/browse/JACKSON-163 | JACKSON-163]]:  Add ser/deser feature for {{{ObjectMapper}}} to allow "wrapped" output (mostly for JAXB compatibility)
 
 ----
+CategoryJackson

@@ -17,7 +17,7 @@ In addition to using individual introspectors it is also possible (and common) t
 Introspectors are not directly used, but they may need to be instantiated and registered with ObjectMapper and related objects.
 For example, if you want to use both Jackson and JAXB annotations, you can this by:
 
-{{{
+{{{#!java
   ObjectMapper mapper = new ObjectMapper();
   AnnotationIntrospector intr = new AnnotationIntrospector.Pair(
     new JaxbAnnotationIntrospector(),
@@ -40,3 +40,4 @@ This can be used, for example, to do dynamic renaming of property names (change 
 
 Back to [[JacksonTermGlossary | Jackson Term Glossary]]
 ----
+CategoryJackson

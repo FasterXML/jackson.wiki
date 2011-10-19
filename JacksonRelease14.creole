@@ -47,3 +47,4 @@ Following features were initially planned to be included but were deferred for s
  * [[http://jira.codehaus.org/browse/JACKSON-175 | JACKSON-175]]: Create efficient {{{TokenBuffer}}} class for storing JSON document fragments; change {{{ObjectMapper.convertValue()}}} to use it. Also needed for future Polymorphic Deserialization feature.
 
 ----
+CategoryJackson

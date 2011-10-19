@@ -41,3 +41,4 @@ Features that were considered, but postponed for following releases:
  * [[http://jira.codehaus.org/browse/JACKSON-235 | JACKSON-235]]: Handle bi-directional references using declarative method(s) ("make things work with Hibernate", SQL depedencies)
 
 ----
+CategoryJackson

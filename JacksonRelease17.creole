@@ -61,3 +61,4 @@ Some significant features were considered for inclusion but were postponed for l
  * [[http://jira.codehaus.org/browse/JACKSON-406 | JACKSON-406]]: Allow injection of values during deserialization.
 
 ----
+CategoryJackson

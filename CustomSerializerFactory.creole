@@ -12,3 +12,4 @@ Note: as of [[JacksonRelease17 | Jackson 1.7]], use of this class is discouraged
 
 Back to [[JacksonTermGlossary | Jackson Term Glossary]]
 ----
+CategoryJackson

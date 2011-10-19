@@ -55,3 +55,5 @@ In addition, modular extensibility was a priority, so multiple improvements to [
  * [[http://jira.codehaus.org/browse/JACKSON-490 | JACKSON-490]] Allow subclasses to "inherit" @JsonCreator annotation from superclass constructor
 
 ----
+
+CategoryJackson

@@ -21,3 +21,4 @@ See [[JacksonFeaturesDeserialization]] for list of basic on/off features.
 
 Back to [[JacksonTermGlossary | Jackson Term Glossary]]
 ----
+CategoryJackson

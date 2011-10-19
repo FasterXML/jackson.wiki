@@ -20,3 +20,4 @@ Visibility levels of components are defined using `org.codehaus.jackson.annotate
 
 Back to [[JacksonTermGlossary | Jackson Term Glossary]]
 ----
+CategoryJackson

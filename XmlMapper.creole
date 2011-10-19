@@ -14,7 +14,7 @@ This feature was added after [[JacksonRelease17 | Jackson 1.7]], as [[JacksonFea
 Used similar to regular [[ObjectMapper]]s, like:
 Serializer factory is used via ObjectMapper, and factory in use can be changed with:
 
-{{{
+{{{#!java
   XmlMapper mapper = new XmlMapper();
   MyBean bean = new MyBean();
   String xml = mapper.writeValueAsString(bean);
@@ -26,3 +26,4 @@ Serializer factory is used via ObjectMapper, and factory in use can be changed w
 
 Back to [[JacksonTermGlossary | Jackson Term Glossary]]
 ----
+CategoryJackson

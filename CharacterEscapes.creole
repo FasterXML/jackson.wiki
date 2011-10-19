@@ -10,7 +10,7 @@ This abstract class can be implemented, and registered with JsonFactory or JsonG
 
 === Usage ===
 
-{{{
+{{{#!java
   JsonFactory f = new JsonFactory();
   f.setCharacterEscapes(new MyCharacterEscapes());
   JsonGenerator jgen = f.createJsonGenerator(new File("output.json"), JsonEncoding.UTF8);
@@ -23,3 +23,4 @@ TODO: add example of what "MyCharacterEscapes" could look like. Until then, "src
 
 Back to [[JacksonTermGlossary | Jackson Term Glossary]]
 ----
+CategoryJackson

@@ -1,3 +1,4 @@
+## page was renamed from JacksonFeatures12
 == Jackson Release: 1.2 ==
 
 Version 1.2 of [[JacksonHome | Jackson]] was released 02-Aug-2009.
@@ -31,3 +32,4 @@ New functionality consists of following notable features (check out complete [[h
  * [[http://jira.codehaus.org/browse/JACKSON-137 | JACKSON-137]]: Allow use of proxy object to simplify handling of generic objects -- will possibly add "Jackson Sandbox" to first introduce this clever construct?
 
 ----
+CategoryJackson

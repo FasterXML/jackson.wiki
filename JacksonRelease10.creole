@@ -12,3 +12,4 @@ This was the first official non-beta release of [[JacksonHome | Jackson]]. Given
   * For full details check out [[http://jackson.codehaus.org/1.0.0/release-notes/VERSION | release notes]].
 
 ----
+CategoryJackson

@@ -15,3 +15,4 @@ See [[JacksonFeatureContextualHandlers]].
 
 Back to [[JacksonTermGlossary | Jackson Term Glossary]]
 ----
+CategoryJackson
