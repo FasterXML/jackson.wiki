@@ -1,4 +1,4 @@
-Inspired by the quality and variety of XML tooling available for the Java platform (StAX, JAXB, etc.), the [[http://jackson.codehaus.org|Jackson]] is a multi-purpose Java library for processing [[http://json.org|JSON]].  Jackson aims to be the best possible combination of fast, correct, lightweight, and ergonomic for developers.
+Inspired by the quality and variety of XML tooling available for the Java platform (StAX, JAXB, etc.), the [[Jackson|http://jackson.codehaus.org]] is a multi-purpose Java library for processing [[JSON|http://json.org]].  Jackson aims to be the best possible combination of fast, correct, lightweight, and ergonomic for developers.
 
 This page gives an overview of Jackson's capabilities.
 
@@ -8,26 +8,26 @@ This page gives an overview of Jackson's capabilities.
 
 Jackson offers three alternative methods (one with two variants) for processing JSON:
 
- * [[JacksonStreamingApi | Streaming API]] (aka "Incremental parsing/generation") reads and writes JSON content as discrete events.
+ * [[Streaming API | JacksonStreamingApi]] (aka "Incremental parsing/generation") reads and writes JSON content as discrete events.
   * {{{org.codehaus.jackson}}}.JsonParser reads, {{{org.codehaus.jackson}}}.JsonGenerator writes.
-  * Inspired by the [[http://www.jcp.org/en/jsr/detail?id=173|StAX]] API.
- * [[JacksonTreeModel | Tree Model]] provides a mutable in-memory tree representation of a JSON document.
+  * Inspired by the [[StAX|http://www.jcp.org/en/jsr/detail?id=173]] API.
+ * [[Tree Model | JacksonTreeModel]] provides a mutable in-memory tree representation of a JSON document.
   * {{{org.codehaus.jackson.map}}}.ObjectMapper can build trees; trees consist of JsonNode nodes.
   * The tree model is similar to the XML DOM.
- * [[JacksonDataBinding | Data Binding]] converts JSON to and from POJOs based either on property accessor conventions or annotations.
+ * [[Data Binding | JacksonDataBinding]] converts JSON to and from POJOs based either on property accessor conventions or annotations.
   * There are ''two variants'': ''simple'' and ''full'' data binding
    * '''Simple data binding''' means converting to and from Java Maps, Lists, Strings, Numbers, Booleans and nulls
    * '''Full data binding''' means converting to and from any Java bean type (as well as "simple" types mentioned above)
   * {{{org.codehaus.jackson.map}}}.ObjectMapper performs the marshalling  (writing JSON) and unmarshalling (reading JSON) for both variants.
-  * Inspired by the annotation-based (code-first) variant of [[http://www.jcp.org/en/jsr/detail?id=222|JAXB]].
+  * Inspired by the annotation-based (code-first) variant of [[|http://www.jcp.org/en/jsr/detail?id=222]].
 
 From usage perspective, one way to summarize these 3 methods is:
 
- * [[JacksonStreamingApi | Streaming API]] is best performing (lowest overhead, fastest read/write; other 2 methods build on it)
- * [[JacksonDataBinding | Data Binding]] is often most convenient
- * [[JacksonTreeModel | Tree Model]] is most flexible
+ * [[Streaming API | JacksonStreamingApi]] is best performing (lowest overhead, fastest read/write; other 2 methods build on it)
+ * [[Data Binding | JacksonDataBinding]] is often most convenient
+ * [[Tree Model | JacksonTreeModel]] is most flexible
 
-Given these properties, let's consider these in the reverse order, starting with what is usually the most natural and convenient method for Java developers: [[JacksonDataBinding | Jackson Data Binding API]].
+Given these properties, let's consider these in the reverse order, starting with what is usually the most natural and convenient method for Java developers: [[Jackson Data Binding API | JacksonDataBinding]].
 
 == Examples ==
 
@@ -48,7 +48,7 @@ It takes two lines of Java to turn it into a {{{User}}} instance:
 ObjectMapper mapper = new ObjectMapper(); // can reuse, share globally
 User user = mapper.readValue(new File("user.json"), User.class);
 }}}
-Where the {{{User}}} class looks something like this (from an[[http://www.cowtowncoder.com/blog/archives/2008/12/entry_121.html|entry]] on Tatu's blog):
+Where the {{{User}}} class looks something like this (from an[[entry|http://www.cowtowncoder.com/blog/archives/2008/12/entry_121.html]] on Tatu's blog):
 
 {{attachment:User.java}}
 
@@ -114,7 +114,7 @@ where {{{TypeReference}}} is only needed to pass generic type definition (via an
 
 If you don't do this (and just pass {{{Map.class}}}), call is equivalent to binding to {{{Map<?,?>}}} (i.e. "untyped" Map), as explained above.
 
-UPDATE: As an alternative, [[JacksonRelease13 | version 1.3]] also allows programmatic construction of types by using {{{TypeFactory}}}.
+UPDATE: As an alternative, [[version 1.3 | JacksonRelease13]] also allows programmatic construction of types by using {{{TypeFactory}}}.
 
 === Tree Model Example ===
 Yet another way to get Objects out of JSON is to build a tree. This is similar to DOM trees for XML. The way Jackson builds trees is to use basic {{{JsonNode}}} base class, which exposes read access that is usually needed. Actual node types used are sub-classes; but the sub-type only needs to be used when modifying trees.
