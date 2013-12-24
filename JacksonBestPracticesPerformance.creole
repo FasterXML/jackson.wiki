@@ -7,7 +7,7 @@ Jackson is designed to add minimum amount of overhead for your JSON processing. 
 Some objects that Jackson package use are either expensive to create, or can reuse other things that are expensive to create. This is specifically true for following objects:
 
  * ObjectMapper: object mappers cache serializers and deserializers that are created first time handler is needed for given type (or more precisely, mapper holds a reference to Provider objects that do). If you do not reuse mappers, new serializers and deserializers need to be created each time: and these are expensive operations due to amount of introspection and annotation processing involved.
- * JsonFactory: all JsonParser and JsonGenerator instances used for [[JacksonStreamingApi | Streaming API]]  and [[JacksonDataBinding | Data Binding]] are constructed by JsonFactory. And heavy-weight objects like symbol tables are reused by these factories. As such it is beneficial to reuse these factories. (NOTE: ObjectMapper's hold their own references to JsonFactory instances)
+ * JsonFactory: all JsonParser and JsonGenerator instances used for [[Streaming API | JacksonStreamingApi]]  and [[Data Binding | JacksonDataBinding]] are constructed by JsonFactory. And heavy-weight objects like symbol tables are reused by these factories. As such it is beneficial to reuse these factories. (NOTE: ObjectMapper's hold their own references to JsonFactory instances)
 
 Fortunately reuse of these objects is very easy: they are thread-safe provided that configuration is done before any use (and from a single thread). After initial configuration use is fully thread-safe and does not need to be explicitly synchronized.
 
@@ -41,7 +41,7 @@ As a general rule, default settings are chosen for optimal (or at least good eno
 
 Examples of settings that can reduce performance.
 
- * [[JacksonFeaturesNonStandard | Non-standard parser features]].
+ * [[Non-standard parser features | JacksonFeaturesNonStandard]].
 
 As with other minor performance concerns, it makes sense to measure effects if you really want to optimize performance -- it may be that you can not see enough difference for settings to really matter.
 
@@ -49,7 +49,7 @@ As with other minor performance concerns, it makes sense to measure effects if y
 
 In cases where you can not process JSON content in one fell swoop, you do not have to (and should not!) serialize intermediate results back into textual JSON: this because reading and writing of textual JSON is still somewhat costly, even with fast processor like Jackson. Instead, you can use more efficient intermediate forms, such as:
 
- * If you need a [[JacksonTreeModel | JSON Tree]] for processing, you can construct a {{{JsonParser}}} by calling {{{JsonParser jp = treeRoot.traverse();}}}
+ * If you need a [[ JSON Tree | JacksonTreeModel]] for processing, you can construct a {{{JsonParser}}} by calling {{{JsonParser jp = treeRoot.traverse();}}}
  * If you just need to read through same stream multiple times, you can construct a {{{org.codehaus.jackson.util.TokenBuffer}}}, fill it with tokens, and re-read as many times as you want, with very little overhead
   * As an added bonus, {{{TokenBuffer}}} implements {{{JsonGenerator}}} interface, so you even serialize regular POJOs as {{{TokenBuffers}}}:
    * {{{objectMapper.writeValue(tokenBuffer, bean)}}}
