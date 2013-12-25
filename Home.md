@@ -1,3 +1,3 @@
 Thus is the portal project for Jackson data processor.
 
-See [project README](../../jackson) for links.
+See [project README](../) for links.
