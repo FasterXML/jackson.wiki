@@ -1,3 +1,3 @@
-Welcome to the jackson wiki!
+Thus is the portal project for Jackson data processor.
 
-https://github.com/FasterXML/jackson/wiki/JacksonHome is a good place to start.
+See [project README](../../jackson) for links.
