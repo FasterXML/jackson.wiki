@@ -1,4 +1,4 @@
-== Jackson Release 1.0 (codename "Hazelnut") ==
+## Jackson Release 1.0 (codename "Hazelnut")
 
 This was the first official non-beta release of [[JacksonHome | Jackson]]. Given that the first public pre-1.0 version was released in August 2007, development took over year and a half. Overview of release is:
 
@@ -10,6 +10,3 @@ This was the first official non-beta release of [[JacksonHome | Jackson]]. Given
   * Fully functional [[JacksonDataBinding | Data Binding]] between Java objects and JSON.
    * Including basic set of annotations for configuring details like JSON property names.
   * For full details check out [[http://jackson.codehaus.org/1.0.0/release-notes/VERSION | release notes]].
-
-----
-CategoryJackson
