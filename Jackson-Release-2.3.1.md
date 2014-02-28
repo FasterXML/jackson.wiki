@@ -18,3 +18,10 @@ No functional changes.
 ### Changes, [JAX-RS](../../jackson-jaxrs-providers)
 
 * [#37](../../jackson-jaxrs-providers/issues/37): Enable use of JAX-RS 2.0 API
+
+### Changes, Data formats
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#84](../../jackson-dataformat-xml/issues/84): Problem with `@JacksonXmlText` when property output is suppressed
+
