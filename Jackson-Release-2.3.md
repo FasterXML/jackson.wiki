@@ -1,29 +1,37 @@
 Version 2.3 was released in November, 2013. It is a "minor" release following 2.2, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
-## Changes: compatibility
+### Patches
+
+Beyond initial 2.3.0 (described here), following patch releases have been made:
+
+* [2.3.1](Jackson-Release-2.3.1) (28-Dec-2013)
+
+### Changes: compatibility
 
 While initial decision had been made to require JDK 1.6 as the baseline, team decided to make an exception for version `2.3.2`, so that old Android versions could use it -- basically this means that some changes were reverted for just that version. 2.4 will fully require JDK 1.6.
 
-## Changes: packaging
+### Changes: packaging
 
 Another packaging change was to reduce amount of debug information for core (streaming, annotations, databind) packages. While this did result in significant reduction in jar sizes (20-25% smaller), it did lead to problems with developers: 2.4 will revert to full debug information for the default jars, and we will try to figure out a way to offer alternative 'minimal' packages with no debug information.
 
-## Changes: functional, high-level
+### Changes: functional, high-level
 
-## Changes, core
+(TO BE DESCRIBED)
 
-### [Core Annotations](../../jackson-annotations)
+### Changes, core
+
+#### [Core Annotations](../../jackson-annotations)
 
 * [#13](https://github.com/FasterXML/jackson-annotations/issues/13): Add `@JsonPropertyDescription` (mostly to support descriptions in JSON Schema)
 
-### [Core Streaming](../../jackson-core)
+#### [Core Streaming](../../jackson-core)
 
 * [#8](https://github.com/FasterXML/jackson-core/issues/8) Add methods in `JsonParser`/`JsonGenerator` for reading/writing "native" Object Ids (initially, to support YAML anchors, aliases)
 * [#47](https://github.com/FasterXML/jackson-core/issues/47): Support YAML-style comments with `JsonParser.Feature.ALLOW_YAML_COMMENTS`
 * [#60](https://github.com/FasterXML/jackson-core/issues/60): Add feature `JsonParser.Feature.STRICT_DUPLICATE_DETECTION` to allow strict verification of uniqueness of property names during streaming parsing.
 * [#91](https://github.com/FasterXML/jackson-core/issues/91): Add methods in `JsonParser`/`JsonGenerator` for reading/writing "native" Type Ids (initially, to support YAML "tags") 
 
-### [Core Databind](../../jackson-databind)
+#### [Core Databind](../../jackson-databind)
 
 * [#215](https://github.com/FasterXML/jackson-databind/issues/215): Allow registering `CharacterEscapes` via `ObjectWriter`
 * [#227](https://github.com/FasterXML/jackson-databind/issues/227): Allow registering "general" Enum serializers, deserializers, via `SimpleModule`
@@ -32,30 +40,30 @@ Another packaging change was to reduce amount of debug information for core (str
 * [#269](https://github.com/FasterXML/jackson-databind/issues/269): Add support for new `@JsonPropertyDescription` via `AnnotationIntrospector`
 * [#270](https://github.com/FasterXML/jackson-databind/issues/270): Add `SerializationFeature.USE_EQUALITY_FOR_OBJECT_ID` to allow use of equality (instead of identity) for figuring out when to use Object Id 
 
-## Changes, Data Formats
+### Changes, Data Formats
 
-### [CSV](../../jackson-dataformat-csv)
+#### [CSV](../../jackson-dataformat-csv)
 
 * [#20](../../jackson-dataformat-csv/issues/20): Support filtering with `@JsonView`, `@JsonFilter` 
 
-### [XML](../../jackson-dataformat-xml)
+#### [XML](../../jackson-dataformat-xml)
 
 * [#38](../../jackson-dataformat-xml/issues/38): Support root-level Collection serialization
 * [#64](../../jackson-dataformat-xml/issues/64): Problems deserializing unwrapped lists, with optional (and missing) attribute.
 * [#71](../../jackson-dataformat-xml/issues/71): Fix issues with `XmlMapper.convertValue()`
 
-### [CSV](../../jackson-dataformat-yaml)
+#### [CSV](../../jackson-dataformat-yaml)
 
 * [#17](../../jackson-dataformat-yaml/issues/17): Add support for `YAML` native type ids ("tags") 
 
-## Changes, Data Types
+### Changes, Data Types
 
 (TO BE COMPLETED)
 
-## Changes, JAX-RS
+### Changes, JAX-RS
 
 (TO BE COMPLETED)
 
-## Changes, Other modules
+### Changes, Other modules
 
 (TO BE COMPLETED)
