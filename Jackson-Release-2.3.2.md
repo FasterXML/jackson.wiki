@@ -18,3 +18,9 @@ Here are the changes scheduled for this patch release.
 * [#411](../../jackson-databind/issues/411): `NumberDeserializers` throws exception with `NaN` and +/- Infinity
 * [#412](../../jackson-databind/issues/412): `ObjectMapper.writerWithType()` does not change root name being used
 * Added `BeanSerializerBase._serializeObjectId()` needed by modules that override standard BeanSerializer; specifically, XML module.
+
+### Changes, [JAX-RS](../../jackson-jaxrs-providers)
+
+* [#40](../../jackson-jaxrs-providers/issues/40): Allow use of "text/x-json" content type by default
+* [#42](../../jackson-jaxrs-providers/issues/42): Add CBOR provider (using new [Jackson CBOR module](../../jackson-dataformat-cbor))
+* [#43](../../jackson-jaxrs-providers/issues/43): Verify that format-specific mappers are properly overridden (like `XmlMapper` for xml)
