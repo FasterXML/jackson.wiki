@@ -52,6 +52,7 @@ Another packaging change was to reduce amount of debug information for core (str
 * [#38](../../jackson-dataformat-xml/issues/38): Support root-level Collection serialization
 * [#64](../../jackson-dataformat-xml/issues/64): Problems deserializing unwrapped lists, with optional (and missing) attribute.
 * [#71](../../jackson-dataformat-xml/issues/71): Fix issues with `XmlMapper.convertValue()`
+* Add support for `JsonGenerator.Feature.WRITE_BIGDECIMAL_AS_PLAIN`
 
 #### [CSV](../../jackson-dataformat-yaml)
 
