@@ -12,18 +12,18 @@ Another packaging change was to reduce amount of debug information for core (str
 
 ## Changes, core
 
-### Changes, core: jackson-annotations
+### [Core Annotations](../../jackson-annotations)
 
 * [#13](https://github.com/FasterXML/jackson-annotations/issues/13): Add `@JsonPropertyDescription` (mostly to support descriptions in JSON Schema)
 
-### Changes, core: streaming (jackson-core)
+### [Core Streaming](../../jackson-core)
 
 * [#8](https://github.com/FasterXML/jackson-core/issues/8) Add methods in `JsonParser`/`JsonGenerator` for reading/writing "native" Object Ids (initially, to support YAML anchors, aliases)
 * [#47](https://github.com/FasterXML/jackson-core/issues/47): Support YAML-style comments with `JsonParser.Feature.ALLOW_YAML_COMMENTS`
 * [#60](https://github.com/FasterXML/jackson-core/issues/60): Add feature `JsonParser.Feature.STRICT_DUPLICATE_DETECTION` to allow strict verification of uniqueness of property names during streaming parsing.
 * [#91](https://github.com/FasterXML/jackson-core/issues/91): Add methods in `JsonParser`/`JsonGenerator` for reading/writing "native" Type Ids (initially, to support YAML "tags") 
 
-### Changes, core: data-binding
+### [Core Databind](../../jackson-databind)
 
 * [#215](https://github.com/FasterXML/jackson-databind/issues/215): Allow registering `CharacterEscapes` via `ObjectWriter`
 * [#227](https://github.com/FasterXML/jackson-databind/issues/227): Allow registering "general" Enum serializers, deserializers, via `SimpleModule`
@@ -36,22 +36,26 @@ Another packaging change was to reduce amount of debug information for core (str
 
 ### [CSV](../../jackson-dataformat-csv)
 
-* [#20]: Support filtering with `@JsonView`, `@JsonFilter` 
+* [#20](../../jackson-dataformat-csv/issues/20): Support filtering with `@JsonView`, `@JsonFilter` 
 
-### [CSV](../../jackson-dataformat-xml)
+### [XML](../../jackson-dataformat-xml)
 
-* [#38]: Support root-level Collection serialization
-* [#64]: Problems deserializing unwrapped lists, with optional (and missing) attribute.
-* [#71]: Fix issues with `XmlMapper.convertValue()`
+* [#38](../../jackson-dataformat-xml/issues/38): Support root-level Collection serialization
+* [#64](../../jackson-dataformat-xml/issues/64): Problems deserializing unwrapped lists, with optional (and missing) attribute.
+* [#71](../../jackson-dataformat-xml/issues/71): Fix issues with `XmlMapper.convertValue()`
 
 ### [CSV](../../jackson-dataformat-yaml)
 
-* [#17](): Add support for YAML native type ids ("tags") 
-
+* [#17](../../jackson-dataformat-yaml/issues/17): Add support for `YAML` native type ids ("tags") 
 
 ## Changes, Data Types
 
+(TO BE COMPLETED)
+
 ## Changes, JAX-RS
+
+(TO BE COMPLETED)
 
 ## Changes, Other modules
 
+(TO BE COMPLETED)
