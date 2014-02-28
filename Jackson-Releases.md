@@ -11,11 +11,24 @@ Jackson follows [Apache versioning](https://apr.apache.org/versioning.html) conv
 
 ## Jackson 2.x releases
 
-## Older releases
+* [2.3](Jackson-Release-2.3)
 
-For full listing of all old releases, check out [Old Jackson Wiki](http://wiki.fasterxml.com/JacksonDocumentation). Here are quick links for convenience:
+## Older releases (from Old Jackson Wiki)
+
+For full listing of all old releases, check out [Old Jackson Wiki](http://wiki.fasterxml.com/JacksonDocumentation). Here are quick links for convenience (note -- for notes on patch versions, go to major version notes, follow links from there)
 
 * 2.x:
-    * [2.0](http://wiki.fasterxml.com/JacksonRelease20Features), [2.1](http://wiki.fasterxml.com/JacksonRelease21), [2.2](http://wiki.fasterxml.com/JacksonRelease22)
-
-
+    * [2.2](http://wiki.fasterxml.com/JacksonRelease22)
+    * [2.1](http://wiki.fasterxml.com/JacksonRelease21)
+    * [2.0](http://wiki.fasterxml.com/JacksonRelease20Features)
+* 1.x: 
+    * [1.9](http://wiki.fasterxml.com/JacksonRelease20Features)
+    * [1.8](http://wiki.fasterxml.com/JacksonRelease20Features)
+    * [1.7](http://wiki.fasterxml.com/JacksonRelease20Features)
+    * [1.6](http://wiki.fasterxml.com/JacksonRelease20Features)
+    * [1.5](http://wiki.fasterxml.com/JacksonRelease20Features)
+    * [1.4](http://wiki.fasterxml.com/JacksonRelease20Features)
+    * [1.3](http://wiki.fasterxml.com/JacksonRelease20Features)
+    * [1.2](http://wiki.fasterxml.com/JacksonRelease20Features)
+    * [1.1](http://wiki.fasterxml.com/JacksonRelease20Features)
+    * [1.0](http://wiki.fasterxml.com/JacksonRelease20Features)
