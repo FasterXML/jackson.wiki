@@ -63,7 +63,8 @@ Another packaging change was to reduce amount of debug information for core (str
 
 ### Changes, JAX-RS
 
-(TO BE COMPLETED)
+* [#24](../../jackson-jaxrs-providers/issues/24): Allow defining default view to use for endpoints without View annotation
+* [#33](../../jackson-jaxrs-providers/issues/33): Provide a way to customize `ObjectReader` / `ObjectWriter` used by end points
 
 ### Changes, Other modules
 
