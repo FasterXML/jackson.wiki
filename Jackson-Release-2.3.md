@@ -2,7 +2,7 @@ Version 2.3 was released in November, 2013. It is a "minor" release following 2.
 
 ### Patches
 
-Beyond initial 2.3.0 (described here), following patch releases have been made:
+Beyond initial 2.3.0 (described here), following patch releases have been made or are planned:
 
 * [2.3.1](Jackson-Release-2.3.1) (28-Dec-2013)
 * [2.3.2](Jackson-Release-2.3.2) (not yet released)
