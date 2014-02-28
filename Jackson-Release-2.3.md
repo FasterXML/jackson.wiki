@@ -21,7 +21,12 @@ Another packaging change was to reduce amount of debug information for core (str
 
 ### Core: databind
 
-## Change list
+* [#215](https://github.com/FasterXML/jackson-databind/issues/215): Allow registering `CharacterEscapes` via `ObjectWriter`
+* [#227](https://github.com/FasterXML/jackson-databind/issues/227): Allow registering "general" Enum serializers, deserializers, via `SimpleModule`
+* [#237](https://github.com/FasterXML/jackson-databind/issues/237): Add `DeserializationFeature.FAIL_ON_READING_DUP_TREE_KEY` to throw `JsonMappingException` on duplicate keys, tree model (`JsonNode`)
+* [#238](https://github.com/FasterXML/jackson-databind/issues/238): Allow existence of overlapping getter, is-getter (choose 'regular' getter)
+* [#269](https://github.com/FasterXML/jackson-databind/issues/269): Add support for new `@JsonPropertyDescription` via `AnnotationIntrospector`
+* [#270](https://github.com/FasterXML/jackson-databind/issues/270): Add `SerializationFeature.USE_EQUALITY_FOR_OBJECT_ID` to allow use of equality (instead of identity) for figuring out when to use Object Id 
 
 (TO BE COMPLETED FROM INDIVIDUAL RELEASE NOTES)
 
