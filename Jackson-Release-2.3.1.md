@@ -15,3 +15,6 @@ No functional changes.
 * [#367](../../jackson-databind/issues/367): Make `TypeNameIdResolver` call `TypeResolver` for resolving base type.
 * Related: fix for [Afterburner#38](../../jackson-module-afterburner/issues/38) -- need to remove `@JacksonStdImpl` from `RawSerializer`, to avoid accidental removal of proper handling.
 
+### Changes, [JAX-RS](../../jackson-jaxrs-providers)
+
+* [#37](../../jackson-jaxrs-providers/issues/37): Enable use of JAX-RS 2.0 API
