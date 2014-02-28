@@ -69,4 +69,8 @@ Another packaging change was to reduce amount of debug information for core (str
 
 ### Changes, Other modules
 
+#### [JAXB Annotations](../../jackson-module-jaxb-annotations)
+
+* [#25](../../jackson-module-jaxb-annotations/issues/25):  `@XmlElementWrapper()` should work with USE_WRAPPER_NAME_AS_PROPERTY_NAME, use underlying "default" property name
+
 (TO BE COMPLETED)
