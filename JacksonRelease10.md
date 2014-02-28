@@ -1,4 +1,4 @@
-h2. Jackson Release 1.0 (codename "Hazelnut")
+## Jackson Release 1.0 (codename "Hazelnut")
 
 This was the first official non-beta release of [[JacksonHome | Jackson]]. Given that the first public pre-1.0 version was released in August 2007, development took over year and a half. Overview of release is:
 
