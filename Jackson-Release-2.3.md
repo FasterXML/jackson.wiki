@@ -2,7 +2,7 @@ Version 2.3 was released in November, 2013. It is a "minor" release following 2.
 
 ## Changes: compatibility
 
-Regarding compatibility: while initial decision had been made to require JDK 1.6 as the baseline, team decided to make an exception for version `2.3.2`, so that old Android versions could use it -- basically this means that some changes were reverted for just that version. 2.4 will not have such work-arounds.
+While initial decision had been made to require JDK 1.6 as the baseline, team decided to make an exception for version `2.3.2`, so that old Android versions could use it -- basically this means that some changes were reverted for just that version. 2.4 will fully require JDK 1.6.
 
 ## Changes: packaging
 
@@ -33,6 +33,21 @@ Another packaging change was to reduce amount of debug information for core (str
 * [#270](https://github.com/FasterXML/jackson-databind/issues/270): Add `SerializationFeature.USE_EQUALITY_FOR_OBJECT_ID` to allow use of equality (instead of identity) for figuring out when to use Object Id 
 
 ## Changes, Data Formats
+
+### [CSV](../../jackson-dataformat-csv)
+
+* [#20]: Support filtering with `@JsonView`, `@JsonFilter` 
+
+### [CSV](../../jackson-dataformat-xml)
+
+* [#38]: Support root-level Collection serialization
+* [#64]: Problems deserializing unwrapped lists, with optional (and missing) attribute.
+* [#71]: Fix issues with `XmlMapper.convertValue()`
+
+### [CSV](../../jackson-dataformat-yaml)
+
+* [#17](): Add support for YAML native type ids ("tags") 
+
 
 ## Changes, Data Types
 
