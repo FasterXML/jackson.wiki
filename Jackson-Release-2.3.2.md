@@ -24,3 +24,11 @@ Here are the changes scheduled for this patch release.
 * [#40](../../jackson-jaxrs-providers/issues/40): Allow use of "text/x-json" content type by default
 * [#42](../../jackson-jaxrs-providers/issues/42): Add CBOR provider (using new [Jackson CBOR module](../../jackson-dataformat-cbor))
 * [#43](../../jackson-jaxrs-providers/issues/43): Verify that format-specific mappers are properly overridden (like `XmlMapper` for xml)
+
+### Changes, Data formats
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#81](../../jackson-dataformat-xml/issues/81): Serialization of a polymorphic class As.Property with Identity info doesn't work (NOTE! Depends on a related fix #129 in `jackson-databind`, see above)
+* [#91](../../jackson-dataformat-xml/issues/91): `@JsonPropertyOrder` not working correctly with attributes
+* [#103](../../jackson-dataformat-xml/issues/103): Serialize wrapped 'null' Lists correctly
