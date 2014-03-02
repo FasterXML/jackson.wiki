@@ -37,6 +37,12 @@ Here are the changes scheduled for this patch release.
 * [#91](../../jackson-dataformat-xml/issues/91): `@JsonPropertyOrder` not working correctly with attributes
 * [#103](../../jackson-dataformat-xml/issues/103): Serialize wrapped 'null' Lists correctly
 
+### Changes, Data types
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#16](../../jackson-datatype-joda/issues/16): Adjust existing Date/Time deserializers to support `DeserializationFeature.ADJUST_DATES_TO_CONTEXT_TIME_ZONE`
+
 ### Changes, other modules
 
 #### Afterburner
