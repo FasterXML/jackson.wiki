@@ -25,3 +25,8 @@ No functional changes.
 
 * [#84](../../jackson-dataformat-xml/issues/84): Problem with `@JacksonXmlText` when property output is suppressed
 
+### Changes, other modules
+
+#### [Afterburner](../../jackson-module-afterburner)
+
+* [#38](../../jackson-module-afterburner/issues/38): Handling of `@JsonRawValue` broken (requires 2.3.1 of `jackson-databind` as well)
