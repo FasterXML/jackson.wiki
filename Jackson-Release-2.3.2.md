@@ -27,6 +27,10 @@ Here are the changes scheduled for this patch release.
 
 ### Changes, Data formats
 
+#### [CSV](../../jackson-dataformat-csv)
+
+* [#15](../../jackson-dataformat-csv/issues/15): Problem with SmileGenerator._writeBytes(...), bounds checks
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#81](../../jackson-dataformat-xml/issues/81): Serialization of a polymorphic class As.Property with Identity info doesn't work (NOTE! Depends on a related fix #129 in `jackson-databind`, see above)
