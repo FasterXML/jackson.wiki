@@ -73,4 +73,9 @@ Another packaging change was to reduce amount of debug information for core (str
 
 * [#25](../../jackson-module-jaxb-annotations/issues/25):  `@XmlElementWrapper()` should work with USE_WRAPPER_NAME_AS_PROPERTY_NAME, use underlying "default" property name
 
+#### [Afterburner](../../jackson-module-afterburner)
+
+* [#33](../../jackson-module-afterburner/issues/33): `SuperSonicBeanDeserializer` not working (missing optimization)
+* [#34](../../jackson-module-afterburner/34): Needs to skip private creators, can not access even from sub-class.
+
 (TO BE COMPLETED)
