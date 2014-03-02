@@ -32,3 +32,7 @@ Here are the changes scheduled for this patch release.
 * [#81](../../jackson-dataformat-xml/issues/81): Serialization of a polymorphic class As.Property with Identity info doesn't work (NOTE! Depends on a related fix #129 in `jackson-databind`, see above)
 * [#91](../../jackson-dataformat-xml/issues/91): `@JsonPropertyOrder` not working correctly with attributes
 * [#103](../../jackson-dataformat-xml/issues/103): Serialize wrapped 'null' Lists correctly
+
+### Changes, other modules
+
+#### [Afterburner](../../jackson-module-afterburner)
