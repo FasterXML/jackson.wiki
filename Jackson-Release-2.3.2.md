@@ -35,4 +35,6 @@ Here are the changes scheduled for this patch release.
 
 ### Changes, other modules
 
-#### [Afterburner](../../jackson-module-afterburner)
+#### Afterburner
+
+* [#39](../../jackson-module-afterburner/issues/39): Afterburner does not respect `JsonInclude.Include.NON_EMPTY`
