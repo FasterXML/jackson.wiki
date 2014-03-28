@@ -50,7 +50,23 @@ None known since 2.3.
 
 #### [Guava](../../jackson-datatype-guava)
 
+#### [JDK7 data types](../../jackson-datatype-jdk7)
+
+The very first official release:
+
+* Supports `java.nio.file.Path`
+
+#### [JDK8 data types](../../jackson-datatype-jdk8)
+
+The very first official release!
+
+* Support discovery of parameter names for JSON Creator methods.
+
 ### Changes, JAX-RS
+
+### Changes, [Jackson jr](https://github.com/FasterXML/jackson-jr)
+
+The very first official release!
 
 ### Changes, Other modules
 
