@@ -26,6 +26,10 @@ Here are accumulated changes so far.
 * [#33](../../jackson-dataformat-csv/issues/33): CSV is written without column separators if first column is null
 * Fix a minor problem with `CsvSchema` defaults: was setting default escape char to be same as default quote (i.e. double-quote)
 
+#### [CBOR](../../jackson-dataformat-cbor)
+
+* [#2](../../jackson-dataformat-cbor/issues/2): Negative Long values written as zero
+
 ### Changes, data types
 
 #### [Guava](../../jackson-datatype-guava)
