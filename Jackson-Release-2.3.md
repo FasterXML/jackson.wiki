@@ -55,7 +55,7 @@ Another packaging change was to reduce amount of debug information for core (str
 * [#71](../../jackson-dataformat-xml/issues/71): Fix issues with `XmlMapper.convertValue()`
 * Add support for `JsonGenerator.Feature.WRITE_BIGDECIMAL_AS_PLAIN`
 
-#### [CSV](../../jackson-dataformat-yaml)
+#### [YAML](../../jackson-dataformat-yaml)
 
 * [#17](../../jackson-dataformat-yaml/issues/17): Add support for `YAML` native type ids ("tags") 
 
