@@ -17,6 +17,10 @@ None known since 2.3.
 
 ### Changes, core
 
+#### [Core Annotations](../../jackson-annotations)
+
+* [#31](../../jackson-annotations/issues/31): Allow use of `@JsonPropertyOrder` for properties (not just classes)
+
 #### [Core Streaming](../../jackson-core)
 
 * [#121](https://github.com/FasterXML/jackson-core/issues/121): Increase size of low-level byte[]/char[] input/output buffers (from 4k->8k for bytes, 2k->4k for chars)
