@@ -79,4 +79,28 @@ Another packaging change was to reduce amount of debug information for core (str
 * [#33](../../jackson-module-afterburner/issues/33): `SuperSonicBeanDeserializer` not working (missing optimization)
 * [#34](../../jackson-module-afterburner/34): Needs to skip private creators, can not access even from sub-class.
 
-(TO BE COMPLETED)
+#### [Guice](../../jackson-module-guice)
+
+First official release!
+
+#### [JAXB Annotations](../../jackson-module-jaxb-annotations)
+
+* [#25](../../jackson-module-jaxb-annotations/issues/25): @XmlElementWrapper() should work wrt USE_WRAPPER_NAME_AS_PROPERTY_NAME, use underlying "default" property name
+
+#### [JSON Schema](../../jackson-module-jsonSchema)
+
+* [#14](../../jackson-module-jsonSchema/issues/14): Generated schema contains multiple 'type' values
+* [#18](../../jackson-module-jsonSchema/issues/18): Add mechanism to customize schema for property
+* [#24](../../jackson-module-jsonSchema/issues/25): Improved Schema generation for Maps
+
+#### [Paranamer](../../jackson-module-paranamer)
+
+* [#3](../../jackson-module-paranamer/issues/3): Should not throw an exception if name not found
+
+#### [Scala](../../jackson-module-scala)
+
+* [#103](https://github.com/FasterXML/jackson-module-scala/issues/103): (Regression) Serialization of a class containing Option[JsonNode] fails
+* [#103](https://github.com/FasterXML/jackson-module-scala/issues/103): (Regression) Serialization of a class containing Option[JsonNode] fails
+* [#102](https://github.com/FasterXML/jackson-module-scala/issues/102): (Regression) JsonMappingException Argument of constructor has no property name annotation
+* [#101](https://github.com/FasterXML/jackson-module-scala/issues/101): version 2.2.3 can't deserialize some class that version 2.2.2 can
+* [#100](https://github.com/FasterXML/jackson-module-scala/issues/100): Deserializing SortedSets
