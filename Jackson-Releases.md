@@ -11,8 +11,8 @@ Jackson follows [Apache versioning](https://apr.apache.org/versioning.html) conv
 
 ## Jackson 2.x releases
 
+* [2.4](Jackson-Release-2.4) (planned, not yet released)
 * [2.3](Jackson-Release-2.3)
-* [2.4](Jackson-Release-2.4)
 
 ## Older releases (from Old Jackson Wiki)
 
