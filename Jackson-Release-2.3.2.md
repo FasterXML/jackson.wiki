@@ -1,6 +1,4 @@
-Patch release has not yet been made (as of 28-Feb-2014).
-
-Here are the changes scheduled for this patch release.
+Patch version released on 01-Mar-20134. Following changes included.
 
 ### Changes, core
 
