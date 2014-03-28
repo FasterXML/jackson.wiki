@@ -28,17 +28,18 @@ None known since 2.3.
 
 #### [Core Databind](../../jackson-databind)
 
-* [#88](https://github.com/FasterXML/jackson-databind/issues/88): Prevent use of type information for `JsonNode` via default typing
-* [#149](https://github.com/FasterXML/jackson-databind/issues/149): Allow use of "stringified" indexes for Enum values
-* [#176](https://github.com/FasterXML/jackson-databind/issues/176): Allow use external Object Id resolver (to use with @JsonIdentityInfo etc)
-* [#335](https://github.com/FasterXML/jackson-databind/issues/335): Allow use of `@JsonProperytOrder(alphabetic=true)` for Map properties
-* [#353](https://github.com/FasterXML/jackson-databind/issues/353): Problems with polymorphic types, `JsonNode` (related to #88)
-* [#359](https://github.com/FasterXML/jackson-databind/issues/359): Converted object not using explicitly annotated serializer
-* [#369](https://github.com/FasterXML/jackson-databind/issues/369): Incorrect comparison for renaming in `POJOPropertyBuilder`
-* [#375](https://github.com/FasterXML/jackson-databind/issues/375): Add `readValue()`/`readPropertyValue()` methods in `DeserializationContext`
-* [#381](https://github.com/FasterXML/jackson-databind/issues/381): Allow inlining/unwrapping of value from single-component JSON array
-* [#390](https://github.com/FasterXML/jackson-databind/issues/390): Change order in which managed/back references are resolved (now back-ref first, then forward)
-* [#407](https://github.com/FasterXML/jackson-databind/issues/407): Properly use null handlers for value types when serializer Collection and array types
+* [#88](../../jackson-databind/issues/88): Prevent use of type information for `JsonNode` via default typing
+* [#149](../../jackson-databind/issues/149): Allow use of "stringified" indexes for Enum values
+* [#176](../../jackson-databind/issues/176): Allow use external Object Id resolver (to use with @JsonIdentityInfo etc)
+* [#335](../../jackson-databind/issues/335): Allow use of `@JsonProperytOrder(alphabetic=true)` for Map properties
+* [#353](../../jackson-databind/issues/353): Problems with polymorphic types, `JsonNode` (related to #88)
+* [#359](../../jackson-databind/issues/359): Converted object not using explicitly annotated serializer
+* [#369](../../jackson-databind/issues/369): Incorrect comparison for renaming in `POJOPropertyBuilder`
+* [#375](../../jackson-databind/issues/375): Add `readValue()`/`readPropertyValue()` methods in `DeserializationContext`
+* [#381](../../jackson-databind/issues/381): Allow inlining/unwrapping of value from single-component JSON array
+* [#390](../../jackson-databind/issues/390): Change order in which managed/back references are resolved (now back-ref first, then forward)
+* [#407](../../jackson-databind/issues/407): Properly use null handlers for value types when serializer Collection and array types
+* [#428](../../jackson-databind/issues/428): `PropertyNamingStrategy` will rename even explicit name from `@JsonProperty`
 
 ### Changes, Data Formats
 
