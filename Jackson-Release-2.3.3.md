@@ -37,6 +37,12 @@ Here are accumulated changes so far.
 
 * [#47](../../jackson-datatype-hibernate/issues/47): Feature.USE_TRANSIENT_ANNOTATION does not work
 
+#### [Joda](../../jackson-datatype-joda)
+
+* [#32](../../jackson-datatype-joda/issues/32): Support use of `@JsonFormat(shape=...)` for timestamp/string choice
+
+
+
 ### Changes, other modules
 
 #### [JAXB Annotations](../../jackson-module-jaxb-annotations)
