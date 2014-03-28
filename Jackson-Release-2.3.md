@@ -61,7 +61,20 @@ Another packaging change was to reduce amount of debug information for core (str
 
 ### Changes, Data Types
 
-(TO BE COMPLETED)
+#### [Guava](../../jackson-datatype-guava)
+
+* [#29](../../jackson-datatype-guava/issues/29): Empty ImmutableMap not deserialized correctly, when type info included
+* Add support for `DeserializationConfig.Feature.ACCEPT_SINGLE_VALUE_AS_ARRAY` for `ImmutableSet` and `MultiSet`
+
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#36](../../jackson-datatype-hibernate/issues/36): Support `@ElementCollection` for specifying lazy-loading
+* [#44](../../jackson-datatype-hibernate/issues/44): NullPointerException when @OneToMany map is encountered
+* Support handling of `JsonInclude(Include.NON_EMPTY)` for lazy-loaded Collections (partially addresses #21)
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#18](../../jackson-datatype-joda/issues/18): Add `JodaMapper`, sub-class of basic `ObjectMapper` that auto-registers Joda module
 
 ### Changes, JAX-RS
 
