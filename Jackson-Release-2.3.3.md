@@ -30,6 +30,10 @@ Here are accumulated changes so far.
 
 * [#2](../../jackson-dataformat-cbor/issues/2): Negative Long values written as zero
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#101](../../jackson-dataformat-xml/issues/101): Invalid index error when deserializing unwrapped list element with multiple attributes
+
 ### Changes, data types
 
 #### [Guava](../../jackson-datatype-guava)
