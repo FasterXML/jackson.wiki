@@ -49,6 +49,7 @@ None known since 2.3.
 
 * [#76](https://github.com/FasterXML/jackson-dataformat-xml/issues/76): UnrecognizedPropertyException when containing object is a Collection
 * [#83](https://github.com/FasterXML/jackson-dataformat-xml/issues/83): Add support for `@JsonUnwrapped`
+* [#108](https://github.com/FasterXML/jackson-dataformat-xml/issues/108): Unwrapped list ignore attributes if 2 lists in sequence
 * [#111](https://github.com/FasterXML/jackson-dataformat-xml/issues/111): Make vanilla `JaxbAnnotationIntrospector` work, without having to use `XmlJaxbAnnotationIntrospector`
 
 ### Changes, Data Types
