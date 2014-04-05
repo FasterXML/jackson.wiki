@@ -9,6 +9,7 @@ Here are accumulated changes so far.
 * [#420](../../jackson-databind/issues/420): Remove 'final' modifier from `BeanDeserializerBase.deserializeWithType`
 * [#422](../../jackson-databind/issues/422): Allow use of "True" and "False" as aliases for booleans when coercing from JSON String
 * [#423](../../jackson-databind/issues/423): Fix `CalendarSerializer` to work with custom format
+* [#433](../../jackson-databind/issues/433): `ObjectMapper.valueToTree()` wraps `JsonSerializable` objects into a `POJONode`
 
 ### Changes, [JAX-RS](../../jackson-jaxrs-providers)
 
