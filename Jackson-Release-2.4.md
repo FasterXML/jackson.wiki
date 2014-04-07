@@ -40,6 +40,7 @@ None known since 2.3.
 * [#390](../../jackson-databind/issues/390): Change order in which managed/back references are resolved (now back-ref first, then forward)
 * [#407](../../jackson-databind/issues/407): Properly use null handlers for value types when serializer Collection and array types
 * [#428](../../jackson-databind/issues/428): `PropertyNamingStrategy` will rename even explicit name from `@JsonProperty`
+* [#434](../../jackson-databind/issues/434): Ensure that DecimalNodes with mathematically equal values are equal
 
 ### Changes, Data Formats
 
