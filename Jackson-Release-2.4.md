@@ -13,7 +13,12 @@ None known since 2.3.
 
 ### Changes: functional, high-level
 
-(TO BE DESCRIBED)
+The biggest improvement with 2.4 is the ability to finally resolve so-called Object Id Forward References between objects: that is, declaration of an Object Id need not come before reference in document order (or be directly reference from within same object).
+
+Other planned high-level improvements include:
+
+* Better resolution of property name conflicts: should not consider "cleaved" properties to be conflicts, as long there are no ambiguities in renaming (with 2.3 and earlier some cases with alternate names are considered errors even if intent can be decuded and there is no actual ambiguity).
+* Improved support for value conversions that include `JsonNode` values.
 
 ### Changes, core
 
