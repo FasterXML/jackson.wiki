@@ -71,6 +71,8 @@ The very first official release!
 
 ### Changes, JAX-RS
 
+* [#49](https://github.com/FasterXML/jackson-jaxrs-providers/issues/49): Add `JaxRSFeature.ALLOW_EMPTY_INPUT`, disabling of which can prevent mapping of empty input into Java null value
+
 ### Changes, [Jackson jr](https://github.com/FasterXML/jackson-jr)
 
 The very first official release!
