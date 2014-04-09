@@ -50,9 +50,11 @@ Here are accumulated changes so far.
 
 * [#32](../../jackson-datatype-joda/issues/32): Support use of `@JsonFormat(shape=...)` for timestamp/string choice
 
-
-
 ### Changes, other modules
+
+#### [Afterburner](../../jackson-module-afterburner)
+
+* [#28](../../jackson-module-afterburner/issues/28): JsonCreator deser with single-String-argument constructor fails
 
 #### [JAXB Annotations](../../jackson-module-jaxb-annotations)
 
