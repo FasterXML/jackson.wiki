@@ -3,13 +3,15 @@ It will be a "minor" release following 2.4, meaning that it adds new functionali
 
 ### Patches
 
-Beyond initial 2.3.0 (described here), following patch releases have been made or are planned:
+Beyond initial 2.4.0 (described here), following patch releases have been made or are planned:
 
 (none yet)
 
 ### Changes: compatibility
 
-None known since 2.3.
+Support for oldest Android versions (2.x) will not be continued, as Jackson modules may use full feature set of JDK 1.6.
+
+[Scala module](../../jackson-module-scala) will only support Scala 2.10 and above (and will support 2.11 for the first time)
 
 ### Changes: functional, high-level
 
@@ -25,6 +27,7 @@ Other planned high-level improvements include:
 #### [Core Annotations](../../jackson-annotations)
 
 * [#31](../../jackson-annotations/issues/31): Allow use of `@JsonPropertyOrder` for properties (not just classes)
+* [#32](../../jackson-annotations/issues/32): Add `@JsonProperty.index` for indicating optional numeric index of the property.
 
 #### [Core Streaming](../../jackson-core)
 
