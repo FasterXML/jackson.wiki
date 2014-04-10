@@ -8,6 +8,13 @@ Beyond initial 2.3.0 (described here), following patch releases have been made o
 * [2.3.2](Jackson-Release-2.3.2) (01-Mar-2014)
 * [2.3.3](Jackson-Release-2.3.3) (not yet released)
 
+### Notes on maintenance
+
+This branch is special in 2.x hierarchy in that it is planned to be long-living branch (similar to 1.9), and stay open even when 2.4 and later minor versions are released. This is because it is:
+
+* Last version to support older Android versions (it specifically omits use of certain methods from `java.util.Arrays`)
+* Last version to support Android 2.9 (2.4 only supports 2.10 and above)
+
 ### Changes: compatibility
 
 While initial decision had been made to require JDK 1.6 as the baseline, team decided to make an exception for version `2.3.2`, so that old Android versions could use it -- basically this means that some changes were reverted for just that version. 2.4 will fully require JDK 1.6.
