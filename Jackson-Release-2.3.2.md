@@ -1,4 +1,4 @@
-Patch version released on 01-Mar-20134. Following changes included.
+Patch version released on 01-Mar-2014. Following changes included.
 
 ### Changes, core
 
