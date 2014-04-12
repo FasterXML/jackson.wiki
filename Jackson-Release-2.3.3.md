@@ -1,4 +1,4 @@
-Patch version has not yet been released.
+Patch version released on 10-Apr-2014. Following changes included.
 
 Here are accumulated changes so far.
 
