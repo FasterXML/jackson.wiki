@@ -72,12 +72,6 @@ The very first official release:
 
 * Supports `java.nio.file.Path`
 
-#### [JDK8 data types](../../jackson-datatype-jdk8)
-
-The very first official release!
-
-* Support discovery of parameter names for JSON Creator methods.
-
 ### Changes, JAX-RS
 
 * [#49](https://github.com/FasterXML/jackson-jaxrs-providers/issues/49): Add `JaxRSFeature.ALLOW_EMPTY_INPUT`, disabling of which can prevent mapping of empty input into Java null value
@@ -89,5 +83,11 @@ The very first official release!
 ### Changes, Other modules
 
 #### [JAXB Annotations](../../jackson-module-jaxb-annotations)
+
+#### [Parameter Names](../../jackson-module-parameter-names) (JDK8 only)
+
+The very first official release!
+
+* Support discovery of parameter names for JSON Creator methods.
 
 #### [Scala](../../jackson-module-scala)
