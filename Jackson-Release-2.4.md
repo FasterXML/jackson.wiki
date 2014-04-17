@@ -39,7 +39,7 @@ Other planned high-level improvements include:
 * [#88](../../jackson-databind/issues/88): Prevent use of type information for `JsonNode` via default typing
 * [#149](../../jackson-databind/issues/149): Allow use of "stringified" indexes for Enum values
 * [#176](../../jackson-databind/issues/176): Allow use external Object Id resolver (to use with @JsonIdentityInfo etc)
-* [#335](../../jackson-databind/issues/335): Allow use of `@JsonProperytOrder(alphabetic=true)` for Map properties
+* [#335](../../jackson-databind/issues/335): Allow use of `@JsonPropertyOrder(alphabetic=true)` for Map properties
 * [#353](../../jackson-databind/issues/353): Problems with polymorphic types, `JsonNode` (related to #88)
 * [#359](../../jackson-databind/issues/359): Converted object not using explicitly annotated serializer
 * [#369](../../jackson-databind/issues/369): Incorrect comparison for renaming in `POJOPropertyBuilder`
