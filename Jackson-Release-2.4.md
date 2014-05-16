@@ -68,6 +68,8 @@ Other planned high-level improvements include:
 
 #### [Guava](../../jackson-datatype-guava)
 
+* [#43](../../jackson-datatype-guava/43): Add support for `HostAndPort`
+
 #### [JDK7 data types](../../jackson-datatype-jdk7)
 
 The very first official release:
