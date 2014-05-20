@@ -70,6 +70,10 @@ Other planned high-level improvements include:
 
 * [#43](../../jackson-datatype-guava/43): Add support for `HostAndPort`
 
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#53](../../jackson-datatype-hibernate/53): When JPA annotations are not used, collections are always loaded (added `Hibernate4Module.Feature.REQUIRE_EXPLICIT_LAZY_LOADING_MARKER` with default value of `false`)
+
 #### [JDK7 data types](../../jackson-datatype-jdk7)
 
 The very first official release:
