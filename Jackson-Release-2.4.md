@@ -1,5 +1,5 @@
-Version 2.4[.0] is currently being developed, as of March 2014.
-It will be a "minor" release following 2.4, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
+Version 2.4.0 was released in June 2014.
+It is a "minor" release following 2.3, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
 ### Patches
 
@@ -20,21 +20,20 @@ The biggest improvement with 2.4 is the ability to finally resolve so-called Obj
 Resolution of property name conflicts has been improved: "cleaved" properties are not considered to be conflicts, as long there are no ambiguities in renaming (with 2.3 and earlier some cases with alternate names are considered errors even if intent can be decuded and there is no actual ambiguity).
 Part of the fix includes distinguishing between implicit and explicit names for parameters as well, in cases where implicit names can be introspector (using Paranameter, or JDK8 feature).
 
-Other planned high-level improvements include:
-
-* Improved support for value conversions that include `JsonNode` values.
-
 ### Changes, core
 
 #### [Core Annotations](../../jackson-annotations)
 
 * [#31](../../jackson-annotations/issues/31): Allow use of `@JsonPropertyOrder` for properties (not just classes)
 * [#32](../../jackson-annotations/issues/32): Add `@JsonProperty.index` for indicating optional numeric index of the property.
+* Add `JsonFormat.Value#timeZoneAsString` (needed by Joda module)
+* Add `@JsonRootName.namespace` to allow specifying of namespace with standard Jackson annotations (not just XML-specific ones that dataformat-xml provides)
 
 #### [Core Streaming](../../jackson-core)
 
 * [#121](https://github.com/FasterXML/jackson-core/issues/121): Increase size of low-level byte[]/char[] input/output buffers (from 4k->8k for bytes, 2k->4k for chars)
 * [#127](https://github.com/FasterXML/jackson-core/issues/127): Add `JsonGenerator.writeStartArray(int size)` for binary formats
+* [#138]: Add support for using `char[]` as input source; optimize handling of `String` input as well.
 
 #### [Core Databind](../../jackson-databind)
 
@@ -55,6 +54,13 @@ Other planned high-level improvements include:
 ### Changes, Data Formats
 
 #### [CSV](../../jackson-dataformat-csv)
+
+* [#26](../../jackson-dataformat-csv/issues/26): Inconsistent quoting of headers, values; add
+  `CsvGenerator.Feature.STRICT_CHECK_FOR_QUOTING` to allow more optimal checks.
+* [#32](../../jackson-dataformat-csv/issues/32): Allow disabling of quoteChar
+ (suggested by Jason D)
+* [#40](../../jackson-dataformat-csv/issues/40): Allow (re)ordering of columns of Schema, using `CsvSchema.sortedBy(...)`
+* [#45](../../jackson-dataformat-csv/issues/45): Change outputting behavior to include final commas even if values are missing; also add `CsvGenerator.OMIT_MISSING_TAIL_COLUMNS`
 
 #### [XML](../../jackson-dataformat-xml)
 
