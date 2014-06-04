@@ -6,6 +6,9 @@ Following is the list of changes in 2.3 branch, to be included in this patch rel
 
 #### [Core Databind](../../jackson-databind)
 
+* [#459](../../jackson-databind/issues/459): `BeanDeserializerBuilder` copy constructor not copying `_injectables`
+* [#462](../../jackson-databind/issues/462): Annotation-provided Deserializers are not contextualized inside CreatorProperties
+
 ### Data formats
 
 #### [CSV](../../jackson-dataformat-csv)
