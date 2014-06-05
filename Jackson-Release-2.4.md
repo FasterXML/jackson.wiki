@@ -5,7 +5,7 @@ It is a "minor" release following 2.3, meaning that it adds new functionality bu
 
 Beyond initial 2.4.0 (described here), following patch releases have been made or are planned:
 
-(none yet)
+* [2.4.1](Jackson-Release-2.4.1) (not yet released)
 
 ### Changes: compatibility
 
