@@ -9,3 +9,9 @@ Patch not yet released
 #### [Core Databind](../../jackson-databind)
 
 * [#479](../../jackson-databind/issues/479): NPE on trying to deserialize a `String[]` from JSON Array that contains a `null` value (regression from 2.3)
+
+### Changes, data formats
+
+#### [CBOR](../../jackson-dataformat-cbor)
+
+* Change `#143` (see above) for `jackson-core` lead to sub-par performance: with fix in 2.4.1, write-performance throughput up to 40% higher for small/medium-sized documents.
