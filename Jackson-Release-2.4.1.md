@@ -15,3 +15,8 @@ Patch not yet released
 #### [CBOR](../../jackson-dataformat-cbor)
 
 * Change `#143` (see above) for `jackson-core` lead to sub-par performance: with fix in 2.4.1, write-performance throughput up to 40% higher for small/medium-sized documents.
+
+
+#### [Smile](../../jackson-dataformat-smile)
+
+* [#17](https://github.com/FasterXML/jackson-dataformat-smile/issues/17): `ArrayIndexOutOfBounds` for large data with `float` values
