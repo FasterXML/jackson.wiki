@@ -12,6 +12,10 @@ Patch not yet released
 
 ### Changes, data formats
 
+#### [Avro](../../jackson-dataformat-avro)
+
+* [#8](../../jackson-dataformat-avro/issues/8): Error in creating Avro Schema for `java.util.Date` (and related) type.
+
 #### [CBOR](../../jackson-dataformat-cbor)
 
 * Change `#143` (see above) for `jackson-core` lead to sub-par performance: with fix in 2.4.1, write-performance throughput up to 40% higher for small/medium-sized documents.
