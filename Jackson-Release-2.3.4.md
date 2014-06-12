@@ -11,6 +11,10 @@ Following is the list of changes in 2.3 branch, to be included in this patch rel
 
 ### Data formats
 
+#### [Avro](../../jackson-dataformat-avro)
+
+* [#8](../../jackson-dataformat-avro/issues/8): Error in creating Avro Schema for `java.util.Date` (and related) type.
+
 #### [CSV](../../jackson-dataformat-csv)
 
 * [#38](../../jackson-dataformat-csv/issues/38): Extra column delimiter added when column is escaped and follows empty column
