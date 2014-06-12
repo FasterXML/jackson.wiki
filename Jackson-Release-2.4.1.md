@@ -20,3 +20,7 @@ Patch not yet released
 #### [Smile](../../jackson-dataformat-smile)
 
 * [#17](https://github.com/FasterXML/jackson-dataformat-smile/issues/17): `ArrayIndexOutOfBounds` for large data with `float` values
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#117](https://github.com/FasterXML/jackson-dataformat-xml/issues/117): `@JsonAnyGetter` + `@JsonTypeInfo` combination prevents serialization of properties as elements
