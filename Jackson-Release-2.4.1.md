@@ -1,4 +1,4 @@
-Patch not yet released
+Patch released 16-Jun-2014
 
 ### Changes, core
 
