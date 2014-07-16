@@ -22,7 +22,7 @@ Following is the list of changes in 2.3 branch, to be included in this patch rel
 
 #### [Smile](../../jackson-dataformat-smile)
 
-* [#18]((../../jackson-dataformat-smile/issues/18): Shared keys can cause unescaped write of `BYTE_MARKER_END_OF_CONTENT`
+* [#18](../../jackson-dataformat-smile/issues/18): Shared keys can cause unescaped write of `BYTE_MARKER_END_OF_CONTENT`
 
 ### Datatypes
 
