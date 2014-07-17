@@ -22,6 +22,10 @@ these patches are stand-alone ones in that their dependencies point to 2.4.1 for
 
 ### Changes, data formats
 
+#### [CSV](../../jackson-dataformat-csv)
+
+* [#47](../../jackson-dataformat-csv/issues/47): UTF-8 BOM handling not working
+
 #### [Smile](../../jackson-dataformat-smile)
 
 * [#18](../../jackson-dataformat-smile/issues/18): Shared keys can cause unescaped write of BYTE_MARKER_END_OF_CONTENT
