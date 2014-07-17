@@ -7,7 +7,7 @@ Beyond initial 2.3.0 (described here), following patch releases have been made o
 * [2.3.1](Jackson-Release-2.3.1) (28-Dec-2013)
 * [2.3.2](Jackson-Release-2.3.2) (01-Mar-2014)
 * [2.3.3](Jackson-Release-2.3.3) (10-Apr-2014)
-* [2.3.4](Jackson-Release-2.3.4) (not yet released)
+* [2.3.4](Jackson-Release-2.3.4) (17-Jul-2014)
 
 ### Notes on maintenance
 
