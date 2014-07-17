@@ -19,6 +19,7 @@ Following is the list of changes in 2.3 branch, to be included in this patch rel
 
 * [#38](../../jackson-dataformat-csv/issues/38): Extra column delimiter added when column is escaped and follows empty column
 * [#41](../../jackson-dataformat-csv/issues/41): `CvsParser.getText()` not working for field name (causing failures for "untyped" deserialization)
+* [#47](../../jackson-dataformat-csv/issues/47): UTF-8 BOM handling not working (reported by andrealexandre@github)
 
 #### [Smile](../../jackson-dataformat-smile)
 
