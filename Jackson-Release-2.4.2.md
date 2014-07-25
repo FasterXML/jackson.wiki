@@ -4,7 +4,9 @@ Patch not yet released.
 
 Between 2.4.1 and 2.4.2, following micro-patches have been released:
 
-* `jackson-databind` 2.4.1.1 (18-Jun-2014): #491 (see below)
+* `jackson-databind`:
+    * 2.4.1.1 (18-Jun-2014): #491 (see below)
+    * 2.4.1.2 (12-Jul-2014): #503 (see below)
 * `jackson-core` 2.4.1.1 (09-Jul-2014): #145 (see below)
 * `jackson-dataformat-smile` 2.4.1.1 (15-Jul-2014): #18 (see below)
 
@@ -19,6 +21,8 @@ these patches are stand-alone ones in that their dependencies point to 2.4.1 for
 #### [Databind](../../jackson-databind)
 
 * [#491](../../jackson-databind/issues/491): Work around for issue [#490](../../jackson-databind/issues/490), problems with deserialization of Object Ids. (NOTE: part of 2.4.1.1 micro-patch)
+* [#503](../../jackson-databind/issues/503): Concurrency issue inside com.fasterxml.jackson.databind.util.LRUMap.get(Object) (NOTE: part of 2.4.1.2 micro-patch)
+* [#506](../../jackson-databind/issues/506): Index is never set for Collection and Array in `InvalidFormatException.Reference`
 
 ### Changes, data formats
 
