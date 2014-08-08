@@ -17,6 +17,7 @@ these patches are stand-alone ones in that their dependencies point to 2.4.1 for
 #### [Streaming API](../../jackson-core)
 
 * [#145](../../jackson-core/issues/145): NPE at BytesToNameCanonicalizer (NOTE: part of 2.4.1.1 micro-patch)
+* [#146](../../jackson-core/issues/146): Error while parsing negative floats at the end of the input buffer
 
 #### [Databind](../../jackson-databind)
 
