@@ -34,3 +34,9 @@ these patches are stand-alone ones in that their dependencies point to 2.4.1 for
 #### [Smile](../../jackson-dataformat-smile)
 
 * [#18](../../jackson-dataformat-smile/issues/18): Shared keys can cause unescaped write of BYTE_MARKER_END_OF_CONTENT
+
+### Changes, data types
+
+#### [Guava](../../jackson-datatype-guava)
+
+* [#46](../../jackson-datatype-guava/issues/46): Can not serialize guava Iterables
