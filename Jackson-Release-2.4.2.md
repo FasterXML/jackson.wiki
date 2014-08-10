@@ -40,4 +40,8 @@ these patches are stand-alone ones in that their dependencies point to 2.4.1 for
 
 #### [Guava](../../jackson-datatype-guava)
 
-* [#46](../../jackson-datatype-guava/issues/46): Can not serialize guava Iterables
+* [#46](../../jackson-datatype-guava/issues/46): Can not serialize guava `Iterables`
+
+### Changes, other modules
+
+* [#30](../../jackson-module-jaxb-annotations/30): Need a way to override name `@XmlValue` induces when not doing XML
