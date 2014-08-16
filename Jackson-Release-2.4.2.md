@@ -1,4 +1,4 @@
-Patch not yet released.
+Patch release in August 15, 2014.
 
 ### Micro-patches
 
