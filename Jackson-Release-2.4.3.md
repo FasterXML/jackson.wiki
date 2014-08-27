@@ -8,6 +8,7 @@ Patch version, not yet released.
 
 ### Changes, datatypes
 
-* [#45](../../jackson-datatype-joda/issues/45): Can't use `LocalTime`, `LocalDate` & `LocalDateTime` as Key type for a Map
+* [#45](../../jackson-datatype-joda/issues/45): Can't use `LocalTime`, `LocalDate` & `LocalDateTime` as Key type for a MapInterval deserialization fails for negative start instants
+* [#46](../../jackson-datatype-joda/issues/46): 
 
 ### Changes, other modules
