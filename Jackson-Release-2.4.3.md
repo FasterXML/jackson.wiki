@@ -12,3 +12,7 @@ Patch version, not yet released.
 * [#46](../../jackson-datatype-joda/issues/46): 
 
 ### Changes, other modules
+
+#### [JSON Schema](../../jackson-module-jsonSchema)
+
+* [#34](../../jackson-module-jsonSchema/issues/34): NPE when generating schema for class with `@JsonValue` annotation over `array`/`Collection`
