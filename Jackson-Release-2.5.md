@@ -1,0 +1,20 @@
+Version 2.5.0 is in development as of September 2014.
+It is a "minor" release following 2.4, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
+
+### Patches
+
+None yet.
+
+### Changes: compatibility
+
+None yet
+
+### Changes, core
+
+#### [Core Annotations](../../jackson-annotations)
+
+None yet
+
+#### [Core Streaming](../../jackson-core)
+
+None yet
