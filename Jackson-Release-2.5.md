@@ -18,3 +18,11 @@ None yet
 #### [Core Streaming](../../jackson-core)
 
 None yet
+
+### Changes, Data Formats
+
+#### [YAML](../../jackson-dataformat-yaml)
+
+* [#22](../../jackson-dataformat-yaml/issues/22):
+
+
