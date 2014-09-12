@@ -23,6 +23,7 @@ None yet
 
 #### [YAML](../../jackson-dataformat-yaml)
 
-* [#22](../../jackson-dataformat-yaml/issues/22):
+* [#22](../../jackson-dataformat-yaml/issues/22): Add support for disabling use of YAML native Type Ids 
+* [#23](../../jackson-dataformat-yaml/issues/23): Add support for disabling use of YAML native Object Ids 
 
 
