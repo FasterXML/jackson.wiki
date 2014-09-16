@@ -4,7 +4,7 @@ Patch version, not yet released.
 
 #### [Databind](../../jackson-databind)
 
-* [#523](../../jackson-databind/issues/523): MapDeserializer and friends do not report the field/key name for mapping exceptions
+* [#523](../../jackson-databind/issues/523): 1MapDeserializer` and friends do not report the field/key name for mapping exceptions
 * [#524](../../jackson-databind/issues/524): `@JsonIdentityReference(alwaysAsId = true)` Custom resolver 
 is reset to `SimpleObjectIdResolver`.
 * [#541](../../jackson-databind/issues/541): `@JsonProperty` in `@JsonCreator` is conflicting with POJOs getters/attributes
@@ -20,7 +20,7 @@ is reset to `SimpleObjectIdResolver`.
 ### Changes, datatypes
 
 * [#45](../../jackson-datatype-joda/issues/45): Can't use `LocalTime`, `LocalDate` & `LocalDateTime` as Key type for a MapInterval deserialization fails for negative start instants
-* [#46](../../jackson-datatype-joda/issues/46): Interval deserialization fails for negative start instants
+* [#46](../../jackson-datatype-joda/issues/46): `Interval` deserialization fails for negative start instants
 
 ### Changes, other modules
 
