@@ -12,6 +12,8 @@ is reset to `SimpleObjectIdResolver`.
 
 ### Changes, data formats
 
+#### [CBOR](../../jackson-dataformat-cbor)
+
 * [#5](../../jackson-dataformat-cbor/issues/5): Support binary (byte[]) Object keys (assuming UTF-8 encoding)
 * [#6](../../jackson-dataformat-cbor/issues/6): Support 'self-describe' CBOR tag
 
