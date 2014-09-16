@@ -4,7 +4,11 @@ Patch version, not yet released.
 
 #### [Databind](../../jackson-databind)
 
-* [#524](../../jackson-databind/issues/524): `@JsonIdentityReference(alwaysAsId = true)` Custom resolver is reset to `SimpleObjectIdResolver`.
+* [#523](../../jackson-databind/issues/523): MapDeserializer and friends do not report the field/key name for mapping exceptions
+* [#524](../../jackson-databind/issues/524): `@JsonIdentityReference(alwaysAsId = true)` Custom resolver 
+is reset to `SimpleObjectIdResolver`.
+* [#541](../../jackson-databind/issues/541): `@JsonProperty` in `@JsonCreator` is conflicting with POJOs getters/attributes
+* [#543](../../jackson-databind/issues/543): Problem resolving self-referential generic types (work-around, not full fix)
 
 ### Changes, data formats
 
