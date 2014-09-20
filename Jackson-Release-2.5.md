@@ -19,6 +19,11 @@ None yet
 
 None yet
 
+#### [Core Databind](../../jackson-databind)
+
+* [#521](../../jackson-databind/issues/521): Keep bundle annotations, prevent problems with recursive
+* [#543](../../jackson-databind/issues/543): Problem resolving self-referential recursive types
+
 ### Changes, Data Formats
 
 #### [YAML](../../jackson-dataformat-yaml)
