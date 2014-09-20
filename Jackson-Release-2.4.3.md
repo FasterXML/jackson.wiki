@@ -27,3 +27,7 @@ is reset to `SimpleObjectIdResolver`.
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
 * [#34](../../jackson-module-jsonSchema/issues/34): NPE when generating schema for class with `@JsonValue` annotation over `array`/`Collection`
+
+#### [Afterburner](../../jackson-module-afterburner)
+
+* [#43](../../jackson-module-afterburner/issues/43): Problem deserializing type with one polymorphic property that uses inclusion of `As.EXTERNAL_PROPERTY`
