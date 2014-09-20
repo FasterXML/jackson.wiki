@@ -17,7 +17,7 @@ None yet
 
 #### [Core Streaming](../../jackson-core)
 
-None yet
+* [#148]`BytesToNameCanonicalizer` can mishandle leading null byte(s).
 
 #### [Core Databind](../../jackson-databind)
 
