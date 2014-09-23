@@ -4,7 +4,8 @@ Patch version, not yet released.
 
 #### [Databind](../../jackson-databind)
 
-* [#523](../../jackson-databind/issues/523): 1MapDeserializer` and friends do not report the field/key name for mapping exceptions
+* [#496](../../jackson-databind/issues/496): Wrong result with	`new TextNode("false").asBoolean(true)`
+* [#523](../../jackson-databind/issues/523): `MapDeserializer` and friends do not report the field/key name for mapping exceptions
 * [#524](../../jackson-databind/issues/524): `@JsonIdentityReference(alwaysAsId = true)` Custom resolver 
 is reset to `SimpleObjectIdResolver`.
 * [#541](../../jackson-databind/issues/541): `@JsonProperty` in `@JsonCreator` is conflicting with POJOs getters/attributes
