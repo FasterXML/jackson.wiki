@@ -23,6 +23,7 @@ None yet
 
 * [#521](../../jackson-databind/issues/521): Keep bundle annotations, prevent problems with recursive
 * [#543](../../jackson-databind/issues/543): Problem resolving self-referential recursive types
+* [#552](../../jackson-databind/issues/552): Improved handling for ISO-8601 (date) format
 
 ### Changes, Data Formats
 
