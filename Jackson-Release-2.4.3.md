@@ -5,6 +5,7 @@ Patch version, not yet released.
 #### [Databind](../../jackson-databind)
 
 * [#496](../../jackson-databind/issues/496): Wrong result with	`new TextNode("false").asBoolean(true)`
+* [#511](../../jackson-databind/issues/511): `DeserializationFeature.FAIL_ON_INVALID_SUBTYPE` does not work
 * [#523](../../jackson-databind/issues/523): `MapDeserializer` and friends do not report the field/key name for mapping exceptions
 * [#524](../../jackson-databind/issues/524): `@JsonIdentityReference(alwaysAsId = true)` Custom resolver 
 is reset to `SimpleObjectIdResolver`.
