@@ -2,6 +2,10 @@ Patch version, not yet released.
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#152](../../jackson-core/issues/152): Exception for property names longer than 256k
+
 #### [Databind](../../jackson-databind)
 
 * [#496](../../jackson-databind/issues/496): Wrong result with	`new TextNode("false").asBoolean(true)`
