@@ -17,14 +17,14 @@ None yet
 
 #### [Core Streaming](../../jackson-core)
 
-* [#148]`BytesToNameCanonicalizer` can mishandle leading null byte(s).
+* [#148](../../jackson-core/issues/148): `BytesToNameCanonicalizer` can mishandle leading null byte(s).
 
 #### [Core Databind](../../jackson-databind)
 
 * [#521](../../jackson-databind/issues/521): Keep bundle annotations, prevent problems with recursive
 * [#543](../../jackson-databind/issues/543): Problem resolving self-referential recursive types
 * [#552](../../jackson-databind/issues/552): Improved handling for ISO-8601 (date) format
-* [#540)(../../jackson-databind/issues/540): Support deserializing `[]` as null or empty collection when the java type is a not an object (aka "work around PHP issueS")
+* [#540)(../../jackson-databind/issues/540): Support deserializing `[]` as null or empty collection when the java type is a not an object (aka "work around PHP issues")
 
 ### Changes, Data Formats
 
