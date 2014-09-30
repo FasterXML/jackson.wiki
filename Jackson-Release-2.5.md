@@ -21,10 +21,12 @@ None yet
 
 #### [Core Databind](../../jackson-databind)
 
+* [#421](../../jackson-databind/issues/421): `@JsonCreator` not used in case of multiple creators with parameter names
 * [#521](../../jackson-databind/issues/521): Keep bundle annotations, prevent problems with recursive
 * [#543](../../jackson-databind/issues/543): Problem resolving self-referential recursive types
 * [#540](../../jackson-databind/issues/540): Support deserializing `[]` as null or empty collection when the java type is a not an object (aka "work around PHP issues")
 * [#552](../../jackson-databind/issues/552): Improved handling for ISO-8601 (date) format
+* [#565](../../jackson-databind/issues/565): Add support for handling `Map.Entry`
 
 ### Changes, Data Formats
 
