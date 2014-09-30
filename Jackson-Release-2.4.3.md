@@ -36,4 +36,5 @@ is reset to `SimpleObjectIdResolver`.
 
 #### [Afterburner](../../jackson-module-afterburner)
 
+* [#42](../../jackson-module-afterburner/issues/42): Exception trying to deserialize into `final` field
 * [#43](../../jackson-module-afterburner/issues/43): Problem deserializing type with one polymorphic property that uses inclusion of `As.EXTERNAL_PROPERTY`
