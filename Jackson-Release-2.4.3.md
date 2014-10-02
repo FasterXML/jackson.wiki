@@ -25,8 +25,14 @@ is reset to `SimpleObjectIdResolver`.
 
 ### Changes, datatypes
 
+#### [Joda](../../jackson-datatype-joda)
+
 * [#45](../../jackson-datatype-joda/issues/45): Can't use `LocalTime`, `LocalDate` & `LocalDateTime` as Key type for a MapInterval deserialization fails for negative start instants
 * [#46](../../jackson-datatype-joda/issues/46): `Interval` deserialization fails for negative start instants
+
+#### [Guava](../../jackson-datatype-guava)
+
+* [#50](../../jackson-datatype-guava/issues/50): Add support for `InternetDomainName`
 
 ### Changes, other modules
 
