@@ -15,6 +15,7 @@ Patch version, not yet released.
 is reset to `SimpleObjectIdResolver`.
 * [#541](../../jackson-databind/issues/541): `@JsonProperty` in `@JsonCreator` is conflicting with POJOs getters/attributes
 * [#543](../../jackson-databind/issues/543): Problem resolving self-referential generic types (work-around, not full fix)
+* [#570](../../jackson-databind/issues/570): Add Support for parsing more compliant ISO-8601 Date Formats
 
 ### Changes, data formats
 
