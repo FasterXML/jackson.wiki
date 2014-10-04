@@ -1,4 +1,4 @@
-Patch version, not yet released.
+Patch version, most components released on October 4th, 2014.
 
 ### Changes, core
 
