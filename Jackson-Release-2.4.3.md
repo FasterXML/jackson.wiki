@@ -1,4 +1,4 @@
-Patch version, most components released on October 4th, 2014.
+Patch version of [Jackson Release 2.4], most components released on October 4th, 2014.
 
 ### Changes, core
 
