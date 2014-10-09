@@ -7,7 +7,8 @@ Beyond initial 2.4.0 (described here), following patch releases have been made o
 
 * [2.4.1](Jackson-Release-2.4.1) (16-Jun-2014)
 * [2.4.2](Jackson-Release-2.4.2) (15-Aug-2014)
-* [2.4.3](Jackson-Release-2.4.3) (not yet released)
+* [2.4.3](Jackson-Release-2.4.3) (04-Oct-2014)
+* [2.4.4](Jackson-Release-2.4.4) (not yet released)
 
 ### Changes: compatibility
 
