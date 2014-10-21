@@ -6,6 +6,11 @@ Patch version of [2.4](Jackson Release 2.4), not yet released (Oct 2014)
 
 * [#157](../../jackson-core/issues/157): `ArrayIndexOutOfBoundsException` for numbers longer than 200 characters (NOTE: regression, not affecting 2.3)
 
+#### [Databind](../../jackson-databind)
+
+* [#580](../../jackson-databind/issues/580): delegate deserializers choke on a (single) abstract/polymorphic parameter
+* [#590](../../jackson-databind/issues/590): Binding invalid `Currency` gives nonsense at end of the message
+
 ### Changes, other modules
 
 #### [JSON Schema)(../../jackson-module-jsonSchema)
