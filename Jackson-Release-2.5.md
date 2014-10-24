@@ -1,4 +1,4 @@
-Version 2.5.0 is in development as of September 2014.
+Version 2.5.0 is in development as of October 2014.
 It is a "minor" release following 2.4, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
 ### Patches
