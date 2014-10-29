@@ -9,6 +9,7 @@ Patch version of [2.4](Jackson Release 2.4), not yet released (Oct 2014)
 
 #### [Databind](../../jackson-databind)
 
+* [#245](../../jackson-databind/issues/245): Calls to `ObjectMapper.addMixInAnnotations()` on an instance returned by `ObjectMapper.copy()` don't work
 * [#580](../../jackson-databind/issues/580): delegate deserializers choke on a (single) abstract/polymorphic parameter
 * [#590](../../jackson-databind/issues/590): Binding invalid `Currency` gives nonsense at end of the message
 * [#592](../../jackson-databind/issues/592):  Wrong `TokenBuffer` delegate deserialization using `@JsonCreator`
