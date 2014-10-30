@@ -30,6 +30,10 @@ None yet
 
 ### Changes, Data Formats
 
+#### [CSV](../../jackson-dataformat-csv)
+
+* [#53](../../jackson-dataformat-csv/issues/53): Add a way to specify "null value" (String) for `CsvGenerator` to use when writing `null`s (part of `CsvSchema`; method `withNullValue()`)
+
 #### [YAML](../../jackson-dataformat-yaml)
 
 * [#22](../../jackson-dataformat-yaml/issues/22): Add support for disabling use of YAML native Type Ids 
