@@ -14,6 +14,12 @@ Patch version of [2.4](Jackson Release 2.4), not yet released (Oct 2014)
 * [#590](../../jackson-databind/issues/590): Binding invalid `Currency` gives nonsense at end of the message
 * [#592](../../jackson-databind/issues/592):  Wrong `TokenBuffer` delegate deserialization using `@JsonCreator`
 
+### Changes, data formats
+
+#### [CSV](../../jackson-dataformat-csv)
+
+* [#54](../../jackson-dataformat-csv/issues/54): Encounter `ArrayIndexOutOfBoundsException` in the corner case delimiter or end-of-line happened to be the leading character of a segment buffer
+
 ### Changes, other modules
 
 #### [JSON Schema](../../jackson-module-jsonSchema)
