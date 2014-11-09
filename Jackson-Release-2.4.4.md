@@ -1,4 +1,4 @@
-Patch version of [2.4](Jackson Release 2.4), not yet released (Oct 2014)
+Patch version of [2.4](Jackson Release 2.4), not yet released (Nov 2014)
 
 ### Changes, core
 
