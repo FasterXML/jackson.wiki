@@ -13,6 +13,7 @@ Patch version of [2.4](Jackson Release 2.4), not yet released (Oct 2014)
 * [#580](../../jackson-databind/issues/580): delegate deserializers choke on a (single) abstract/polymorphic parameter
 * [#590](../../jackson-databind/issues/590): Binding invalid `Currency` gives nonsense at end of the message
 * [#592](../../jackson-databind/issues/592): Wrong `TokenBuffer` delegate deserialization using `@JsonCreator`
+* [#601](../../jackson-databind/issues/592): ClassCastException for a custom serializer for enum key in `EnumMap`
 * [#604](../../jackson-databind/issues/604): `Map` deserializers were not being cached, causing performance issues due to lock congestion.
 
 ### Changes, data formats
