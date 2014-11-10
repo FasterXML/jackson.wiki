@@ -27,11 +27,16 @@ None yet
 * [#521](../../jackson-databind/issues/521): Keep bundle annotations, prevent problems with recursive
 * [#527](../../jackson-databind/issues/527): Add support for `@JsonInclude(contents=Include.NON_NULL)` (and others) for Maps
 * [#528](../../jackson-databind/issues/528): Add support for `JsonType.As.EXISTING_PROPERTY`
-* [#543](../../jackson-databind/issues/543): Problem resolving self-referential recursive types
+* [#539](../../jackson-databind/issues/539): Problem with post-procesing of "empty bean" serializer
 * [#540](../../jackson-databind/issues/540): Support deserializing `[]` as null or empty collection when the java type is a not an object (aka "work around PHP issues")
+* [#543](../../jackson-databind/issues/543): Problem resolving self-referential recursive types
 * [#552](../../jackson-databind/issues/552): Improved handling for ISO-8601 (date) format
+* [#560](../../jackson-databind/issues/560): `@JsonCreator` to deserialize BigInteger to Enum
 * [#565](../../jackson-databind/issues/565): Add support for handling `Map.Entry`
-* [#](../../jackson-databind/issues/): 
+* [#571](../../jackson-databind/issues/571): Add support in ObjectMapper for custom `ObjectReader`, `ObjectWriter` (sub-classes)
+* [#607](../../jackson-databind/issues/607): Allow (re)config of `JsonParser.Feature`s via `ObjectReader`
+* [#608](../../jackson-databind/issues/608): Allow (re)config of `JsonGenerator.Feature`s via `ObjectWriter`
+
 ### Changes, Data Formats
 
 #### [CSV](../../jackson-dataformat-csv)
