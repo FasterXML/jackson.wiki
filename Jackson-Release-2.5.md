@@ -32,7 +32,8 @@ None yet
 
 #### [CSV](../../jackson-dataformat-csv)
 
-* [#53](../../jackson-dataformat-csv/issues/53): Add a way to specify "null value" (String) for `CsvGenerator` to use when writing `null`s (part of `CsvSchema`; method `withNullValue()`)
+* [#50](../../jackson-dataformat-csv/issues/50): Support `JsonGenerator.Feature.IGNORE_KNOWN` for CSV, to ignoring extra columns
+Add a way to specify "null value" (String) for `CsvGenerator` to use when writing `null`s (part of `CsvSchema`; method `withNullValue()`)
 
 #### [YAML](../../jackson-dataformat-yaml)
 
