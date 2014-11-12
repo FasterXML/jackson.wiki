@@ -15,6 +15,7 @@ Patch version of [2.4](Jackson Release 2.4), not yet released (Nov 2014)
 * [#592](../../jackson-databind/issues/592): Wrong `TokenBuffer` delegate deserialization using `@JsonCreator`
 * [#601](../../jackson-databind/issues/592): ClassCastException for a custom serializer for enum key in `EnumMap`
 * [#604](../../jackson-databind/issues/604): `Map` deserializers were not being cached, causing performance issues due to lock congestion.
+* [#610](../../jackson-databind/issues/610): Fix forward (Object Id) reference in hierarchies
 
 ### Changes, data formats
 
