@@ -26,6 +26,7 @@ Patch version of [2.4](Jackson Release 2.4), not yet released (Nov 2014)
 #### [YAML](../../jackson-dataformat-yaml)
 
 * [#27](../../jackson-dataformat-yaml/issues/27): OSGI bundle does not work due to shading
+
 ### Changes, other modules
 
 #### [JSON Schema](../../jackson-module-jsonSchema)
