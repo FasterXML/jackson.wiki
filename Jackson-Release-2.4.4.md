@@ -23,6 +23,9 @@ Patch version of [2.4](Jackson Release 2.4), not yet released (Nov 2014)
 
 * [#54](../../jackson-dataformat-csv/issues/54): Encounter `ArrayIndexOutOfBoundsException` in the corner case delimiter or end-of-line happened to be the leading character of a segment buffer
 
+#### [YAML](../../jackson-dataformat-yaml)
+
+* [#27](../../jackson-dataformat-yaml/issues/27): OSGI bundle does not work due to shading
 ### Changes, other modules
 
 #### [JSON Schema](../../jackson-module-jsonSchema)
