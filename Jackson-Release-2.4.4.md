@@ -29,6 +29,10 @@ Patch version of [2.4](Jackson Release 2.4), not yet released (Nov 2014)
 
 ### Changes, other modules
 
+#### [JAXB Annotations](../../jackson-module-jaxb-annotations)
+
+* [#33](../../jackson-module-jaxb-annotations/issues/33)
+
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
 * [#47](../../jackson-module-jsonSchema/issues/47): Static `VisitorContext` results in incomplete JSON schema output
