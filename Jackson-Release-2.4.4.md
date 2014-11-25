@@ -35,4 +35,5 @@ Patch version of [2.4](Jackson Release 2.4), not yet released (Nov 2014)
 
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
+* [#46](../../jackson-module-jsonSchema/issues/46): Incorrect number type for `Double`, `Float` and `BigDecimal`
 * [#47](../../jackson-module-jsonSchema/issues/47): Static `VisitorContext` results in incomplete JSON schema output
