@@ -37,3 +37,9 @@ Patch version of [2.4](Jackson Release 2.4), released on November 24, 2014.
 
 * [#46](../../jackson-module-jsonSchema/issues/46): Incorrect number type for `Double`, `Float` and `BigDecimal`
 * [#47](../../jackson-module-jsonSchema/issues/47): Static `VisitorContext` results in incomplete JSON schema output
+
+#### [Scala](../../jackson-module-scala)
+
+* [#149](../../../jackson-module-scala/issues/149): Use type information to deser `Option` (courtesy of @orac)
+* [#148](../../../jackson-module-scala/issues/148): Performance regression in 2.2.3
+* [#145](../../../jackson-module-scala/issues/145): readValue for `Map[String, Any]` or `List[Any]` is very slow
