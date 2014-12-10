@@ -13,7 +13,9 @@ None yet
 
 #### [Core Annotations](../../jackson-annotations)
 
-None yet
+* [#47](../../jackson-annotations/issues/47): Add `@JsonCreator.mode` property to explicitly choose between delegating- and property-based creators
+* [#48](../../jackson-annotations/issues/48): Allow `@JsonView` for (method) parameters too (not used by Jackson itself, but requested by frameworks)
+* Added `@JsonInclude.content` to allow specifying inclusion criteria for `java.util.Map` entries separate from inclusion of `Map` values
 
 #### [Core Streaming](../../jackson-core)
 
@@ -36,6 +38,9 @@ None yet
 * [#571](../../jackson-databind/issues/571): Add support in ObjectMapper for custom `ObjectReader`, `ObjectWriter` (sub-classes)
 * [#607](../../jackson-databind/issues/607): Allow (re)config of `JsonParser.Feature`s via `ObjectReader`
 * [#608](../../jackson-databind/issues/608): Allow (re)config of `JsonGenerator.Feature`s via `ObjectWriter`
+* [#622](../../jackson-databind/issues/622): Support for non-scalar `ObjectId` Reference deserialization (like JSOG)
+* [#631](../../jackson-databind/issues/631): Update `current value` of `JsonParser`, `JsonGenerator` from standard serializers, deserializers
+* [#638](../../jackson-databind/issues/638): Add annotation-based method(s) for injecting properties during serialization (using `@JsonAppend`, `VirtualBeanPropertyWriter`)
 
 ### Changes, Data Formats
 
