@@ -35,6 +35,7 @@ None yet
 * [#552](../../jackson-databind/issues/552): Improved handling for ISO-8601 (date) format
 * [#560](../../jackson-databind/issues/560): `@JsonCreator` to deserialize BigInteger to Enum
 * [#565](../../jackson-databind/issues/565): Add support for handling `Map.Entry`
+* [#566](../../jackson-databind/issues/566): Add support for case-insensitive deserialization (`MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`)
 * [#571](../../jackson-databind/issues/571): Add support in ObjectMapper for custom `ObjectReader`, `ObjectWriter` (sub-classes)
 * [#607](../../jackson-databind/issues/607): Allow (re)config of `JsonParser.Feature`s via `ObjectReader`
 * [#608](../../jackson-databind/issues/608): Allow (re)config of `JsonGenerator.Feature`s via `ObjectWriter`
