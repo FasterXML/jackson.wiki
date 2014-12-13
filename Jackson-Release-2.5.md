@@ -19,6 +19,7 @@ None yet
 
 #### [Core Streaming](../../jackson-core)
 
+* [#47](../../jackson-core/issues/47): Support `@JsonValue` for (Map) key serialization
 * [#148](../../jackson-core/issues/148): `BytesToNameCanonicalizer` can mishandle leading null byte(s).
 * [#164](../../jackson-core/issues/164): Add `JsonGenerator.Feature.IGNORE_UNKNOWN` (but support via individual data format modules)
 
