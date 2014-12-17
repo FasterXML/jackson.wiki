@@ -1,0 +1,11 @@
+Patch version that has not been released, but is planned for 2.3 branch as it is still open, being the last branch for both JDK 1.5 and Scala 2.9.
+
+Following changes will be included if and when release occurs.
+
+### Core components
+
+#### [Core Databind](../../jackson-databind)
+
+* [#496](../../jackson-databind/issues/496): Wrong result for `TextNode("false").asBoolean(true)`
+* [#543](../../jackson-databind/issues/543): Problems resolving self-referential generic types.
+* [#656](../../jackson-databind/issues/656): `defaultImpl` configuration is ignored for WRAPPER_OBJECT
