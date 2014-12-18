@@ -43,6 +43,8 @@ None yet
 * [#622](../../jackson-databind/issues/622): Support for non-scalar `ObjectId` Reference deserialization (like JSOG)
 * [#631](../../jackson-databind/issues/631): Update `current value` of `JsonParser`, `JsonGenerator` from standard serializers, deserializers
 * [#638](../../jackson-databind/issues/638): Add annotation-based method(s) for injecting properties during serialization (using `@JsonAppend`, `VirtualBeanPropertyWriter`)
+* [#654](../../jackson-databind/issues/654): Add support for (re)configuring `JsonGenerator.setRootValueSeparator()` via `ObjectWriter`
+* [#655](../../jackson-databind/issues/655): Add `ObjectWriter.writeValues()` for writing value sequences
 
 ### Changes, Data Formats
 
