@@ -44,6 +44,7 @@ None yet
 * [#631](../../jackson-databind/issues/631): Update `current value` of `JsonParser`, `JsonGenerator` from standard serializers, deserializers
 * [#638](../../jackson-databind/issues/638): Add annotation-based method(s) for injecting properties during serialization (using `@JsonAppend`, `VirtualBeanPropertyWriter`)
 * [#654](../../jackson-databind/issues/654): Add support for (re)configuring `JsonGenerator.setRootValueSeparator()` via `ObjectWriter`
+* [#653](../../jackson-databind/issues/653): Added `MapperFeature.USE_STD_BEAN_NAMING` (by default, Jackson property name handling differs from std if 2 first chars are upper case)
 * [#655](../../jackson-databind/issues/655): Add `ObjectWriter.writeValues()` for writing value sequences
 
 ### Changes, Data Formats
