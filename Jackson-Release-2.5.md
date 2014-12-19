@@ -60,4 +60,8 @@ None yet
 * [#22](../../jackson-dataformat-yaml/issues/22): Add support for disabling use of YAML native Type Ids 
 * [#23](../../jackson-dataformat-yaml/issues/23): Add support for disabling use of YAML native Object Ids 
 
+### Changes, other modules
 
+#### [JSON Schema](../../jackson-module-jsonSchema)
+
+* [#32](jackson-module-jsonSchema/issues/32): Add support for Bean Validation (JSR-303) annotations
