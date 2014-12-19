@@ -64,4 +64,4 @@ None yet
 
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
-* [#32](jackson-module-jsonSchema/issues/32): Add support for Bean Validation (JSR-303) annotations
+* [#32](../../jackson-module-jsonSchema/issues/32): Add support for Bean Validation (JSR-303) annotations
