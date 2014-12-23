@@ -46,6 +46,7 @@ None yet
 * [#654](../../jackson-databind/issues/654): Add support for (re)configuring `JsonGenerator.setRootValueSeparator()` via `ObjectWriter`
 * [#653](../../jackson-databind/issues/653): Added `MapperFeature.USE_STD_BEAN_NAMING` (by default, Jackson property name handling differs from std if 2 first chars are upper case)
 * [#655](../../jackson-databind/issues/655): Add `ObjectWriter.writeValues()` for writing value sequences
+* [#660](../../jackson-databind/issues/660) `@JsonCreator`-annotated factory method is ignored if constructor exists
 
 ### Changes, Data Formats
 
