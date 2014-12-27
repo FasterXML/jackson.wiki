@@ -26,6 +26,7 @@ None yet
 #### [Core Databind](../../jackson-databind)
 
 * [#113](../../jackson-databind/issues/113): Problem deserializing polymorphic types with `@JsonCreator`
+* [#165](../../jackson-databind/issues/165): Give custom Deserializers access to the resolved target Class of the currently deserialized object (via `DeserializationContext.getContextualType()` during `createContextual()` callback)
 * [#421](../../jackson-databind/issues/421): `@JsonCreator` not used in case of multiple creators with parameter names
 * [#521](../../jackson-databind/issues/521): Keep bundle annotations, prevent problems with recursive
 * [#527](../../jackson-databind/issues/527): Add support for `@JsonInclude(contents=Include.NON_NULL)` (and others) for Maps
