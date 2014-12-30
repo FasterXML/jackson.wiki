@@ -4,6 +4,11 @@ Following changes will be included if and when release occurs.
 
 ### Core components
 
+#### [Streaming](../../jackson-core)
+
+* [#152](../../jackson-core/issues/152): Exception for property names longer than 256k
+* [#173](../../jackson-core/issues/173): An exception is thrown for a valid JsonPointer expression
+
 #### [Core Databind](../../jackson-databind)
 
 * [#496](../../jackson-databind/issues/496): Wrong result for `TextNode("false").asBoolean(true)`
