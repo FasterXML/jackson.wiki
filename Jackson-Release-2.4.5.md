@@ -4,6 +4,7 @@ Patch version of [2.4](Jackson Release 2.4), not yet released.
 
 #### [Core Databind](../../jackson-databind)
 
+* [#635](../../jackson-databind/issues/635): Reduce cachability of `Map` deserializers, to avoid problems with per-property config changes
 * [#656](../../jackson-databind/issues/656): `defaultImpl` configuration is ignored for `WRAPPER_OBJECT`
 
 ### Changes, data types
