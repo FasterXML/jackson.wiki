@@ -9,3 +9,9 @@ Following changes will be included if and when release occurs.
 * [#496](../../jackson-databind/issues/496): Wrong result for `TextNode("false").asBoolean(true)`
 * [#543](../../jackson-databind/issues/543): Problems resolving self-referential generic types.
 * [#656](../../jackson-databind/issues/656): `defaultImpl` configuration is ignored for WRAPPER_OBJECT
+
+### Datatypes
+
+#### [Guava](../../jackson-datatype-guava)
+
+* [#46](../../jackson-datatype-guava/issues/46): Can not serialize Guava `Iterable`s (backported from 2.4.2)
