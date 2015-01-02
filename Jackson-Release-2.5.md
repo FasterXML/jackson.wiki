@@ -1,4 +1,4 @@
-Version 2.5.0 is in development as of October 2014.
+Version 2.5.0 was released January 1st, 2015.
 It is a "minor" release following 2.4, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
 ### Patches
@@ -7,7 +7,7 @@ None yet.
 
 ### Changes: compatibility
 
-None yet
+No changes to JDK requirements or baseline requirements/supports for external platforms (like Android or Scala versions)
 
 ### Changes, core
 
