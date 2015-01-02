@@ -55,7 +55,9 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 * [#50](../../jackson-dataformat-csv/issues/50): Support `JsonGenerator.Feature.IGNORE_KNOWN` for CSV, to ignoring extra columns
 * [#53](../../jackson-dataformat-csv/issues/53): Add a way to specify "null value" (String) for `CsvGenerator` to use when writing `null`s (part of `CsvSchema`; method `withNullValue()`)
+* [#56](../../jackson-dataformat-csv/issues/56): Support comments (either via `CsvSchema`, or using std `JsonParser.Feature.ALLOW_YAML_COMMENTS.
 * [#57](../../jackson-dataformat-csv/issues/57): Support simple array values
+* [#61](../../jackson-dataformat-csv/issues/61): Add a feature to always quote non-numeric values: `CsvGenerator.Feature.ALWAYS_QUOTE_STRINGS`
 
 #### [YAML](../../jackson-dataformat-yaml)
 
