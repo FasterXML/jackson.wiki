@@ -1,9 +1,11 @@
 Version 2.5.0 was released January 1st, 2015.
 It is a "minor" release following 2.4, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
-### Patches
+## Patches
 
-None yet.
+Beyond initial 2.5.0 (described here), following patch releases have been made or are planned:
+
+* [2.5.1](Jackson-Release-2.5.1) (not yet released)
 
 ### Changes: compatibility
 
