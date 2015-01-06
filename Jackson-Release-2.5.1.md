@@ -1,6 +1,6 @@
 Patch not yet released.
 
-Includes fixes included in [2.4.5](Jackson-Release-2.4.5)
+Also includes fixes in 2.5.x up until [2.4.5](Jackson-Release-2.4.5)
 
 ### Changes, core
 
