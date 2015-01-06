@@ -1,10 +1,14 @@
 Patch not yet released.
 
+Includes fixes included in [Jackson Release 2.4.5]
+
 ### Changes, core
 
 #### [Core Databind](../../jackson-databind)
 
 * [#667](../../jackson-databind/issues/667): Problem with bogus conflict between single-arg-String vs `CharSequence` constructor
+
+### Dataformats
 
 ### Other modules
 
