@@ -7,6 +7,12 @@ Patch version of [2.4](Jackson Release 2.4), not yet released.
 * [#635](../../jackson-databind/issues/635): Reduce cachability of `Map` deserializers, to avoid problems with per-property config changes
 * [#656](../../jackson-databind/issues/656): `defaultImpl` configuration is ignored for `WRAPPER_OBJECT`
 
+### Changes, data formats
+
+#### [YAML](../../jackson-dataformat-yaml/)
+
+* [#30](../../jackson-dataformat-yaml/issues/30): `YamlFactory.writeValue(File, Object)` busted
+
 ### Changes, data types
 
 #### [Guava](../../jackson-datatype-guava)
