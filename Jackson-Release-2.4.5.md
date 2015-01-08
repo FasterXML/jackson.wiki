@@ -23,4 +23,8 @@ Patch version of [2.4](Jackson Release 2.4), not yet released.
 
 * [#5](../../jackson-datatype-jsr353/issues/5): binary nodes not supported during deserialization
 
+### Changes, other modules
 
+#### [Afterburner](../../jackson-module-afterburner)
+
+* [#48](../../jackson-module-afterburner/issues/48): Problem passing custom `JsonSerializer`, causing an NPE
