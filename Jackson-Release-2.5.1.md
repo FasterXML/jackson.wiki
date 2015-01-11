@@ -4,11 +4,16 @@ Also includes fixes in 2.5.x up until [2.4.5](Jackson-Release-2.4.5)
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#178](../../jackson-core/issues/178): Add `Lf2SpacesIndenter.withLinefeed` back to restore binary-compatibility with 2.4.x
+
 #### [Core Databind](../../jackson-databind)
 
 * [#667](../../jackson-databind/issues/667): Problem with bogus conflict between single-arg-String vs `CharSequence` constructor
 * [#669](../../jackson-databind/issues/669): #669: JSOG usage of `@JsonTypeInfo` and `@JsonIdentityInfo(generator=JSOGGenerator.class)` fails
 * [#671](../../jackson-databind/issues/671): Adding `java.util.Currency` deserialization support for maps
+* [#674](../../jackson-databind/issues/674): Spring CGLIB proxies not handled as intended
 
 ### Dataformats
 
