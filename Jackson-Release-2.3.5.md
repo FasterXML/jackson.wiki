@@ -8,6 +8,7 @@ Following changes will be included if and when release occurs.
 
 * [#152](../../jackson-core/issues/152): Exception for property names longer than 256k
 * [#173](../../jackson-core/issues/173): An exception is thrown for a valid JsonPointer expression
+* [#176](../../jackson-core/issues/176): `JsonPointer` should not consider "00" to be valid index
 
 #### [Core Databind](../../jackson-databind)
 
