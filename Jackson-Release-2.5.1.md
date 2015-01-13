@@ -17,6 +17,12 @@ Also includes fixes in 2.5.x up until [2.4.5](Jackson-Release-2.4.5)
 
 ### Dataformats
 
+### Datatypes
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#51](../../jackson-datatype-joda/issues/51): Calling `JodaDateSerializerBase.isEmpty()` results in a `StackOverflowError`.
+
 ### Other modules
 
 #### [Afterburner](../../jackson-module-afterburner)
