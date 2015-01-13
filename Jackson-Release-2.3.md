@@ -1,4 +1,4 @@
-Version 2.3[.0] was released in November, 2013. It is a "minor" release following 2.2, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
+Version 2.3[.0] was released in November, 2013. It is a "minor" [Jackson release](Jackson Releases) following 2.2, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
 ### Patches
 
