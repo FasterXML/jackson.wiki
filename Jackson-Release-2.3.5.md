@@ -1,6 +1,8 @@
-Patch version that has not been released, but is planned for [2.3](Jackson Release 2.3) branch as it is still open, being the last branch for both JDK 1.5 and Scala 2.9.
+Patch version of [2.3](Jackson Release 2.3), released on January 13th, 2015.
 
-Following changes will be included if and when release occurs.
+[2.3](Jackson Release 2.3) branch as it is still open, being the last branch for both JDK 1.5 and Scala 2.9.
+
+Following changes are included in this release.
 
 ### Core components
 
