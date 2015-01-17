@@ -21,6 +21,10 @@ Also includes fixes in 2.5.x up until [2.4.5](Jackson-Release-2.4.5)
 
 * [#133](../../jackson-dataformat-xml/issues/133): Performance regression (2.4->2.5), 10% slower write via databind
 
+#### [CSV](../../jackson-dataformat-csv)
+
+* [#65](../../jackson-dataformat-csv/issues/65): Buffer recycling not always working
+
 ### Datatypes
 
 #### [Joda](../../jackson-datatype-joda)
