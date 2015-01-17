@@ -17,6 +17,10 @@ Also includes fixes in 2.5.x up until [2.4.5](Jackson-Release-2.4.5)
 
 ### Dataformats
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#133](../../jackson-dataformat-xml/issues/133): Performance regression (2.4->2.5), 10% slower write via databind
+
 ### Datatypes
 
 #### [Joda](../../jackson-datatype-joda)
