@@ -14,6 +14,7 @@ Also includes fixes in 2.5.x up until [2.4.5](Jackson-Release-2.4.5)
 * [#669](../../jackson-databind/issues/669): #669: JSOG usage of `@JsonTypeInfo` and `@JsonIdentityInfo(generator=JSOGGenerator.class)` fails
 * [#671](../../jackson-databind/issues/671): Adding `java.util.Currency` deserialization support for maps
 * [#674](../../jackson-databind/issues/674): Spring CGLIB proxies not handled as intended
+* [#682](../../jackson-databind/issues/682): Class<?>-valued Map keys not serialized properly
 
 ### Dataformats
 
