@@ -28,6 +28,10 @@ Also includes fixes in 2.5.x up until [2.4.5](Jackson-Release-2.4.5)
 
 ### Datatypes
 
+#### [Guava](../../jackson-datatype-guava)
+
+* [#61](../../jackson-datatype-guava/issues/61): NPE serializing `Multimap`s with null values
+
 #### [Joda](../../jackson-datatype-joda)
 
 * [#51](../../jackson-datatype-joda/issues/51): Calling `JodaDateSerializerBase.isEmpty()` results in a `StackOverflowError`.
