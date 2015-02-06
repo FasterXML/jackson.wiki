@@ -16,6 +16,7 @@ Also includes fixes in 2.5.x up until [2.4.5](Jackson-Release-2.4.5)
 * [#674](../../jackson-databind/issues/674): Spring CGLIB proxies not handled as intended
 * [#682](../../jackson-databind/issues/682): Class<?>-valued Map keys not serialized properly
 * [#684](../../jackson-databind/issues/684): `FAIL_ON_NUMBERS_FOR_ENUMS` does not fail when integer value is quoted
+* [#696](../../jackson-databind/issues/696): Copy constructor does not preserve `_injectableValues`
 
 ### Dataformats
 
