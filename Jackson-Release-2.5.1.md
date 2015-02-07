@@ -1,6 +1,6 @@
-Patch not yet released.
+Patch version of [2.5](Jackson Release 2.5), released on February 6, 2015.
 
-Also includes fixes in 2.5.x up until [2.4.5](Jackson-Release-2.4.5)
+Also includes all fixes in 2.4.x up until [2.4.5](Jackson-Release-2.4.5).
 
 ### Changes, core
 
