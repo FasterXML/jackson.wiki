@@ -8,7 +8,10 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of February 20
 
 ### Changes, dataformat modules
 
+#### [CSV](./../jackson-dataformat-csv)
+
 * [#66](../../jackson-dataformat-csv/issues/66): Deserializing an empty string as an array field return a non-empty list of one empty String 
+* [#69](../../jackson-dataformat-csv/issues/69): `SequenceWriter#write(null)` writes a single null, not an entire row of nulls
 
 ### Changes, datatype modules
 
