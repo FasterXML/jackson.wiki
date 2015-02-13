@@ -4,7 +4,8 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of February 20
 
 #### [Core Databind](../../jackson-databind)
 
-* [#691](../../jackson-databind/issues/691): NullSerializer for MapProperty failing
+* [#691](../../jackson-databind/issues/691): `NullSerializer` for `MapProperty` failing
+* [#703](../../jackson-databind/issues/703): Multiple calls to `ObjectMapper#canSerialize(Object.class)` return different values
 
 ### Changes, dataformat modules
 
