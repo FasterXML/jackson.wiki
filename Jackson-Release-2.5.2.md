@@ -17,7 +17,13 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of February 20
 
 ### Changes, datatype modules
 
+#### [Guava](../../jackson-datatype-guava)
+
 * [#62](../../jackson-datatype-guava/issues/62): Add `com.google.common.hash` to OSGi import list
+
+#### [Java8 Date](../../jackson-datatype-jsr310)
+
+* [#20](../../jackson-datatype-jsr310/issues/20): Enhance YearMonth Serialization/Deserialization to	allow custom formatting with `@JsonFormat`
 
 ### Changes, other modules
 
