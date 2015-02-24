@@ -6,6 +6,7 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of February 20
 
 * [#691](../../jackson-databind/issues/691): `NullSerializer` for `MapProperty` failing
 * [#703](../../jackson-databind/issues/703): Multiple calls to `ObjectMapper#canSerialize(Object.class)` return different values
+* [#705](../../jackson-databind/issues/705): JsonAnyGetter doesn't work with JsonSerialize (except with keyUsing)
 
 ### Changes, dataformat modules
 
