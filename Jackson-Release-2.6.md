@@ -1,0 +1,24 @@
+Version 2.6.0 is being developed, as of February, 2015.
+It will be a "minor" release following 2.5, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
+
+## Patches
+
+None yet.
+
+### Changes: compatibility
+
+No changes to JDK requirements or baseline requirements/supports for external platforms (like Android or Scala versions)
+
+### Changes, core
+
+#### [Streaming](../../jackson-core)
+
+* [#177](../../jackson-core/issues/177): Add a check so `JsonGenerator.writeString()` won't work if `writeFieldName()` expected.
+* [#182](../../jackson-core/issues/182): Inconsistent TextBuffer#getTextBuffer behavior
+
+#### [Databind](../../jackson-databind)
+
+* [#312](../../jackson-databind/issues/312): Support Type Id mappings where two ids map to same Class
+* [#649](../../jackson-databind/issues/649): Make `BeanDeserializer` use new `parser.nextFieldName()` and `.hasTokenId()` methods
+* [#696](../../jackson-databind/issues/696): Copy constructor does not preserve `_injectableValues`
+* [#700](../../jackson-databind/issues/700): Cannot Change Default Abstract Type Mapper from LinkedHashMap
