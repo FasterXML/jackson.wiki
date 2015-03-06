@@ -27,10 +27,14 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of February 20
 
 ### Changes, other modules
 
+#### [Afterburner](../../jackson-module-afterburner)
+
+* [#52](../../jackson-module-afterburner/issues/52): Invalidating `SerializationInclusion.NON_NULL` of other modules
+
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
 * [#20](../../jackson-module-jsonSchema/issues/20): Support handling of "unwrapped" POJOs
 
-#### [Afterburner](../../jackson-module-afterburner)
+#### [Mr Bean](../../jackson-module-mrbean)
 
-* [#52](../../jackson-module-afterburner/issues/52): Invalidating `SerializationInclusion.NON_NULL` of other modules
+* [#20](../../jackson-module-mrbean/issues/20): Serialized beans have extra parameters in JSON
