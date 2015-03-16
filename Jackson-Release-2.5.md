@@ -14,13 +14,13 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 One accidental change is with serialization of `Map.Entry` (see [#565](../../jackson-databind/issues/565) for details): before 2.5, serialization used default POJO approach, resulting in something like:
 
-```json
+```
 { "key" : <key string>, "value" : <value object> }
 ```
 
 but with #565 output was simplified to be:
 
-```json
+```
 { <key string> : <value object> }
 ```
 
