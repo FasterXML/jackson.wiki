@@ -10,7 +10,23 @@ Beyond initial 2.5.0 (described here), following patch releases have been made o
 
 ### Changes: compatibility
 
-No changes to JDK requirements or baseline requirements/supports for external platforms (like Android or Scala versions)
+No changes to JDK requirements or baseline requirements/supports for external platforms (like Android or Scala versions).
+
+One accidental change is with serialization of `Map.Entry` (see [#565](../../jackson-databind/issues/565) for details): before 2.5, serialization used default POJO approach, resulting in something like:
+
+```json
+{ "key" : <key string>, "value" : <value object> }
+```
+
+but with #565 output was simplified to be:
+
+```json
+{ <key string> : <value object> }
+```
+
+to support more natural serialization of things like `List<Map.Entry>`.
+It is worth noting that before 2.5 only serialization would work; deserialization was not supported.
+With 2.5, both serialization and deserialization work.
 
 ### Changes, core
 
