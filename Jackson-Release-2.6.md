@@ -23,3 +23,4 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 * [#696](../../jackson-databind/issues/696): Copy constructor does not preserve `_injectableValues`
 * [#700](../../jackson-databind/issues/700): Cannot Change Default Abstract Type Mapper from LinkedHashMap
 * [#725](../../jackson-databind/issues/725): Auto-detect multi-argument constructor with implicit names if it is the only visible creator
+* [#727](../../jackson-databind/issues/727): Improve `ObjectWriter.forType()` to avoid forcing base type for container types
