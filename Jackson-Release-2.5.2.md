@@ -4,9 +4,11 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of February 20
 
 #### [Core Databind](../../jackson-databind)
 
+* [#609](../../jackson-databind/issues/609): Problem resolving locally declared generic type
 * [#691](../../jackson-databind/issues/691): `NullSerializer` for `MapProperty` failing
 * [#703](../../jackson-databind/issues/703): Multiple calls to `ObjectMapper#canSerialize(Object.class)` return different values
 * [#705](../../jackson-databind/issues/705): JsonAnyGetter doesn't work with JsonSerialize (except with keyUsing)
+* [#728](../../jackson-databind/issues/728): `TypeFactory._fromVariable()` returns `unknownType()` even though it has enough information to provide a more specific type
 
 ### Changes, dataformat modules
 
