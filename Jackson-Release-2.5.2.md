@@ -27,6 +27,10 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of February 20
 
 * [#20](../../jackson-datatype-jsr310/issues/20): Enhance YearMonth Serialization/Deserialization to	allow custom formatting with `@JsonFormat`
 
+### Changes, JAX-RS provide
+
+* [#61](../../jackson-jaxrs-providers/pull/61): Fix disabling of `JaxRSFeature` (was always enabling features)
+
 ### Changes, other modules
 
 #### [Afterburner](../../jackson-module-afterburner)
