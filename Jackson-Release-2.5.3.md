@@ -1,1 +1,7 @@
 Patch version of [2.5](Jackson Release 2.5). Not yet released (as of April 2015).
+
+### Changes, core
+
+#### [Core Databind](../../jackson-databind)
+
+* [#745](../../jackson-databind/issues/745): `EnumDeserializer.deserializerForCreator()` fails when used to deserialize a Map key
