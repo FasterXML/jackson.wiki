@@ -23,3 +23,4 @@ It contains following fixes:
 #### [Core Databind](../../jackson-databind)
 
 * Fixes from `2.4.5.1` -- `#706`, `#707`, `#735` -- see above.
+* [#744](../../jackson-databind/issues/744): Custom deserializer with parent object update failing
