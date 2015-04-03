@@ -20,6 +20,7 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 * [#312](../../jackson-databind/issues/312): Support Type Id mappings where two ids map to same Class
 * [#649](../../jackson-databind/issues/649): Make `BeanDeserializer` use new `parser.nextFieldName()` and `.hasTokenId()` methods
+* [#688](../../jackson-databind/issues/688): Provide a means for an ObjectMapper to discover mixin annotation classes on demand
 * [#696](../../jackson-databind/issues/696): Copy constructor does not preserve `_injectableValues`
 * [#700](../../jackson-databind/issues/700): Cannot Change Default Abstract Type Mapper from LinkedHashMap
 * [#725](../../jackson-databind/issues/725): Auto-detect multi-argument constructor with implicit names if it is the only visible creator
