@@ -20,3 +20,9 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of April 2015)
 #### [CSV](../../jackson-dataformat-csv)
 
 * [#75](../../jackson-dataformat-csv/issues/75): Support escapes at beginning of the file
+
+### Changes, other modules
+
+#### [Scala](../../jackson-module-scala)
+
+* [#202](../../jackson-module-scala/issues/202): Getter is not detected correctly when method name is identical to variable name
