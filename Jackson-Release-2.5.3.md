@@ -20,3 +20,12 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of April 2015)
 #### [CSV](../../jackson-dataformat-csv)
 
 * [#75](../../jackson-dataformat-csv/issues/75): Support escapes at beginning of the file
+
+### Changes, other modules
+
+#### [Scala](../../jackson-module-scala)
+
+* [#135](../../jackson-module-scala/issues/135): `@JsonScalaEnumeration` doesn't apply inside an `Option`
+* [#138](../../jackson-module-scala/issues/138): `JsonTypeInfo` for classes inside a Seq
+* [#139](../../jackson-module-scala/issues/139): Failed serialization of objects with collections of objects when using a custom `TypeResolverBuilder`
+
