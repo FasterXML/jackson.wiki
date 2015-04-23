@@ -8,8 +8,8 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of April 2015)
 * [#742](../../jackson-databind/issues/742): Allow deserialization of `null` Object Id	(missing already allowed)
 * [#744](../../jackson-databind/issues/744): Custom deserializer with parent object update failing
 * [#745](../../jackson-databind/issues/745): `EnumDeserializer.deserializerForCreator()` fails when used to deserialize a Map key
-* [#761)(../../jackson-databind/issues/761): Builder deserializer: in-compatible type exception when return type is super type
-* [#766)(../../jackson-databind/issues/766): Fix Infinite recursion (StackOverflowError) when serializing a SOAP object
+* [#761](../../jackson-databind/issues/761): Builder deserializer: in-compatible type exception when return type is super type
+* [#766](../../jackson-databind/issues/766): Fix Infinite recursion (StackOverflowError) when serializing a SOAP object
 
 ### Changes, datatypes
 
