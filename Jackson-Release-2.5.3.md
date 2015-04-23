@@ -32,3 +32,7 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of April 2015)
 #### [Scala](../../jackson-module-scala)
 
 * [#202](../../jackson-module-scala/issues/202): Getter is not detected correctly when method name is identical to variable name
+
+#### [JAXB Annotations](../../jackson-module-jaxb-annotations)
+
+* [#40](../../jackson-module-jaxb-annotations/issues/40): XmlElementRef ignored if inside XmlElementWrapper
