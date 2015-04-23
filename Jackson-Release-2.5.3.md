@@ -2,6 +2,10 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released (as of April 2015)
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#191](../../jackson-core/issues/191): Longest collision chain in symbol table now exceeds maximum, for single-quoted-character symbols
+
 #### [Core Databind](../../jackson-databind)
 
 * [#731](../../jackson-databind/issues/731): `XmlAdapter` result marshaling error in case of ValueType == `Object.class`
