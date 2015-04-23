@@ -19,6 +19,7 @@ It contains following fixes:
 #### [Streaming](../../jackson-core)
 
 * [#184](../../jackson-core/issues/184): `WRITE_NUMBERS_AS_STRINGS` disables `WRITE_BIGDECIMAL_AS_PLAIN`
+* [#191](../../jackson-core/issues/191): Longest collision chain in symbol table now exceeds maximum
 
 #### [Core Databind](../../jackson-databind)
 
