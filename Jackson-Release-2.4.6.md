@@ -32,3 +32,6 @@ It contains following fixes:
 
 * [#9]((../../jackson-dataformat-cbor/issues/9): Infinite loop when trying to write binary data using CBORGenerator
 
+#### [Smile](../../jackson-dataformat-smile)
+
+* [#23](Current location does not always updated properly)
