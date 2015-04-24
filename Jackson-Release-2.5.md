@@ -7,6 +7,8 @@ Beyond initial 2.5.0 (described here), following patch releases have been made o
 
 * [2.5.1](Jackson-Release-2.5.1) (06-Feb-2015)
 * [2.5.2](Jackson-Release-2.5.2) (30-Mar-2015)
+* [2.5.3](Jackson-Release-2.5.3) (24-Apr-2015)
+* [2.5.4](Jackson-Release-2.5.4) (not yet released)
 
 ### Changes: compatibility
 
