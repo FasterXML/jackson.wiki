@@ -40,3 +40,7 @@ It contains following fixes:
 #### [Guava](../../jackson-datatype-guava)
 
 * [#61]((../../jackson-datatype-guava/issues/61): NPE serializing `Multimap`s with null values
+
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#65](../../jackson-datatype-hibernate/issues/65): Registered hibernateModule lead to 'NON_EMPTY' failure
