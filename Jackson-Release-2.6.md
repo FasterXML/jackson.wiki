@@ -15,6 +15,8 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 * [#177](../../jackson-core/issues/177): Add a check so `JsonGenerator.writeString()` won't work if `writeFieldName()` expected.
 * [#182](../../jackson-core/issues/182): Inconsistent TextBuffer#getTextBuffer behavior
+* [#185](../../jackson-core/issues/185): Allow filtering content written via `JsonGenerator` by specifying `JsonPointer`; uses new class `com.fasterxml.jackson.core.filter.FilteringGeneratorDelegate` (and related, `TokenFilter`)
+* [#188](../../jackson-core/issues/188): `JsonParser.getValueAsString()` should return field name for `JsonToken.FIELD_NAME`, not `null`
 
 #### [Databind](../../jackson-databind)
 
