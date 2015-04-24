@@ -25,3 +25,10 @@ It contains following fixes:
 
 * Fixes from `2.4.5.1` -- `#706`, `#707`, `#735` -- see above.
 * [#744](../../jackson-databind/issues/744): Custom deserializer with parent object update failing
+
+### Changes, data formats
+
+#### [CBOR](../../jackson-dataformat-cbor)
+
+* [#9]((../../jackson-dataformat-cbor/issues/9): Infinite loop when trying to write binary data using CBORGenerator
+
