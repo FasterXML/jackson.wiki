@@ -35,3 +35,9 @@ It contains following fixes:
 #### [Smile](../../jackson-dataformat-smile)
 
 * [#23](Current location does not always updated properly)
+
+### Changes, datatypes
+
+#### [Guava](../../jackson-datatype-guava)
+
+* [#61]((../../jackson-datatype-guava/issues/61): NPE serializing `Multimap`s with null values
