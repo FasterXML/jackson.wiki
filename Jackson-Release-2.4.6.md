@@ -39,7 +39,7 @@ It contains following fixes:
 
 #### [Guava](../../jackson-datatype-guava)
 
-* [#61]((../../jackson-datatype-guava/issues/61): NPE serializing `Multimap`s with null values
+* [#61](../../jackson-datatype-guava/issues/61): NPE serializing `Multimap`s with null values
 
 #### [Hibernate](../../jackson-datatype-hibernate)
 
