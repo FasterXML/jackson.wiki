@@ -29,11 +29,11 @@ It contains following fixes:
 
 #### [CBOR](../../jackson-dataformat-cbor)
 
-* [#9]((../../jackson-dataformat-cbor/issues/9): Infinite loop when trying to write binary data using CBORGenerator
+* [#9](../../jackson-dataformat-cbor/issues/9): Infinite loop when trying to write binary data using CBORGenerator
 
 #### [Smile](../../jackson-dataformat-smile)
 
-* [#23](Current location does not always updated properly)
+* [#23](../../jackson-dataformat-smile/issues/23): Current location does not always updated properly
 
 ### Changes, datatypes
 
