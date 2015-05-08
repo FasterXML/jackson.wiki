@@ -1,6 +1,8 @@
 Version 2.4.0 was released in June 2014.
 It is a "minor" release following 2.3, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
+The last full release of the branch is expected to be `2.4.6`; it is possible that micro-releases of form `2.4.6.x` may be made to target individual critical fixes, as necessary.
+
 ### Patches
 
 Beyond initial 2.4.0 (described here), following patch releases have been made or are planned:
@@ -9,7 +11,8 @@ Beyond initial 2.4.0 (described here), following patch releases have been made o
 * [2.4.2](Jackson-Release-2.4.2) (15-Aug-2014)
 * [2.4.3](Jackson-Release-2.4.3) (04-Oct-2014)
 * [2.4.4](Jackson-Release-2.4.4) (24-Nov-2014)
-* [2.4.5](Jackson-Release-2.4.5) (not yet released)
+* [2.4.5](Jackson-Release-2.4.5) (13-Jan-2015)
+* [2.4.6](Jackson-Release-2.4.6) (23-Apr-2015)
 
 ### Changes: compatibility
 
