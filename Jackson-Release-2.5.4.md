@@ -10,6 +10,7 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released.
 * [#785](../../jackson-databind/issues/785): Add handlings for classes which are available in `Thread.currentThread().getContextClassLoader()`
 * [#792](../../jackson-databind/issues/792): Ensure Constructor Parameter annotations are linked with those of Field, Getter, or Setter
 * [#793](../../jackson-databind/issues/793): `ObjectMapper.readTree()` does not work with defaultTyping enabled
+* [#801](../../jackson-databind/issues/801): Using `@JsonCreator` cause generating invalid path reference in `JsonMappingException`
 
 ### Changes, datatypes
 
