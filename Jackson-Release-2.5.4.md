@@ -12,6 +12,7 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released.
 * [#793](../../jackson-databind/issues/793): `ObjectMapper.readTree()` does not work with defaultTyping enabled
 * [#801](../../jackson-databind/issues/801): Using `@JsonCreator` cause generating invalid path reference in `JsonMappingException`
 * [#815](../../jackson-databind/issues/815): Presence of `PropertyNamingStrategy` makes deserialization fail
+* [#816](../../jackson-databind/issues/816): Allow date-only ISO strings to have no time zone.
 
 ### Changes, datatypes
 
