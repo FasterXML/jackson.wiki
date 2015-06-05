@@ -11,6 +11,7 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released.
 * [#792](../../jackson-databind/issues/792): Ensure Constructor Parameter annotations are linked with those of Field, Getter, or Setter
 * [#793](../../jackson-databind/issues/793): `ObjectMapper.readTree()` does not work with defaultTyping enabled
 * [#801](../../jackson-databind/issues/801): Using `@JsonCreator` cause generating invalid path reference in `JsonMappingException`
+* [#815](../../jackson-databind/issues/815): Presence of `PropertyNamingStrategy` makes deserialization fail
 
 ### Changes, datatypes
 
