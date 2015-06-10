@@ -7,7 +7,7 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released.
 * [#676](../../jackson-databind/issues/676): Deserialization of class with generic collection inside depends on how is was deserialized first time
 * [#771](../../jackson-databind/issues/771): Annotation bundles ignored when added to Mixin
 * [#774](../../jackson-databind/issues/774): `NPE` from `SqlDateSerializer` as `_useTimestamp` is not checked for being null
-* [#785](../../jackson-databind/issues/785): Add handlings for classes which are available in `Thread.currentThread().getContextClassLoader()`
+* [#785](../../jackson-databind/issues/785): Add handling for classes which are available in `Thread.currentThread().getContextClassLoader()`
 * [#792](../../jackson-databind/issues/792): Ensure Constructor Parameter annotations are linked with those of Field, Getter, or Setter
 * [#793](../../jackson-databind/issues/793): `ObjectMapper.readTree()` does not work with defaultTyping enabled
 * [#801](../../jackson-databind/issues/801): Using `@JsonCreator` cause generating invalid path reference in `JsonMappingException`
