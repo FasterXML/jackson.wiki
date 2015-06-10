@@ -4,6 +4,8 @@ This is planned to be the last release version of 2.4.x branch, since 2.5.2 was 
 
 ### Micro-releases
 
+#### 2.4.5.1
+
 Before 2.4.6 (but after 2.4.5), a critical fix needed to be released quickly (for `#735`).
 As a result, version `2.4.5.1` of `jackson-databind` was released on March 26, 2015.
 
@@ -12,6 +14,14 @@ It contains following fixes:
 * [#706](../../jackson-databind/issues/706): Add support for `@JsonUnwrapped` via JSON Schema module
 * [#707](../../jackson-databind/issues/707): Error in getting string representation of an `ObjectNode` with a float number value
 * [#735](../../jackson-databind/issues/735): `@JsonDeserialize` on Map with `contentUsing` custom deserializer overwrites default behavior (for other Map instances)
+
+#### 2.4.6.1
+
+After `2.4.6`, a few important fixes were still merged, and since there are no plans for a full release, another micro-patch was cut instead, on 09-Jun-2015. It contains following fixes:
+
+* [#676](../../jackson-databind/issues/676): Deserialization of class with generic collection inside depends on how is was deserialized first time
+* [#785](../../jackson-databind/issues/785): Add handling for classes which are available in `Thread.currentThread().getContextClassLoader()`
+* [#793](../../jackson-databind/issues/793): `ObjectMapper.readTree()` does not work with defaultTyping enabled
 
 ### Changes, core
 
