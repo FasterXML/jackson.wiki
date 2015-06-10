@@ -20,3 +20,6 @@ Patch version of [2.5](Jackson Release 2.5). Not yet released.
 
 * [#60](../../jackson-datatype-joda/issues/60): Configured date/time format not considered when serializing Joda Instant
 
+### Changes, JAX-RS
+
+* [#63](../../jackson-jaxrs-providers/issues/63): Support JAX-RS 2.0 in OSGi environment for Smile, CBOR too
