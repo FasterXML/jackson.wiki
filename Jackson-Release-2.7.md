@@ -1,6 +1,16 @@
 Version 2.7 is not yet being developed as of June 2015, but since 2.6 is being finalized high-level planning has started, mostly for spill-over things that did not make it in 2.6.
 Here are some plannes features.
 
+## Add support for dataformat-specific features
+
+(note: some support already exists)
+
+Currently `ObjectReader` allows passing of `JsonParser.Feature` overrides, and `ObjectWriter` similarly `JsonGenerator.Feature` overrides. But there are some format-specific features for formats like `CSV`.
+Since `ObjectReader` and `ObjectWriter` are not easy to sub-class (an attempt to do so pointed out a few inconvenient quirks Java typing would impose), it would be most convenient to be able to pass opaque bitflags to actual parser/generator implementation.
+
+Adding such support is not terribly difficult, given that similar functionality exists, but does require non-trivial amount of additional plumbing.
+This should be one of the first new features to implement, since it is more of a "just do it" feature with few unknown aspects to tackle.
+
 ## Fixing Creator introspection
 
 Although the hope was to add support for "annotation-less" constructors in 2.6, via implied naming, it turned out that there was one remaining big stumbling block: too-late discovery of "creator-capable" constructors.
@@ -34,16 +44,6 @@ There are drawbacks as well:
 
 Another approach would be to just create a new interface to fix the issues. Perhaps that makes more sense.
 
-## Add support for dataformat-specific features
-
-(note: some support already exists)
-
-Currently `ObjectReader` allows passing of `JsonParser.Feature` overrides, and `ObjectWriter` similarly `JsonGenerator.Feature` overrides. But there are some format-specific features for formats like `CSV`.
-Since `ObjectReader` and `ObjectWriter` are not easy to sub-class (an attempt to do so pointed out a few inconvenient quirks Java typing would impose), it would be most convenient to be able to pass opaque bitflags to actual parser/generator implementation.
-
-Adding such support is not terribly difficult, given that similar functionality exists, but does require non-trivial amount of additional plumbing.
-This should be one of the first new features to implement, since it is more of a "just do it" feature with few unknown aspects to tackle.
-
 ## Protobuf: Schema generation from POJO, building by hand
 
 Protobuf support added in 2.6 was planned to allow 3 methods for defining `protoc` schema:
@@ -54,4 +54,11 @@ Protobuf support added in 2.6 was planned to allow 3 methods for defining `proto
 
 but due to schedule, only (1) is supported. 2.7 should add missing modes.
 
+## Allow pre-defining Object Ids; pluggable Object Id converters?
+
+One of the things that has turned out problematic is resolution of Object References via Object Ids.
+There are a few improvements that could be considered:
+
+1. Allow pre-defining set of Object Id to instance mappings
+2. Allow custom resolution of Object Id references to instances
 
