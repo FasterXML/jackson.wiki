@@ -62,3 +62,33 @@ There are a few improvements that could be considered:
 1. Allow pre-defining set of Object Id to instance mappings
 2. Allow custom resolution of Object Id references to instances
 
+## Pre-type defaults for Joda, Java Time (JSR-310) modules
+
+With 2.6, date/time modules finally support `@JsonFormat` per-property overrides.
+There are also global defaults for some of the settings.
+But there is one more level of settings that make sense: per-type default settings, configured via module. For example, one may want to specify default format/pattern for, say, Joda `DateTime`, to be used globally unless overridden by `@JsonFormat`
+
+## Annotation for some of annotations (JsonFormat, JsonInclude first?)
+
+One of longer term "Big Wishes" has been to be able to provide configuration overrides similar to use of Annotations and mix-in Annotations, but in a way that is not tied to annotations.
+This could be programmatic, or possibly external; the mechanism should be modular enough to allow variety of sources.
+
+A natural extension point first seemed to be implementation of Annotation objects, but unfortunately JDK makes it next to impossible to actually implement `Annotation` types manually.
+As such, a variation is to start pairing Annotations with Value types constructed from Annotations: with 2.6, this is done for `@JsonFormat` and `@JsonInclude`, and more types could be supported as well.
+These value instances can be constructed from other sources as well.
+
+The question of where alternate configuration could be injected is more interesting; as well as whether this could perhaps be implemented as general mechanism that works for all Annotations with matching Value type, without explicit code, or not.
+At this point it seems more likely that a small set of Annotations with Value types would be supported with explicit code.
+
+As to extension point, it has been pointed out that `AnnotationIntrospector` is a somewhat reasonable extension point. This sounds like one possibility.
+
+One practical limitation for the initial implementation is that the easiest thing to support are Class (type) annotations: supporting member/property annotations is much more difficult.
+But on the other hand, perhaps property overrides would not be as difficult, if they were inject after property introspection, as the last thing. If so, definition would NOT be tied to fields and methods, but to POJO type and property name. This could be relatively easy to support, powerful and simple.
+It might also avoid the question of precedence in type hierarchy; although might also introduce new issues (would base type overrides be used for subtypes? If so, would they still count as full overrides, or would expection be to somehow use them as "underrides"?)
+
+
+
+
+
+
+
