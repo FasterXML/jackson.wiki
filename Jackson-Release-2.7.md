@@ -68,7 +68,7 @@ With 2.6, date/time modules finally support `@JsonFormat` per-property overrides
 There are also global defaults for some of the settings.
 But there is one more level of settings that make sense: per-type default settings, configured via module. For example, one may want to specify default format/pattern for, say, Joda `DateTime`, to be used globally unless overridden by `@JsonFormat`
 
-## Annotation for some of annotations (JsonFormat, JsonInclude first?)
+## Alternatives to Annotations (JsonFormat, JsonInclude first?) as config mechanism
 
 One of longer term "Big Wishes" has been to be able to provide configuration overrides similar to use of Annotations and mix-in Annotations, but in a way that is not tied to annotations.
 This could be programmatic, or possibly external; the mechanism should be modular enough to allow variety of sources.
