@@ -2,13 +2,18 @@ Version 2.3[.0] was released in November, 2013. It is a "minor" [Jackson release
 
 ### Patches
 
-Beyond initial 2.3.0 (described here), following patch releases have been made or are planned:
+Beyond initial 2.3.0 (described here), following patch releases have been made.
 
 * [2.3.1](Jackson-Release-2.3.1) (28-Dec-2013)
 * [2.3.2](Jackson-Release-2.3.2) (01-Mar-2014)
 * [2.3.3](Jackson-Release-2.3.3) (10-Apr-2014)
 * [2.3.4](Jackson-Release-2.3.4) (17-Jul-2014)
-* [2.3.5](Jackson-Release-2.3.5) (not yet released; planned for January 2015)
+* [2.3.5](Jackson-Release-2.3.5) (13-Jan-2015)
+
+Beyond latest release, following critical micro-patches have also been released
+
+* `jackson-dataformat-smile` 2.3.5.1 (15-Jul-2015), with critical fixes:
+    * [#25](https://github.com/FasterXML/jackson-dataformat-smile/pull/25): Buffer overflow when writing unescaped binary content
 
 ### Notes on maintenance
 
