@@ -1,5 +1,5 @@
-Version 2.6.0 is being developed, as of February, 2015.
-It will be a "minor" release following 2.5, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
+Version 2.6.0 was released in July 2015.
+It was a "minor" release following 2.5, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
 ## Patches
 
