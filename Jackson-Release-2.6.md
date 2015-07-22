@@ -3,7 +3,9 @@ It was a "minor" release following 2.5, meaning that it adds new functionality b
 
 ## Patches
 
-None yet.
+Beyond initial 2.6.0 (described here), following patch releases have been made or are planned:
+
+* [2.6.1](Jackson-Release-2.6.1) (not yet released)
 
 ### Changes: compatibility
 
