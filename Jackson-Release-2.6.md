@@ -15,10 +15,18 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 #### [Streaming](../../jackson-core)
 
+* [#137](../../jackson-core/issues/137): Allow filtering content read via `JsonParser` by specifying `JsonPointer`; uses new class `com.fasterxml.jackson.core.filter.FilteringParserDelegate` (and related, `TokenFilter`)
 * [#177](../../jackson-core/issues/177): Add a check so `JsonGenerator.writeString()` won't work if `writeFieldName()` expected.
-* [#182](../../jackson-core/issues/182): Inconsistent TextBuffer#getTextBuffer behavior
+* [#182](../../jackson-core/issues/182): Inconsistent `TextBuffer.getTextBuffer()` behavior
 * [#185](../../jackson-core/issues/185): Allow filtering content written via `JsonGenerator` by specifying `JsonPointer`; uses new class `com.fasterxml.jackson.core.filter.FilteringGeneratorDelegate` (and related, `TokenFilter`)
 * [#188](../../jackson-core/issues/188): `JsonParser.getValueAsString()` should return field name for `JsonToken.FIELD_NAME`, not `null`
+* [#188](../../jackson-core/issues/189: Add `JsonFactory.Feature.USE_THREAD_LOCAL_FOR_BUFFER_RECYCLING` (default: true), which may be disabled to prevent use of ThreadLocal-based buffer recyling.
+* [#195](../../jackson-core/issues/#195): Add `JsonGenerator.getOutputBuffered()` to find out amount of content buffered, not yet flushed.
+* [#196](../../jackson-core/issues/196): Add support for `FormatFeature` extension, for format-specifc Enum-backed parser/generator options
+* Other:
+    * Minor improvement to construction of "default PrettyPrinter": now overridable by data format modules
+    * Implement a new yet more optimized symbol table for byte-backed parsers
+    * Add `JsonParser.Feature.IGNORE_UNDEFINED`, useful for data formats like protobuf
 
 #### [Databind](../../jackson-databind)
 
