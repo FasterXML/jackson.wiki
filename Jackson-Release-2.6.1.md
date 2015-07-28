@@ -14,4 +14,6 @@ Patch version of [2.6](Jackson Release 2.6), not yet released as of July 2015.
 
 #### [Java8 Date](../../jackson-datatype-jsr310)
 
-* [#34](Allow direct instantiation of standards deserializers, with explicit `DateTimeFormatter` to use, to allow for registering custom-formatter variants
+* [#34](./../jackson-datatype-jsr310/issues/34): Allow direct instantiation of standards deserializers, with explicit `DateTimeFormatter` to use, to allow for registering custom-formatter variants
+* [#35](./../jackson-datatype-jsr310/issues/35): `LocalTimeDeserializer` does not use configured formatter
+* [#37](./../jackson-datatype-jsr310/issues/37): Cannot parse Javascript date using `LocalDateDeserializer`
