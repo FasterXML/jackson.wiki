@@ -2,6 +2,10 @@ Patch version of [2.6](Jackson Release 2.6), not yet released as of July 2015.
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#207](../../jackson-core/issues/207): `ArrayIndexOutOfBoundsException` in `ByteQuadsCanonicalizer`
+
 #### [Databind](../../jackson-databind)
 
 * [#873](../../jackson-databind/issues/873): add missing OSGi import
