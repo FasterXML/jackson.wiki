@@ -10,6 +10,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released as of July 2015.
 
 * [#873](../../jackson-databind/issues/873): add missing OSGi import
 * [#881](../../jackson-databind/issues/881): BeanDeserializerBase having issues with non-CreatorProperty properties.
+* [#884](../../jackson-databind/issues/884): ArrayIndexOutOfBoundException in 2.6.0 for `BeanPropertyMap`
 
 #### Changes, [JAX-RS](../../jackson-jaxrs-providers)
 
