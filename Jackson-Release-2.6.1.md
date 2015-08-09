@@ -18,6 +18,12 @@ Patch version of [2.6](Jackson Release 2.6), not yet released as of July 2015.
 
 * [#71](../../jackson-jaxrs-providers/issues/71): add missing OSGi import (for `json`)
 
+### Changes, data formats
+
+#### [CSV](../../jackson-dataformat-csv)
+
+* [#87](../../jackson-dataformat-csv/issues/87): Serialization of single Float or Double value leads to incorrect CSV when schema is used
+
 ### Changes, datatypes
 
 #### [Java8 Date](../../jackson-datatype-jsr310) (aka JSR-310)
