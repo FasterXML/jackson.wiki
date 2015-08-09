@@ -12,6 +12,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released as of July 2015.
 * [#881](../../jackson-databind/issues/881): BeanDeserializerBase having issues with non-CreatorProperty properties.
 * [#884](../../jackson-databind/issues/884): ArrayIndexOutOfBoundException in 2.6.0 for `BeanPropertyMap`
 * [#889](../../jackson-databind/issues/889): Configuring `ObjectMapper`'s `DateFormat` changes `TimeZone` configuration as well (backwards incompatible with 2.5)
+* [#890](../../jackson-databind/issues/890): Exception deserializing a `byte[]` when the target type comes from an annotation
 
 #### Changes, [JAX-RS](../../jackson-jaxrs-providers)
 
