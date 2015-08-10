@@ -35,3 +35,9 @@ Patch version of [2.6](Jackson Release 2.6), not yet released as of July 2015.
 #### [Joda](../../jackson-datatype-joda)
 
 * [#70](../../jackson-datatype-joda/issues/70): Default DateTime parser format is stricter than previous versions, causing incompatibility
+
+### Changes, other modules
+
+#### [Parameter names](../../jackson-module-parameter-names) (java 8)
+
+ * [#24](../../jackson-module-parameter-names/issues/24): Remove override of json creator mode
