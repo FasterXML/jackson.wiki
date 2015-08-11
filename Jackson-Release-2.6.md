@@ -79,6 +79,23 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 * [#849](../../jackson-databind/issues/849): Possible problem with `NON_EMPTY` exclusion, `int`s, `Strings`
 * [#868](../../jackson-databind/issues/868): Annotations are lost in the case of duplicate methods
 
+### Changes, Data formats
+
+#### [CSV](../../jackson-dataformat-csv)
+
+* [#72](../../jackson-dataformat-csv/issues/72): Recognize the configured "null value" (String) also in reader-infrastructure.
+* [#74](../../jackson-dataformat-csv/issues/74): Problems with ordering, `@JsonPropertyOrder` losing alphabetic ordering
+* [#83](../../jackson-dataformat-csv/issues/83): Serializing List with null values leads to corrupt CSV
+
+#### [Protobuf](../../jackson-dataformat-protobuf)
+
+The very first official release!
+
+#### [YAML](../../jackson-dataformat-yaml)
+
+* [#35](../../jackson-dataformat-yaml/issues/35): Add `YAMLGenerator.Feature.SPLIT_LINES` to allow controlling whether `SnakeYAML` splits longer text blocks with line breaks or not
+    * Also: upgrade to SnakeYAML 1.15
+
 ### Changes, JAX-RS
 
 * [#39](../../jackson-jaxrs-providers/issues/39): Build alternate jars with qualifier "no-metainf-services", which do NOT include `META-INF/services` metadata for auto-registration
