@@ -1,6 +1,13 @@
 Version 2.6.0 was released July 17th, 2015.
 It is a "minor" release following 2.5, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
+## New Modules
+
+This version introduced 2 new FasterXML-maintained standard modules:
+
+* [Protobuf](../../jackson-dataformat-protobuf) data format module for handling [Protocol Buffers](https://en.wikipedia.org/wiki/Protocol_Buffers) encoded data
+* [OSGi](../../jackson-module-osgi) module for injecting helper objects (via `@JacksonInject`) using OSGi registry
+
 ## Patches
 
 Beyond initial 2.6.0 (described here), following patch releases have been made or are planned:
@@ -172,4 +179,6 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 **The very first official release!**
 
+#### [Parameter Names](../../jackson-module-parameter-names) (Java 8 parameter names)
 
+* [#21](../../jackson-module-parameter-names/issues/21): Unable to associate parameter name with single non-annotated constructor argument
