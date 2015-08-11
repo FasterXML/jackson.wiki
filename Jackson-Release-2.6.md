@@ -1,11 +1,11 @@
-Version 2.6.0 was released in July 2015.
+Version 2.6.0 was released July 17th, 2015.
 It was a "minor" release following 2.5, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
 ## Patches
 
 Beyond initial 2.6.0 (described here), following patch releases have been made or are planned:
 
-* [2.6.1](Jackson-Release-2.6.1) (not yet released)
+* [2.6.1](Jackson-Release-2.6.1) (09-Aug-2015)
 
 ### Changes: compatibility
 
