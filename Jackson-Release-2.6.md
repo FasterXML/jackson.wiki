@@ -39,13 +39,35 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 #### [Databind](../../jackson-databind)
 
+* [#77](../../jackson-databind/issues/77): Allow injection of 'transient' fields
+* [#95](../../jackson-databind/issues/95): Allow read-only properties with `@JsonIgnoreProperties(allowGetters=true)`
+* [#296](../../jackson-databind/issues/296): Serialization of transient fields with public getters (add `MapperFeature.PROPAGATE_TRANSIENT_MARKER`)
 * [#312](../../jackson-databind/issues/312): Support Type Id mappings where two ids map to same Class
+* [#348](../../jackson-databind/issues/348): `ObjectMapper.valueToTree()` does not work with `@JsonRawValue`
+* [#504](../../jackson-databind/issues/504): Add `DeserializationFeature.USE_LONG_FOR_INTS`
+* [#624](../../jackson-databind/issues/624): Allow setting external `ClassLoader` to use, via `TypeFactory`
 * [#649](../../jackson-databind/issues/649): Make `BeanDeserializer` use new `parser.nextFieldName()` and `.hasTokenId()` methods
+* [#664](../../jackson-databind/issues/664): Add `DeserializationFeature.ACCEPT_FLOAT_AS_INT` to prevent coercion of floating point numbers int `int`/`long`/`Integer`/`Long`
+* [#677](../../jackson-databind/issues/677): Specifying `Enum` value serialization using `@JsonProperty`
 * [#688](../../jackson-databind/issues/688): Provide a means for an ObjectMapper to discover mixin annotation classes on demand
+* [#689](../../jackson-databind/issues/689): Add `ObjectMapper.setDefaultPrettyPrinter(PrettyPrinter)`
 * [#696](../../jackson-databind/issues/696): Copy constructor does not preserve `_injectableValues`
+* [#698](../../jackson-databind/issues/698): Add support for referential types (`ReferenceType`)
 * [#700](../../jackson-databind/issues/700): Cannot Change Default Abstract Type Mapper from LinkedHashMap
 * [#725](../../jackson-databind/issues/725): Auto-detect multi-argument constructor with implicit names if it is the only visible creator
 * [#727](../../jackson-databind/issues/727): Improve `ObjectWriter.forType()` to avoid forcing base type for container types
+* [#734](../../jackson-databind/issues/734): Add basic error-recovery for `ObjectReader.readValues()`
+* [#737](../../jackson-databind/issues/737): Add support for writing raw values in `TokenBuffer`
+* [#740](../../jackson-databind/issues/740): Ensure proper `null` (as empty) handling for `AtomicReference`
+* [#743](../../jackson-databind/issues/743): Add `RawValue` helper type, for piping raw values through `TokenBuffer`
+* [#756](../../jackson-databind/issues/756): Disabling SerializationFeature.FAIL_ON_EMPTY_BEANS does not affect `canSerialize()`
+* [#762](../../jackson-databind/issues/762): Add `ObjectWriter.withoutRootName()`, `ObjectReader.withoutRootName()`
+* [#777](../../jackson-databind/issues/777): Allow missing build method if its name is empty ("")
+* [#781](../../jackson-databind/issues/781): Support handling of `@JsonProperty.required` for Creator methods
+* [#](../../jackson-databind/issues/):
+* [#](../../jackson-databind/issues/):
+* [#](../../jackson-databind/issues/):
+* [#](../../jackson-databind/issues/):
 
 ### Changes, JAX-RS
 
