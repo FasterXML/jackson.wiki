@@ -131,6 +131,8 @@ The very first official release!
 * [#66]((../../jackson-datatype-joda/issues/66): Support `SerializationFeature.WRITE_DATES_WITH_ZONE_ID`
 * [#68]((../../jackson-datatype-joda/issues/68): TimeZone in DeserializationContext is ignored with `SerializationFeature.WRITE_DATES_WITH_ZONE_ID`
 
+#### [Joda](../../jackson-datatype-)
+
 ### Changes, Jackson jr
 
 * [#24](../../jackson-jr/issues/24): `String`/`byte[]` composers can not write POJOs (ObjectCodec not linked)
