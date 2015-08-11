@@ -89,7 +89,7 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 #### [Protobuf](../../jackson-dataformat-protobuf)
 
-The very first official release!
+**The very first official release!**
 
 #### [YAML](../../jackson-dataformat-yaml)
 
@@ -149,4 +149,27 @@ The very first official release!
 * [#39](../../jackson-jaxrs-providers/issues/39): Build alternate jars with qualifier "no-metainf-services", which do NOT include `META-INF/services` metadata for auto-registration
 
 ### Changes, other modules
+
+#### [Afterburner](../../jackson-module-afterburner)
+
+* [#46]((../../jackson-module-afterburner/issues/46): Log-warning "Disabling Afterburner deserialization for type" using wrong logger-name
+* [#53]((../../jackson-module-afterburner/issues/53): Include checksum in generated class names (to resolve #52)
+
+#### [JSON Schema](../../jackson-module-jsonSchema)
+
+* [#53](../../jackson-module-jsonSchema/issues/53): Add support to oneOf
+* [#57](../../jackson-module-jsonSchema/issues/57): Enum types should generate a schema that includes the possible enum values
+* [#60](../../jackson-module-jsonSchema/issues/60): Add `readonly` property to `JsonSchema`
+* [#67](../../jackson-module-jsonSchema/issues/67): Unable to deserialize (extended/custom) Schema
+* [#69](../../jackson-module-jsonSchema/issues/69): Add support for @Pattern annotations in String schemas
+*  Added `JsonSchemaGenerator(ObjectWriter)` to allow use of (re-)configured `ObjectWriter` instead of `ObjectMapper` which can not be configured.
+
+#### [Mr Bean](../../jackson-module-mrbean)
+
+* [#21]((../../jackson-module-mrbean/issues/21): Change default package used for materialized classes to reflect Jackson 2.x
+
+#### [OSGi](../../jackson-module-osgi)
+
+**The very first official release!**
+
 
