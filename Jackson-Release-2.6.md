@@ -96,6 +96,12 @@ The very first official release!
 * [#35](../../jackson-dataformat-yaml/issues/35): Add `YAMLGenerator.Feature.SPLIT_LINES` to allow controlling whether `SnakeYAML` splits longer text blocks with line breaks or not
     * Also: upgrade to SnakeYAML 1.15
 
+### Changes, Jackson jr
+
+* [#24](../../jackson-jr/issues/24): `String`/`byte[]` composers can not write POJOs (ObjectCodec not linked)
+* Other
+    * Minor performance optimizations (+10-20% throughput), using new jackson-core 2.6 methods for reading, writing
+
 ### Changes, JAX-RS
 
 * [#39](../../jackson-jaxrs-providers/issues/39): Build alternate jars with qualifier "no-metainf-services", which do NOT include `META-INF/services` metadata for auto-registration
