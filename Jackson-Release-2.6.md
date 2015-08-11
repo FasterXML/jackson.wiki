@@ -159,8 +159,8 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 #### [Afterburner](../../jackson-module-afterburner)
 
-* [#46]((../../jackson-module-afterburner/issues/46): Log-warning "Disabling Afterburner deserialization for type" using wrong logger-name
-* [#53]((../../jackson-module-afterburner/issues/53): Include checksum in generated class names (to resolve #52)
+* [#46](../../jackson-module-afterburner/issues/46): Log-warning "Disabling Afterburner deserialization for type" using wrong logger-name
+* [#53](../../jackson-module-afterburner/issues/53): Include checksum in generated class names (to resolve #52)
 
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
