@@ -96,6 +96,41 @@ The very first official release!
 * [#35](../../jackson-dataformat-yaml/issues/35): Add `YAMLGenerator.Feature.SPLIT_LINES` to allow controlling whether `SnakeYAML` splits longer text blocks with line breaks or not
     * Also: upgrade to SnakeYAML 1.15
 
+### Changes, Data types
+
+#### [Guava](../../jackson-datatype-guava)
+
+* [#64](../../jackson-datatype-guava/issues/64): `@JsonUnwrapped` annotation is ignored when a field is an `Optional`
+* [#66](../../jackson-datatype-guava/issues/66): Add `GuavaModule.configureAbsentsAsNulls(boolean)` to change whether `Optional.absent()` is to be handled same as Java null during serialization (default: true) or not.
+* [#67](../../jackson-datatype-guava/issues/67): Support deserializing `ImmutableSetMultimap`s
+* [#68](../../jackson-datatype-guava/issues/68): Add support for `JsonInclude.Include.NON_ABSENT`, to compensate for #66
+* [#70](../../jackson-datatype-guava/issues/70): Change OSGi manifest entries to import guava 15.0 or greater
+* [#74](../../jackson-datatype-guava/issues/74): Multimap serializer ignores `_valueTypeSerializer`
+
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#67](../../jackson-datatype-hibernate/issues/67): Provide support for Hibernate 5.x (hibernate5 maven sub-module; Hibernate5Module Jackson module)
+
+#### [HPPC](../../jackson-datatype-hppc)
+
+* Update hppc dependency to 0.7.1
+    * NOTE! Due to HPPC API incompatibilities, this means that module can NOT be used with HPPC versions earlier than 0.7.0.
+* Minimum JDK version now 1.7, as per minimum by HPPC
+
+#### [JDK8](../../jackson-datatype-jdk8)
+
+* [#8]((../../jackson-datatype-jdk8/issues/8): JDK8 module should respect JsonInclude.Include.NON_ABSENT
+* [#11]((../../jackson-datatype-jdk8/issues/11): Add `configureAbsentsAsNulls` config setting, for better compatibility with Guava module
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#49]((../../jackson-datatype-joda/issues/49): testDateMidnightSerWithTypeInfo test dependent on $TZ
+* [#58]((../../jackson-datatype-joda/issues/58): Support timezone configuration for Interval deserializer
+* [#62]((../../jackson-datatype-joda/issues/62): Allow use of numbers-as-Strings for LocalDate (in array)
+* [#64]((../../jackson-datatype-joda/issues/64): Support `@JsonFormat(pattern=...)` for deserialization
+* [#66]((../../jackson-datatype-joda/issues/66): Support `SerializationFeature.WRITE_DATES_WITH_ZONE_ID`
+* [#68]((../../jackson-datatype-joda/issues/68): TimeZone in DeserializationContext is ignored with `SerializationFeature.WRITE_DATES_WITH_ZONE_ID`
+
 ### Changes, Jackson jr
 
 * [#24](../../jackson-jr/issues/24): `String`/`byte[]` composers can not write POJOs (ObjectCodec not linked)
