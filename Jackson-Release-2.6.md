@@ -14,6 +14,14 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 ### Changes, core
 
+#### [Annotations](../../jackson-annotations)
+
+* [#43](../../jackson-annotations/issues/43): Add `@JsonFormat(with=Feature.xxx)` to support things like `DeserializationFeature.WRITE_SINGLE_ELEM_ARRAYS_UNWRAPPED` on per-property basis.
+* [#58](../../jackson-annotations/issues/58): Add new properties for `@JsonIgnoreProperties`, "allowGetters", "allowSetters"
+* [#60](../../jackson-annotations/issues/60): Add new value type, `OptBoolean`, for "optional booleans", to support proper handling and usage of default values, not just explicit true/false.
+* [#61](../../jackson-annotations/issues/61): Add new property, `@JsonProperty.access` (and matching enum) to support read-only/write-only properties
+* [#64](../../jackson-annotations/issues/64): Add `@Documented` for `@JsonPropertyDescription`
+
 #### [Streaming](../../jackson-core)
 
 * [#137](../../jackson-core/issues/137): Allow filtering content read via `JsonParser` by specifying `JsonPointer`; uses new class `com.fasterxml.jackson.core.filter.FilteringParserDelegate` (and related, `TokenFilter`)
