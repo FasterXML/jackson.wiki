@@ -64,10 +64,20 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 * [#762](../../jackson-databind/issues/762): Add `ObjectWriter.withoutRootName()`, `ObjectReader.withoutRootName()`
 * [#777](../../jackson-databind/issues/777): Allow missing build method if its name is empty ("")
 * [#781](../../jackson-databind/issues/781): Support handling of `@JsonProperty.required` for Creator methods
-* [#](../../jackson-databind/issues/):
-* [#](../../jackson-databind/issues/):
-* [#](../../jackson-databind/issues/):
-* [#](../../jackson-databind/issues/):
+* [#787](../../jackson-databind/issues/787): Add `ObjectMapper setFilterProvider(FilterProvider)` to allow chaining
+* [#790](../../jackson-databind/issues/790): Add `JsonNode.equals(Comparator<JsonNode>, JsonNode)` to support configurable/external equality comparison
+* [#794](../../jackson-databind/issues/794): Add `SerializationFeature.WRITE_DATES_WITH_ZONE_ID` to allow inclusion/exclusion of timezone id for date/time values (as opposed to timezone offset)
+* [#795](../../jackson-databind/issues/795): Converter annotation not honored for abstract types
+* [#810](../../jackson-databind/issues/810): Force value coercion for `java.util.Properties`, so that values are `String`s
+* [#811](../../jackson-databind/issues/811): Add new option, `JsonInclude.Include.NON_ABSENT` (to support exclusion of JDK8/Guava Optionals)
+* [#813](../../jackson-databind/issues/813): Add support for new property of `@JsonProperty.access` to support read-only/write-only use cases
+* [#820](../../jackson-databind/issues/820): Add new method for `ObjectReader`, to bind from JSON Pointer position
+* [#824](../../jackson-databind/issues/824): Contextual `TimeZone` changes don't take effect wrt `java.util.Date`, `java.util.Calendar` serialization
+* [#827](../../jackson-databind/issues/827): Fix for polymorphic custom map key serializer
+* [#840](../../jackson-databind/issues/840): Change semantics of `@JsonPropertyOrder(alphabetic)` to only count `true` value
+* [#848](../../jackson-databind/issues/848): Custom serializer not used if POJO has `@JsonValue`
+* [#849](../../jackson-databind/issues/849): Possible problem with `NON_EMPTY` exclusion, `int`s, `Strings`
+* [#868](../../jackson-databind/issues/868): Annotations are lost in the case of duplicate methods
 
 ### Changes, JAX-RS
 
