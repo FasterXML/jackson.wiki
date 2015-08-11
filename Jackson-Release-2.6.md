@@ -131,7 +131,12 @@ The very first official release!
 * [#66]((../../jackson-datatype-joda/issues/66): Support `SerializationFeature.WRITE_DATES_WITH_ZONE_ID`
 * [#68]((../../jackson-datatype-joda/issues/68): TimeZone in DeserializationContext is ignored with `SerializationFeature.WRITE_DATES_WITH_ZONE_ID`
 
-#### [Joda](../../jackson-datatype-)
+#### [JSR-310](../../jackson-datatype-jsr310) (aka Java8 Dates)
+
+* [#18](../../jackson-datatype-jsr310/issues/18): Support serializing and deserializing Maps with jsr310 types as keys
+* [#26](../../jackson-datatype-jsr310/issues/26): ISO strings with time-component cause exception when deserializing to LocalDate
+* [#29](../../jackson-datatype-jsr310/issues/29): Add support for `@JsonFormat` for `Instant`
+* [#30](../../jackson-datatype-jsr310/issues30/): Make `ZonedDateTime` serializer support `SerializationFeature.WRITE_DATES_WITH_ZONE_ID`
 
 ### Changes, Jackson jr
 
@@ -142,3 +147,6 @@ The very first official release!
 ### Changes, JAX-RS
 
 * [#39](../../jackson-jaxrs-providers/issues/39): Build alternate jars with qualifier "no-metainf-services", which do NOT include `META-INF/services` metadata for auto-registration
+
+### Changes, other modules
+
