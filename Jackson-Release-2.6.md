@@ -119,17 +119,17 @@ The very first official release!
 
 #### [JDK8](../../jackson-datatype-jdk8)
 
-* [#8]((../../jackson-datatype-jdk8/issues/8): JDK8 module should respect JsonInclude.Include.NON_ABSENT
-* [#11]((../../jackson-datatype-jdk8/issues/11): Add `configureAbsentsAsNulls` config setting, for better compatibility with Guava module
+* [#8](../../jackson-datatype-jdk8/issues/8): JDK8 module should respect JsonInclude.Include.NON_ABSENT
+* [#11](../../jackson-datatype-jdk8/issues/11): Add `configureAbsentsAsNulls` config setting, for better compatibility with Guava module
 
 #### [Joda](../../jackson-datatype-joda)
 
-* [#49]((../../jackson-datatype-joda/issues/49): testDateMidnightSerWithTypeInfo test dependent on $TZ
-* [#58]((../../jackson-datatype-joda/issues/58): Support timezone configuration for Interval deserializer
-* [#62]((../../jackson-datatype-joda/issues/62): Allow use of numbers-as-Strings for LocalDate (in array)
-* [#64]((../../jackson-datatype-joda/issues/64): Support `@JsonFormat(pattern=...)` for deserialization
-* [#66]((../../jackson-datatype-joda/issues/66): Support `SerializationFeature.WRITE_DATES_WITH_ZONE_ID`
-* [#68]((../../jackson-datatype-joda/issues/68): TimeZone in DeserializationContext is ignored with `SerializationFeature.WRITE_DATES_WITH_ZONE_ID`
+* [#49](../../jackson-datatype-joda/issues/49): testDateMidnightSerWithTypeInfo test dependent on $TZ
+* [#58](../../jackson-datatype-joda/issues/58): Support timezone configuration for Interval deserializer
+* [#62](../../jackson-datatype-joda/issues/62): Allow use of numbers-as-Strings for LocalDate (in array)
+* [#64](../../jackson-datatype-joda/issues/64): Support `@JsonFormat(pattern=...)` for deserialization
+* [#66](../../jackson-datatype-joda/issues/66): Support `SerializationFeature.WRITE_DATES_WITH_ZONE_ID`
+* [#68](../../jackson-datatype-joda/issues/68): TimeZone in DeserializationContext is ignored with `SerializationFeature.WRITE_DATES_WITH_ZONE_ID`
 
 #### [JSR-310](../../jackson-datatype-jsr310) (aka Java8 Dates)
 
