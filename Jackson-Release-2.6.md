@@ -173,7 +173,7 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 #### [Mr Bean](../../jackson-module-mrbean)
 
-* [#21]((../../jackson-module-mrbean/issues/21): Change default package used for materialized classes to reflect Jackson 2.x
+* [#21](../../jackson-module-mrbean/issues/21): Change default package used for materialized classes to reflect Jackson 2.x
 
 #### [OSGi](../../jackson-module-osgi)
 
