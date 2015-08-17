@@ -1,7 +1,11 @@
-Version 2.7 is not yet being developed as of June 2015, but since 2.6 is being finalized high-level planning has started, mostly for spill-over things that did not make it in 2.6.
-Here are some plannes features.
+Version 2.7 development started in august 2015.
 
-## Add support for dataformat-specific features
+## Planned features
+
+Since there are quite a few spill-over things -- features and fixes that did not make it in 2.6, despite initial hopes for being included -- here is a list of such items, and things closely related.
+Ordering is in (loose) order of expected implementation, and also reflects likelihood of inclusion (it is possible not all get implemented in 2.7 either).
+
+### Add support for dataformat-specific features
 
 (note: some support already exists)
 
@@ -11,7 +15,7 @@ Since `ObjectReader` and `ObjectWriter` are not easy to sub-class (an attempt to
 Adding such support is not terribly difficult, given that similar functionality exists, but does require non-trivial amount of additional plumbing.
 This should be one of the first new features to implement, since it is more of a "just do it" feature with few unknown aspects to tackle.
 
-## Fixing Creator introspection
+### Fixing Creator introspection
 
 Although the hope was to add support for "annotation-less" constructors in 2.6, via implied naming, it turned out that there was one remaining big stumbling block: too-late discovery of "creator-capable" constructors.
 
@@ -21,7 +25,7 @@ At a later point, all constructors are scanned again, and they are matched to pr
 With 2.7, discovery needs to be rewritten to either make implied-creator detection happen earlier altogether, or to speculative add properties from constructors first, and then decide which constructor, if any, is the primary; properties attached to other constructors will then be trimmed.
 Either way could potentially work; neither is trivially easy to implement (which is why this did not make it in 2.6).
 
-## Add per-property custom Serialization Inclusion mechanism
+### Add per-property custom Serialization Inclusion mechanism
 
 While it is possible to use `@JsonInclude` on properties, all choices use pre-defined rules; or, in case of `NON_EMPTY` (and by extension, `NON_ABSENT`) require matching `JsonSerializer.isEmpty(...)` to be implemented.
 
@@ -29,22 +33,22 @@ But it should be possible to have a simpler external exclusion handling. This co
 
 ```
 public class POJO {
-  @JsonInclude(value=Include.NON_MATCHING, matcher=MyExcluder.class)
+  @JsonInclude(value=Include.MATCHING, matcher=MyMatcher.class)
   public Value value;
 ```
 
-where an instance of `MyExcluder` will be created, and for each property value, `MyExcluder.equals()` is called to see if value matches: if it does, value will be filtered out (excluded).
+where an instance of `MyMatcher` will be created, and for each property value, `MyMatchr.equals()` is called to see if value matches: if it does (return `true`), value will be included; if not (`false`), it will be excluded.
 
 Such an approach has the main benefit that since `Object.equals()` is defined for all types, no new types (interface, class) are needed. We can also easily use something like `Void.class` as the default value.
 
 There are drawbacks as well:
 
 1. No context object can be passed so determination must be context-free (note: annotation types also can not refer to `DatabindContext`, so context, if any, would need to be untyped as well)
-2. Use of `equals()` is bit of an abuse of semantics.
+2. Use of `equals()` is an abuse of semantics of the method.
 
 Another approach would be to just create a new interface to fix the issues. Perhaps that makes more sense.
 
-## Protobuf: Schema generation from POJO, building by hand
+### Protobuf: Schema generation from POJO, building by hand
 
 Protobuf support added in 2.6 was planned to allow 3 methods for defining `protoc` schema:
 
@@ -54,7 +58,7 @@ Protobuf support added in 2.6 was planned to allow 3 methods for defining `proto
 
 but due to schedule, only (1) is supported. 2.7 should add missing modes.
 
-## Allow pre-defining Object Ids; pluggable Object Id converters?
+### Allow pre-defining Object Ids; pluggable Object Id converters?
 
 One of the things that has turned out problematic is resolution of Object References via Object Ids.
 There are a few improvements that could be considered:
@@ -62,13 +66,13 @@ There are a few improvements that could be considered:
 1. Allow pre-defining set of Object Id to instance mappings
 2. Allow custom resolution of Object Id references to instances
 
-## Pre-type defaults for Joda, Java Time (JSR-310) modules
+### Pre-type defaults for Joda, Java Time (JSR-310) modules
 
 With 2.6, date/time modules finally support `@JsonFormat` per-property overrides.
 There are also global defaults for some of the settings.
 But there is one more level of settings that make sense: per-type default settings, configured via module. For example, one may want to specify default format/pattern for, say, Joda `DateTime`, to be used globally unless overridden by `@JsonFormat`
 
-## Alternatives to Annotations (JsonFormat, JsonInclude first?) as config mechanism
+### Alternatives to Annotations (JsonFormat, JsonInclude first?) as config mechanism
 
 One of longer term "Big Wishes" has been to be able to provide configuration overrides similar to use of Annotations and mix-in Annotations, but in a way that is not tied to annotations.
 This could be programmatic, or possibly external; the mechanism should be modular enough to allow variety of sources.
