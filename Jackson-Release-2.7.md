@@ -86,7 +86,41 @@ One practical limitation for the initial implementation is that the easiest thin
 But on the other hand, perhaps property overrides would not be as difficult, if they were inject after property introspection, as the last thing. If so, definition would NOT be tied to fields and methods, but to POJO type and property name. This could be relatively easy to support, powerful and simple.
 It might also avoid the question of precedence in type hierarchy; although might also introduce new issues (would base type overrides be used for subtypes? If so, would they still count as full overrides, or would expection be to somehow use them as "underrides"?)
 
+-----
 
+And here are actual cumulative changes since 2.6
+
+-----
+
+## Patches
+
+Beyond initial 2.7.0 (described here), following patch releases have been made or are planned:
+
+    None yet
+
+### Changes: compatibility
+
+No changes to JDK requirements or baseline requirements/supports for external platforms (like Android or Scala versions)
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+#### [Streaming](../../jackson-core)
+
+#### [Databind](../../jackson-databind)
+
+### Changes, Data formats
+
+#### [Avro](../../jackson-dataformat-avro)
+
+* [#21]((../../jackson-dataformat-avro/issues/21): Add `AVRO_BUFFERING` feature for `YAMLParser`, `YAMLGenerator` (enabled by default, same as existing pre-2.7 behavior)
+
+### Changes, Datatypes
+
+### Changes, JAX-RS
+
+### Changes, other modules
 
 
 
