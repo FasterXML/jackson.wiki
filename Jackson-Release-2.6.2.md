@@ -6,6 +6,9 @@ Patch version of [2.6](Jackson Release 2.6), released Aug 9, 2015.
 
 #### [Databind](../../jackson-databind)
 
+* [#894](../../jackson-databind/issues/894): When using `withFactory` on `ObjectMapper`, the created Factory has a `TypeParser` which still has the original `TypeFactory`
+* [#899](../../jackson-databind/issues/): Problem serializing `ObjectReader` (and possibly `ObjectMapper`)
+
 ### Changes, data formats
 
 #### [CBOR](../../jackson-dataformat-cbor)
