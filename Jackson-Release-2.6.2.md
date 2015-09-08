@@ -13,5 +13,8 @@ Patch version of [2.6](Jackson Release 2.6), released Aug 9, 2015.
 
 #### [CBOR](../../jackson-dataformat-cbor)
 
-* [#13](../../jackson-dataformat-cbor/issues/13): Bug in boundary checking in the CBORParser
+* [#13](../../jackson-dataformat-cbor/issues/13): Bug in boundary checking in `CBORParser`
 
+#### [Smile](../../jackson-dataformat-smile)
+
+* [#26](../../jackson-dataformat-smile/issues/26): Bug in boundary checking in `SmileParser`
