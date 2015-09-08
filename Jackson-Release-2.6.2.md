@@ -4,6 +4,8 @@ Patch version of [2.6](Jackson Release 2.6), released Aug 9, 2015.
 
 #### [Streaming](../../jackson-core)
 
+* [#213](../../jackson-core/issues/213): Parser is sometimes wrong when using `CANONICALIZE_FIELD_NAMES`
+
 #### [Databind](../../jackson-databind)
 
 * [#894](../../jackson-databind/issues/894): When using `withFactory` on `ObjectMapper`, the created Factory has a `TypeParser` which still has the original `TypeFactory`
