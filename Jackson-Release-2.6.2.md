@@ -5,6 +5,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 9
 #### [Streaming](../../jackson-core)
 
 * [#213](../../jackson-core/issues/213): Parser is sometimes wrong when using `CANONICALIZE_FIELD_NAMES`
+* [#216](../../jackson-core/issues/216): `ArrayIndexOutOfBoundsException` when repeatedly serializing to a byte array
 
 #### [Databind](../../jackson-databind)
 
