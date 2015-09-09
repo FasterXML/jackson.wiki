@@ -21,3 +21,9 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 9
 #### [Smile](../../jackson-dataformat-smile)
 
 * [#26](../../jackson-dataformat-smile/issues/26): Bug in boundary checking in `SmileParser`
+
+### Changes, other modules
+
+#### [JAXB Annotations](../../jackson-module-jaxb-annotations)
+
+* [#47](../../jackson-module-jaxb-annotations/issues/47): `JaxbAnnotationIntrospector` does not pick up 'required' property of `@XmlAttribute`
