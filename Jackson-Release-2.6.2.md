@@ -26,6 +26,10 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 9
 
 ### Changes, other modules
 
+#### [Afterburner](../../jackson-module-afterburner)
+
+* [#56](../../jackson-module-afterburner/issues/56): Afterburner does not respect `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS`
+
 #### [JAXB Annotations](../../jackson-module-jaxb-annotations)
 
 * [#47](../../jackson-module-jaxb-annotations/issues/47): `JaxbAnnotationIntrospector` does not pick up 'required' property of `@XmlAttribute`
