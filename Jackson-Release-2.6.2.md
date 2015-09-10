@@ -11,6 +11,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 9
 
 * [#894](../../jackson-databind/issues/894): When using `withFactory` on `ObjectMapper`, the created Factory has a `TypeParser` which still has the original `TypeFactory`
 * [#899](../../jackson-databind/issues/): Problem serializing `ObjectReader` (and possibly `ObjectMapper`)
+* [#913](../../jackson-databind/issues/): `ObjectMapper.copy()` does not preserve `MappingJsonFactory` features
 
 ### Changes, data formats
 
