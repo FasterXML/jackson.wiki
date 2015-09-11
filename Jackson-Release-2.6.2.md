@@ -33,3 +33,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 9
 #### [JAXB Annotations](../../jackson-module-jaxb-annotations)
 
 * [#47](../../jackson-module-jaxb-annotations/issues/47): `JaxbAnnotationIntrospector` does not pick up 'required' property of `@XmlAttribute`
+
+#### [JSON Schema](../../jackson-module-jsonSchema)
+
+* [#27](../../jackson-module-jsonSchema/issues/27): Object schema properties should adhere to `@JsonPropertyOrder` and `@XmlType(propOrder)`
