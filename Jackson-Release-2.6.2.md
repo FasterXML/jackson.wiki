@@ -24,6 +24,12 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 9
 
 * [#26](../../jackson-dataformat-smile/issues/26): Bug in boundary checking in `SmileParser`
 
+### Changes, datatypes
+
+#### [Guava](../../jackson-datatype-guava)
+
+* [#80](../../jackson-datatype-guava/issues/80): Relax OSGi version constraints for Guava dependency.
+
 ### Changes, other modules
 
 #### [Afterburner](../../jackson-module-afterburner)
