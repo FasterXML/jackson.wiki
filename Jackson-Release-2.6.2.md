@@ -35,6 +35,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 9
 #### [Afterburner](../../jackson-module-afterburner)
 
 * [#56](../../jackson-module-afterburner/issues/56): Afterburner does not respect `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS`
+* [#57](../../jackson-module-afterburner/issues/57): `@JsonAppend` causes `NullPointerException`
 
 #### [JAXB Annotations](../../jackson-module-jaxb-annotations)
 
