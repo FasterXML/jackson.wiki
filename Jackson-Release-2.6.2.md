@@ -13,6 +13,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 9
 * [#899](../../jackson-databind/issues/899): Problem serializing `ObjectReader` (and possibly `ObjectMapper`)
 * [#913](../../jackson-databind/issues/913): `ObjectMapper.copy()` does not preserve `MappingJsonFactory` features
 * [#922](../../jackson-databind/issues/922): `ObjectMapper.copy()` does not preserve `_registeredModuleTypes`
+* [#928](../../jackson-databind/issues/928): Problem deserializing External Type Id if type id comes before POJO
 
 ### Changes, data formats
 
