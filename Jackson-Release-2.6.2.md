@@ -30,7 +30,6 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 9
 #### [Guava](../../jackson-datatype-guava)
 
 * [#52](../../jackson-datatype-guava/issues/52): Guava collection types do not allow null values
-
 * [#80](../../jackson-datatype-guava/issues/80): Relax OSGi version constraints for Guava dependency.
 * [#82](../../jackson-datatype-guava/issues/82): Problem with polymorphic value types for `Optional`, with 2.6
 
