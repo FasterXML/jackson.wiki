@@ -13,7 +13,8 @@ This version introduced 2 new FasterXML-maintained standard modules:
 Beyond initial 2.6.0 (described here), following patch releases have been made or are planned:
 
 * [2.6.1](Jackson-Release-2.6.1) (09-Aug-2015)
-* [2.6.2](Jackson-Release-2.6.2) (not yet released)
+* [2.6.2](Jackson-Release-2.6.2) (15-Sep-2015)
+* [2.6.3](Jackson-Release-2.6.3) (not yet released)
 
 ### Changes: compatibility
 
