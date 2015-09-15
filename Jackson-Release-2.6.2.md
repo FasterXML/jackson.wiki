@@ -37,6 +37,10 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 9
 
 * [#14](../../jackson-datatype-jdk8/issues/14): Missing `@type` when serializing `Optional<Interface>`
 
+#### [Joda](../../jackson-datatype-joda)
+
+* [#71](../../jackson-datatype-joda/issues/71): Adjust LocalDate / LocalDateTime deserializer to support `DeserializationFeature.ADJUST_DATES_TO_CONTEXT_TIME_ZONE`
+
 ### Changes, other modules
 
 #### [Afterburner](../../jackson-module-afterburner)
