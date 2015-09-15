@@ -48,6 +48,22 @@ There are drawbacks as well:
 
 Another approach would be to just create a new interface to fix the issues. Perhaps that makes more sense.
 
+### Add more convenient alternatives to `@JsonIgnoreType`
+
+Currently there are two ways to indicate an "ignorable type", one that as a property value type indicates that property should be ignored by default without further processing.
+This is typically needed to avoid serializing "hidden" properties that frameworks add.
+Methods that exist are:
+
+* Use `@JsonIgnoreType` on class itself (doable only if you can modify value classes)
+* Override method `AnnotationIntrospector.isIgnorableType(...)` to indicate ignorable status
+
+There are a few issues filed for this from different modules:
+
+* Main issue for `jackson-databind`: https://github.com/FasterXML/jackson-databind/issues/861
+* Ability to suppress specific Hibernate-induced helper type: https://github.com/FasterXML/jackson-datatype-hibernate/issues/72
+    * NOTE: relatively easy to just add via `AnnotationIntrospector`
+* For JAX-RS, there is tangentially related issue [https://github.com/FasterXML/jackson-jaxrs-providers/issues/56], but it is not exactly same.
+
 ### Protobuf: Schema generation from POJO, building by hand
 
 Protobuf support added in 2.6 was planned to allow 3 methods for defining `protoc` schema:
@@ -129,7 +145,6 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 ### Changes, JAX-RS
 
 ### Changes, other modules
-
 
 
 
