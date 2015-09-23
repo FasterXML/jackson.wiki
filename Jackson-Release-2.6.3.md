@@ -2,7 +2,9 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 2
 
 ### Changes, core
 
-#### [Streaming](../../jackson-core)
+#### [Databind](../../jackson-databind)
+
+* [#938](../../jackson-databind/issues/938): Regression: `StackOverflowError` with recursive types that contain `Map.Entry`
 
 ### Changes, other modules
 
