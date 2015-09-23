@@ -5,6 +5,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 2
 #### [Databind](../../jackson-databind)
 
 * [#938](../../jackson-databind/issues/938): Regression: `StackOverflowError` with recursive types that contain `Map.Entry`
+* [#941](../../jackson-databind/issues/941) Deserialization from `{}` to `ObjectNode` field causes "out of END_OBJECT token" error
 
 ### Changes, other modules
 
