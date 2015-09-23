@@ -134,7 +134,7 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 #### [Avro](../../jackson-dataformat-avro)
 
-* [#21](../../jackson-dataformat-avro/issues/21): Add `AVRO_BUFFERING` feature for `YAMLParser`, `YAMLGenerator` (enabled by default, same as existing pre-2.7 behavior)
+* [#21](../../jackson-dataformat-avro/issues/21): Add `AVRO_BUFFERING` feature for `AvroParser`, `AvroGenerator` (enabled by default, same as existing pre-2.7 behavior)
 
 ### Changes, Datatypes
 
