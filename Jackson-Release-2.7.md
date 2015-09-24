@@ -146,5 +146,9 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 ### Changes, other modules
 
+#### [JSON Schema](../../jackson-module/jsonSchema)
+
+* [#80](../../jackson-module/jsonSchema/issues/80): Support `NumberFormat#multipleOf`
+
 
 
