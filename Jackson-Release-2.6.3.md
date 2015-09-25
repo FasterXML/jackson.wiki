@@ -4,6 +4,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 2
 
 #### [Databind](../../jackson-databind)
 
+* [#749](../../jackson-databind/issues/749): `EnumMap` serialization ignores `SerializationFeature.WRITE_ENUMS_USING_TO_STRING`
 * [#938](../../jackson-databind/issues/938): Regression: `StackOverflowError` with recursive types that contain `Map.Entry`
 * [#940](../../jackson-databind/issues/940): Add missing `hashCode()` implementations for `JsonNode` types that did not have them
 * [#941](../../jackson-databind/issues/941): Deserialization from `{}` to `ObjectNode` field causes "out of END_OBJECT token" error
