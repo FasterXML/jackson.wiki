@@ -9,6 +9,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 2
 * [#939](../../jackson-databind/issues/939): Regression: DateConversionError in 2.6.x 
 * [#940](../../jackson-databind/issues/940): Add missing `hashCode()` implementations for `JsonNode` types that did not have them
 * [#941](../../jackson-databind/issues/941): Deserialization from `{}` to `ObjectNode` field causes "out of END_OBJECT token" error
+* [#943](../../jackson-databind/issues/943): Incorrect serialization of enum map key
 * [#944](../../jackson-databind/issues/944): Failure to use custom deserializer for key deserializer
 * [#949](../../jackson-databind/issues/949): Report the offending substring when number parsing fails
 ### Changes, other modules
