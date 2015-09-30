@@ -27,6 +27,11 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 2
 
 ### Changes, other modules
 
+#### [Afterburner](../../jackson-module-afterburner)
+
+* [#60]((../../jackson-module-afterburner/issues/60): Cannot read some "pretty" documents 
+    * NOTE: actually fixed by `jackson-core / #220` (see above)
+
 #### [Mr Bean](../../jackson-module-mrbean)
 
 * [#25](../../jackson-module-mrbean/25): Should ignore `static` methods (setter/getter)
