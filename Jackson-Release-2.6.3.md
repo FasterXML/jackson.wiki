@@ -2,6 +2,10 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 2
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#220](../../jackson-core/issues/220): Problem with `JsonParser.nextFieldName(SerializableString)` for byte-backed parser
+
 #### [Databind](../../jackson-databind)
 
 * [#749](../../jackson-databind/issues/749): `EnumMap` serialization ignores `SerializationFeature.WRITE_ENUMS_USING_TO_STRING`
