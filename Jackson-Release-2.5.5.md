@@ -2,6 +2,10 @@ Patch version of [2.5](Jackson Release 2.5), not yet released as of July 2015.
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#220](../../jackson-core/issues/220): Problem with `JsonParser.nextFieldName(SerializableString)` for byte-backed parser (affects Afterburner)
+
 #### [Databind](../../jackson-databind)
 
 * [#844](../../jackson-databind/issues/844): Using `@JsonCreator` still causes invalid path references in JsonMappingException
