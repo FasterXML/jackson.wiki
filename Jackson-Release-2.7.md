@@ -136,6 +136,10 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 
 * [#21](../../jackson-dataformat-avro/issues/21): Add `AVRO_BUFFERING` feature for `AvroParser`, `AvroGenerator` (enabled by default, same as existing pre-2.7 behavior)
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#156](../../jackson-dataformat-xml/issues/156): Add `XmlMapper.setDefaultUseWrapper()` for convenience.
+
 ### Changes, Datatypes
 
 #### [Guava](../../jackson-datatype-guava)
