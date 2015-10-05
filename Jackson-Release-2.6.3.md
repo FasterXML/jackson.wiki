@@ -29,6 +29,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 2
 
 #### [Afterburner](../../jackson-module-afterburner)
 
+* [#59]((../../jackson-module-afterburner/issues/59): Cannot customize String deserialization behavior
 * [#60]((../../jackson-module-afterburner/issues/60): Cannot read some "pretty" documents 
     * NOTE: actually fixed by `jackson-core / #220` (see above)
 
