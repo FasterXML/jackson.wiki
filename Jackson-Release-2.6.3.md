@@ -5,6 +5,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 2
 #### [Streaming](../../jackson-core)
 
 * [#220](../../jackson-core/issues/220): Problem with `JsonParser.nextFieldName(SerializableString)` for byte-backed parser
+* [#221](../../jackson-core/issues/221): Fixed `ArrayIndexOutOfBounds` exception for character-based `JsonGenerator`
 
 #### [Databind](../../jackson-databind)
 
