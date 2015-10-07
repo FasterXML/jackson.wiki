@@ -153,6 +153,4 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 #### [JSON Schema](../../jackson-module/jsonSchema)
 
 * [#80](../../jackson-module/jsonSchema/issues/80): Support `NumberFormat#multipleOf`
-
-
-
+* [#81](../../jackson-module/jsonSchema/issues/81): Deserialize `ArrayItems` and `JsonValueFormat` correctly
