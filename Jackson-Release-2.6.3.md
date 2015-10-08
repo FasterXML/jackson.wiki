@@ -31,6 +31,10 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 2
 * [#44](../../jackson-datatype-jsr310/issues/44): Allows users to pass a custom DateTimeFormatter for the ZonedDateTimeSerializer
 * [#45](../../jackson-datatype-jsr310/issues/45): Problem Deserializing `java.time.OffsetTime` from JSON Array
 
+#### [JDK8](../../jackson-datatype-jdk8)
+
+* [#13](../../jackson-datatype-jdk8/issues/13): Allow use of `@JsonDeserialize(contentAs=XXX)` with `Optional`
+
 ### Changes, other modules
 
 #### [Afterburner](../../jackson-module-afterburner)
