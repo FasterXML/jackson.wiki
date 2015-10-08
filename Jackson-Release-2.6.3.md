@@ -25,6 +25,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 2
 
 * [#83](../../jackson-datatype-guava/issues/83): Generic type information for `Optional` wrapped generic type lost in visitor	
 * [#84](../../jackson-datatype-guava/issues/84): Class not found exception in OSGi (`com.fasterxml.jackson.databind.ser.impl.UnwrappingBeanPropertyWriter`)
+* (no separate issue): Allow use of `@JsonDeserialize(contentAs=XXX)` with `Optional`
 
 #### [Java 8 Date/Time](../../jackson-datatype-jsr310)
 
