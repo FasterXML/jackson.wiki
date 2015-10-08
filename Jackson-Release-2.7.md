@@ -48,6 +48,23 @@ There are drawbacks as well:
 
 Another approach would be to just create a new interface to fix the issues. Perhaps that makes more sense.
 
+### Revert back expansion of `NON_EMPTY` handling
+
+Although the intent has always been that `Include.NON_EMPTY` would apply not just to empty arrays, `Collection`s , `Map`s and `String`s, to include things like numbers with default values (`0` for `int`, for example). But since many `JsonSerializer`s did NOT properly check for these conditions, before Jackson 2.6 `NON_EMPTY` exclusion did not work as extensively as intended, and many users came to depend on this specific behavior.
+
+With 2.6 serializers were improved to handle "emptiness" as originally envisioned. This confused some 
+of users, leading to confusion and frustration on what seemed like arbitrary changes.
+
+After discussions over issues, it seems that instead of using extended definition of what is empty, it makes more sense to use another value, `NON_DEFAULT` for such concept, and keep `NON_EMPTY` to strictly ONLY exclude:
+
+* Anything that is `null` (that is, a superset of `NON_NULL`)
+* Anything that is "absent" (for `Optional`s and other "Reference Types" -- superset of `NON_ABSENT`)
+* Empty container types with no elements:
+    * `java.util.Collection`
+    * `java.util.Map`
+    * Java arrays
+* Empty Strings
+
 ### Add more convenient alternatives to `@JsonIgnoreType`
 
 Currently there are two ways to indicate an "ignorable type", one that as a property value type indicates that property should be ignored by default without further processing.
