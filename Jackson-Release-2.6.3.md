@@ -18,6 +18,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of September 2
 * [#943](../../jackson-databind/issues/943): Incorrect serialization of `enum` `Map` key
 * [#944](../../jackson-databind/issues/944): Failure to use custom deserializer for key deserializer
 * [#949](../../jackson-databind/issues/949): Report the offending substring when number parsing fails
+* [#965](../../jackson-databind/issues/965): BigDecimal values via @JsonTypeInfo/@JsonSubTypes get rounded
 
 ### Changes, data types
 
