@@ -14,7 +14,7 @@ Beyond initial 2.6.0 (described here), following patch releases have been made o
 
 * [2.6.1](Jackson-Release-2.6.1) (09-Aug-2015)
 * [2.6.2](Jackson-Release-2.6.2) (15-Sep-2015)
-* [2.6.3](Jackson-Release-2.6.3) (not yet released)
+* [2.6.3](Jackson-Release-2.6.3) (12-Oct-2015)
 
 ### Changes: compatibility
 
