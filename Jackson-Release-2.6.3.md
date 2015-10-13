@@ -47,4 +47,4 @@ Patch version of [2.6](Jackson Release 2.6), released on October 12, 2015.
 
 #### [Mr Bean](../../jackson-module-mrbean)
 
-* [#25](../../jackson-module-mrbean/25): Should ignore `static` methods (setter/getter)
+* [#25](../../jackson-module-mrbean/issues/25): Should ignore `static` methods (setter/getter)
