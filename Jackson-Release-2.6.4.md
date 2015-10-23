@@ -1,8 +1,10 @@
 Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 
-### Changes, core
+### Changes, dataformats
 
-#### [Streaming](../../jackson-core)
+#### [CSV](../../jackson-dataformat-csv)
+
+* [#90](../../jackson-dataformat-csv/issues/90): Unexpected output with arrays starting with a null/empty element
 
 ### Changes, datatypes
 
