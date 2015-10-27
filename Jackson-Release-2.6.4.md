@@ -11,6 +11,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 #### [JDK8](../../jackson-datatype-jdk8)
 
 * [#20](../../jackson-datatype-jdk8/issues/20): fails to serialize empty Optional with `@JsonUnwrapped` annotation
+* [#21](../../jackson-datatype-jdk8/issues/21): Manifest file missing OSGi import for `com.fasterxml.jackson.databind.introspect`
 
 ### Changes, other
 
