@@ -1,5 +1,11 @@
 Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 
+### Changes, core
+
+#### [Databind](../../jackson-databind)
+
+* [#984](../../jackson-databind/issues/984): JsonStreamContexts are not build the same way for write.. and convert methods
+
 ### Changes, dataformats
 
 #### [CSV](../../jackson-dataformat-csv)
