@@ -5,6 +5,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 #### [Databind](../../jackson-databind)
 
 * [#984](../../jackson-databind/issues/984): JsonStreamContexts are not build the same way for write.. and convert methods
+* [#989](../../jackson-databind/issues/989): Deserialization from "{}" to java.lang.Object causes "out of END_OBJECT token" error
 
 ### Changes, dataformats
 
