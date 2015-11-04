@@ -1,6 +1,6 @@
-Version 2.7 development started in august 2015.
+Version 2.7 development started in August 2015.
 
-## Implemented features
+## Implemented features (as of Nov 2015)
 
 ### Add support for dataformat-specific features
 
