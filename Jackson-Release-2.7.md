@@ -1,19 +1,25 @@
 Version 2.7 development started in august 2015.
 
-## Planned features
-
-Since there are quite a few spill-over things -- features and fixes that did not make it in 2.6, despite initial hopes for being included -- here is a list of such items, and things closely related.
-Ordering is in (loose) order of expected implementation, and also reflects likelihood of inclusion (it is possible not all get implemented in 2.7 either).
+## Implemented features
 
 ### Add support for dataformat-specific features
-
-(note: some support already exists)
 
 Currently `ObjectReader` allows passing of `JsonParser.Feature` overrides, and `ObjectWriter` similarly `JsonGenerator.Feature` overrides. But there are some format-specific features for formats like `CSV`.
 Since `ObjectReader` and `ObjectWriter` are not easy to sub-class (an attempt to do so pointed out a few inconvenient quirks Java typing would impose), it would be most convenient to be able to pass opaque bitflags to actual parser/generator implementation.
 
 Adding such support is not terribly difficult, given that similar functionality exists, but does require non-trivial amount of additional plumbing.
 This should be one of the first new features to implement, since it is more of a "just do it" feature with few unknown aspects to tackle.
+
+### Fix (generic) type resolution mechanism
+
+While Jackson has the best support for generic types of all Java JSON libraries, there are certain tricky edge cases that do not work. Specifically, type variable aliasing (case where variable name like `T` binds to different types at different points in hierarchy) is not correctly resolved, as variable binding is constructed globally and not hierarchically.
+
+`java-classmate` library which was built based on my experiences with Jackson does handle all these cases correctly (to my knowledge), and could be used as a blueprint for improved system. It can not necessarily be used directly because Jackson's type system is more complicated and adds semantics that classmate does not use (like `Map` and `Collection` types being special), but should help as an example.
+
+## Planned features
+
+Since there are quite a few spill-over things -- features and fixes that did not make it in 2.6, despite initial hopes for being included -- here is a list of such items, and things closely related.
+Ordering is in (loose) order of expected implementation, and also reflects likelihood of inclusion (it is possible not all get implemented in 2.7 either).
 
 ### Fixing Creator introspection
 
