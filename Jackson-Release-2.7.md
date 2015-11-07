@@ -160,6 +160,7 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 * [948](../../jackson-databind/issues/948): Support leap seconds, any number of millisecond digits for ISO-8601 Dates.
 * [957](../../jackson-databind/issues/957): Merge `datatype-jdk7` stuff in (java.nio.file.Path handling)
 * [959](../../jackson-databind/issues/959): Schema generation: consider active view, discard non-included properties
+* [998](../../jackson-databind/issues/998): Allow use of `NON_DEFAULT` for POJOs without default constructor
 
 ### Changes, Data formats
 
