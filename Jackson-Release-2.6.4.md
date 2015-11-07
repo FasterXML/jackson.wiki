@@ -12,6 +12,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 #### [CSV](../../jackson-dataformat-csv)
 
 * [#90](../../jackson-dataformat-csv/issues/90): Unexpected output with arrays starting with a null/empty element
+* [#98](../../jackson-dataformat-csv/issues/98): Escape char is not being escaped during serialization
 
 ### Changes, datatypes
 
