@@ -156,6 +156,7 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 * [76](../../jackson-databind/issues/76): Problem handling datatypes Recursive type parameters
 * [357](../../jackson-databind/issues/357): `StackOverflowError` with contentConverter that returns array type
 * [819](../../jackson-databind/issues/819): Add support for setting `FormatFeature` via `ObjectReader`, `ObjectWriter`
+* [905](../../jackson-databind/issues/905): Add support for `@ConstructorProperties`
 * [918](../../jackson-databind/issues/918): Add `MapperFeature.ALLOW_EXPLICIT_PROPERTY_RENAMING`
 * [948](../../jackson-databind/issues/948): Support leap seconds, any number of millisecond digits for ISO-8601 Dates.
 * [957](../../jackson-databind/issues/957): Merge `datatype-jdk7` stuff in (java.nio.file.Path handling)
