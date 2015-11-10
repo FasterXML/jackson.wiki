@@ -157,10 +157,12 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 * [357](../../jackson-databind/issues/357): `StackOverflowError` with contentConverter that returns array type
 * [819](../../jackson-databind/issues/819): Add support for setting `FormatFeature` via `ObjectReader`, `ObjectWriter`
 * [905](../../jackson-databind/issues/905): Add support for `@ConstructorProperties`
+* [909](../../jackson-databind/issues/909): Rename PropertyNamingStrategy `CAMEL_CASE_TO_LOWER_CASE_WITH_UNDERSCORES` as `SNAKE_CASE`, `PASCAL_CASE_TO_CAMEL_CASE` as `UPPER_CAMEL_CASE`
 * [918](../../jackson-databind/issues/918): Add `MapperFeature.ALLOW_EXPLICIT_PROPERTY_RENAMING`
 * [948](../../jackson-databind/issues/948): Support leap seconds, any number of millisecond digits for ISO-8601 Dates.
 * [957](../../jackson-databind/issues/957): Merge `datatype-jdk7` stuff in (java.nio.file.Path handling)
 * [959](../../jackson-databind/issues/959): Schema generation: consider active view, discard non-included properties
+* [963](../../jackson-databind/issues/963): Add PropertyNameStrategy `KEBAB_CASE`
 * [998](../../jackson-databind/issues/998): Allow use of `NON_DEFAULT` for POJOs without default constructor
 
 ### Changes, Data formats
