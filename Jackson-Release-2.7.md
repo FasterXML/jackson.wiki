@@ -40,18 +40,8 @@ With that, `NON_DEFAULT` will have two modes:
 
 ## Planned features
 
-Since there are quite a few spill-over things -- features and fixes that did not make it in 2.6, despite initial hopes for being included -- here is a list of such items, and things closely related.
+In addition to features already implemented, listed above, there are other features that we may still include in 2.7 release.
 Ordering is in (loose) order of expected implementation, and also reflects likelihood of inclusion (it is possible not all get implemented in 2.7 either).
-
-### Fixing Creator introspection
-
-Although the hope was to add support for "annotation-less" constructors in 2.6, via implied naming, it turned out that there was one remaining big stumbling block: too-late discovery of "creator-capable" constructors.
-
-Basically while it is possible to detect constructors that may act as Creators, due to all parameters having implicit names, this detection happens too late in processing: currently candidate properties (getters, setters, fields, constructor parameters) are collected first, and during this phase, only explicitly annotation constructors are considered.
-At a later point, all constructors are scanned again, and they are matched to properties that are backed by constructor. But "implied" creators found at this point can not be matched to properties, since they were not constructed during initial pass.
-
-With 2.7, discovery needs to be rewritten to either make implied-creator detection happen earlier altogether, or to speculative add properties from constructors first, and then decide which constructor, if any, is the primary; properties attached to other constructors will then be trimmed.
-Either way could potentially work; neither is trivially easy to implement (which is why this did not make it in 2.6).
 
 ### Add per-property custom Serialization Inclusion mechanism
 
@@ -75,6 +65,16 @@ There are drawbacks as well:
 2. Use of `equals()` is an abuse of semantics of the method.
 
 Another approach would be to just create a new interface to fix the issues. Perhaps that makes more sense.
+
+### Fix Creator introspection
+
+Although the hope was to add support for "annotation-less" constructors in 2.6, via implied naming, it turned out that there was one remaining big stumbling block: too-late discovery of "creator-capable" constructors.
+
+Basically while it is possible to detect constructors that may act as Creators, due to all parameters having implicit names, this detection happens too late in processing: currently candidate properties (getters, setters, fields, constructor parameters) are collected first, and during this phase, only explicitly annotation constructors are considered.
+At a later point, all constructors are scanned again, and they are matched to properties that are backed by constructor. But "implied" creators found at this point can not be matched to properties, since they were not constructed during initial pass.
+
+With 2.7, discovery needs to be rewritten to either make implied-creator detection happen earlier altogether, or to speculative add properties from constructors first, and then decide which constructor, if any, is the primary; properties attached to other constructors will then be trimmed.
+Either way could potentially work; neither is trivially easy to implement (which is why this did not make it in 2.6).
 
 ### Add more convenient alternatives to `@JsonIgnoreType`
 
