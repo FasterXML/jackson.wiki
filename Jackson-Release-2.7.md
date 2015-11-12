@@ -4,11 +4,9 @@ Version 2.7 development started in August 2015.
 
 ### Add support for dataformat-specific features
 
-Currently `ObjectReader` allows passing of `JsonParser.Feature` overrides, and `ObjectWriter` similarly `JsonGenerator.Feature` overrides. But there are some format-specific features for formats like `CSV`.
-Since `ObjectReader` and `ObjectWriter` are not easy to sub-class (an attempt to do so pointed out a few inconvenient quirks Java typing would impose), it would be most convenient to be able to pass opaque bitflags to actual parser/generator implementation.
+With Jackson 2.6, `ObjectReader` allows passing of `JsonParser.Feature` overrides, and `ObjectWriter` similarly `JsonGenerator.Feature` overrides. But there are some format-specific features for formats like `CSV` which were not being passed before 2.7.
 
-Adding such support is not terribly difficult, given that similar functionality exists, but does require non-trivial amount of additional plumbing.
-This should be one of the first new features to implement, since it is more of a "just do it" feature with few unknown aspects to tackle.
+Since `ObjectReader` and `ObjectWriter` are not easy to sub-class (an attempt to do so pointed out a few inconvenient quirks Java typing would impose), it would be most convenient to be able to pass opaque bitflags to actual parser/generator implementation.
 
 ### Fix (generic) type resolution mechanism
 
@@ -23,7 +21,7 @@ Although the intent has always been that `Include.NON_EMPTY` would apply not jus
 With 2.6 serializers were improved to handle "emptiness" as originally envisioned. This confused some 
 of users, leading to confusion and frustration on what seemed like arbitrary changes.
 
-After discussions over issues, it seems that instead of using extended definition of what is empty, it makes more sense to use another value, `NON_DEFAULT` for such concept, and keep `NON_EMPTY` to strictly ONLY exclude:
+After lengthy discussions over this issue, it seems that instead of using extended definition of what is empty, it makes more sense to use another value, `NON_DEFAULT` for such concept, and keep `NON_EMPTY` to strictly ONLY exclude:
 
 * Anything that is `null` (that is, a superset of `NON_NULL`)
 * Anything that is "absent" (for `Optional`s and other "Reference Types" -- superset of `NON_ABSENT`)
@@ -32,6 +30,13 @@ After discussions over issues, it seems that instead of using extended definitio
     * `java.util.Map`
     * Java arrays
 * Empty Strings
+
+With that, `NON_DEFAULT` will have two modes:
+
+* When applied on containing class, it will try to compare actual defaults values of the POJO for given properties
+* Otherwise (when `NON_DEFAULT` is either default global or per-type value; or used as per-property override), use per-type criteria, where:
+    * anything that would be considered "empty" is excluded, but also
+    * default values for primitives (like `0` for `int`) and their wrappers (`Integer.valueOf(0)` for `Integer`) are also excluded
 
 ## Planned features
 
