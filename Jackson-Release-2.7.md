@@ -1,5 +1,21 @@
 Version 2.7 development started in August 2015.
 
+## New Modules, status changes
+
+* Kotlin module likely to "go official", with impending Kotlin official release
+
+## Changes: compatibility
+
+The plan is to increase baseline JDK requirement to 1.7 (Java 7). Exact details are still to be hashed out; current things include:
+
+* For Jackson 2.7, the new language constructs (diamond operator) are NOT yet used; plan is to start use with 2.8
+* The small number of Java 7 types to support (mainly just `java.nio.file.Path`) are to be directly supported, but the intent is load (de)serializers dynamically to allow code to run without 
+* Biggest open question is handling of new annotations under `java.beans`: `@ConstructorProperties`, `@Transient`
+    * We do want to support these directly, but
+    * It would be great to do that dynamically, similar to (de)serializers...
+    * However, would exactly to do that is an open question
+* The main challenge is Android platform, which seems to be in bit of limbo wrt Java 7
+
 ## Implemented features (as of Nov 2015)
 
 ### Add support for dataformat-specific features
