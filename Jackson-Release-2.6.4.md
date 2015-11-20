@@ -8,6 +8,8 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 * [#989](../../jackson-databind/issues/989): Deserialization from "{}" to java.lang.Object causes "out of END_OBJECT token" error
 * [#1004](../../jackson-databind/issues/1004): Synthetic constructors confusing Jackson data binding
 
+* [#1013](../../jackson-databind/issues/1013): `@JsonUnwrapped` is not treated as assuming `@JsonProperty("")`
+
 ### Changes, dataformats
 
 #### [Avro](../../jackson-dataformat-avro)
