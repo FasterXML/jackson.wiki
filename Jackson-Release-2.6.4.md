@@ -29,6 +29,10 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 * [#23](../../jackson-datatype-jdk8/issues/23): Fix an NPE for `Optional<Boolean>` when coercing from empty JSON String
 * [#25](../../jackson-datatype-jdk8/issues/25): `OptionalDoubleSerializer` does not override `acceptJsonFormatVisitor`
 
+#### [Java 8 Date/Time](../../jackson-datatype-jsr310)
+
+* [#50](../../jackson-datatype-jsr310/issues/50): `Instant` schema representation is incorrect for timestamps serialization
+
 ### Changes, other
 
 #### [Jackson jr](../../jackson-jr)
