@@ -31,6 +31,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 * [#21](../../jackson-datatype-jdk8/issues/21): Manifest file missing OSGi import for `com.fasterxml.jackson.databind.introspect`
 * [#23](../../jackson-datatype-jdk8/issues/23): Fix an NPE for `Optional<Boolean>` when coercing from empty JSON String
 * [#25](../../jackson-datatype-jdk8/issues/25): `OptionalDoubleSerializer` does not override `acceptJsonFormatVisitor`
+* [#26](../../jackson-datatype-jdk8/issues/26): `@JsonUnwrapped` on Optional value does not propagate prefix to schema
 
 #### [Java 8 Date/Time](../../jackson-datatype-jsr310)
 
