@@ -15,6 +15,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 
 * [#23](../../jackson-dataformat-avro/issues/23): `MapWriteContext.createChildObjectContext()` should call `_schema.getValueType()`
 * [#26](../../jackson-dataformat-avro/issues/26): Should indicate type that was requested when complaining about Any not being supported
+* [#27](../../jackson-dataformat-avro/issues/27): Support serialization of `BigDecimal` values
 
 #### [CSV](../../jackson-dataformat-csv)
 
