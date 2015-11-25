@@ -6,6 +6,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 
 * [#984](../../jackson-databind/issues/984): JsonStreamContexts are not build the same way for write.. and convert methods
 * [#989](../../jackson-databind/issues/989): Deserialization from "{}" to java.lang.Object causes "out of END_OBJECT token" error
+* [#1003](../../jackson-databind/issues/1003): `JsonTypeInfo.As.EXTERNAL_PROPERTY` does not work with a Delegate
 * [#1004](../../jackson-databind/issues/1004): Synthetic constructors confusing Jackson data binding
 * [#1013](../../jackson-databind/issues/1013): `@JsonUnwrapped` is not treated as assuming `@JsonProperty("")`
 
