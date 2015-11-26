@@ -10,11 +10,10 @@ The plan is to increase baseline JDK requirement to 1.7 (Java 7). Exact details 
 
 * For Jackson 2.7, the new language constructs (diamond operator) are NOT yet used; plan is to start use with 2.8
 * The small number of Java 7 types to support (mainly just `java.nio.file.Path`) are to be directly supported, but the intent is load (de)serializers dynamically to allow code to run without 
-* Biggest open question is handling of new annotations under `java.beans`: `@ConstructorProperties`, `@Transient`
-    * We do want to support these directly, but
-    * It would be great to do that dynamically, similar to (de)serializers...
-    * However, would exactly to do that is an open question
-* The main challenge is Android platform, which seems to be in bit of limbo wrt Java 7
+* Handling of new annotations under `java.beans`: `@ConstructorProperties`, `@Transient`:
+    * Supported added via `JacksonAnnotationIntrospector`, but
+    * loading is dynamic, so that running on JDK 6 still works, just ignoring new annotations (and logging a warning)
+* The main concern is Android platform, which seems to be in bit of limbo wrt Java 7: we are trying our best to make things still work on Android.
 
 ## Implemented features (as of Nov 2015)
 
@@ -171,6 +170,10 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 #### [Annotations](../../jackson-annotations)
 
 #### [Streaming](../../jackson-core)
+
+* [#37](../../jackson-core/issues/37): `JsonParser.getTokenLocation()` doesn't update after field names
+* [#198](../../jackson-core/issues/198): Add back-references to `JsonParser` / `JsonGenerator` for low-level parsing issues (via `JsonParseException`, `JsonGenerationException`)
+* [#229](../../jackson-core/issues/229): Array element and field token spans include previous comma.
 
 #### [Databind](../../jackson-databind)
 
