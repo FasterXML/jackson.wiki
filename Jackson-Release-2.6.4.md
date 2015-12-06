@@ -23,6 +23,10 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 * [#90](../../jackson-dataformat-csv/issues/90): Unexpected output with arrays starting with a null/empty element
 * [#98](../../jackson-dataformat-csv/issues/98): Escape char is not being escaped during serialization
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#172](../../jackson-dataformat-xml/issues/172): XML INDENT_OUTPUT property fails to add newline/indent initial elements
+
 ### Changes, datatypes
 
 #### [JDK8](../../jackson-datatype-jdk8)
