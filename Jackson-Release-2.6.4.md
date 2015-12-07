@@ -9,6 +9,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 * [#1003](../../jackson-databind/issues/1003): `JsonTypeInfo.As.EXTERNAL_PROPERTY` does not work with a Delegate
 * [#1004](../../jackson-databind/issues/1004): Synthetic constructors confusing Jackson data binding
 * [#1013](../../jackson-databind/issues/1013): `@JsonUnwrapped` is not treated as assuming `@JsonProperty("")`
+* [#1031](../../jackson-databind/issues/1036): Problem with case-insensitive deserialization
 
 ### Changes, dataformats
 
