@@ -25,6 +25,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released (as of Oct 2015).
 
 #### [XML](../../jackson-dataformat-xml)
 
+* [#171](../../jackson-dataformat-xml/issues/171): `@JacksonXmlRootElement` malfunction in multi-thread environment
 * [#172](../../jackson-dataformat-xml/issues/172): XML INDENT_OUTPUT property fails to add newline/indent initial elements
 
 ### Changes, datatypes
