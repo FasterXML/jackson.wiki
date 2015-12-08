@@ -31,10 +31,6 @@ While initial decision had been made to require JDK 1.6 as the baseline, team de
 
 Another packaging change was to reduce amount of debug information for core (streaming, annotations, databind) packages. While this did result in significant reduction in jar sizes (20-25% smaller), it did lead to problems with developers: 2.4 will revert to full debug information for the default jars, and we will try to figure out a way to offer alternative 'minimal' packages with no debug information.
 
-### Changes: functional, high-level
-
-(TO BE DESCRIBED)
-
 ### Changes, core
 
 #### [Core Annotations](../../jackson-annotations)
