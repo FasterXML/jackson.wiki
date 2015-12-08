@@ -1,4 +1,5 @@
-Patch version of [2.5](Jackson Release 2.5), not yet released as of October 2015.
+Patch version of [2.5](Jackson Release 2.5), released 07-Dec-2015.
+This is the last planned full patch release; it is possible that targeted micro-releases (2.5.5-1 and so on) may be made if critical problems are found.
 
 ### Changes, core
 
