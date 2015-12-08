@@ -9,7 +9,10 @@ Beyond initial 2.5.0 (described here), following patch releases have been made o
 * [2.5.2](Jackson-Release-2.5.2) (29-Mar-2015)
 * [2.5.3](Jackson-Release-2.5.3) (24-Apr-2015)
 * [2.5.4](Jackson-Release-2.5.4) (09-Jun-2015)
-* [2.5.5](Jackson-Release-2.5.5) (not yet released)
+* [2.5.5](Jackson-Release-2.5.5) (07-Dec-2015)
+
+Branch is now closed, meaning that no further full patch releases are planned.
+Micro-patches for individual components are still possible, in case of uncovering critical flaws.
 
 ### Changes: compatibility
 
