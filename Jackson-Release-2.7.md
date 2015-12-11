@@ -163,7 +163,17 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 
 ### Changes: compatibility
 
-No changes to JDK requirements or baseline requirements/supports for external platforms (like Android or Scala versions)
+#### JDK 7
+
+Starting with 2.7, JDK baseline will be Java 7 / JDK 7, with following exceptions:
+
+* `jackson-annotations` and `jackson-core` (streaming) will remain Java 6
+* No new language features are yet used (diamond pattern, try-with-resources); only JDK types
+* All JDK 7 types are accessed dynamically
+
+So that it should still be possible to use Jackson 2.7 on Java 6, but not compile.
+
+With Jackson 2.8, Java 7 languages features will be allowed
 
 ### Changes, core
 
@@ -188,7 +198,10 @@ No changes to JDK requirements or baseline requirements/supports for external pl
 * [957](../../jackson-databind/issues/957): Merge `datatype-jdk7` stuff in (java.nio.file.Path handling)
 * [959](../../jackson-databind/issues/959): Schema generation: consider active view, discard non-included properties
 * [963](../../jackson-databind/issues/963): Add PropertyNameStrategy `KEBAB_CASE`
+* [997](../../jackson-databind/issues/997): Add `MapperFeature.OVERRIDE_PUBLIC_ACCESS_MODIFIERS`
 * [998](../../jackson-databind/issues/998): Allow use of `NON_DEFAULT` for POJOs without default constructor
+* [1000](../../jackson-databind/issues/1000): Add new mapping exception type for enums and UUIDs
+* [1010](../../jackson-databind/issues/1010): Support for array delegator
 
 ### Changes, Data formats
 
