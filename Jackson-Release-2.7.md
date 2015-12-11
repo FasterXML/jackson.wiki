@@ -6,16 +6,19 @@ Version 2.7 development started in August 2015.
 
 ## Changes: compatibility
 
-The plan is to increase baseline JDK requirement to 1.7 (Java 7). Exact details are still to be hashed out; current things include:
+Starting with 2.7, JDK baseline will be Java 7 / JDK 7, with following exceptions:
 
-* For Jackson 2.7, the new language constructs (diamond operator) are NOT yet used; plan is to start use with 2.8
-* The small number of Java 7 types to support (mainly just `java.nio.file.Path`) are to be directly supported, but the intent is load (de)serializers dynamically to allow code to run without 
-* Handling of new annotations under `java.beans`: `@ConstructorProperties`, `@Transient`:
-    * Supported added via `JacksonAnnotationIntrospector`, but
-    * loading is dynamic, so that running on JDK 6 still works, just ignoring new annotations (and logging a warning)
-* The main concern is Android platform, which seems to be in bit of limbo wrt Java 7: we are trying our best to make things still work on Android.
+* `jackson-annotations` and `jackson-core` (streaming) will remain Java 6
+* No new language features are yet used (diamond pattern, try-with-resources); only JDK types
+* All JDK 7 types are accessed dynamically
+    * Deserializer for `java.nio.file.Path`
+    * Handling of new annotations under `java.beans`: `@ConstructorProperties`, `@Transient` via `JacksonAnnotationIntrospector`, but
 
-## Implemented features (as of Nov 2015)
+So it should still be possible to use Jackson 2.7 on Java 6, but not compile, build.
+
+With Jackson 2.8, Java 7 languages features will be allowed
+
+## Implemented major features
 
 ### Add support for dataformat-specific features
 
@@ -53,10 +56,7 @@ With that, `NON_DEFAULT` will have two modes:
     * anything that would be considered "empty" is excluded, but also
     * default values for primitives (like `0` for `int`) and their wrappers (`Integer.valueOf(0)` for `Integer`) are also excluded
 
-## Planned features
-
-In addition to features already implemented, listed above, there are other features that we may still include in 2.7 release.
-Ordering is in (loose) order of expected implementation, and also reflects likelihood of inclusion (it is possible not all get implemented in 2.7 either).
+## Originally planned features that are not included
 
 ### Add per-property custom Serialization Inclusion mechanism
 
@@ -151,29 +151,11 @@ It might also avoid the question of precedence in type hierarchy; although might
 
 -----
 
-And here are actual cumulative changes since 2.6
-
------
-
 ## Patches
 
 Beyond initial 2.7.0 (described here), following patch releases have been made or are planned:
 
     None yet
-
-### Changes: compatibility
-
-#### JDK 7
-
-Starting with 2.7, JDK baseline will be Java 7 / JDK 7, with following exceptions:
-
-* `jackson-annotations` and `jackson-core` (streaming) will remain Java 6
-* No new language features are yet used (diamond pattern, try-with-resources); only JDK types
-* All JDK 7 types are accessed dynamically
-
-So that it should still be possible to use Jackson 2.7 on Java 6, but not compile.
-
-With Jackson 2.8, Java 7 languages features will be allowed
 
 ### Changes, core
 
