@@ -92,6 +92,7 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 * [998](../../jackson-databind/issues/998): Allow use of `NON_DEFAULT` for POJOs without default constructor
 * [1000](../../jackson-databind/issues/1000): Add new mapping exception type for enums and UUIDs
 * [1010](../../jackson-databind/issues/1010): Support for array delegator
+* [1044](../../jackson-databind/issues/1044): Add `AnnotationIntrospector.resolveSetterConflict(...)` to allow custom setter conflict resolution
 
 ### Changes, Data formats
 
