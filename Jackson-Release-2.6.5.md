@@ -6,6 +6,10 @@ Patch version of [2.6](Jackson Release 2.6), not yet released.
 
 * [#15](../../jackson-dataformat-cbor/issues/15): `CBORParser.getNumberType()` returns `DOUBLE` even if the generator has been fed with a float
 
+#### [CSV](../../jackson-dataformat-csv)
+
+* [#93](../../jackson-dataformat-csv/issues/93): CSV mapper does not support Views or filtering correctly for serialization
+
 #### [Smile](../../jackson-dataformat-smile)
 
 * [#30](../../jackson-dataformat-smile/issues/30): Problem decoding "empty" Map key (String with length 0) with `nextFieldName()`
