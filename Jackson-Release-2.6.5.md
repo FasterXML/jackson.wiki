@@ -1,5 +1,11 @@
 Patch version of [2.6](Jackson Release 2.6), not yet released.
 
+### Changes, core
+
+#### [Databind](../../jackson-databind/issues)
+
+* [#1061](../../jackson-databind/issues/1061): Problem with Object Id and Type Id as Wrapper Object
+
 ### Changes, dataformats
 
 #### [CBOR](../../jackson-dataformat-cbor)
