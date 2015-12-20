@@ -4,7 +4,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released.
 
 #### [Databind](../../jackson-databind/issues)
 
-* [#1052](../../jackson-databind/issues/1052): Don't generate a spurious NullNode after parsing an embedded object
+* [#1052](../../jackson-databind/issues/1052): Don't generate a spurious `NullNode` after parsing an embedded object
 * [#1061](../../jackson-databind/issues/1061): Problem with Object Id and Type Id as Wrapper Object
 ### Changes, dataformats
 
