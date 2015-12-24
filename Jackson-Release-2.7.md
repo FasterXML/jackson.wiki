@@ -118,6 +118,12 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 * [#156](../../jackson-dataformat-xml/issues/156): Add `XmlMapper.setDefaultUseWrapper()` for convenience.
 * [#167](../../jackson-dataformat-xml/issues/167): Exception on deserializing empty element with an xsi attribute
 * [#169](../../jackson-dataformat-xml/issues/169): Fail to deserialize "empty" polymorphic classes
+
+#### [YAML](../../jackson-dataformat-yaml)
+
+* [38](../../jackson-dataformat-yaml/issues/38): Add MINIMIZE_QUOTES generator feature
+* [50](../../jackson-dataformat-yaml/issues/50): Lack of SnakeYAML Resolver leaves some missing features
+
 ### Changes, Datatypes
 
 #### [Guava](../../jackson-datatype-guava)
