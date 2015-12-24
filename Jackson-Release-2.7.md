@@ -116,7 +116,8 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 #### [XML](../../jackson-dataformat-xml)
 
 * [#156](../../jackson-dataformat-xml/issues/156): Add `XmlMapper.setDefaultUseWrapper()` for convenience.
-
+* [#167](../../jackson-dataformat-xml/issues/167): Exception on deserializing empty element with an xsi attribute
+* [#169](../../jackson-dataformat-xml/issues/169): Fail to deserialize "empty" polymorphic classes
 ### Changes, Datatypes
 
 #### [Guava](../../jackson-datatype-guava)
