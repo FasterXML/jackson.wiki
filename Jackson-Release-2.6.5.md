@@ -6,6 +6,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released.
 
 * [#1052](../../jackson-databind/issues/1052): Don't generate a spurious `NullNode` after parsing an embedded object
 * [#1061](../../jackson-databind/issues/1061): Problem with Object Id and Type Id as Wrapper Object
+
 ### Changes, dataformats
 
 #### [CBOR](../../jackson-dataformat-cbor)
@@ -20,3 +21,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released.
 #### [Smile](../../jackson-dataformat-smile)
 
 * [#30](../../jackson-dataformat-smile/issues/30): Problem decoding "empty" Map key (String with length 0) with `nextFieldName()`
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#177](../../jackson-dataformat-xml/issues/177): Failure to deserialize unwrapped list where entry has empty content, attribute(s)
