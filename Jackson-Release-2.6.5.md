@@ -16,6 +16,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released.
 #### [CSV](../../jackson-dataformat-csv)
 
 * [#93](../../jackson-dataformat-csv/issues/93): CSV mapper does not support Views or filtering correctly for serialization
+* [#96](../../jackson-dataformat-csv/issues/96): SortedBy only apply to headers and actual data
 * [#100](../../jackson-dataformat-csv/issues/100): trim spaces: don't trim/strip separator character
 
 #### [Smile](../../jackson-dataformat-smile)
