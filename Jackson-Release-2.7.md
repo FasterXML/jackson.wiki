@@ -77,6 +77,7 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 
 * [#37](../../jackson-core/issues/37): `JsonParser.getTokenLocation()` doesn't update after field names
 * [#198](../../jackson-core/issues/198): Add back-references to `JsonParser` / `JsonGenerator` for low-level parsing issues (via `JsonParseException`, `JsonGenerationException`)
+* [#211](../../jackson-core/issues/211): Fix typo of function name `com.fasterxml.jackson.core.Version.isUknownVersion()` (add `isUnknownVersion()`, deprecated misspelled variant)
 * [#229](../../jackson-core/issues/229): Array element and field token spans include previous comma.
 
 #### [Databind](../../jackson-databind)
