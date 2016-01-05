@@ -69,6 +69,10 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 
 #### [Annotations](../../jackson-annotations)
 
+* [#37](../../jackson-annotations/issues/37): Add `@JsonClassDescription`
+* [#77](../../jackson-annotations/issues/77): Add a new `ObjectIdGenerator`, `StringIdGenerator`, to allow arbitrary `String` Object Id usage
+* Major rewrite of merging of `JsonFormat.Value` and `JsonInclude.Value`, to allow for better multi-level defaults (global, per-type, property)
+
 #### [Streaming](../../jackson-core)
 
 * [#37](../../jackson-core/issues/37): `JsonParser.getTokenLocation()` doesn't update after field names
