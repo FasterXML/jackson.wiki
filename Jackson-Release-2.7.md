@@ -108,6 +108,7 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 * [#94](../../jackson-dataformat-csv/issues/94): Change schema/mapping related `JsonParseException`s to proper `JsonMappingException`s
 * [#97](../../jackson-dataformat-csv/issues/97): Verify CSV headers are in the order as expected (added `strictHeaders` property in `CsvSchema`)
 * [#103](../../jackson-dataformat-csv/issues/103): `JsonGenerator.Feature.IGNORE_UNKNOWN` does not prevent error when writing structured values
+* [#106](../../jackson-dataformat-csv/issues/106): Null fields are always ignored when serializing list of objects
 
 #### [Protobuf](../../jackson-dataformat-protobuf)
 
@@ -134,7 +135,11 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 
 ### Changes, other modules
 
-#### [JSON Schema](../../jackson-module/jsonSchema)
+### [JAXB Annotations](../../jackson-module-jaxb-annotations)
 
-* [#80](../../jackson-module/jsonSchema/issues/80): Support `NumberFormat#multipleOf`
-* [#81](../../jackson-module/jsonSchema/issues/81): Deserialize `ArrayItems` and `JsonValueFormat` correctly
+* [#52](../../jackson-module-jaxb-annotations/issues/52): Add a feature in `JaxbAnnotationIntrospector` to define meaning of `nillable=false` as "JsonInclude.NON_EMPTY"
+
+#### [JSON Schema](../../jackson-module-jsonSchema)
+
+* [#80](../../jackson-module-jsonSchema/issues/80): Support `NumberFormat#multipleOf`
+* [#81](../../jackson-module-jsonSchema/issues/81): Deserialize `ArrayItems` and `JsonValueFormat` correctly
