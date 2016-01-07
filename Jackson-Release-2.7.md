@@ -2,6 +2,7 @@ Version 2.7 development started in August 2015 and is planned to complete by Dec
 
 ## New Modules, status changes
 
+* New datatype module: [jackson-datatype-pcollections](../../jackson-datatype-pcollections)
 * Kotlin module likely to "go official", with impending Kotlin official release
 
 ## Changes: compatibility
