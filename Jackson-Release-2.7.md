@@ -124,6 +124,7 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 * [#156](../../jackson-dataformat-xml/issues/156): Add `XmlMapper.setDefaultUseWrapper()` for convenience.
 * [#167](../../jackson-dataformat-xml/issues/167): Exception on deserializing empty element with an xsi attribute
 * [#169](../../jackson-dataformat-xml/issues/169): Fail to deserialize "empty" polymorphic classes
+* [#180](../../jackson-dataformat-xml/issues/180): Problem with deserialization of nested non-wrapped lists, with empty inner list
 
 #### [YAML](../../jackson-dataformat-yaml)
 
