@@ -115,7 +115,8 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 * [#95](../../jackson-dataformat-csv/issues/95): Add `CsvParser.Feature.IGNORE_TRAILING_UNMAPPABLE` to allow skipping of all extra, unmappable columns
 * [#97](../../jackson-dataformat-csv/issues/97): Verify CSV headers are in the order as expected (added `strictHeaders` property in `CsvSchema`)
 * [#103](../../jackson-dataformat-csv/issues/103): `JsonGenerator.Feature.IGNORE_UNKNOWN` does not prevent error when writing structured values
-* [#106](../../jackson-dataformat-csv/issues/106): Null fields are always ignored when serializing list of objects
+* [#106](../../jackson-dataformat-csv/issues/106): Null fields are always ignored when serializing list of 
+* [#109](../../jackson-dataformat-csv/issues/109): Allow specifying (via `CsvSchema`) a way to map "extra" columns into specific key (to use via any setter)
 
 #### [Protobuf](../../jackson-dataformat-protobuf)
 
