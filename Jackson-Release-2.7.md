@@ -140,6 +140,10 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 
 * [#79](../../jackson-datatype-guava/issues/79): New configuration for Guava Range default bound type.
 
+#### [Java8 Date/time](../../jackson-datatype-jsr310)
+
+* [#54](../../jackson-datatype-jsr310/issues/54): `LocalDateTimeSerializer` default constructor should use the same formatter as `LocalDateTimeDeserializer`
+
 ### Changes, JAX-RS
 
 ### Changes, other modules
