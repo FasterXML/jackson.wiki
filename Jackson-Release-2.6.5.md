@@ -27,3 +27,9 @@ Patch version of [2.6](Jackson Release 2.6), not yet released.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#177](../../jackson-dataformat-xml/issues/177): Failure to deserialize unwrapped list where entry has empty content, attribute(s)
+
+### Changes, datatypes
+
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#70](../../jackson-datatype-hibernate/issues/70): Infinite recursion due to `@JsonIgnoreProperties` not passed to property
