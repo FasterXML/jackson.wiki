@@ -1,4 +1,4 @@
-Version 2.7 development started in August 2015 and is planned to complete by December 2015
+Version 2.7 development started in August 2015; and the first official release happened on January 10, 2016.
 
 ## New Modules, status changes
 
