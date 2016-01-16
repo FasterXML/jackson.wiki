@@ -3,7 +3,14 @@ Version 2.7 development started in August 2015; and the first official release h
 ## New Modules, status changes
 
 * New datatype module: [jackson-datatype-pcollections](../../jackson-datatype-pcollections)
-* Kotlin module likely to "go official", with impending Kotlin official release
+* Kotlin module likely to "go official" with one of 2.7.x patches (not yet with 2.70)
+
+## Patches
+
+Beyond initial 2.7.0 (described here), following patch releases have been made or are planned:
+
+* [2.7.1](Jackson-Release-2.7.1) (not yet released)
+
 
 ## Changes: compatibility
 
@@ -59,12 +66,6 @@ With that, `NON_DEFAULT` will have two modes:
 
 
 -----
-
-## Patches
-
-Beyond initial 2.7.0 (described here), following patch releases have been made or are planned:
-
-    None yet
 
 ### Changes, core
 
