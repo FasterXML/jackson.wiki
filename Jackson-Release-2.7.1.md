@@ -10,3 +10,9 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 ### Changes, dataformats
 
 ### Changes, datatypes
+
+### Changes, other modules
+
+#### [Afterburner](../../jackson-module-afterburner)
+
+* [#63](../../jackson-module-afterburner/issues/63): Revert back expansion of NON_EMPTY handling
