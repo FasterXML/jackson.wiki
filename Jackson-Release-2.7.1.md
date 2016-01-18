@@ -11,6 +11,10 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 
 ### Changes, datatypes
 
+#### Java 8 Dates (../../jackson-datatype-jsr310)
+
+* [#56](../../jackson-datatype-jsr310/issues/56): Handle JSON serialized Dates from JavaScript in LocalDateDeserializer (follow up for earlier `#28`)
+
 ### Changes, other modules
 
 #### [Afterburner](../../jackson-module-afterburner)
