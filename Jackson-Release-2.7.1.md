@@ -11,6 +11,10 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 
 ### Changes, datatypes
 
+#### Guava (../../jackson-datatype-guava)
+
+* [#87](../../jackson-datatype-guava/issues/87): OSGi import missing for `com.fasterxml.jackson.annotation.JsonInclude$Value`
+
 #### Java 8 Dates (../../jackson-datatype-jsr310)
 
 * [#56](../../jackson-datatype-jsr310/issues/56): Handle JSON serialized Dates from JavaScript in LocalDateDeserializer (follow up for earlier `#28`)
