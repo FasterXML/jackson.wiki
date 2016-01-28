@@ -1,4 +1,4 @@
-Patch version of [2.6](Jackson Release 2.6), not yet released.
+Patch version of [2.6](Jackson Release 2.6), released January 19, 2016.
 
 ### Changes, core
 
