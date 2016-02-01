@@ -12,6 +12,10 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 
 ### Changes, dataformats
 
+#### [CBOR](../../jackson-dataformat-cbor)
+
+* [#19](../../jackson-dataformat-cbor/issues/19): Fix reported location after non-stream input has been parsed.
+
 ### Changes, datatypes
 
 #### [Guava](../../jackson-datatype-guava)
