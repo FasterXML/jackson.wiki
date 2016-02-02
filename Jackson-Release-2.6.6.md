@@ -5,6 +5,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released
 #### [Databind](../../jackson-databind)
 
 * [#1088](../../jackson-databind/1088): NPE possibility in `SimpleMixinResolver`
+* [#1099](../../jackson-databind/1099): Fix custom comparator container node traversal
 * [#1108](../../jackson-databind/1108): Jackson not continue to parse after `DeserializationFeature.FAIL_ON_INVALID_SUBTYPE` error
 * [#1112](../../jackson-databind/1112): Detailed error message from custom key deserializer is discarded
 
