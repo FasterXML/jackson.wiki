@@ -9,8 +9,8 @@ Version 2.7 development started in August 2015; and the first official release h
 
 Beyond initial 2.7.0 (described here), following patch releases have been made or are planned:
 
-* [2.7.1](Jackson-Release-2.7.1) (not yet released)
-
+* [2.7.1](Jackson-Release-2.7.1) (02-Feb-2016)
+* [2.7.2](Jackson-Release-2.7.2) (not yet released)
 
 ## Changes: compatibility
 
