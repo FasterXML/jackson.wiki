@@ -4,11 +4,15 @@ Version 2.8 development is planned to start in early 2016.
 
 Possible changes:
 
-* Hibernate module may become "unsupported" if no maintainers are found.
+* Support: following modules may become "unsupported" if no maintainers are found:
+    * Scala
+    * Hibernate
 
 ## Changes: compatibility
 
-All language features of Java 7 will become available for components other than `jackson-annotations` and `jackson-core` (streaming)
+All language features of Java 7 will become available for components other than `jackson-annotations` and `jackson-core` (streaming).
+
+Some of Java 2.8 features (most likely parameter names, and possibly `Optional` types) may be supported directly by `jackson-databind` instead of modules. Java 8 date/time types will almost certainly remain a plug-in option due to size.
 
 ## Planned Features
 
