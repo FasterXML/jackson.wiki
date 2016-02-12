@@ -19,7 +19,7 @@ Some of Java 2.8 features (most likely parameter names, and possibly `Optional` 
 Version 2.7 version had ambitious goals, but many of features originally planned had to be postponed to ensure that the main features started could be completed in time.
 Here's a list of features that are planned to be tackled for 2.8, in loose order of precedence.
 
-### Pre-type defaults for Joda, Java Time (JSR-310) modules
+### Per-type defaults for Joda, Java Time (JSR-310) modules
 
 With 2.6, date/time modules finally support `@JsonFormat` per-property overrides.
 There are also global defaults for some of the settings.
