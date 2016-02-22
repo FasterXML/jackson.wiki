@@ -5,8 +5,9 @@ Version 2.8 development is planned to start in early 2016.
 Possible changes:
 
 * Support: following modules may become "unsupported" if no maintainers are found:
-    * Scala
     * Hibernate
+    * JSON Schema
+    * Scala (NOTE: tentative new owner found as of Feb-2016, so probably NOT at risk!)
 
 ## Changes: compatibility
 
