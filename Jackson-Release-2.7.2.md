@@ -5,6 +5,8 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 #### [Databind](../../jackson-databind)
 
 * [#1115](../../jackson-databind/issues/1115): Problems with deprecated `TypeFactory.constructType(type, ctxt)` methods if `ctxt` is `null`
+* [#1129](../../jackson-databind/issues/1129): When applying type modifiers, don't ignore container types.
+* [#1134](../../jackson-databind/issues/1134): Jackson 2.7 doesn't work with jdk6 due to use of `Collections.emptyIterator()`
 
 ### Changes, datatypes
 
