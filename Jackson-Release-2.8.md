@@ -113,3 +113,18 @@ One practical limitation for the initial implementation is that the easiest thin
 But on the other hand, perhaps property overrides would not be as difficult, if they were inject after property introspection, as the last thing. If so, definition would NOT be tied to fields and methods, but to POJO type and property name. This could be relatively easy to support, powerful and simple.
 It might also avoid the question of precedence in type hierarchy; although might also introduce new issues (would base type overrides be used for subtypes? If so, would they still count as full overrides, or would expection be to somehow use them as "underrides"?)
 
+## Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+* [#83](../../jackson-annotations/issues/83): Add `@JsonEnumDefaultValue` for indicating default enum choice if no real match found
+
+#### [Streaming](../../jackson-core)
+
+* [#253](../../jackson-core/issues/253): Add `JsonGenerator. writeEmbeddedObject()` to allow writes of opaque native types
+
+#### [Databind](../../jackson-databind)
+
+* [#1136](../../jackson-databin/issues/1136): Implement `TokenBuffer.writeEmbeddedObject(Object)`
