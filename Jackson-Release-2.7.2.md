@@ -13,3 +13,7 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 #### [Hibernate](../../jackson-datatype-hibernate)
 
 * [#86](../../jackson-datatype-hibernate/issues/86): NoClassDefFoundError: org/hibernate/bytecode/internal/javassist/FieldHandler with hibernate 5.1
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#81](../../jackson-datatype-joda/issues/81): Add key deserializers for `Duration` and `Period` classes
