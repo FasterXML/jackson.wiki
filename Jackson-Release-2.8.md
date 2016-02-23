@@ -127,4 +127,5 @@ It might also avoid the question of precedence in type hierarchy; although might
 
 #### [Databind](../../jackson-databind)
 
+* [#1126](../../jackson-databin/issues/1126): Allow deserialization of unknown Enums using a predefined value (annotated with `@JsonEnumDefaultValue`)
 * [#1136](../../jackson-databin/issues/1136): Implement `TokenBuffer.writeEmbeddedObject(Object)`
