@@ -9,6 +9,12 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 * [#1130](../../jackson-databind/issues/1130): NPE in `StdDateFormat` hashCode and equals
 * [#1134](../../jackson-databind/issues/1134): Jackson 2.7 doesn't work with jdk6 due to use of `Collections.emptyIterator()`
 
+### Changes, dataformats
+
+#### [Smile](../../jackson-dataformat-smile)
+
+* [#34](../../jackson-dataformat-smile/issues/34): Deserialize error "Invalid type marker byte" for 'long' field names (57 characters or longer)
+
 ### Changes, datatypes
 
 #### [Hibernate](../../jackson-datatype-hibernate)
