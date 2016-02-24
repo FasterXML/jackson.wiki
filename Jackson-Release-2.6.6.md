@@ -14,3 +14,7 @@ Patch version of [2.6](Jackson Release 2.6), not yet released
 #### [CBOR](../../jackson-dataformat-cbor)
 
 * [#18](../../jackson-dataformat-cbor/issues/18): Correct parsing of zero length byte strings
+
+#### [Smile](../../jackson-dataformat-smile)
+
+* [#34](../../jackson-dataformat-smile/issues/34): Deserialize error "Invalid type marker byte" for 'long' field names (57 characters or longer)
