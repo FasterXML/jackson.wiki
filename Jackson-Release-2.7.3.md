@@ -4,7 +4,7 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 
 #### [Databind](../../jackson-databind)
 
-* [#1150](](../../jackson-databind/issues/1150): Problem with Object id handling, explicit `null` token
+* [#1150](../../jackson-databind/issues/1150): Problem with Object id handling, explicit `null` token
 
 ### Changes, data formats
 
