@@ -34,7 +34,7 @@ While it is possible to use `@JsonInclude` on properties, all choices use pre-de
 
 But it should be possible to have a simpler external exclusion handling. This could work by adding support for something like:
 
-```
+```java
 public class POJO {
   @JsonInclude(value=Include.MATCHING, matcher=MyMatcher.class)
   public Value value;
