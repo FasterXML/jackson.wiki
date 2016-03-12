@@ -14,6 +14,10 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 
 * [#35](../../jackson-dataformat-avro/issues/35): Not able to serialize avro generated object having schema$ object
 
+#### [YAML](../../jackson-dataformat-yaml)
+
+* [#59](../../jackson-dataformat-yaml/issues/59): Avoid exposing SnakeYAML exception types (wrap)
+
 ### Changes, datatypes
 
 #### [Java 8 Date](../../jackson-datatype-jsr310)
