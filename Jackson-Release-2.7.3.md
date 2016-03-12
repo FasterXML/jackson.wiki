@@ -4,7 +4,9 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 
 #### [Databind](../../jackson-databind)
 
+* [#1125](../../jackson-databind/issues/1125): Problem with polymorphic types, losing properties from base type(s)
 * [#1150](../../jackson-databind/issues/1150): Problem with Object id handling, explicit `null` token
+* [#1154](../../jackson-databind/issues/1154): `@JsonFormat.pattern` on dates is now ignored if shape is not explicitely provided
 
 ### Changes, data formats
 
