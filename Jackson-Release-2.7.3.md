@@ -23,3 +23,9 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 #### [Java 8 Date](../../jackson-datatype-jsr310)
 
 * [#63](../../jackson-datatype-jsr310/issues/63): Should not leak `DateTimeException`s to caller
+
+### Changes, other modules
+
+#### [Java 8 Parameter Names](../../jackson-module-parameter-names)
+
+* [#32](../../jackson-module-parameter-names/issues/32): `@JsonProperty` annotations on enums are not respected if parameter names module is registered
