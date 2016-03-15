@@ -7,6 +7,7 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 * [#1125](../../jackson-databind/issues/1125): Problem with polymorphic types, losing properties from base type(s)
 * [#1150](../../jackson-databind/issues/1150): Problem with Object id handling, explicit `null` token
 * [#1154](../../jackson-databind/issues/1154): `@JsonFormat.pattern` on dates is now ignored if shape is not explicitely provided
+* [#1161](../../jackson-databind/issues/1161): `DeserializationFeature.READ_ENUMS_USING_TO_STRING` not dynamically changeable with 2.7
 
 ### Changes, data formats
 
