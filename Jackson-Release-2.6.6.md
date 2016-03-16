@@ -17,6 +17,10 @@ Patch version of [2.6](Jackson Release 2.6), not yet released
 
 ### Changes, dataformats
 
+#### [Avro](../../jackson-dataformat-avro)
+
+* [#41](../../jackson-dataformat-avro/issues/41): Problems with type `Number`, with schema
+
 #### [CBOR](../../jackson-dataformat-cbor)
 
 * [#18](../../jackson-dataformat-cbor/issues/18): Correct parsing of zero length byte strings
