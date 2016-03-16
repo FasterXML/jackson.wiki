@@ -27,6 +27,11 @@ Patch version of [2.7](Jackson Release 2.7), not yet released.
 
 ### Changes, other modules
 
+#### [Jackson Jr](../../jackson-jr)
+
+* [#37](../../jackson-jr/issues/37): Update Jackson Jr Retrofit 2 Converter for Retrofit 2.0.0
+* [#38](../../jackson-jr/issues/38): `PRETTY_PRINT_OUTPUT` with composer doesn't work
+
 #### [Java 8 Parameter Names](../../jackson-module-parameter-names)
 
 * [#32](../../jackson-module-parameter-names/issues/32): `@JsonProperty` annotations on enums are not respected if parameter names module is registered
