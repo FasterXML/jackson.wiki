@@ -20,6 +20,10 @@ Some of Java 2.8 features (most likely parameter names, and possibly `Optional` 
 Version 2.7 version had ambitious goals, but many of features originally planned had to be postponed to ensure that the main features started could be completed in time.
 Here's a list of features that are planned to be tackled for 2.8, in loose order of precedence.
 
+### Per-property "merge" option
+
+Currently all property values are newly created "virgin" Objects. But sometimes it would be useful to see if property already had a default value (set by parent POJO in constructor, typically), and if so, modify that value.
+
 ### Per-type defaults for Joda, Java Time (JSR-310) modules
 
 With 2.6, date/time modules finally support `@JsonFormat` per-property overrides.
