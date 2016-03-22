@@ -7,7 +7,8 @@ Possible changes:
 * Support: following modules may become "unsupported" if no maintainers are found:
     * Hibernate
     * JSON Schema
-    * Scala (NOTE: tentative new owner found as of Feb-2016, so probably NOT at risk!)
+
+(note: a new owner was found for Scala module so it is not at risk)
 
 ## Changes: compatibility
 
