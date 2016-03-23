@@ -8,6 +8,12 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of March 16, 2
 
 #### [Databind](../../jackson-databind)
 
+### Changes, dataformats
+
+#### [Avro](../../jackson-dataformat-avro)
+
+* [#39](../../jackson-dataformat-avro/issues/39): Byte arrays are represented as strings in generated avro schema
+
 ### Changes, datatypes
 
 #### [JDK8](../../jackson-datatype-jdk8)
