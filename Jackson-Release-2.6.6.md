@@ -38,3 +38,9 @@ Patch version of [2.6](Jackson Release 2.6), not yet released
 #### [Java 8 Date/Time](../../jackson-datatype-jsr310)
 
 * [#16](../../jackson-datatype-jsr310/issues/16): Instant is serialized as String by some dataformats/libs but can't be deserialized (unless manually converted to float)
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#40](../../jackson-jr/issues/40): Cannot read empty or singleton arrays with JSON.arrayOfFrom
