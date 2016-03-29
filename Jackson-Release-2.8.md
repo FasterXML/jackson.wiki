@@ -128,6 +128,7 @@ It might also avoid the question of precedence in type hierarchy; although might
 
 #### [Streaming](../../jackson-core)
 
+* [#117](../../jackson-core/issues/117): Add `JsonParser.Feature.ALLOW_MISSING_VALUES` to support for missing values
 * [#253](../../jackson-core/issues/253): Add `JsonGenerator. writeEmbeddedObject()` to allow writes of opaque native types
 * [#254](../../jackson-core/issues/254): Add `JsonParser.finishToken()` to force full, non-lazy reading of current token
 
