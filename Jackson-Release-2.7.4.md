@@ -21,3 +21,9 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of March 16, 2
 #### [JDK8](../../jackson-datatype-jdk8)
 
 * [#31](../../jackson-datatype-jdk8/issues/31): Support `@JsonSerialize(contentUsing=)` and `@JsonDeserialize(contentUsing=)` for `Optional`
+
+### Changes, other modules
+
+#### [Parameter Names (Java 8)](../../jackson-module-parameter-names)
+
+* [#33](../../jackson-module-parameter-names/issues/33): Calls to Executable.getParameters() should guard against MalformedParametersException
