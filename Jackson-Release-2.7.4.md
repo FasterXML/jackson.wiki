@@ -8,6 +8,8 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of March 16, 2
 
 #### [Databind](../../jackson-databind)
 
+* [#1178](../../jackson-databind/issues/1178): `@JsonSerialize(contentAs=superType)` behavior disallowed in 2.7
+
 ### Changes, dataformats
 
 #### [Avro](../../jackson-dataformat-avro)
