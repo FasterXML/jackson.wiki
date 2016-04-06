@@ -22,6 +22,10 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of March 16, 2
 
 * [#31](../../jackson-datatype-jdk8/issues/31): Support `@JsonSerialize(contentUsing=)` and `@JsonDeserialize(contentUsing=)` for `Optional`
 
+#### [Java 8 Date](../../jackson-datatype-jsr310)
+
+* [#68](../../jackson-datatype-jsr310/issues/68): Handle JSON serialized Dates from JavaScript in `LocalDateTimeDeserializer`
+
 ### Changes, other modules
 
 #### [Parameter Names (Java 8)](../../jackson-module-parameter-names)
