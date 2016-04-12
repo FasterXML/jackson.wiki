@@ -17,9 +17,9 @@ Beyond initial 2.6.0 (described here), following patch releases have been made o
 * [2.6.3](Jackson-Release-2.6.3) (12-Oct-2015)
 * [2.6.4](Jackson-Release-2.6.4) (07-Dec-2015)
 * [2.6.5](Jackson-Release-2.6.5) (19-Jan-2016)
-* [2.6.6](Jackson-Release-2.6.6) (not yet released)
+* [2.6.6](Jackson-Release-2.6.6) (05-Apr-2016)
 
-Branch is still officially open, with more patch releases likely.
+At this point, branch is officially closed, and only micro-patch releases (like 2.6.6.1) are possible.
 
 ### Changes: compatibility
 
