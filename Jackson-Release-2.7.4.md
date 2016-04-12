@@ -29,9 +29,13 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of March 16, 2
 
 ### Changes, other modules
 
+#### [Afterburner](../../jackson-modules-base)
+
+* [#4](../../jackson-modules-base/issues/4): Serialization with Afterburner causes Java VerifyError for generic with String as type
+
 #### [Mr Bean](../../jackson-modules-base)
 
-* [#4](../../jackson-modules-base/issues/4): Problem with `Optional<T>`, `AtomicReference<T>` valued properties
+* [#8](../../jackson-modules-base/issues/8): Problem with `Optional<T>`, `AtomicReference<T>` valued properties
 
 #### [Parameter Names (Java 8)](../../jackson-module-parameter-names)
 
