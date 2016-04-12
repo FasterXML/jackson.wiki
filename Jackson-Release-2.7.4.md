@@ -9,6 +9,7 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of March 16, 2
 #### [Databind](../../jackson-databind)
 
 * [#1178](../../jackson-databind/issues/1178): `@JsonSerialize(contentAs=superType)` behavior disallowed in 2.7
+* [#1194](../../jackson-databind/issues/1194): Incorrect signature for generic type via `JavaType.getGenericSignature
 
 ### Changes, dataformats
 
@@ -27,6 +28,10 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of March 16, 2
 * [#68](../../jackson-datatype-jsr310/issues/68): Handle JSON serialized Dates from JavaScript in `LocalDateTimeDeserializer`
 
 ### Changes, other modules
+
+#### [Mr Bean](../../jackson-modules-base)
+
+* [#4](../../jackson-modules-base/issues/4): Problem with `Optional<T>`, `AtomicReference<T>` valued properties
 
 #### [Parameter Names (Java 8)](../../jackson-module-parameter-names)
 
