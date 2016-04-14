@@ -9,6 +9,7 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of March 16, 2
 #### [Databind](../../jackson-databind)
 
 * [#1178](../../jackson-databind/issues/1178): `@JsonSerialize(contentAs=superType)` behavior disallowed in 2.7
+* [#1186](../../jackson-databind/issues/1186): `SimpleAbstractTypeResolver` breaks generic parameters
 * [#1189](../../jackson-databind/issues/1189): Converter called twice results in ClassCastException
 * [#1191](../../jackson-databind/issues/1191): Non-matching quotes used in error message for date parsing
 * [#1194](../../jackson-databind/issues/1194): Incorrect signature for generic type via `JavaType.getGenericSignature
