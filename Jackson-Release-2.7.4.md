@@ -13,7 +13,8 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of March 16, 2
 * [#1189](../../jackson-databind/issues/1189): Converter called twice results in ClassCastException
 * [#1191](../../jackson-databind/issues/1191): Non-matching quotes used in error message for date parsing
 * [#1194](../../jackson-databind/issues/1194): Incorrect signature for generic type via `JavaType.getGenericSignature
-* [#1194](../../jackson-databind/issues/1194): Problem with `@JsonTypeInfo.As.EXTERNAL_PROPERTY`, `defaultImpl`, missing type id, NPE
+* [#1195](../../jackson-databind/issues/1195): `JsonMappingException `not Serializable due to 2.7 reference to source (parser)
+* [#1198](../../jackson-databind/issues/1198): Problem with `@JsonTypeInfo.As.EXTERNAL_PROPERTY`, `defaultImpl`, missing type id, NPE
 
 ### Changes, dataformats
 
