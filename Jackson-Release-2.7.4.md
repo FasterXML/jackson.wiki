@@ -22,6 +22,10 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of March 16, 2
 
 * [#39](../../jackson-dataformat-avro/issues/39): Byte arrays are represented as strings in generated avro schema
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#190](../../jackson-dataformat-xml/issues/190): Ensure that defaults for `XMLInputFactory` have expansion of external parsed general entities disabled
+
 ### Changes, datatypes
 
 #### [JDK8](../../jackson-datatype-jdk8)
