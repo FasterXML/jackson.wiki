@@ -2,7 +2,11 @@ Version 2.8 development is planned to start in early 2016.
 
 ## New Modules, status changes
 
-Possible changes:
+### Dataformat: Java Properties
+
+First official version of! https://github.com/FasterXML/jackson-dataformat-properties
+
+### Possible maintenance changes
 
 * Support: following modules may become "unsupported" if no maintainers are found:
     * Hibernate
