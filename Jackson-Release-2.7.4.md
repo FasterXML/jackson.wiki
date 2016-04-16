@@ -36,6 +36,10 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of March 16, 2
 
 * [#68](../../jackson-datatype-jsr310/issues/68): Handle JSON serialized Dates from JavaScript in `LocalDateTimeDeserializer`
 
+### Changes, [JAX-RS](../../jackson-jaxrs-providers)
+
+* [#80](../../jackson-jaxrs-providers/issues/80): Non-JSON providers don't support custom MIME types with extensions
+
 ### Changes, other modules
 
 #### [Afterburner](../../jackson-modules-base)
