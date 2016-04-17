@@ -31,6 +31,7 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of April 16, 2
 #### [JDK8](../../jackson-datatype-jdk8)
 
 * [#31](../../jackson-datatype-jdk8/issues/31): Support `@JsonSerialize(contentUsing=)` and `@JsonDeserialize(contentUsing=)` for `Optional`
+* [#34](../../jackson-datatype-jdk8/issues/34): Fix OptionalSerializer.isEmpty() from an incorrect class cast exception
 
 #### [Java 8 Date](../../jackson-datatype-jsr310)
 
