@@ -54,3 +54,8 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of April 16, 2
 #### [Parameter Names (Java 8)](../../jackson-module-parameter-names)
 
 * [#33](../../jackson-module-parameter-names/issues/33): Calls to Executable.getParameters() should guard against MalformedParametersException
+
+#### [Scala module](../../jackson-module-scala)
+
+* [#252](../../jackson-module-scala/issues/252): Upgrade Option support to use ReferenceType
+
