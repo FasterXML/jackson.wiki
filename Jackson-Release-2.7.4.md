@@ -36,6 +36,7 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of April 16, 2
 #### [Java 8 Date](../../jackson-datatype-jsr310)
 
 * [#68](../../jackson-datatype-jsr310/issues/68): Handle JSON serialized Dates from JavaScript in `LocalDateTimeDeserializer`
+* [#76](../../jackson-datatype-jsr310/issues/76): Use `InvalidFormatException` for deserialization parse failures
 
 ### Changes, [JAX-RS](../../jackson-jaxrs-providers)
 
