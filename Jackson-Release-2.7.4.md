@@ -24,7 +24,10 @@ Patch version of [2.7](Jackson Release 2.7), not yet released (as of April 16, 2
 
 #### [XML](../../jackson-dataformat-xml)
 
+* [#178](../../jackson-dataformat-xml/issues/178): Problem with polymorphic serialization, inclusion type of
+`As.WRAPPER_OBJECT`, extra tag
 * [#190](../../jackson-dataformat-xml/issues/190): Ensure that defaults for `XMLInputFactory` have expansion of external parsed general entities disabled
+* [#191](../../jackson-dataformat-xml/issues/191): Strange behaviour of an empty item (but with whitespace between start/end tags) in List
 
 ### Changes, datatypes
 
