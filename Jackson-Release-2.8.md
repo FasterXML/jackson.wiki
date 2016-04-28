@@ -4,7 +4,7 @@ Version 2.8 development is planned to start in early 2016.
 
 ### Dataformat: Java Properties
 
-First official version of! https://github.com/FasterXML/jackson-dataformat-properties
+First official version of https://github.com/FasterXML/jackson-dataformat-properties!
 
 ### Possible maintenance changes
 
