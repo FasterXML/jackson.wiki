@@ -16,7 +16,8 @@ First official version of https://github.com/FasterXML/jackson-dataformat-proper
 
 ## Changes: compatibility
 
-All language features of Java 7 will become available for components other than `jackson-annotations` and `jackson-core` (streaming).
+All language features (and `Throwable.addSuppressed()` for try-catch) of Java 7 will become available for components other than `jackson-annotations` and `jackson-core` (streaming).
+This means that for Android 4, API-level 19 (Android 4.4?) is needed (see [this SO entry](http://stackoverflow.com/questions/20480090/does-android-support-jdk-6-or-7/22303654#22303654) for details)
 
 Some of Java 2.8 features (most likely parameter names, and possibly `Optional` types) may be supported directly by `jackson-databind` instead of modules. Java 8 date/time types will almost certainly remain a plug-in option due to size.
 
