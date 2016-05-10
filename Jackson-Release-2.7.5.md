@@ -19,4 +19,8 @@ Following fixes were included.
 
 #### [Databind](../../jackson-databind)
 
+### Changes, other modules
 
+#### [JSON Schema](../../jackson-module-jsonSchema)
+
+* [#104](../../jackson-module-jsonSchema/issues/104): HyperSchema does not generate links for nested objects
