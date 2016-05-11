@@ -6,18 +6,11 @@ Following fixes are to be included.
 
 #### [Streaming](../../jackson-core)
 
-
-#### [Databind](../../jackson-databind)
-Patch version of [2.7](Jackson Release 2.7), released on April 29, 2016.
-Following fixes were included.
-
-### Changes, core
-
-#### [Streaming](../../jackson-core)
-
 * [#280](../../jackson-core/issues/280): `FilteringGeneratorDelegate.writeUTF8String()` should delegate to `writeUTF8String()`
 
 #### [Databind](../../jackson-databind)
+
+* [#1225](../../jackson-databind/issues/1225): `JsonMappingException` should override `getProcessor()`
 
 ### Changes, other modules
 
