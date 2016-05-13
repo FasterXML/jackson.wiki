@@ -11,6 +11,7 @@ Following fixes are to be included.
 #### [Databind](../../jackson-databind)
 
 * [#1225](../../jackson-databind/issues/1225): `JsonMappingException` should override `getProcessor()`
+* [#1228](../../jackson-databind/issues/1228): `@JsonAnySetter` does not deserialize null to Deserializer's `NullValue`
 
 ### Changes, other modules
 
