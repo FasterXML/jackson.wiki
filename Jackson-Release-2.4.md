@@ -40,7 +40,7 @@ Part of the fix includes distinguishing between implicit and explicit names for 
 
 * [#121](https://github.com/FasterXML/jackson-core/issues/121): Increase size of low-level byte[]/char[] input/output buffers (from 4k->8k for bytes, 2k->4k for chars)
 * [#127](https://github.com/FasterXML/jackson-core/issues/127): Add `JsonGenerator.writeStartArray(int size)` for binary formats
-* [#138]: Add support for using `char[]` as input source; optimize handling of `String` input as well.
+* [#138](https://github.com/FasterXML/jackson-core/issues/138): Add support for using `char[]` as input source; optimize handling of `String` input as well.
 
 #### [Core Databind](../../jackson-databind)
 
