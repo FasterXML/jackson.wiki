@@ -54,7 +54,7 @@ With 2.5, both serialization and deserialization work.
 * [#165](../../jackson-databind/issues/165): Give custom Deserializers access to the resolved target Class of the currently deserialized object (via `DeserializationContext.getContextualType()` during `createContextual()` callback)
 * [#421](../../jackson-databind/issues/421): `@JsonCreator` not used in case of multiple creators with parameter names
 * [#521](../../jackson-databind/issues/521): Keep bundle annotations, prevent problems with recursive
-* [#527](../../jackson-databind/issues/527): Add support for `@JsonInclude(contents=Include.NON_NULL)` (and others) for Maps
+* [#527](../../jackson-databind/issues/527): Add support for `@JsonInclude(content=Include.NON_NULL)` (and others) for Maps
 * [#528](../../jackson-databind/issues/528): Add support for `JsonType.As.EXISTING_PROPERTY`
 * [#539](../../jackson-databind/issues/539): Problem with post-procesing of "empty bean" serializer
 * [#540](../../jackson-databind/issues/540): Support deserializing `[]` as null or empty collection when the java type is a not an object (aka "work around PHP issues")
