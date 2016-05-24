@@ -19,7 +19,49 @@ First official version of https://github.com/FasterXML/jackson-dataformat-proper
 All language features (and `Throwable.addSuppressed()` for try-catch) of Java 7 will become available for components other than `jackson-annotations` and `jackson-core` (streaming).
 This means that for Android 4, API-level 19 (Android 4.4?) is needed (see [this SO entry](http://stackoverflow.com/questions/20480090/does-android-support-jdk-6-or-7/22303654#22303654) for details)
 
-Some of Java 2.8 features (most likely parameter names, and possibly `Optional` types) may be supported directly by `jackson-databind` instead of modules. Java 8 date/time types will almost certainly remain a plug-in option due to size.
+Despite initial plans, 2.8 does NOT contain any of Java 8 features embedded, partly due to problems ensuring that Creator handling works without backwards compatibility issues. Creator handling is hoped to be rewritten in 2.9, at which point inclusion could be reconsidered.
+
+## Major features
+
+### 2.8 Feature: Configuration Overrides
+
+One major improvement area that was not tackled in 2.7 was the ability to specify per-type configuration settings for things like formatting and serialization inclusion, such that settings:
+
+1. Do override global defaults (such as default date format)
+2. Are based on declared property type
+3. May be further overridden by per-property annotations (direct or mix-ins)
+
+Some examples include:
+
+* Ability to specify `DateFormat` to use only for `java.util.Date` but not Java 8 or Joda date types (or vice versa)
+* Ability to specify that every `String[]` valued property allows "deserialize single value as Array"
+* Inclusion criteria for POJO type `MyType` so that properties with that type are not included if they are `null`
+* Enable "ignore unknown properties" for `LooseType`-valued properties
+* Specify `InternalType` as "ignored type", similar to having been annotated with `@JsonIgnoreType`
+
+Chosen implementation mechanism is the new "type config overrides" mechanism, which may be used like so
+
+```java
+ObjectMapper mapper = ...;
+mapper.configOverride(Wrapped.class).setIsIgnoredType(true);
+```
+
+to handle the last listed use case: in this case, make sure that all properties of type `Wrapped` will be excluded from serialization and deserialization.
+
+Other examples include:
+
+```java
+mapper.configOverride(String[].class).setFormat(JsonFormat.Value.empty()
+    .withFeature(JsonFormat.Feature.WRITE_SINGLE_ELEM_ARRAYS_UNWRAPPED));
+```
+
+This new "configuration override" mechanism supports a subset of Class annotations, and does not yet have anything for per-property annotations. It should, however, be relatively straight-forward to extend similar approach to overrides of actual property.
+Loose equivalence is included for following annotation types:
+
+* `@JsonFormat`
+* `@JsonInclude`
+* `@JsonIgnoreType`
+* `@JsonIgnoreProperties`
 
 ## Planned Features
 
@@ -30,44 +72,6 @@ Here's a list of features that are planned to be tackled for 2.8, in loose order
 
 Following features from the initial planning list have been implemented (possibly partially):
 
-#### Add more convenient alternatives to `@JsonIgnoreType`
-
-Currently there are two ways to indicate an "ignorable type", one that as a property value type indicates that property should be ignored by default without further processing.
-This is typically needed to avoid serializing "hidden" properties that frameworks add.
-Methods that exist are:
-
-* Use `@JsonIgnoreType` on class itself (doable only if you can modify value classes)
-* Override method `AnnotationIntrospector.isIgnorableType(...)` to indicate ignorable status
-
-There are a few issues filed for this from different modules:
-
-* Main issue for `jackson-databind`: https://github.com/FasterXML/jackson-databind/issues/861
-* Ability to suppress specific Hibernate-induced helper type: https://github.com/FasterXML/jackson-datatype-hibernate/issues/72
-    * NOTE: relatively easy to just add via `AnnotationIntrospector`
-* For JAX-RS, there is tangentially related issue [https://github.com/FasterXML/jackson-jaxrs-providers/issues/56], but it is not exactly same.
-
-Chosen implementation mechanism is the new "type config overrides" mechanism, invoked as follows:
-
-```java
-ObjectMapper mapper = ...;
-mapper.configOverride(Wrapped.class).setIsIgnoredType(true);
-```
-
-which allows calling code to indicate that a given type is to be "ignored type".
-
-### Per-type defaults for Joda, Java Time (JSR-310) modules
-
-### Alternatives to Annotations (JsonFormat, JsonInclude first?) as config mechanism
-
-Turns out the same mechanism - above-mentioned "type config overrides" -- may be used to also implement these two feature wishes. For example, to make all String arrays unwrap as a simple `String` on serialization, you could use:
-
-```java
-mapper.configOverride(String[].class).setFormat(JsonFormat.Value.empty()
-    .withFeature(JsonFormat.Feature.WRITE_SINGLE_ELEM_ARRAYS_UNWRAPPED));
-```
-
-This first version supports a subset of Class annotations, and does not yet have anything for per-property
-annotations. It should, however, be relatively straight-forward to extend similar approach to overrides of actual property.
 
 ### Planned features: not-yet-implemented
 
@@ -146,3 +150,4 @@ but due to schedule, only (1) is supported. We should add missing modes.
 * [#1084](../../jackson-databin/issues/1084): Change `TypeDeserializerBase` to take `JavaType` for `defaultImpl`, not `Class`
 * [#1126](../../jackson-databin/issues/1126): Allow deserialization of unknown Enums using a predefined value (annotated with `@JsonEnumDefaultValue`)
 * [#1136](../../jackson-databin/issues/1136): Implement `TokenBuffer.writeEmbeddedObject(Object)`
+* [#1207](../../jackson-databin/issues/1207): Add new method(s) in `DeserializationProblemHandler` to allow handling of format mismatch problems
