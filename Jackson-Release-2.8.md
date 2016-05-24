@@ -63,6 +63,27 @@ Loose equivalence is included for following annotation types:
 * `@JsonIgnoreType`
 * `@JsonIgnoreProperties`
 
+### Major additions to `DeserializationProblemHandler`
+
+(and related changes in `DeserializationContext`)
+
+One are of improvement that was added recently (and not "inherited" from 2.7) is that of explicit error recovery. Jackson already had pluggable handler, `DeserializationProblemHandler` for application code to use,
+but it only contained one handling method (`handleUnknownProperty`) and was only capable of recovering from that one type of issue.
+
+With 2.8 things were radically refactored to add following handler methods:
+
+* `handleWeirdKey`: called when key for `Map` valued property can not be mapped to expected key type
+* `handleWeirdStringValue`: called when specific JSON String can not be deserialized into value, in cases where other String values are acceptable
+* `handleWeirdNumberValue`: called when specific JSON Number can not be deserialized into value, in cases where other String values are acceptable
+* `handleUnexpectedToken`: called when specific `JsonToken` is not of supported type for target Java type (like `START_ARRAY` for Java String
+* `handleInstantiationProblem` / `handleMissingInstantiator`: when either call via constructor/factory method failed, or no instantiator was available
+* `handleUnknownTypeId`: called when Type Id (for polymorphic deserialization) can not be converted (missing mapping, for example)
+
+These methods will get invoked via `DeserializationContext` that has similarly named methods that are called by actual deserializers; support for handling therefore requires some co-operation of deserializer implementations.
+
+Handler methods may try to recover from the failure (either for full processing, or to keep track of all failure types), or provide more meaningful exception messages based on contextual information.
+It is possible that with future versions we may try to add some form of "do not fail on first problem", aggregation of multiple failures, but with 2.8 this is just foundational support for building such support externally.
+
 ### Parser support `DataInput` source (for some formats)
 
 One potentially significant improvement is possibility of using `java.io.DataInput` as input source.
