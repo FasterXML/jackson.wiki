@@ -21,9 +21,9 @@ This means that for Android 4, API-level 19 (Android 4.4?) is needed (see [this 
 
 Despite initial plans, 2.8 does NOT contain any of Java 8 features embedded, partly due to problems ensuring that Creator handling works without backwards compatibility issues. Creator handling is hoped to be rewritten in 2.9, at which point inclusion could be reconsidered.
 
-## Major features
+## Major features of 2.8
 
-### 2.8 Feature: Configuration Overrides
+### Configuration Overrides
 
 One major improvement area that was not tackled in 2.7 was the ability to specify per-type configuration settings for things like formatting and serialization inclusion, such that settings:
 
@@ -63,19 +63,54 @@ Loose equivalence is included for following annotation types:
 * `@JsonIgnoreType`
 * `@JsonIgnoreProperties`
 
-## Planned Features
+### Parser support `DataInput` source (for some formats)
+
+One potentially significant improvement is possibility of using `java.io.DataInput` as input source.
+Due to strict limitations with look-ahead, this input source can only be supported for some formats;
+and with 2.8 following formats now support it:
+
+* JSON
+
+In addition it seems plausible that at least following format backends may be retrofitted if there is demand:
+
+* Avro
+* CBOR
+* Smile
+* XML (but only theoretically as this requires XML parser support)
+
+As to others, following are unlikely to be supported due to format limitations:
+
+* Protobuf (no framing for main-level records)
+* CSV, Properties, YAML (similarly open-ended, no end marker)
+
+### Generator support for `DataOutput`
+
+As opposed to `DataInput`, adding ability to write using `DataOutput` is trivial, so support has been added for all backends
+
+### Generator support for "array writes": `int[]`, `long[]`, `double[]`
+
+Since some binary data formats have optimized handling for things like packed numeric arrays, a small set of extension methods (name `writeArray()`) were added in `JsonGenerator`, along with default implementation that simply delegates to matching write methods.
+
+But for a small set of dataformats:
+
+* CBOR
+* Protobuf
+* Smile
+
+additional support was included to make actual operation significantly more efficient (and in case of CBOR, also uses definite count arrays instead of start/end marker). These methods may be called directly (when working directly on Streaming API), but they are also used for properties with value of:
+
+* `int[]`
+* `long[]`
+* `double[]`
+
+In addition it would be possible to add explicit support for Avro backend; and if/when CBOR specification is augmented with support for "packed arrays", `jackson-dataformat-cbor` may be augmented to make use of such format improvement.
+
+## Postponed Features (at least until 2.9)
 
 Version 2.7 version had ambitious goals, but many of features originally planned had to be postponed to ensure that the main features started could be completed in time.
-Here's a list of features that are planned to be tackled for 2.8, in loose order of precedence.
+Some of these features did not make it into 2.8 either; here's an overview.
 
-### Planned features: Implemented
-
-Following features from the initial planning list have been implemented (possibly partially):
-
-
-### Planned features: not-yet-implemented
-
-#### Per-property "merge" option
+### Per-property "merge" option
 
 Currently all property values are newly created "virgin" Objects. But sometimes it would be useful to see if property already had a default value (set by parent POJO in constructor, typically), and if so, modify that value.
 
