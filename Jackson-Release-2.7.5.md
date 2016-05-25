@@ -10,6 +10,7 @@ Following fixes are to be included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1098](../../jackson-databind/issues/1098): DeserializationFeature.FAIL_ON_INVALID_SUBTYPE does not work with `JsonTypeInfo.Id.CLASS`
 * [#1223](../../jackson-databind/issues/1223): `BasicClassIntrospector.forSerialization(...).findProperties` should respect MapperFeature.AUTO_DETECT_GETTERS/SETTERS
 * [#1225](../../jackson-databind/issues/1225): `JsonMappingException` should override `getProcessor()`
 * [#1228](../../jackson-databind/issues/1228): `@JsonAnySetter` does not deserialize null to Deserializer's `NullValue`
