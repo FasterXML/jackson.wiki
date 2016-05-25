@@ -10,9 +10,11 @@ Following fixes are to be included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1223](../../jackson-databind/issues/1223): `BasicClassIntrospector.forSerialization(...).findProperties` should respect MapperFeature.AUTO_DETECT_GETTERS/SETTERS
 * [#1225](../../jackson-databind/issues/1225): `JsonMappingException` should override `getProcessor()`
 * [#1228](../../jackson-databind/issues/1228): `@JsonAnySetter` does not deserialize null to Deserializer's `NullValue`
 * [#1231](../../jackson-databind/issues/1231): `@JsonSerialize(as=superType)` behavior disallowed in 2.7.4
+* [#1248](../../jackson-databind/issues/1248): `Annotated` returns raw type in place of Generic Type in 2.7.x
 
 ### Changes, other modules
 
