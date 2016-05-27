@@ -16,6 +16,7 @@ Following fixes are to be included.
 * [#1228](../../jackson-databind/issues/1228): `@JsonAnySetter` does not deserialize null to Deserializer's `NullValue`
 * [#1231](../../jackson-databind/issues/1231): `@JsonSerialize(as=superType)` behavior disallowed in 2.7.4
 * [#1248](../../jackson-databind/issues/1248): `Annotated` returns raw type in place of Generic Type in 2.7.x
+* [#1253](../../jackson-databind/issues/1253): Problem with context handling for `TokenBuffer`, field name
 
 ### Changes, other modules
 
