@@ -1,4 +1,4 @@
-Version 2.8 development is planned to start in early 2016.
+Version 2.8 development is nearing the first Release Candidate, as of June 1st, 2016.
 
 ## New Modules, status changes
 
