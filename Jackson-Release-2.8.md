@@ -202,8 +202,21 @@ but due to schedule, only (1) is supported. We should add missing modes.
 
 #### [Databind](../../jackson-databind)
 
-* [#990](../../jackson-databin/issues/990): Allow failing on `null` values for creator (add `DeserializationFeature.FAIL_ON_NULL_CREATOR_PROPERTIES`)
-* [#1084](../../jackson-databin/issues/1084): Change `TypeDeserializerBase` to take `JavaType` for `defaultImpl`, not `Class`
-* [#1126](../../jackson-databin/issues/1126): Allow deserialization of unknown Enums using a predefined value (annotated with `@JsonEnumDefaultValue`)
-* [#1136](../../jackson-databin/issues/1136): Implement `TokenBuffer.writeEmbeddedObject(Object)`
-* [#1207](../../jackson-databin/issues/1207): Add new method(s) in `DeserializationProblemHandler` to allow handling of format mismatch problems
+* [#621](../../jackson-databind/issues/621): Allow definition of "ignorable types" without annotation (using
+  `Mapper.configOverride(type).setIsIgnoredType(true)`
+* [#903](../../jackson-databind/issues/903): Add `JsonGenerator` reference to `SerializerProvider`
+* [#931](../../jackson-databind/issues/931): Add new method in `Deserializers.Base` to support `ReferenceType`
+* [#960](../../jackson-databind/issues/960): `@JsonCreator` not working on a factory with no arguments for an enum type
+* [#990](../../jackson-databind/issues/990): Allow failing on `null` values for creator (add `DeserializationFeature.FAIL_ON_NULL_CREATOR_PROPERTIES`)
+* [#1017](../../jackson-databind/issues/#1017): Add new mapping exception type ('InvalidTypeIdException') for subtype resolution errors
+* [#1028](../../jackson-databind/issues/1028): Ignore `USE_BIG_DECIMAL_FOR_FLOATS` for `NaN`/`Infinity`
+* [#1047](../../jackson-databind/issues/1047): Allow use of `@JsonAnySetter` on a Map-valued field, no need for setter
+* [#1082](../../jackson-databind/issues/1082): Can not use static Creator factory methods for `Enum`s, with `JsonCreator.Mode.PROPERTIES`
+* [#1084](../../jackson-databind/issues/1084): Change `TypeDeserializerBase` to take `JavaType` for `defaultImpl`, not `Class`
+* [#1126](../../jackson-databind/issues/1126): Allow deserialization of unknown Enums using a predefined value (annotated with `@JsonEnumDefaultValue`)
+* [#1136](../../jackson-databind/issues/1136): Implement `TokenBuffer.writeEmbeddedObject(Object)`
+* [#1184](../../jackson-databind/issues/1184): Allow overriding of `transient` with explicit inclusion with `@JsonProperty`
+* [#1207](../../jackson-databind/issues/1207): Add new method(s) in `DeserializationProblemHandler` to allow handling of format mismatch problems
+* [#1221](../../jackson-databind/issues/1221): Use `Throwable.addSuppressed()` directly and/or via try-with-resources
+* [#1232](../../jackson-databind/issues/1232): Add support for `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`
+* [#1233](../../jackson-databind/issues/1233): Add support for `JsonFormat.Feature.WRITE_SORTED_MAP_ENTRIES`
