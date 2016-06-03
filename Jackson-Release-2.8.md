@@ -21,6 +21,10 @@ This means that for Android 4, API-level 19 (Android 4.4?) is needed (see [this 
 
 Despite initial plans, 2.8 does NOT contain any of Java 8 features embedded, partly due to problems ensuring that Creator handling works without backwards compatibility issues. Creator handling is hoped to be rewritten in 2.9, at which point inclusion could be reconsidered.
 
+Other changes that may have compatibility consequences:
+
+* For JAX-RS issue #22 (see below) will remove `@JsonProvider` annotation from `ExceptionMapper`s, to make it possible to omit mappers Jackson provides. But this will also mean that anyone relying on automatic registration of these mappers via classpath introspection will be missing mappers.
+
 ## Major features of 2.8
 
 ### Configuration Overrides
@@ -220,6 +224,11 @@ but due to schedule, only (1) is supported. We should add missing modes.
 * [#1221](../../jackson-databind/issues/1221): Use `Throwable.addSuppressed()` directly and/or via try-with-resources
 * [#1232](../../jackson-databind/issues/1232): Add support for `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`
 * [#1233](../../jackson-databind/issues/1233): Add support for `JsonFormat.Feature.WRITE_SORTED_MAP_ENTRIES`
+
+### Changes, [JAX-RS Providers](../../jackson-jaxrs-providers)
+
+* [#22](../../jackson-jaxrs-providers/issues/22): Remove `@Provider` annotation from `JsonParseExceptionMapper` and `JsonMappingExceptionMapper`
+* [#82](../../jackson-jaxrs-providers/issues/82): Upgrade JAX-RS dependency to 2.0
 
 ### Changes, [Jackson jr](../../jackson-jr)
 
