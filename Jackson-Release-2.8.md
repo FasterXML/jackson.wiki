@@ -6,6 +6,11 @@ Version 2.8 development is nearing the first Release Candidate, as of June 1st, 
 
 First official version of https://github.com/FasterXML/jackson-dataformat-properties!
 
+### Datatypes: JAX-RS 2 types module
+
+A minor inclusion within JAX-RS providers sub-project, there is now `jackson-datatype-jaxrs`
+module, which adds support for compact serialization of `javax.ws.rs.core.Link`
+
 ### Possible maintenance changes
 
 * Support: following modules may become "unsupported" if no maintainers are found:
@@ -228,6 +233,7 @@ but due to schedule, only (1) is supported. We should add missing modes.
 ### Changes, [JAX-RS Providers](../../jackson-jaxrs-providers)
 
 * [#22](../../jackson-jaxrs-providers/issues/22): Remove `@Provider` annotation from `JsonParseExceptionMapper` and `JsonMappingExceptionMapper`
+* [#48](../../jackson-jaxrs-providers/issues/48): Support compact serialization of `javax.ws.rs.core.Link`, deserialization
 * [#82](../../jackson-jaxrs-providers/issues/82): Upgrade JAX-RS dependency to 2.0
 
 ### Changes, [Jackson jr](../../jackson-jr)
