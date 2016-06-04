@@ -7,3 +7,8 @@ This is planned to be the last full 2.6 release of all components: further relea
 #### [Streaming](../../jackson-core)
 
 * [#280](../../jackson-core/issues/280): FilteringGeneratorDelegate.writeUTF8String() should delegate to writeUTF8String()
+
+#### [Databind](../../jackson-databind)
+
+* [#1194](../../jackson-databind/issues/1194): Incorrect signature for generic type via `JavaType.getGenericSignature
+* [#1228](../../jackson-databind/issues/1228): `@JsonAnySetter` does not deserialize null to Deserializer's NullValue
