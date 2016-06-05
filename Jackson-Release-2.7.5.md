@@ -23,3 +23,8 @@ Following fixes are to be included.
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
 * [#104](../../jackson-module-jsonSchema/issues/104): HyperSchema does not generate links for nested objects
+
+#### [Kotlin Module](https://github.com/FasterXML/jackson-module-kotlin)
+
+* Update to Kotlin 1.0.2
+* [Pull Request #5](https://github.com/FasterXML/jackson-module-kotlin/pull/5): Any fields present in the constructor do not have to be null 
