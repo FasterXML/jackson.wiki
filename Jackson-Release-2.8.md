@@ -239,3 +239,10 @@ but due to schedule, only (1) is supported. We should add missing modes.
 ### Changes, [Jackson jr](../../jackson-jr)
 
 * [#43](../../jackson-jr/issues/43): Add convenience read method (`treeFrom()`) for reading trees via `JSON`
+
+#### Changes, [Kotlin Module](https://github.com/FasterXML/jackson-module-kotlin)
+
+* Update to Kotlin 1.0.2
+* [#26](https://github.com/FasterXML/jackson-module-kotlin/issues/26): Default values for primitive parameters
+* [#29](https://github.com/FasterXML/jackson-module-kotlin/issues/29): Problems deserializing object when default values for constructor parameters are used
+* Added checks explicitly for nullable values being used in constructor or creator static methods to not allow NULL values into non-nullable types
