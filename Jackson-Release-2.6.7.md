@@ -12,3 +12,4 @@ This is planned to be the last full 2.6 release of all components: further relea
 
 * [#1194](../../jackson-databind/issues/1194): Incorrect signature for generic type via `JavaType.getGenericSignature
 * [#1228](../../jackson-databind/issues/1228): `@JsonAnySetter` does not deserialize null to Deserializer's NullValue
+* [#1255](../../jackson-databind/issues/1255): JsonIdentityInfo incorrectly serializing forward references
