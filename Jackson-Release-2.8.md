@@ -29,6 +29,15 @@ Despite initial plans, 2.8 does NOT contain any of Java 8 features embedded, par
 Other changes that may have compatibility consequences:
 
 * For JAX-RS issue #22 (see below) will remove `@JsonProvider` annotation from `ExceptionMapper`s, to make it possible to omit mappers Jackson provides. But this will also mean that anyone relying on automatic registration of these mappers via classpath introspection will be missing mappers.
+* [YAML](../../jackson-dataformat-yaml) does NOT shade `SnakeYAML` dependency any more (see [#31](../../jackson-dataformat-yaml/issues/31)); also now wraps all SnakeYAML exceptions as regular Jackson exceptions
+
+## RC1, to fix!
+
+With rc1, we have following things that need to be resolved for rc2:
+
+* XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/196
+* YAML: https://github.com/FasterXML/jackson-dataformat-yaml/issues/63
+* Date/Time: https://github.com/FasterXML/jackson-datatype-jsr310/issues/79
 
 ## Major features of 2.8
 
