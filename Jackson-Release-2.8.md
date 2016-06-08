@@ -28,8 +28,12 @@ Despite initial plans, 2.8 does NOT contain any of Java 8 features embedded, par
 
 Other changes that may have compatibility consequences:
 
-* For JAX-RS issue #22 (see below) will remove `@JsonProvider` annotation from `ExceptionMapper`s, to make it possible to omit mappers Jackson provides. But this will also mean that anyone relying on automatic registration of these mappers via classpath introspection will be missing mappers.
-* [YAML](../../jackson-dataformat-yaml) does NOT shade `SnakeYAML` dependency any more (see [#31](../../jackson-dataformat-yaml/issues/31)); also now wraps all SnakeYAML exceptions as regular Jackson exceptions
+* [JAX-RS](../../jackson-jaxrs-providers):
+    * To resolve issue [#22](../../jackson-jaxrs-providers/issues/22) (see below) will remove `@JsonProvider` annotation from `ExceptionMapper`s, to make it possible to omit mappers Jackson provides. But this will also mean that anyone relying on automatic registration of these mappers via classpath introspection will be missing mappers.
+* [YAML](../../jackson-dataformat-yaml)
+    * `SnakeYAML` dependency not shaded any more (see [#31](../../jackson-dataformat-yaml/issues/31)); also now wraps all SnakeYAML exceptions as regular Jackson exceptions
+* JDK types
+    * `java.nio.Path` serialization slightly changed, as per [#1235](../../jackson-databind/issues/1235), to support wider range of possible paths.
 
 ## RC1, to fix!
 
@@ -238,6 +242,7 @@ but due to schedule, only (1) is supported. We should add missing modes.
 * [#1221](../../jackson-databind/issues/1221): Use `Throwable.addSuppressed()` directly and/or via try-with-resources
 * [#1232](../../jackson-databind/issues/1232): Add support for `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`
 * [#1233](../../jackson-databind/issues/1233): Add support for `JsonFormat.Feature.WRITE_SORTED_MAP_ENTRIES`
+* [#1235](../../jackson-databind/issues/1235): `java.nio.file.Path` support incomplete
 
 ### Changes, [JAX-RS Providers](../../jackson-jaxrs-providers)
 
