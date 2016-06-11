@@ -25,6 +25,12 @@ Following fixes are to be included.
 
 * [#124](../../jackson-dataformat-csv/issues/124): jackson-annotations are not included as a dependency within jackson-dataformat-csv
 
+### Datatypes
+
+#### [Java 8 Datetime](../../jackson-datatype-jsr310)
+
+* [#79](../../jackson-datatype-jsr310/issues/79): Can't deserialize `Instant` from JSON of serialized `java.util.Date`
+
 ### [Jackson jr](../../jackson-jr)
 
 * [#42](../../jackson-jr/issues/42): Incorrect `jackson-core` dependency form parent pom leads to inclusion of non-shaded core jar in `jr-all`
