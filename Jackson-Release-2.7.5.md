@@ -19,6 +19,10 @@ Following fixes are to be included.
 * [#1253](../../jackson-databind/issues/1253): Problem with context handling for `TokenBuffer`, field name
 * [#1255](../../jackson-databind/issues/1255): JsonIdentityInfo incorrectly serializing forward references
 
+### [Jackson jr](../../jackson-jr)
+
+* [#42](../../jackson-jr/issues/42): Incorrect `jackson-core` dependency form parent pom leads to inclusion of non-shaded core jar in `jr-all`
+
 ### Changes, other modules
 
 #### [JSON Schema](../../jackson-module-jsonSchema)
