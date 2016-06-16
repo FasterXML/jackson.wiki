@@ -253,6 +253,7 @@ but due to schedule, only (1) is supported. We should add missing modes.
 ### Changes, [Jackson jr](../../jackson-jr)
 
 * [#43](../../jackson-jr/issues/43): Add convenience read method (`treeFrom()`) for reading trees via `JSON`
+* [#26](../../jackson-jr/issues/26): Allow use of public fields for getting/setting values
 
 #### Changes, [Kotlin Module](https://github.com/FasterXML/jackson-module-kotlin)
 
