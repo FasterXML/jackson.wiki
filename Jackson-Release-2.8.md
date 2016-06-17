@@ -28,6 +28,8 @@ Despite initial plans, 2.8 does NOT contain any of Java 8 features embedded, par
 
 Other changes that may have compatibility consequences:
 
+* [Databind](../../jackson-databind):
+    * Changes to many `JsonMappingException`, due to unified handling as part of improvements to `DeserializationProblemHandler`, including changes to wording of exception message. Code that relies on exact exception message wording of earlier versions may not match new wording. We will try to minimize wording changes going forward; 2.8 should be the new stable baseline
 * [JAX-RS](../../jackson-jaxrs-providers):
     * To resolve issue [#22](../../jackson-jaxrs-providers/issues/22) (see below) will remove `@JsonProvider` annotation from `ExceptionMapper`s, to make it possible to omit mappers Jackson provides. But this will also mean that anyone relying on automatic registration of these mappers via classpath introspection will be missing mappers.
 * [YAML](../../jackson-dataformat-yaml)
