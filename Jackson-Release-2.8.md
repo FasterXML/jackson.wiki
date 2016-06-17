@@ -1,4 +1,4 @@
-Version 2.8 development is nearing the first Release Candidate, as of June 1st, 2016.
+Version 2.8 development is getting close to the first release; rc2 was released on 16-Jun-2016.
 
 ## New Modules, status changes
 
