@@ -6,6 +6,7 @@ Following fixes will be included.
 
 ### Changes, other modules
 
-#### [Paranamer](../../jackson-modules-base)
+#### [Base](../../jackson-modules-base)
 
+* [#12](../../jackson-modules-base/issues/12): (mrbean) Problem deserializing Long into Calendar with mrBean
 * [#13](../../jackson-modules-base/issues/13): (paranamer) Make `ParanamerAnnotationIntrospector` serializable
