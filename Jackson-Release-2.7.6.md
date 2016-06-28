@@ -4,6 +4,10 @@ Following fixes will be included.
 
 ### Changes, core
 
+#### [Databind](../../jackson-databind/)
+
+* [#1279](../../jackson-databind/issues/1279): Ensure DOM parsing defaults to not expanding external entities
+
 ### Changes, other modules
 
 #### [Base](../../jackson-modules-base)
