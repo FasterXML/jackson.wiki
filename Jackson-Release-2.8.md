@@ -252,6 +252,13 @@ but due to schedule, only (1) is supported. We should add missing modes.
 * [#48](../../jackson-jaxrs-providers/issues/48): Support compact serialization of `javax.ws.rs.core.Link`, deserialization
 * [#82](../../jackson-jaxrs-providers/issues/82): Upgrade JAX-RS dependency to 2.0
 
+### Changes, datatypes
+
+#### [Java 8 Date/time](../../jackson-datatype-jsr310)
+
+* [#78](../../jackson-datatype-jsr310/issues/78): output LocalDate JSON Schema format as DATE
+* [#80](../../jackson-datatype-jsr310/issues/80): Add Support for `JsonFormat.Feature.ADJUST_DATES_TO_CONTEXT_TIME_ZONE`
+
 ### Changes, [Jackson jr](../../jackson-jr)
 
 * [#43](../../jackson-jr/issues/43): Add convenience read method (`treeFrom()`) for reading trees via `JSON`
