@@ -6,6 +6,7 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind/)
 
+* [#1215](../../jackson-databind/issues/1215): Problem with type specialization for Maps with `@JsonDeserialize(as=subtype)`
 * [#1279](../../jackson-databind/issues/1279): Ensure DOM parsing defaults to not expanding external entities
 
 ### Changes, other modules
