@@ -259,6 +259,10 @@ but due to schedule, only (1) is supported. We should add missing modes.
 * [#78](../../jackson-datatype-jsr310/issues/78): output LocalDate JSON Schema format as DATE
 * [#80](../../jackson-datatype-jsr310/issues/80): Add Support for `JsonFormat.Feature.ADJUST_DATES_TO_CONTEXT_TIME_ZONE`
 
+#### [Joda](../../jackson-datatype-joda)
+
+* [#87](../../jackson-datatype-joda/issues/87): Add support for `JsonFormat.Feature.ADJUST_DATES_TO_CONTEXT_TIME_ZONE`
+
 ### Changes, [Jackson jr](../../jackson-jr)
 
 * [#43](../../jackson-jr/issues/43): Add convenience read method (`treeFrom()`) for reading trees via `JSON`
