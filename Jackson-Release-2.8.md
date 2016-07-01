@@ -261,6 +261,7 @@ but due to schedule, only (1) is supported. We should add missing modes.
 
 #### [Joda](../../jackson-datatype-joda)
 
+* [#83](../../jackson-datatype-joda/issues/83): `WRITE_DATES_WITH_ZONE_ID` feature not working when applied on `@JsonFormat` annotation
 * [#87](../../jackson-datatype-joda/issues/87): Add support for `JsonFormat.Feature.ADJUST_DATES_TO_CONTEXT_TIME_ZONE`
 
 ### Changes, [Jackson jr](../../jackson-jr)
