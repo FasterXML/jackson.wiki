@@ -216,6 +216,7 @@ but due to schedule, only (1) is supported. We should add missing modes.
 
 #### [Annotations](../../jackson-annotations)
 
+* [#65](../../jackson-annotations/issues/65): Add new choice for `JsonFormat.Shape`, `NATURAL`
 * [#79](../../jackson-annotations/issues/79): Change `@JsonTypeInfo.defaultImpl` default value to deprecate `JsonTypeInfo.None.class`
 * [#83](../../jackson-annotations/issues/83): Add `@JsonEnumDefaultValue` for indicating default enum choice if no real match found
 * [#87](../../jackson-annotations/issues/87): Add `@JsonEnumDefaultValue` for indicating default enum choice if no real match found
@@ -224,13 +225,28 @@ but due to schedule, only (1) is supported. We should add missing modes.
 
 #### [Streaming](../../jackson-core)
 
+* [#86](../../jackson-core/issues/86): Allow inclusion of request body for `JsonParseException`
 * [#117](../../jackson-core/issues/117): Add `JsonParser.Feature.ALLOW_MISSING_VALUES` to support for missing values
+* [#136](../../jackson-core/issues/136): Add `JsonpCharacterEscapes` for easier handling of potential problems
+ with JSONP and rare but technically allowed \u2028 and \u2029 linefeed characters
 * [#253](../../jackson-core/issues/253): Add `JsonGenerator. writeEmbeddedObject()` to allow writes of opaque native types
-* [#254](../../jackson-core/issues/254): Add `JsonParser.finishToken()` to force full, non-lazy reading of current token
+* [#257](../../jackson-core/issues/257): Add `writeStartObject(Object pojo)` to streamline assignment of current value
+* [#265](../../jackson-core/issues/265): `JsonStringEncoder` should allow passing `CharSequence`
+* [#276](../../jackson-core/issues/276): Add support for serializing using `java.io.DataOutput`
+* [#277](../../jackson-core/issues/277): Add new scalar-array write methods for `int`/`long`/`double` cases
+* [#279](../../jackson-core/issues/279): Support `DataInput` for parsing
+* [#280](../../jackson-core/issues/280): Add `JsonParser.finishToken()` to force full, non-lazy reading of current token
+* [#281](../../jackson-core/issues/281): Add `JsonEOFException` as sub-class of `JsonParseException`
+* [#282](../../jackson-core/issues/282): Fail to report error for trying to write field name outside Object (root level)
+* [#285](../../jackson-core/issues/285): Add `JsonParser.getText(Writer)`
+* [#290](../../jackson-core/issues/290): Add `JsonGenerator.canWriteFormattedNumbers()` for introspection
+* [#294](../../jackson-core/issues/294): Add `JsonGenerator.writeFieldId(long)` method to support binary formats with non-String keys
+* [#296](../../jackson-core/issues/296): JsonParserSequence skips a token on a switched Parser
 
 #### [Databind](../../jackson-databind)
 
-* [#621](../../jackson-databind/issues/621): Allow definition of "ignorable types" without annotation (using
+* [#621](../../jackson-dat* [#](../../jackson-core/issues/): 
+abind/issues/621): Allow definition of "ignorable types" without annotation (using
   `Mapper.configOverride(type).setIsIgnoredType(true)`
 * [#903](../../jackson-databind/issues/903): Add `JsonGenerator` reference to `SerializerProvider`
 * [#931](../../jackson-databind/issues/931): Add new method in `Deserializers.Base` to support `ReferenceType`
