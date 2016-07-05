@@ -89,7 +89,6 @@ With that, `NON_DEFAULT` will have two modes:
 #### [Databind](../../jackson-databind)
 
 * [76](../../jackson-databind/issues/76): Problem handling datatypes Recursive type parameters
-* [357](../../jackson-databind/issues/357): `StackOverflowError` with contentConverter that returns array type
 * [819](../../jackson-databind/issues/819): Add support for setting `FormatFeature` via `ObjectReader`, `ObjectWriter`
 * [905](../../jackson-databind/issues/905): Add support for `@ConstructorProperties`
 * [909](../../jackson-databind/issues/909): Rename PropertyNamingStrategy `CAMEL_CASE_TO_LOWER_CASE_WITH_UNDERSCORES` as `SNAKE_CASE`, `PASCAL_CASE_TO_CAMEL_CASE` as `UPPER_CAMEL_CASE`
