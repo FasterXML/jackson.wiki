@@ -15,12 +15,12 @@ module, which adds support for compact serialization of `javax.ws.rs.core.Link`
 
 Support: following modules may become "unsupported" if no maintainers are found:
 
-    * Hibernate
-    * JSON Schema
+* Hibernate
+* JSON Schema
 
 Additionally, following modules are looking for more developers:
 
-    * Date/time modules (JSR-310, Joda)
+* Date/time modules (JSR-310, Joda)
 
 (note: a new owner was found for Scala module so it is not at risk)
 
