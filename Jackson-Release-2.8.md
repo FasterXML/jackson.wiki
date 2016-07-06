@@ -42,14 +42,6 @@ Other changes that may have compatibility consequences:
 * JDK types
     * `java.nio.Path` serialization slightly changed, as per [#1235](../../jackson-databind/issues/1235), to support wider range of possible paths.
 
-## RC1, to fix!
-
-With rc1, we have following things that need to be resolved for rc2:
-
-* XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/196
-* YAML: https://github.com/FasterXML/jackson-dataformat-yaml/issues/63
-* Date/Time: https://github.com/FasterXML/jackson-datatype-jsr310/issues/79
-
 ## Major features of 2.8
 
 ### Configuration Overrides
