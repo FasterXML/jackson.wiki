@@ -288,7 +288,7 @@ abind/issues/621): Allow definition of "ignorable types" without annotation (usi
 
 #### Changes, [Kotlin Module](https://github.com/FasterXML/jackson-module-kotlin)
 
-* Update to Kotlin 1.0.2
+* Update to Kotlin 1.0.3
 * [#26](https://github.com/FasterXML/jackson-module-kotlin/issues/26): Default values for primitive parameters
 * [#29](https://github.com/FasterXML/jackson-module-kotlin/issues/29): Problems deserializing object when default values for constructor parameters are used
 * Added checks explicitly for nullable values being used in constructor or creator static methods to not allow NULL values into non-nullable types
