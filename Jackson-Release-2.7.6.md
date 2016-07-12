@@ -7,8 +7,8 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind/)
 
 * [#1215](../../jackson-databind/issues/1215): Problem with type specialization for Maps with `@JsonDeserialize(as=subtype)`
-* [#1277](../../jackson-databind/issues/1277): Inefficient resolution of parametrized types
 * [#1279](../../jackson-databind/issues/1279): Ensure DOM parsing defaults to not expanding external entities
+* [#1288](../../jackson-databind/issues/1288): Type id not exposed for `JsonTypeInfo.As.EXTERNAL_PROPERTY` even when `visible` set to `true`
 
 ### Changes, other modules
 
