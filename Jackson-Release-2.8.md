@@ -1,5 +1,11 @@
 Version 2.8 was released 4th of July, 2016.
 
+## Patches
+
+Beyond initial 2.8.0 (described here), following patch releases have been made or are planned:
+
+* [2.8.1](Jackson-Release-2.8.1) (not yet released)
+
 ## New Modules, status changes
 
 ### Dataformat: Java Properties
