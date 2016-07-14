@@ -1,3 +1,18 @@
+## Public releases
+
+Jackson 2.x releases
+
+* [2.9](Jackson-Release-2.9) (In development)
+* [2.8](Jackson-Release-2.8)
+* [2.7](Jackson-Release-2.7)
+* [2.6](Jackson-Release-2.6)
+* [2.5](Jackson-Release-2.5)
+* [2.4](Jackson-Release-2.4)
+* [2.3](Jackson-Release-2.3)
+* [2.2](http://wiki.fasterxml.com/JacksonRelease22)
+* [2.1](http://wiki.fasterxml.com/JacksonRelease21)
+* [2.0](http://wiki.fasterxml.com/JacksonRelease20Features)
+
 ## General
 
 Jackson follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](http://semver.org/) from external user perspective.
@@ -42,23 +57,10 @@ Having said that, what Jackson team tries to do with regard to Internal APIs is 
 So, if you encounter a case where this looser invariant is violated (upgrading of core components to the next minor version breaks extension modules of current minor version), you should report this.
 We can not guarantee it can be fixed -- there have been cases where unfortunately it is very difficult to make this happen -- but in most cases it is possible.
 
-## Jackson 2.x releases
-
-* [2.8](Jackson-Release-2.8) (In development)
-* [2.7](Jackson-Release-2.7)
-* [2.6](Jackson-Release-2.6)
-* [2.5](Jackson-Release-2.5)
-* [2.4](Jackson-Release-2.4)
-* [2.3](Jackson-Release-2.3)
-
 ## Older releases (from Old Jackson Wiki)
 
 For full listing of all old releases, check out [Old Jackson Wiki](http://wiki.fasterxml.com/JacksonDocumentation). Here are quick links for convenience (note -- for notes on patch versions, go to major version notes, follow links from there)
 
-* 2.x:
-    * [2.2](http://wiki.fasterxml.com/JacksonRelease22)
-    * [2.1](http://wiki.fasterxml.com/JacksonRelease21)
-    * [2.0](http://wiki.fasterxml.com/JacksonRelease20Features)
 * 1.x: 
     * [1.9](http://wiki.fasterxml.com/JacksonRelease20Features)
     * [1.8](http://wiki.fasterxml.com/JacksonRelease20Features)
