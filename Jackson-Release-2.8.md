@@ -162,6 +162,8 @@ Some of these features did not make it into 2.8 either; here's an overview.
 
 Currently all property values are newly created "virgin" Objects. But sometimes it would be useful to see if property already had a default value (set by parent POJO in constructor, typically), and if so, modify that value.
 
+Attempt will be made to include this in 2.9.
+
 ### Add per-property custom Serialization Inclusion mechanism
 
 While it is possible to use `@JsonInclude` on properties, all choices use pre-defined rules; or, in case of `NON_EMPTY` (and by extension, `NON_ABSENT`) require matching `JsonSerializer.isEmpty(...)` to be implemented.
@@ -185,6 +187,8 @@ There are drawbacks as well:
 
 Another approach would be to just create a new interface to fix the issues. Perhaps that makes more sense.
 
+Attempt will be made to include this in 2.9.
+
 ### Allow pre-defining Object Ids; pluggable Object Id converters?
 
 One of the things that has turned out problematic is resolution of Object References via Object Ids.
@@ -203,6 +207,8 @@ At a later point, all constructors are scanned again, and they are matched to pr
 So discovery needs to be rewritten to either make implied-creator detection happen earlier altogether, or to speculative add properties from constructors first, and then decide which constructor, if any, is the primary; properties attached to other constructors will then be trimmed.
 Either way could potentially work; neither is trivially easy to implement.
 
+Attempt will be made to include this in 2.9.
+
 ### Protobuf: Schema generation from POJO, building by hand
 
 Protobuf support added in 2.6 was planned to allow 3 methods for defining `protoc` schema:
@@ -211,7 +217,7 @@ Protobuf support added in 2.6 was planned to allow 3 methods for defining `proto
 2. Generate from POJO
 3. Create programmatically
 
-but due to schedule, only (1) is supported. We should add missing modes.
+but due to schedule, only (1) was initially included. 2.8 does include (2), but (3) is still missing.
 
 ## Change list
 
