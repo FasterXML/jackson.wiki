@@ -9,6 +9,7 @@ Following fixes will be included.
 * [#1215](../../jackson-databind/issues/1215): Problem with type specialization for Maps with `@JsonDeserialize(as=subtype)`
 * [#1279](../../jackson-databind/issues/1279): Ensure DOM parsing defaults to not expanding external entities
 * [#1288](../../jackson-databind/issues/1288): Type id not exposed for `JsonTypeInfo.As.EXTERNAL_PROPERTY` even when `visible` set to `true`
+* [#1301](../../jackson-databind/issues/1301): Problem with `JavaType.toString()` for recursive (self-referential) types
 
 ### Changes, other modules
 
