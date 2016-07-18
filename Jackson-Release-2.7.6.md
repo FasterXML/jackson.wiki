@@ -1,4 +1,4 @@
-Patch version of [2.7](Jackson Release 2.7), not yet released as of 22-Jun-2016
+Patch version of [2.7](Jackson Release 2.7), not yet released as of 17-Jul-2016
 
 Following fixes will be included.
 
