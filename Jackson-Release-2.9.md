@@ -15,3 +15,4 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 5. Non-blocking JSON/Smile parser?
 6. Allow pre-defining Object Ids; pluggable Object Id converters?
 7. Protobuf: Schema building by hand
+8. "Safe" `ObjectMapper` (and/or `ObjectReader`, `ObjectWriter`), that is, one that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams
