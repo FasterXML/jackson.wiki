@@ -4,7 +4,7 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 
 ## Changes: compatibility
 
-## Major features of 2.8
+## Major features of 2.9
 
 ### Planned
 
