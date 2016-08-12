@@ -5,3 +5,9 @@ Following fixes will be included.
 ### Changes, core
 
 #### [Databind](../../jackson-databind/)
+
+### Changes, dataformats
+
+#### [Binary dataformats](../../jackson-dataformats-binary)
+
+* [#27](../../jackson-dataformats-binary/issues/27): (protobuf) Fixed long deserialization problem for `long`s of ~13digit length
