@@ -6,6 +6,9 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind/)
 
+* [#1322](../../jackson-databind/1322): `EnumMap` keys not using enum's `@JsonProperty` values unlike Enum values
+* [#1332](../../jackson-databind/1332): `ArrayIndexOutOfBoundException` for enum by index deser
+
 ### Changes, data formats
 
 #### [Protobuf](jackson-dataformat-protobuf)
