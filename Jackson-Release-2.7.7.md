@@ -11,6 +11,10 @@ Following fixes will be included.
 
 ### Changes, data formats
 
-#### [Protobuf](jackson-dataformat-protobuf)
+#### [Protobuf]
 
 * [#27](https://github.com/FasterXML/jackson-dataformats-binary/pull/27): Fixed long deserialization problem for longs of ~13digit length
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#204](../../jackson-dataformat-xml/issues/204): `FromXMLParser.nextTextValue()` incorrect for attributes
