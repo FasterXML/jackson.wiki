@@ -6,6 +6,9 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind/)
 
+* [#1327](../../jackson-databind/issues/1327): Class-level `@JsonInclude(JsonInclude.Include.NON_EMPTY)` is ignored
+* [#1335](../../jackson-databind/issues/1335): Unconditionally call `TypeIdResolver.getDescForKnownTypeIds()`
+
 ### Changes, dataformats
 
 #### [Binary dataformats](../../jackson-dataformats-binary)
