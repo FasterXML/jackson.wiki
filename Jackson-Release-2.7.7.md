@@ -4,6 +4,10 @@ Following fixes will be included.
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#307](../../jackson-core/issues/307): JsonGenerationException: Split surrogate on writeRaw() input thrown for input of certain size
+
 #### [Databind](../../jackson-databind/)
 
 * [#1322](../../jackson-databind/1322): `EnumMap` keys not using enum's `@JsonProperty` values unlike Enum values
