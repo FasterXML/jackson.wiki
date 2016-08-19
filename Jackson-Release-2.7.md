@@ -16,7 +16,7 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 * [2.7.3](Jackson-Release-2.7.3) (16-Mar-2016)
 * [2.7.4](Jackson-Release-2.7.4) (29-Apr-2016)
 * [2.7.5](Jackson-Release-2.7.5) (11-Jun-2016)
-* [2.7.6](Jackson-Release-2.7.6) (not yet released)
+* [2.7.6](Jackson-Release-2.7.6) (23-Jul-2016)
 
 ## Changes: compatibility
 
