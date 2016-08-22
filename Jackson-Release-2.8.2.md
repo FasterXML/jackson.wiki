@@ -6,6 +6,7 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind/)
 
+* [#1315](../../jackson-databind/issues/1315): Binding numeric values can BigDecimal lose precision
 * [#1327](../../jackson-databind/issues/1327): Class-level `@JsonInclude(JsonInclude.Include.NON_EMPTY)` is ignored
 * [#1335](../../jackson-databind/issues/1335): Unconditionally call `TypeIdResolver.getDescForKnownTypeIds()`
 
