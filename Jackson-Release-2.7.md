@@ -105,19 +105,19 @@ With that, `NON_DEFAULT` will have two modes:
 * [905](../../jackson-databind/issues/905): Add support for `@ConstructorProperties`
 * [909](../../jackson-databind/issues/909): Rename PropertyNamingStrategy `CAMEL_CASE_TO_LOWER_CASE_WITH_UNDERSCORES` as `SNAKE_CASE`, `PASCAL_CASE_TO_CAMEL_CASE` as `UPPER_CAMEL_CASE`
 * [915](../../jackson-databind/issues/915): ObjectMapper default timezone is GMT, should be UTC
-* [](../../jackson-databind/issues/):
-* [](../../jackson-databind/issues/):
-
 * [918](../../jackson-databind/issues/918): Add `MapperFeature.ALLOW_EXPLICIT_PROPERTY_RENAMING`
+* [924](../../jackson-databind/issues/924): `SequenceWriter.writeAll()` could accept `Iterable`
 * [948](../../jackson-databind/issues/948): Support leap seconds, any number of millisecond digits for ISO-8601 Dates.
 * [952](../../jackson-databind/issues/952): Revert non-empty handling of primitive numbers wrt `NON_EMPTY`; make `NON_DEFAULT` use extended criteria
 * [957](../../jackson-databind/issues/957): Merge `datatype-jdk7` stuff in (java.nio.file.Path handling)
 * [959](../../jackson-databind/issues/959): Schema generation: consider active view, discard non-included properties
 * [963](../../jackson-databind/issues/963): Add PropertyNameStrategy `KEBAB_CASE`
+* [978](../../jackson-databind/issues/978): ObjectMapper#canSerialize(Object.class) returns false even though FAIL_ON_EMPTY_BEANS is disabled
 * [997](../../jackson-databind/issues/997): Add `MapperFeature.OVERRIDE_PUBLIC_ACCESS_MODIFIERS`
 * [998](../../jackson-databind/issues/998): Allow use of `NON_DEFAULT` for POJOs without default constructor
 * [1000](../../jackson-databind/issues/1000): Add new mapping exception type for enums and UUIDs
 * [1010](../../jackson-databind/issues/1010): Support for array delegator
+* [1043](../../jackson-databind/issues/1043): `@JsonFormat(with = JsonFormat.Feature.ACCEPT_SINGLE_VALUE_AS_ARRAY)` does not work on fields
 * [1044](../../jackson-databind/issues/1044): Add `AnnotationIntrospector.resolveSetterConflict(...)` to allow custom setter conflict resolution
 
 ### Changes, Data formats
