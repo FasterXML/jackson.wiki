@@ -30,8 +30,13 @@ Starting with 2.7, JDK baseline will be Java 7 / JDK 7, with following exception
     * Handling of new annotations under `java.beans`: `@ConstructorProperties`, `@Transient` via `JacksonAnnotationIntrospector`, but
 
 So it should still be possible to use Jackson 2.7 on Java 6, but not compile, build.
-
 With Jackson 2.8, Java 7 languages features will be allowed
+
+Other compatibility changes:
+
+* `ObjectMapper` default timezone now `UTC`, not `GMT` (as with 2.6 and prior): usually the two behave the same, but may cause minor variation in serialized form
+* As per `#957` (see below), behavior of `JsonInclude.Include.NON_EMPTY` will be reverted to 2.5 level: it only applies to `Collection`s, `Map`s, arrays and `String`s: default scalar values (like `0` for `int`) will NOT be considered "empty".
+    * Behavior of `NON_EMPTY` was different only for 2.6: prior to that behavior was the same as with 2.7 and onwards
 
 ## Implemented major features
 
@@ -92,9 +97,17 @@ With that, `NON_DEFAULT` will have two modes:
 #### [Databind](../../jackson-databind)
 
 * [76](../../jackson-databind/issues/76): Problem handling datatypes Recursive type parameters
+* [432](../../jackson-databind/issues/432): `StdValueInstantiator` unwraps exceptions, losing context
+* [497](../../jackson-databind/issues/497): Add new JsonInclude.Include feature to exclude maps after exclusion removes all elements
+* [803](../../jackson-databind/issues/803): Allow use of `StdDateFormat.setLenient()`
 * [819](../../jackson-databind/issues/819): Add support for setting `FormatFeature` via `ObjectReader`, `ObjectWriter`
+* [857](../../jackson-databind/issues/857): Add support for `java.beans.Transient`
 * [905](../../jackson-databind/issues/905): Add support for `@ConstructorProperties`
 * [909](../../jackson-databind/issues/909): Rename PropertyNamingStrategy `CAMEL_CASE_TO_LOWER_CASE_WITH_UNDERSCORES` as `SNAKE_CASE`, `PASCAL_CASE_TO_CAMEL_CASE` as `UPPER_CAMEL_CASE`
+* [915](../../jackson-databind/issues/915): ObjectMapper default timezone is GMT, should be UTC
+* [](../../jackson-databind/issues/):
+* [](../../jackson-databind/issues/):
+
 * [918](../../jackson-databind/issues/918): Add `MapperFeature.ALLOW_EXPLICIT_PROPERTY_RENAMING`
 * [948](../../jackson-databind/issues/948): Support leap seconds, any number of millisecond digits for ISO-8601 Dates.
 * [952](../../jackson-databind/issues/952): Revert non-empty handling of primitive numbers wrt `NON_EMPTY`; make `NON_DEFAULT` use extended criteria
