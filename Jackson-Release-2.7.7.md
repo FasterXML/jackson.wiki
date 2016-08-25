@@ -15,7 +15,11 @@ Following fixes will be included.
 
 ### Changes, data formats
 
-#### [Protobuf]
+#### [CSV](../../jackson-dataformat-csv)
+
+* [#128](../../jackson-dataformat-csv/issues/128): Write out headers even if no data rows written
+
+#### Protobuf
 
 * [#27](https://github.com/FasterXML/jackson-dataformats-binary/pull/27): Fixed long deserialization problem for longs of ~13digit length
 
