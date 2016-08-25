@@ -20,6 +20,7 @@ Following fixes will be included.
 #### [CSV](../../jackson-dataformat-csv)
 
 * [#128](../../jackson-dataformat-csv/issues/128): Write out headers even if no data rows written
+* [#132](../../jackson-dataformat-csv/issues/132): Invalid UTF8-character in non-UTF8 file is detected too early, so parsing can not be continued
 
 #### Protobuf
 
