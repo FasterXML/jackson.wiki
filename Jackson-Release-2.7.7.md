@@ -7,6 +7,7 @@ Following fixes will be included.
 #### [Streaming](../../jackson-core)
 
 * [#307](../../jackson-core/issues/307): JsonGenerationException: Split surrogate on writeRaw() input thrown for input of certain size
+* [#315](../../jackson-core/issues/315): `OutOfMemoryError` when writing `BigDecimal`
 
 #### [Databind](../../jackson-databind/)
 
