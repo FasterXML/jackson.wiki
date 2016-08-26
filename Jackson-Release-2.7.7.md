@@ -1,6 +1,6 @@
-Patch version of [2.7](Jackson Release 2.7), not yet released as of 10-Aug-2016
+Patch version of [2.7](Jackson Release 2.7), released on 27-Aug-2016,
 
-Following fixes will be included.
+Following fixes are included.
 
 ### Changes, core
 
