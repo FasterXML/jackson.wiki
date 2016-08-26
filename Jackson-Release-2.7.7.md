@@ -29,3 +29,7 @@ Following fixes will be included.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#204](../../jackson-dataformat-xml/issues/204): `FromXMLParser.nextTextValue()` incorrect for attributes
+
+#### [YAML](../../jackson-dataformat-yaml)
+
+* [#69](../../jackson-dataformat-yaml/issues/69): Problem to parse time values as string
