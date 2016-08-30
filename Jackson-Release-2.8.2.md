@@ -15,3 +15,7 @@ Following fixes will be included.
 #### [Binary dataformats](../../jackson-dataformats-binary)
 
 * [#27](../../jackson-dataformats-binary/issues/27): (protobuf) Fixed long deserialization problem for `long`s of ~13digit length
+
+#### [YAML](../../jackson-dataformats-yaml)
+
+* [#65](../../jackson-dataformats-yaml/issues/65): Feature.MINIMIZE_QUOTES needs to write numbers as strings with quotes
