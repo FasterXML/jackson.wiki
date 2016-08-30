@@ -19,3 +19,9 @@ Following fixes will be included.
 #### [YAML](../../jackson-dataformats-yaml)
 
 * [#65](../../jackson-dataformats-yaml/issues/65): Feature.MINIMIZE_QUOTES needs to write numbers as strings with quotes
+
+### Changes, data types
+
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#96](../../jackson-datatype-hibernate/issues/96): Improve `SERIALIZE_IDENTIFIER_FOR_LAZY_NOT_LOADED_OBJECTS` feature
