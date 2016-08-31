@@ -1,6 +1,6 @@
 A patch version of [2.8](Jackson Release 2.8), released on August 30th, 2016.
 
-Following fixes will be included.
+Following fixes were included.
 
 ### Changes, core
 
