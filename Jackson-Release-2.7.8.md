@@ -16,9 +16,6 @@ Following fixes will be included.
 
 ### Changes, data formats
 
-#210: 
- (reported by xmluzr@github)
-
 #### [XML](../../jackson-dataformat-xml)
 
 * [#210](../../jackson-dataformat-xml/issues/210): `ToXmlGenerator` WRITE_BIGDECIMAL_AS_PLAIN is used the wrong way round
