@@ -16,6 +16,13 @@ Following fixes will be included.
 
 ### Changes, data formats
 
+#210: 
+ (reported by xmluzr@github)
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#210](../../jackson-dataformat-xml/issues/210): `ToXmlGenerator` WRITE_BIGDECIMAL_AS_PLAIN is used the wrong way round
+
 #### [YAML](../../jackson-dataformat-yaml)
 
 * [#70](../../jackson-dataformat-yaml/issues/70): `UTF8Reader` is unsafe if a Jackson-annotated class itself deserializes a Jackson-annotated class
