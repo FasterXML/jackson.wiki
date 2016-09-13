@@ -17,7 +17,8 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 7. Allow pre-defining Object Ids; pluggable Object Id converters?
 8. Protobuf: Schema building by hand
 9. "Safe" `ObjectMapper` (and/or `ObjectReader`, `ObjectWriter`), that is, one that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams
-10. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type.
+10. Add separate exception type for "pojo configuration problem", distinct from "json input" problem; in general to distinguish between bad configuration (server-side issue) and bad data (client issue)
+11. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type.
 
 
 
