@@ -13,6 +13,9 @@ Following fixes will be included.
 * [#877](../../jackson-databind/issues/877): `@JsonIgnoreProperties`: ignoring the "cause" property of `Throwable` on GAE
 * [#1359](../../jackson-databind/issues/1359): Improve `JsonNode` deserializer to create `FloatNode` if parser supports
 * [#1362](../../jackson-databind/issues/1362): `ObjectReader.readValues()` ignores offset and length when reading an array
+* [#1363](../../jackson-databind/issues/1363): The static field `ClassUtil.sCached` can cause a class loader leak
+* [#1368](../../jackson-databind/issues/1368): Problem serializing `JsonMappingException` due to addition of non-ignored `processor` property (added in 2.7)
+* [#1383](../../jackson-databind/issues/1383): Problem with `@JsonCreator` with 1-arg factory-method, implicit param names
 
 ### Changes, data formats
 
