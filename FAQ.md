@@ -7,9 +7,8 @@
 [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0) for Jackson 2.0 and later.
 Jackson 1.x was dual licensed so that user could choose either `Apache License 2.0` or [LGPL 2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html)
 
-It is also possible to get alternative licenses from [FasterXML](http://fasterxml.com) (for example,
-commercial license that some mobile developers prefer) if there are specific reasons why
-`Apache License 2.0` is not optimal
+It is also possible to get alternative licenses from `FasterXML` if there are specific reasons why `Apache License 2.0` is not optimal. Note that this is not something most
+developers need, but is available (send email to `info` at `fasterxml` dot `com` for inquiries).
 
 ### Why do source files NOT contain license and/or copyright information
 
