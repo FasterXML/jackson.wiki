@@ -4,7 +4,12 @@ Following fixes are included.
 
 ### General notes:
 
-* This patch contains an important fix for [Immutables][https://github.com/immutables/immutables) library, regarding use of generated single-argument `@JsonCreator` annotated Delegating Creator. See `databind#1383` below for details
+As usual, this patch contains multiple fixes. But while all are important for some user or use case, some are considered more general important:
+
+* Fix for [Immutables][https://github.com/immutables/immutables) library, regarding use of generated single-argument `@JsonCreator` annotated Delegating Creator. See `databind#1383` below for details
+* Fix for XML processing defaults, regarding DTD processing: See `dataformat-xml#211` below for details
+
+Because of these fixes, an upgrade from earlier 2.7.x patch versions is strongly recommended.
 
 ### Changes, core
 
