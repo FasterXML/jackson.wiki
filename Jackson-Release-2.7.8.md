@@ -1,6 +1,10 @@
-Patch version of [2.7](Jackson Release 2.7), not yet released.
+Patch version of [2.7](Jackson Release 2.7), released on 26-Sep-2016.
 
-Following fixes will be included.
+Following fixes are included.
+
+### General notes:
+
+* This patch contains an important fix for [Immutables][https://github.com/immutables/immutables) library, regarding use of generated single-argument `@JsonCreator` annotated Delegating Creator. See `databind#1383` below for details
 
 ### Changes, core
 
@@ -22,6 +26,7 @@ Following fixes will be included.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#210](../../jackson-dataformat-xml/issues/210): `ToXmlGenerator` WRITE_BIGDECIMAL_AS_PLAIN is used the wrong way round
+* [#211](../../jackson-dataformat-xml/issues/211): Disable `SUPPORT_DTD` for `XMLInputFactory` unless explicitly overridden
 
 #### [YAML](../../jackson-dataformat-yaml)
 
