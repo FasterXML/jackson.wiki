@@ -18,4 +18,5 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 8. Allow pre-defining Object Ids; pluggable Object Id converters?
 9. Protobuf: Schema building by hand
 10. "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams
-11. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type.
+11. Ability to override handling of `null` for deserialization
+12. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type.
