@@ -17,3 +17,9 @@ Following fixes are to be included.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#211](../../jackson-dataformat-xml/issues/211): Disable `SUPPORT_DTD` for `XMLInputFactory` unless explicitly overridden
+
+### Changes, other modules
+
+#### [JSON Schema](../../jackson-module-jsonSchema)
+
+* [#112](../../jackson-module-jsonSchema/issues/112): Update LinkDescriptionObject to remove redundant 'jsonSchema' property
