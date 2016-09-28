@@ -9,8 +9,9 @@ Following fixes are to be included.
 #### [Databind](../../jackson-databind/)
 
 * [#1383](../../jackson-databind/1383): Problem with `@JsonCreator` with 1-arg factory-method, implicit param names
-* [#1384](../../jackson-databind/1384): `@JsonDeserialize(keyUsing = ...)` does not work correctly together with
- DefaultTyping.NON_FINAL
+* [#1384](../../jackson-databind/1384): `@JsonDeserialize(keyUsing = ...)` does not work correctly together with DefaultTyping.NON_FINAL
+* [#1389](../../jackson-databind/1389): Problem with handling of multi-argument creator with Enums
+
 ### Changes, data formats
 
 #### [XML](../../jackson-dataformat-xml)
