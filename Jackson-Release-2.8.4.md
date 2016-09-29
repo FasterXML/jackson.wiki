@@ -21,10 +21,14 @@ Following fixes are to be included.
 
 ### Changes, other modules
 
-#### [JSON Schema](../../jackson-module-jsonSchema)
-
-* [#112](../../jackson-module-jsonSchema/issues/112): Update LinkDescriptionObject to remove redundant 'jsonSchema' property
-
 #### [Guice](../../jackson-modules-base)
 
 * [#22](../../jackson-modules-base/issues/22): Allow use of Guice 4.x (still only require 3.x) #22
+
+#### [JAXB Annotations](../../jackson-module-jaxb-annotations)
+
+* [#63](../../jackson-module-jaxb-annotations/issues/63): Error in type resolution of reference type (`Optional`)
+
+#### [JSON Schema](../../jackson-module-jsonSchema)
+
+* [#112](../../jackson-module-jsonSchema/issues/112): Update LinkDescriptionObject to remove redundant 'jsonSchema' property
