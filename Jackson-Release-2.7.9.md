@@ -8,3 +8,8 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind)
 
+### Changes, other
+
+#### [JAXB Annotations](../../jackson-module-jaxb-annotations)
+
+* [#63](../../jackson-module-jaxb-annotations/issues/63): Error in type resolution of reference type (`Optional`)
