@@ -33,3 +33,7 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 #### [Annotations](../../jackson-annotations)
 
 * [#103](../../jackson-annotations/issues/103): Add `JsonInclude.Include.CUSTOM`, properties for specifying filter(s) to use
+
+#### [Databind](../../jackson-databind)
+
+* [#1356](../../jackson-databind/issues/1356): Differentiate between input and code exceptions on deserialization
