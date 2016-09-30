@@ -12,7 +12,7 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 
 ### Under construction
 
-1. Per-property custom serialization inclusion (`@JsonInclude(value=Include.CUSTOM, valueFilter=MyExcluder.class`)
+1. Per-property custom serialization inclusion (`@JsonInclude(value=Include.CUSTOM, valueFilter=MyExcluder.class`) [#888](https://github.com/FasterXML/jackson-databind/issues/888)
 
 ### Planned
 
