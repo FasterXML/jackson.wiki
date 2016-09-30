@@ -13,7 +13,7 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 ### Planned
 
 1. Per-property custom serialization inclusion (`@JsonInclude(value=Include.CUSTOM, comparator=MyExcluder.class`)
-2. Per-property overwrite-vs-merge annotation/handling, to allow for merging of configuration information (for example)
+2. Per-property overwrite-vs-merge annotation/handling, to allow for merging of configuration information (for example) (databind#1269)
 3. Aliases, to allow migration: alternate property id names to accept (but not write)
 4. Non-blocking JSON/Smile parser?
 5. Rewrite of property/creator introspection code, to resolve many open issue wrt Creator auto-detection and name-detection
