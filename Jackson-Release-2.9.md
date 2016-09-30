@@ -23,3 +23,13 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 9. "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams
 10. Ability to override handling of `null` for deserialization
 11. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type.
+
+-----
+
+## Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+* [#103](../../jackson-annotations/issues/103): Add `JsonInclude.Include.CUSTOM`, properties for specifying filter(s) to use
