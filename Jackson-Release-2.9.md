@@ -9,10 +9,9 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 ### Implemented
 
 1. Add separate exception type for "pojo configuration problem" (`InvalidDefinitionException`), distinct from "json input" problem; in general to distinguish between bad configuration (server-side issue) and bad data (client issue) [#1356](https://github.com/FasterXML/jackson-databind/issues/1356)
+2. Per-property custom serialization inclusion (`@JsonInclude(value=Include.CUSTOM, valueFilter=MyExcluder.class`) [#888](https://github.com/FasterXML/jackson-databind/issues/888)
 
 ### Under construction
-
-1. Per-property custom serialization inclusion (`@JsonInclude(value=Include.CUSTOM, valueFilter=MyExcluder.class`) [#888](https://github.com/FasterXML/jackson-databind/issues/888)
 
 ### Planned
 
@@ -20,7 +19,7 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 2. Ability to override handling of `null` for deserialization [#1269](https://github.com/FasterXML/jackson-databind/issues/1269)
 3. Aliases, to allow migration: alternate property id names to accept (but not write)
 4. Non-blocking JSON/Smile parser?
-5. Rewrite of property/creator introspection code, to resolve many open issue wrt Creator auto-detection and name-detection
+5. Rewrite of property/creator introspection code, to resolve most open issues wrt Creator auto-detection and name-detection
 6. Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`)
 7. Allow pre-defining Object Ids; pluggable Object Id converters?
 8. Protobuf: Schema building by hand
@@ -39,6 +38,7 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 
 #### [Databind](../../jackson-databind)
 
+* [#888](../../jackson-databind/issues/888): #888: Allow specifying custom exclusion comparator via `@JsonInclude`, using `JsonInclude.Include.CUSTOM`
 * [#1341](../../jackson-databind/issues/1341): `DeserializationFeature.FAIL_ON_MISSING_EXTERNAL_TYPE_ID_PROPERTY`
 * [#1356](../../jackson-databind/issues/1356): Differentiate between input and code exceptions on deserialization
 * [#1369](../../jackson-databind/issues/1369]): Improve `@JsonCreator` detection via `AnnotationIntrospector` by passing `MappingConfig`
