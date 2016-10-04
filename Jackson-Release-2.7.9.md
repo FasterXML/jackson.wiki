@@ -8,6 +8,8 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1392](../../jackson-databind/issues/1392): Custom UnmodifiableSetMixin Fails in Jackson 2.7+ but works in Jackson 2.6
+
 ### Changes, other
 
 #### [JAXB Annotations](../../jackson-module-jaxb-annotations)
