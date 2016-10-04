@@ -12,6 +12,7 @@ Following fixes are to be included.
 * [#1384](../../jackson-databind/1384): `@JsonDeserialize(keyUsing = ...)` does not work correctly together with DefaultTyping.NON_FINAL
 * [#1385](../../jackson-databind/1385): Polymorphic type lost when using `@JsonValue`
 * [#1389](../../jackson-databind/1389): Problem with handling of multi-argument creator with Enums
+* [#1395](../../jackson-databind/1395): Problems deserializing primitive `long` field while using `TypeResolverBuilder`
 
 ### Changes, data formats
 
