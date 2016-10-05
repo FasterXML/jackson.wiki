@@ -27,7 +27,7 @@ Following fixes are to be included.
 
 #### [Guice](../../jackson-modules-base)
 
-* [#22](../../jackson-modules-base/issues/22): Allow use of Guice 4.x (still only require 3.x) #22
+* [#22](../../jackson-modules-base/issues/22): Allow use of Guice 4.x (still only require 3.x)
 
 #### [JAXB Annotations](../../jackson-module-jaxb-annotations)
 
@@ -35,4 +35,4 @@ Following fixes are to be included.
 
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
-* [#112](../../jackson-module-jsonSchema/issues/112): Update LinkDescriptionObject to remove redundant 'jsonSchema' property
+* [#112](../../jackson-module-jsonSchema/issues/112): Update `LinkDescriptionObject` to remove redundant 'jsonSchema' property
