@@ -8,10 +8,13 @@ Following fixes are to be included.
 
 #### [Databind](../../jackson-databind/)
 
+* [#466](../../jackson-databind/466): Jackson ignores Type information when raw return type is `BigDecimal` or `BigInteger`
+* [#1001](../../jackson-databind/1001): Parameter names module gets confused with delegate creator which is a static method
 * [#1383](../../jackson-databind/1383): Problem with `@JsonCreator` with 1-arg factory-method, implicit param names
 * [#1384](../../jackson-databind/1384): `@JsonDeserialize(keyUsing = ...)` does not work correctly together with DefaultTyping.NON_FINAL
 * [#1385](../../jackson-databind/1385): Polymorphic type lost when using `@JsonValue`
 * [#1389](../../jackson-databind/1389): Problem with handling of multi-argument creator with Enums
+* [#1392](../../jackson-databind/1392): Custom UnmodifiableSetMixin Fails in Jackson 2.7+ but works in Jackson 2.6
 * [#1395](../../jackson-databind/1395): Problems deserializing primitive `long` field while using `TypeResolverBuilder`
 
 ### Changes, data formats
