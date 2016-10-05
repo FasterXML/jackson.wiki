@@ -178,3 +178,12 @@ With that, `NON_DEFAULT` will have two modes:
 
 * [#80](../../jackson-module-jsonSchema/issues/80): Support `NumberFormat#multipleOf`
 * [#81](../../jackson-module-jsonSchema/issues/81): Deserialize `ArrayItems` and `JsonValueFormat` correctly
+
+### Changes, [Jackson-jr](../../jackson-jr)
+
+* [#28](../../jackson-jr/issues/28): Remove misspelled `JSON.Feature.USE_IS_SETTERS`
+* [#29](../../jackson-jr/issues/29): Add `JSON.Feature.WRITE_DATES_AS_TIMESTAMP`, enabling of which allows serialization of `java.util.Date` as long
+* [#30](../../jackson-jr/issues/30): Add initial version of jackson-jr - based Retrofit2 Converter
+* [#31](../../jackson-jr/issues/31): Fix failure writing UUID, URL and URI
+* [#34](../../jackson-jr/issues/34): Add basic read-only (immutable) tree model impementation (stree)
+
