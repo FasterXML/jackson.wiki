@@ -15,9 +15,9 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 
 ### Planned
 
-1. Per-property overwrite-vs-merge annotation/handling, to allow for merging of configuration information (for example) [#1050](https://github.com/FasterXML/jackson-databind/issues/1050)
-2. Ability to override handling of `null` for deserialization [#1269](https://github.com/FasterXML/jackson-databind/issues/1269)
-3. Aliases, to allow migration: alternate property id names to accept (but not write)
+1. Per-property overwrite-vs-merge annotation/handling, to allow for merging of configuration information (for example) [#1399](https://github.com/FasterXML/jackson-databind/issues/1399)
+2. Ability to override handling of `null` for deserialization [#1402](https://github.com/FasterXML/jackson-databind/issues/1402)
+3. Aliases, to allow migration: alternate property id names to accept (but not write) [#1029](https://github.com/FasterXML/jackson-databind/issues/1029)
 4. Non-blocking JSON/Smile parser?
 5. Rewrite of property/creator introspection code, to resolve most open issues wrt Creator auto-detection and name-detection
 6. Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`)
