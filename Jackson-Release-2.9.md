@@ -42,7 +42,10 @@ And possibly
 
 #### [Databind](../../jackson-databind)
 
-* [#888](../../jackson-databind/issues/888): #888: Allow specifying custom exclusion comparator via `@JsonInclude`, using `JsonInclude.Include.CUSTOM`
+* [#507](../../jackson-databind/issues/507): Support for default `@JsonView` for a class
+* [#888](../../jackson-databind/issues/888): Allow specifying custom exclusion comparator via `@JsonInclude`, using `JsonInclude.Include.CUSTOM`
+* [#1035](../../jackson-databind/issues/1035): `@JsonAnySetter` assumes key of `String`, does not consider declared type
+* [#1320](../../jackson-databind/issues/1320): Add `ObjectNode.put(String, BigInteger)`
 * [#1341](../../jackson-databind/issues/1341): `DeserializationFeature.FAIL_ON_MISSING_EXTERNAL_TYPE_ID_PROPERTY`
 * [#1356](../../jackson-databind/issues/1356): Differentiate between input and code exceptions on deserialization
 * [#1369](../../jackson-databind/issues/1369]): Improve `@JsonCreator` detection via `AnnotationIntrospector` by passing `MappingConfig`
