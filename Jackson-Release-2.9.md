@@ -4,6 +4,12 @@ Version 2.9 development has not yet been started, as of July 2016, but will star
 
 ## Changes: compatibility
 
+### `java.sql.Date`
+
+As per [databind#219](https://github.com/FasterXML/jackson-databind/issues/219) `java.sql.Date` will finally use same "timestamp-or-String" determination as `java.util.Date` and `java.util.Calendar`.
+This means that with vanilla, unchanged settings, values will be serialized as numeric timestamps.
+Note that the default String serialization will still default to `java.sql.Date.String()`, and not to default formatting `java.util.Date` uses.
+
 ## Major features of 2.9
 
 ### Implemented
