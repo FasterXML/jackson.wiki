@@ -23,6 +23,10 @@ Following fixes are to be included.
 
 * [#211](../../jackson-dataformat-xml/issues/211): Disable `SUPPORT_DTD` for `XMLInputFactory` unless explicitly overridden
 
+#### [YAML](../../jackson-dataformat-yaml)
+
+* [#77](../../jackson-dataformat-yaml/issues/77): Boolean-like content of string must never be unquoted
+
 ### Changes, other modules
 
 #### [Guice](../../jackson-modules-base)
