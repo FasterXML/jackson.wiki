@@ -15,7 +15,6 @@ Jackson 2.6
 
 * [#49](../../jackson-jr/issues/49): `ArrayIndexOutOfBoundsException` when parsing large Map
 
-
 ### Changes, other
 
 #### [JAXB Annotations](../../jackson-module-jaxb-annotations)
