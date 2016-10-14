@@ -10,6 +10,7 @@ Following fixes are to be included.
 
 * [#466](../../jackson-databind/466): Jackson ignores Type information when raw return type is `BigDecimal` or `BigInteger`
 * [#1001](../../jackson-databind/1001): Parameter names module gets confused with delegate creator which is a static method
+* [#1324](../../jackson-databind/1324): Boolean parsing with `StdDeserializer` is too slow with huge integer value
 * [#1383](../../jackson-databind/1383): Problem with `@JsonCreator` with 1-arg factory-method, implicit param names
 * [#1384](../../jackson-databind/1384): `@JsonDeserialize(keyUsing = ...)` does not work correctly together with DefaultTyping.NON_FINAL
 * [#1385](../../jackson-databind/1385): Polymorphic type lost when using `@JsonValue`
