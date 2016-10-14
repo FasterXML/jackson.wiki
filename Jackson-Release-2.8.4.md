@@ -27,6 +27,10 @@ Following fixes are to be included.
 
 * [#77](../../jackson-dataformat-yaml/issues/77): Boolean-like content of string must never be unquoted
 
+### Changes, [Jackson jr](../../jackson-jr)
+
+* [#49](../../jackson-jr/issues/49): `ArrayIndexOutOfBoundsException` when parsing large Map
+
 ### Changes, other modules
 
 #### [Guice](../../jackson-modules-base)
