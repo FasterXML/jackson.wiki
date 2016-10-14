@@ -8,7 +8,13 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind)
 
-* [#1392](../../jackson-databind/issues/1392): Custom UnmodifiableSetMixin Fails in Jackson 2.7+ but works in Jackson 2.6
+* [#1392](../../jackson-databind/issues/1392): Custom UnmodifiableSetMixin Fails in Jackson 2.7+ but works in 
+Jackson 2.6
+
+### Changes, [Jackson jr](../../jackson-jr)
+
+* [#49](../../jackson-jr/issues/49): `ArrayIndexOutOfBoundsException` when parsing large Map
+
 
 ### Changes, other
 
