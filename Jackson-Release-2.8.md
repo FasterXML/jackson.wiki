@@ -302,6 +302,17 @@ but due to schedule, only (1) was initially included. 2.8 does include (2), but 
 
 ### Changes, data formats
 
+#### [CBOR](../../jackson-dataformats-binary)
+
+* [#16](../../jackson-dataformats-binary/issues/16): Implement `JsonGenerator.writeArray()` methods added in `jackson-core`
+* [#17](../../jackson-dataformats-binary/issues/17): Support parsing of `BigInteger`, `BigDecimal`, not just generating
+* [#18](../../jackson-dataformats-binary/issues/18): Fail to report error for trying to write field name outside Object (root level)
+* [#24](../../jackson-dataformats-binary/issues/24): Incorrect coercion for int-valued Map keys to String
+
+#### [Smile](../../jackson-dataformats-binary)
+
+* [#](../../jackson-dataformats-binary/issues/19): Fail to report error for trying to write field name outside Object (root level)
+
 #### [XML](../jackson-dataformat-xml)
 
 * [#196](../jackson-dataformat-xml/issues/196): Mixed content not supported if there are child elements
