@@ -10,4 +10,4 @@ Following fixes are to be included.
 
 #### [CBOR](../../jackson-dataformats-binary)
 
-* [#](../../jackson-dataformats-binary/issues/): 
+* [#31](../../jackson-dataformats-binary/issues/31): Exception serializing `double[][]`
