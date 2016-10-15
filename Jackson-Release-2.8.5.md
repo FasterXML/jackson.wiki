@@ -4,7 +4,9 @@ Following fixes are to be included.
 
 ### Changes, core
 
-#### [Streaming](../../jackson-core/)
+#### [Databind](../../jackson-databind/)
+
+* [#](../../jackson-databind/issues/)
 
 ### Changes, data formats
 
