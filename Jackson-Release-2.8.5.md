@@ -7,3 +7,7 @@ Following fixes are to be included.
 #### [Streaming](../../jackson-core/)
 
 ### Changes, data formats
+
+#### [CBOR](../../jackson-dataformats-binary)
+
+* [#](../../jackson-dataformats-binary/issues/): 
