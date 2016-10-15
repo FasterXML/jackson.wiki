@@ -261,9 +261,9 @@ but due to schedule, only (1) was initially included. 2.8 does include (2), but 
 
 #### [Databind](../../jackson-databind)
 
-* [#621](../../jackson-dat* [#](../../jackson-core/issues/): 
-abind/issues/621): Allow definition of "ignorable types" without annotation (using
+* [#621](../../jackson-databind/issues/621]: Allow definition of "ignorable types" without annotation (using
   `Mapper.configOverride(type).setIsIgnoredType(true)`
+* [#867](../../jackson-databind/issues/867): Support `SerializationFeature.WRITE_EMPTY_JSON_ARRAYS` for `JsonNode`
 * [#903](../../jackson-databind/issues/903): Add `JsonGenerator` reference to `SerializerProvider`
 * [#931](../../jackson-databind/issues/931): Add new method in `Deserializers.Base` to support `ReferenceType`
 * [#960](../../jackson-databind/issues/960): `@JsonCreator` not working on a factory with no arguments for an enum type
@@ -299,6 +299,18 @@ abind/issues/621): Allow definition of "ignorable types" without annotation (usi
 
 * [#83](../../jackson-datatype-joda/issues/83): `WRITE_DATES_WITH_ZONE_ID` feature not working when applied on `@JsonFormat` annotation
 * [#87](../../jackson-datatype-joda/issues/87): Add support for `JsonFormat.Feature.ADJUST_DATES_TO_CONTEXT_TIME_ZONE`
+
+### Changes, data formats
+
+#### [XML](../jackson-dataformat-xml)
+
+* [#196](../jackson-dataformat-xml/issues/196): Mixed content not supported if there are child elements
+
+#### [YAML](../jackson-dataformat-yaml)
+
+* [#31](../jackson-dataformat-yaml/issues/31): SnakeYAML is shaded and pulled in transitively)
+* [#60](../jackson-dataformat-yaml/issues/60): YAML serializer reports wrong exception
+
 
 ### Changes, [Jackson jr](../../jackson-jr)
 
