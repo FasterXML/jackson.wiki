@@ -6,7 +6,7 @@ Following fixes are to be included.
 
 #### [Databind](../../jackson-databind/)
 
-* [#](../../jackson-databind/issues/)
+* [#1417](../../jackson-databind/issues/1417): Further issues with `@JsonInclude` with `NON_DEFAULT`
 
 ### Changes, data formats
 
