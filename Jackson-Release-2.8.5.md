@@ -13,3 +13,9 @@ Following fixes are to be included.
 #### [CBOR](../../jackson-dataformats-binary)
 
 * [#31](../../jackson-dataformats-binary/issues/31): Exception serializing `double[][]`
+
+### Changes, other modules
+
+#### [JSON Schema](../../jackson-module-jsonSchema)
+
+* [#117](../../jackson-module-jsonSchema/issues/117): Deserialisation of enums does not respect ordering
