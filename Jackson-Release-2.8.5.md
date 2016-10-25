@@ -14,6 +14,11 @@ Following fixes are to be included.
 
 * [#31](../../jackson-dataformats-binary/issues/31): Exception serializing `double[][]`
 
+### Changes, [JAX-RS](../../jackson-jaxrs-providers)
+
+* [#91](../../jackson-jaxrs-providers/issues/91): Implemented dynamic selection of `NoContentException` to try to
+support JAX-RS 1.x
+
 ### Changes, other modules
 
 #### [JSON Schema](../../jackson-module-jsonSchema)
