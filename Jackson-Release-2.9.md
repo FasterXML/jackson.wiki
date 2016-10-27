@@ -30,6 +30,7 @@ Note that the default String serialization will still default to `java.sql.Date.
 7. Allow pre-defining Object Ids; pluggable Object Id converters? [#693](https://github.com/FasterXML/jackson-databind/issues/693)
 8. "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
 9. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type.
+10. `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification")
 
 And possibly
 
