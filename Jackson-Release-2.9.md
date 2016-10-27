@@ -16,21 +16,22 @@ Note that the default String serialization will still default to `java.sql.Date.
 
 1. Add separate exception type for "pojo configuration problem" (`InvalidDefinitionException`), distinct from "json input" problem; in general to distinguish between bad configuration (server-side issue) and bad data (client issue) [#1356](https://github.com/FasterXML/jackson-databind/issues/1356)
 2. Per-property custom serialization inclusion (`@JsonInclude(value=Include.CUSTOM, valueFilter=MyExcluder.class`) [#888](https://github.com/FasterXML/jackson-databind/issues/888)
+3. Per-property overwrite-vs-merge annotation/handling, to allow for merging of configuration information (for example) [#1399](https://github.com/FasterXML/jackson-databind/issues/1399)
+    * note: on-going work to increase coverage; some types (arrays, tree nodes) not yet supported
 
 ### Under construction
 
 ### Planned
 
-1. Per-property overwrite-vs-merge annotation/handling, to allow for merging of configuration information (for example) [#1399](https://github.com/FasterXML/jackson-databind/issues/1399)
-2. Ability to override handling of `null` for deserialization [#1402](https://github.com/FasterXML/jackson-databind/issues/1402)
-3. Aliases, to allow migration: alternate property id names to accept (but not write) [#1029](https://github.com/FasterXML/jackson-databind/issues/1029)
-4. Non-blocking JSON/Smile parser?
-5. Rewrite of property/creator introspection code, to resolve most open issues wrt Creator auto-detection and name-detection
-6. Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](ttps://github.com/FasterXML/jackson-databind/issues/1296)
-7. Allow pre-defining Object Ids; pluggable Object Id converters? [#693](https://github.com/FasterXML/jackson-databind/issues/693)
-8. "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
+1. Ability to override handling of `null` for deserialization [#1402](https://github.com/FasterXML/jackson-databind/issues/1402)
+2. Aliases, to allow migration: alternate property id names to accept (but not write) [#1029](https://github.com/FasterXML/jackson-databind/issues/1029)
+3. Allow pre-defining Object Ids; pluggable Object Id converters? [#693](https://github.com/FasterXML/jackson-databind/issues/693)
+4. `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification")
+5. "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
+6. Non-blocking JSON/Smile parser?
+7. Rewrite of property/creator introspection code, to resolve most open issues wrt Creator auto-detection and name-detection
+8. Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](ttps://github.com/FasterXML/jackson-databind/issues/1296)
 9. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type.
-10. `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification")
 
 And possibly
 
@@ -58,6 +59,7 @@ And possibly
 * [#1356](../../jackson-databind/issues/1356): Differentiate between input and code exceptions on deserialization
 * [#1369](../../jackson-databind/issues/1369]): Improve `@JsonCreator` detection via `AnnotationIntrospector` by passing `MappingConfig`
 * [#1371](../../jackson-databind/issues/1371): Add `MapperFeature.INFER_CREATOR_FROM_CONSTRUCTOR_PROPERTIES` to allow disabling use of `@CreatorProperties` as explicit `@JsonCreator` equivalent
+* [#1399](../../jackson-databind/issues/1399): Add support for `@JsonSetter(merge=OptBoolean.TRUE`) to allow "deep update"
 
 ### Changes, data formats
 
