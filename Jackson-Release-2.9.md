@@ -47,6 +47,7 @@ And possibly
 #### [Annotations](../../jackson-annotations)
 
 * [#103](../../jackson-annotations/issues/103): Add `JsonInclude.Include.CUSTOM`, properties for specifying filter(s) to use
+* [#104](../../jackson-annotations/issues/104): Add new properties in `@JsonSetter`: `merge`, `null`/`contentNulls`
 
 #### [Databind](../../jackson-databind)
 
