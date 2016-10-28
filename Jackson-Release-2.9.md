@@ -30,8 +30,8 @@ Note that the default String serialization will still default to `java.sql.Date.
 5. "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
 6. Non-blocking JSON/Smile parser?
 7. Rewrite of property/creator introspection code, to resolve most open issues wrt Creator auto-detection and name-detection
-8. Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](ttps://github.com/FasterXML/jackson-databind/issues/1296)
-9. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type.
+8. Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](https://github.com/FasterXML/jackson-databind/issues/1296)
+9. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type. [#789](https://github.com/FasterXML/jackson-databind/issues/789)
 
 And possibly
 
