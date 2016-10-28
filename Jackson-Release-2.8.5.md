@@ -14,6 +14,12 @@ Following fixes are to be included.
 
 * [#31](../../jackson-dataformats-binary/issues/31): Exception serializing `double[][]`
 
+### Changes, datatypes
+
+#### [Guava](../../jackson-datatypes-collections)
+
+* [#6](../../jackson-datatypes-collections/issues/6): (further fixes to earlier incomplete fix) `Multimap` does not support `DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY`
+
 ### Changes, [JAX-RS](../../jackson-jaxrs-providers)
 
 * [#91](../../jackson-jaxrs-providers/issues/91): Implemented dynamic selection of `NoContentException` to try to
