@@ -36,7 +36,7 @@ Note that the default String serialization will still default to `java.sql.Date.
 And possibly
 
 * Protobuf: Schema building by hand
-* Comma-separated "ints in a String"
+* Comma-separated "ints in a String" [#1242](https://github.com/FasterXML/jackson-databind/issues/1242)
 
 -----
 
