@@ -10,6 +10,9 @@ Following fixes will be included.
 
 * [#1392](../../jackson-databind/issues/1392): Custom UnmodifiableSetMixin Fails in Jackson 2.7+ but works in 
 Jackson 2.6
+* [#1411](../../jackson-databind/issues/1411): MapSerializer._orderEntries should check for null keys
+* [#1432](../../jackson-databind/issues/1432): Off by 1 bug in PropertyValueBuffer
+* [#1439](../../jackson-databind/issues/1439): NPE when using with filter id, serializing `java.util.Map` types
 
 ### Changes, [Jackson jr](../../jackson-jr)
 
