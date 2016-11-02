@@ -7,6 +7,7 @@ Following fixes are to be included.
 #### [Databind](../../jackson-databind/)
 
 * [#1417](../../jackson-databind/issues/1417): Further issues with `@JsonInclude` with `NON_DEFAULT`
+* [#1439](../../jackson-databind/issues/1439): NPE when using with filter id, serializing `java.util.Map` types
 
 ### Changes, data formats
 
