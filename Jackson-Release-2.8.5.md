@@ -10,6 +10,7 @@ Following fixes are to be included.
 * [#1429](../../jackson-databind/issues/1429): `StdKeyDeserializer` can erroneously use a static factory method with more than one argument
 * [#1432](../../jackson-databind/issues/1432): Off by 1 bug in `PropertyValueBuffer`
 * [#1439](../../jackson-databind/issues/1439): NPE when using with filter id, serializing `java.util.Map` types
+* [#1441](../../jackson-databind/issues/1441): Failure with custom Enum key deserializer, polymorphic types
 
 ### Changes, data formats
 
