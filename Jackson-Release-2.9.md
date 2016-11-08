@@ -68,3 +68,9 @@ And possibly
 #### [YAML](../../jackson-dataformat-yaml)
 
 * [#76](../../jackson-dataformat-yaml/issues/76): Add `YAMLGenerator.Feature.LITERAL_BLOCK_STYLE` for String output
+
+### Changes, other modules
+
+#### [JSON Schema](../../jackson-module-jsonSchema)
+
+* [#119](../../jackson-module-jsonSchema/issues/119): `dependencies` property should not be an Array but Object
