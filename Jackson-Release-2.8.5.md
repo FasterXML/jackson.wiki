@@ -21,6 +21,10 @@ Following fixes are to be included.
 
 * [#31](../../jackson-dataformats-binary/issues/31): Exception serializing `double[][]`
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#213](../../jackson-dataformat-xml/issues/213) `XmlSerializerProvider` does not use `withRootName` config for JSON `null`
+
 ### Changes, datatypes
 
 #### [Guava](../../jackson-datatypes-collections)
