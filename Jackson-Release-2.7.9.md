@@ -1,4 +1,4 @@
-Patch version of [2.7](Jackson Release 2.7), not yet released (as of 27-Sep-2016).
+Patch version of [2.7](Jackson Release 2.7), not yet released (as of Nov 2016).
 
 Following fixes will be included.
 
@@ -13,6 +13,7 @@ Jackson 2.6
 * [#1411](../../jackson-databind/issues/1411): MapSerializer._orderEntries should check for null keys
 * [#1432](../../jackson-databind/issues/1432): Off by 1 bug in PropertyValueBuffer
 * [#1439](../../jackson-databind/issues/1439): NPE when using with filter id, serializing `java.util.Map` types
+* [#1456](../../jackson-databind/issues/1456): `TypeFactory` type resolution broken in 2.7 for generic types when using `constructType` with context
 
 ### Changes, [Jackson jr](../../jackson-jr)
 
