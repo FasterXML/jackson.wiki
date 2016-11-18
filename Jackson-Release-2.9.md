@@ -52,6 +52,7 @@ And possibly
 #### [Databind](../../jackson-databind)
 
 * [#219](../../jackson-databind/issues/219): `SqlDateSerializer` does not obey `SerializationConfig.Feature.WRITE_DATES_AS_TIMESTAMPS`
+* [#476](../../jackson-databind/issues/476): Allow "Serialize as POJO" using `@JsonFormat(shape=Shape.OBJECT)` class annotation
 * [#507](../../jackson-databind/issues/507): Support for default `@JsonView` for a class
 * [#888](../../jackson-databind/issues/888): Allow specifying custom exclusion comparator via `@JsonInclude`, using `JsonInclude.Include.CUSTOM`
 * [#1035](../../jackson-databind/issues/1035): `@JsonAnySetter` assumes key of `String`, does not consider declared type
