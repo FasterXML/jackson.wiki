@@ -62,6 +62,7 @@ And possibly
 * [#1356](../../jackson-databind/issues/1356): Differentiate between input and code exceptions on deserialization
 * [#1369](../../jackson-databind/issues/1369]): Improve `@JsonCreator` detection via `AnnotationIntrospector` by passing `MappingConfig`
 * [#1371](../../jackson-databind/issues/1371): Add `MapperFeature.INFER_CREATOR_FROM_CONSTRUCTOR_PROPERTIES` to allow disabling use of `@CreatorProperties` as explicit `@JsonCreator` equivalent
+* [#1376](../../jackson-databind/issues/1376): Add ability to disable JsonAnySetter/JsonAnyGetter via mixin
 * [#1399](../../jackson-databind/issues/1399): Add support for `@JsonSetter(merge=OptBoolean.TRUE`) to allow "deep update"
 * [#1406](../../jackson-databind/issues/1406): `ObjectMapper.readTree()` methods do not return `null` on end-of-input
 * [#1428](../../jackson-databind/issues/1428): Allow `@JsonValue` on a field, not just getter
