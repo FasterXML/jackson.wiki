@@ -4,6 +4,10 @@ Following fixes will be included.
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#335](../../jackson-core/issues/335): Missing exception for invalid last character of base64 string to decode using `Base64Variant.decode()`
+
 #### [Databind](../../jackson-databind/)
 
 * [#1453](../../jackson-databind/issues/1453): `UntypedObjectDeserializer` does not retain `float` type (over `double`)
