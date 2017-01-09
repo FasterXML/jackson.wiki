@@ -15,6 +15,7 @@ Following fixes will be included.
 * [#1425](../../jackson-databind/issues/1425): `JsonNode.binaryValue()` ignores illegal character if it's the last one
 * [#1453](../../jackson-databind/issues/1453): `UntypedObjectDeserializer` does not retain `float` type (over `double`)
 * [#1456](../../jackson-databind/issues/1456): `TypeFactory` type resolution broken in 2.7 for generic types when using `constructType` with context
+* [#1476](../../jackson-databind/issues/1476): Wrong constructor picked up when deserializing object
 
 ### Changes, datatypes
 
