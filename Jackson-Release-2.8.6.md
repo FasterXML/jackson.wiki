@@ -17,6 +17,12 @@ Following fixes will be included.
 * [#1456](../../jackson-databind/issues/1456): `TypeFactory` type resolution broken in 2.7 for generic types when using `constructType` with context
 * [#1476](../../jackson-databind/issues/1476): Wrong constructor picked up when deserializing object
 
+### Changes, dataformats
+
+#### [YAML](../../jackson-dataformat-yaml)
+
+* [#80](../../jackson-dataformat-yaml/issues/80): Fix UTF8Writer when used in same thread
+
 ### Changes, datatypes
 
 #### [Hibernate](../../jackson-datatype-hibernate)
