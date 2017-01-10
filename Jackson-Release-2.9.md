@@ -82,6 +82,12 @@ Some things that we are aware of but that very likely get postponed:
 
 ### Changes, data formats
 
+#### [CSV](../../jackson-dataformat-csv)
+
+* [#127](../../jackson-dataformat-csv/issues/127): Add `CsvGenerator.Feature.ALWAYS_QUOTE_EMPTY_STRINGS` to allow forced quoting of empty Strings
+* [#130](../../jackson-dataformat-csv/issues/130): Add fluent addColumns operation to CsvSchema.Builder
+* [#139](../../jackson-dataformat-csv/issues/139): Add `CsvParser.Feature.ALLOW_TRAILING_COMMA` to allow enforcing strict handling
+
 #### [YAML](../../jackson-dataformat-yaml)
 
 * [#76](../../jackson-dataformat-yaml/issues/76): Add `YAMLGenerator.Feature.LITERAL_BLOCK_STYLE` for String output
