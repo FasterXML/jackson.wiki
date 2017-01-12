@@ -1,6 +1,8 @@
-Patch version of [2.8](Jackson Release 2.8), not yet released.
+Patch version of [2.8](Jackson Release 2.8), released Jan 12, 2017.
 
-Following fixes will be included.
+* with exception of Scala module, which is to follow at a later point (apologies for delay)
+
+Following fixes are included.
 
 ### Changes, core
 
