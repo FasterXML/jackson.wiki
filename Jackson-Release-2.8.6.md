@@ -6,6 +6,7 @@ Following fixes will be included.
 
 #### [Streaming](../../jackson-core)
 
+* [#322](../../jackson-core/issues/322): Trim tokens in error messages to 256 byte to prevent attacks
 * [#335](../../jackson-core/issues/335): Missing exception for invalid last character of base64 string to decode using `Base64Variant.decode()`
 
 #### [Databind](../../jackson-databind/)
