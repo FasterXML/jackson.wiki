@@ -77,6 +77,7 @@ Some things that we are aware of but that very likely get postponed:
 * [#1376](../../jackson-databind/issues/1376): Add ability to disable JsonAnySetter/JsonAnyGetter via mixin
 * [#1399](../../jackson-databind/issues/1399): Add support for `@JsonSetter(merge=OptBoolean.TRUE`) to allow "deep update"
 * [#1406](../../jackson-databind/issues/1406): `ObjectMapper.readTree()` methods do not return `null` on end-of-input
+* [#1407](../../jackson-databind/issues/1407): `@JsonFormat.pattern` is ignored for `java.sql.Date` valued properties
 * [#1428](../../jackson-databind/issues/1428): Allow `@JsonValue` on a field, not just getter
 * [#1454](../../jackson-databind/issues/1454): Support `@JsonFormat.lenient` for `java.util.Date`, `java.util.Calendar`
 
