@@ -9,7 +9,7 @@ Beyond initial 2.8.0 (described here), following patch releases have been made o
 * [2.8.3](Jackson-Release-2.8.3) (18-Sep-2016)
 * [2.8.4](Jackson-Release-2.8.4) (14-Oct-2016)
 * [2.8.5](Jackson-Release-2.8.5) (14-Nov-2016)
-* [2.8.6](Jackson-Release-2.8.6) (not yet released)
+* [2.8.6](Jackson-Release-2.8.6) (12-Jan-2017)
 
 ## New Modules, status changes
 
