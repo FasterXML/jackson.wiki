@@ -4,4 +4,6 @@ Following fixes will be included.
 
 ### Changes, core
 
-#### [Streaming](../../jackson-core)
+#### [Databind](../../jackson-databind)
+
+* [#1317](../../jackson-databind/issues/1317): '@JsonIgnore' annotation not working with creator properties, serialization
