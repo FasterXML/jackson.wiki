@@ -7,3 +7,11 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#1317](../../jackson-databind/issues/1317): '@JsonIgnore' annotation not working with creator properties, serialization
+
+### Changes, dataformats
+
+#### [Avro](../../jackson-dataformats-binary)
+
+* [#35](../../jackson-dataformats-binary/issues/35): Serialization of multiple objects (`SequenceWriter`)
+* [#38](../../jackson-dataformats-binary/issues/38): Deserialization of multiple (root) values from Avro
+
