@@ -18,6 +18,11 @@ Jackson 2.6
 
 ### Changes, dataformats
 
+#### [Avro](../../jackson-dataformat-avro)
+
+* Support multiple root-level value writes (via `SequenceWriter`)
+* Support multiple root-level value reads (via `MappingIterator`)
+
 #### [YAML](../../jackson-dataformat-yaml)
 
 * [#80](../../jackson-dataformat-yaml/issues/80): Fix UTF8Writer when used in same thread
