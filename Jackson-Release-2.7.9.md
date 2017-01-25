@@ -15,6 +15,7 @@ Jackson 2.6
 * [#1439](../../jackson-databind/issues/1439): NPE when using with filter id, serializing `java.util.Map` types
 * [#1456](../../jackson-databind/issues/1456): `TypeFactory` type resolution broken in 2.7 for generic types when using `constructType` with context
 * [#1476](../../jackson-databind/issues/1476): Wrong constructor picked up when deserializing object
+* [#1506](../../jackson-databind/issues/1506): Missing `KeyDeserializer` for `CharSequence`
 
 ### Changes, dataformats
 
