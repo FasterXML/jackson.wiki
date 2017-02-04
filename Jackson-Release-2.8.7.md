@@ -8,7 +8,8 @@ Following fixes will be included.
 
 * [#935](../../jackson-databind/issues/935): `@JsonProperty(access = Access.READ_ONLY)` - unexpected behaviour
 * [#1317](../../jackson-databind/issues/1317): '@JsonIgnore' annotation not working with creator properties, serialization
-* [#1367](../../jackson-databind/issues/1367): No Object Id found for an instance when using `@ConstructorProperties`* [#1506](../../jackson-databind/issues/1506): Missing `KeyDeserializer` for `CharSequence`
+* [#1367](../../jackson-databind/issues/1367): No Object Id found for an instance when using `@ConstructorProperties`
+* [#1506](../../jackson-databind/issues/1506): Missing `KeyDeserializer` for `CharSequence`
 * [#1505](../../jackson-databind/issues/1505): `@JsonEnumDefaultValue` should take precedence over `DeserializationFeature.FAIL_ON_NUMBERS_FOR_ENUMS`
 
 ### Changes, dataformats
