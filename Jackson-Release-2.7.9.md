@@ -8,6 +8,7 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1367](../../jackson-databind/issues/1367): No Object Id found for an instance when using `@ConstructorProperties`
 * [#1392](../../jackson-databind/issues/1392): Custom UnmodifiableSetMixin Fails in Jackson 2.7+ but works in 
 Jackson 2.6
 * [#1411](../../jackson-databind/issues/1411): MapSerializer._orderEntries should check for null keys
