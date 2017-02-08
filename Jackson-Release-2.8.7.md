@@ -19,3 +19,9 @@ Following fixes will be included.
 * [#35](../../jackson-dataformats-binary/issues/35): Serialization of multiple objects (`SequenceWriter`)
 * [#38](../../jackson-dataformats-binary/issues/38): Deserialization of multiple (root) values from Avro
 * [#39](../../jackson-dataformats-binary/issues/39): Problem decoding Maps with union values
+
+### Changes, datatypes
+
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#102](../../jackson-datatype-hibernate/issues/102): `NoSuchMethodException` with Hibernate 5.2
