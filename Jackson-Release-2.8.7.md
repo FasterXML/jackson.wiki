@@ -16,6 +16,7 @@ Following fixes will be included.
 
 #### [Avro](../../jackson-dataformats-binary)
 
+* [#34](../../jackson-dataformats-binary/issues/34): Reading Avro with specified reader and writer schemas
 * [#35](../../jackson-dataformats-binary/issues/35): Serialization of multiple objects (`SequenceWriter`)
 * [#38](../../jackson-dataformats-binary/issues/38): Deserialization of multiple (root) values from Avro
 * [#39](../../jackson-dataformats-binary/issues/39): Problem decoding Maps with union values
