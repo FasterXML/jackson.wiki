@@ -21,6 +21,11 @@ Following fixes will be included.
 * [#38](../../jackson-dataformats-binary/issues/38): Deserialization of multiple (root) values from Avro
 * [#39](../../jackson-dataformats-binary/issues/39): Problem decoding Maps with union values
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#220](../../jackson-dataformat-xml/issues/220): Avoid root-level wrapping for Map-like types, not just Maps
+* [#222](../../jackson-dataformat-xml/issues/222): `DefaultXmlPrettyPrinter` indentation configuration not preserved
+
 ### Changes, datatypes
 
 #### [Hibernate](../../jackson-datatype-hibernate)
