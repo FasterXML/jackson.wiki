@@ -82,6 +82,10 @@ Some things that we are aware of but that very likely get postponed:
 
 ### Changes, data formats
 
+#### [Avro](../../jackson-dataformats-binary)
+
+* [#15](../../jackson-dataformats-binary/issues/15: Add a way to produce "file" style Avro output
+
 #### [CSV](../../jackson-dataformat-csv)
 
 * [#127](../../jackson-dataformat-csv/issues/127): Add `CsvGenerator.Feature.ALWAYS_QUOTE_EMPTY_STRINGS` to allow forced quoting of empty Strings
