@@ -88,6 +88,11 @@ Some things that we are aware of but that very likely get postponed:
 * [#130](../../jackson-dataformat-csv/issues/130): Add fluent addColumns operation to CsvSchema.Builder
 * [#139](../../jackson-dataformat-csv/issues/139): Add `CsvParser.Feature.ALLOW_TRAILING_COMMA` to allow enforcing strict handling
 
+#### [Properties](../../jackson-dataformat-properties)
+
+* [#3](../../jackson-dataformat-properties/issues/3): Write into `Properties` instance (factory, mapper) using `JavaPropsMapper.writeValue()` with `Properties` and `JavaPropsMapper.writeValueAsProperties()`
+* [#4](../../jackson-dataformat-properties/issues/4): Allow binding from `Properties` instance
+
 #### [YAML](../../jackson-dataformat-yaml)
 
 * [#76](../../jackson-dataformat-yaml/issues/76): Add `YAMLGenerator.Feature.LITERAL_BLOCK_STYLE` for String output
