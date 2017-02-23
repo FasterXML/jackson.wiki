@@ -59,6 +59,14 @@ Some things that we are aware of but that very likely get postponed:
 * [#103](../../jackson-annotations/issues/103): Add `JsonInclude.Include.CUSTOM`, properties for specifying filter(s) to use
 * [#104](../../jackson-annotations/issues/104): Add new properties in `@JsonSetter`: `merge`, `null`/`contentNulls`
 
+#### [Streaming](../../jackson-core)
+
+* [#17](../../jackson-core/issues/17): Add 'JsonGenerator.writeString(Reader r, int charLength)'
+* [#312](../../jackson-core/issues/312): Add `JsonProcessingException.clearLocation()` to allow clearing possibly security-sensitive information
+* [#323](../../jackson-core/issues/323): Add `JsonParser.ALLOW_TRAILING_COMMA` to work for Arrays and Objects
+* [#325](../../jackson-core/issues/325): `DataInput` backed parser should handle `EOFException` at end of doc
+* [#340](../../jackson-core/issues/340): Make `WriterBasedJsonGenerator` non-final
+
 #### [Databind](../../jackson-databind)
 
 * [#219](../../jackson-databind/issues/219): `SqlDateSerializer` does not obey `SerializationConfig.Feature.WRITE_DATES_AS_TIMESTAMPS`
