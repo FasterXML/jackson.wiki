@@ -13,6 +13,8 @@ Beyond initial 2.8.0 (described here), following patch releases have been made o
 * [2.8.7](Jackson-Release-2.8.7) (21-Feb-2017)
 * [2.8.8](Jackson-Release-2.8.8) (not yet released)
 
+Branch is currently open and new patches are expected to be released.
+
 ## New Modules, status changes
 
 ### Dataformat: Java Properties
