@@ -97,7 +97,7 @@ Some things that we are aware of but that very likely get postponed:
 
 #### [Avro](../../jackson-dataformats-binary)
 
-* [#15](../../jackson-dataformats-binary/issues/15: Add a way to produce "file" style Avro output
+* [#15](../../jackson-dataformats-binary/issues/15): Add a way to produce "file" style Avro output
 
 #### [CSV](../../jackson-dataformat-csv)
 
