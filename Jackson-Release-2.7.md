@@ -21,6 +21,8 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 * [2.7.8](Jackson-Release-2.7.8) (26-Sep-2016)
 * [2.7.9](Jackson-Release-2.7.9) (04-Feb-2017)
 
+At this point branch is still officially open, but it is not clear whether further general patches (that is, unified 2.7.10) will be made. Micro-patches (2.7.9.1) are possible for critical fixes.
+
 ## Changes: compatibility
 
 Starting with 2.7, JDK baseline will be Java 7 / JDK 7, with following exceptions:
