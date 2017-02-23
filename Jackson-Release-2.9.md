@@ -58,6 +58,11 @@ Some things that we are aware of but that very likely get postponed:
 
 * [#103](../../jackson-annotations/issues/103): Add `JsonInclude.Include.CUSTOM`, properties for specifying filter(s) to use
 * [#104](../../jackson-annotations/issues/104): Add new properties in `@JsonSetter`: `merge`, `null`/`contentNulls`
+* [#105](../../jackson-annotations/issues/105): Add `@JsonFormat.lenient` to allow configuring lenience of date/time deserializers
+* [#108](../../jackson-annotations/issues/108): Allow `@JsonValue` on fields
+* [#109](../../jackson-annotations/issues/109): Add `enabled` for `@JsonAnyGetter`, `@JsonAnySetter`, to allow disabling via mix-ins
+* [#113](../../jackson-annotations/issues/113): Add `@JsonMerge` to support (deep) merging of properties
+* Allow use of `@JsonView` on classes, to specify Default View to use on non-annotated properties.
 
 #### [Streaming](../../jackson-core)
 
