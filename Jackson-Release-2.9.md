@@ -71,6 +71,7 @@ Some things that we are aware of but that very likely get postponed:
 * [#323](../../jackson-core/issues/323): Add `JsonParser.ALLOW_TRAILING_COMMA` to work for Arrays and Objects
 * [#325](../../jackson-core/issues/325): `DataInput` backed parser should handle `EOFException` at end of doc
 * [#340](../../jackson-core/issues/340): Make `WriterBasedJsonGenerator` non-final
+* [#356](../../jackson-core/issues/356): Improve indication of "source reference" in `JsonLocation` wrt `byte[]`,`char[]`
 
 #### [Databind](../../jackson-databind)
 
