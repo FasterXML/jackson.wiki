@@ -62,6 +62,7 @@ Some things that we are aware of but that very likely get postponed:
 * [#108](../../jackson-annotations/issues/108): Allow `@JsonValue` on fields
 * [#109](../../jackson-annotations/issues/109): Add `enabled` for `@JsonAnyGetter`, `@JsonAnySetter`, to allow disabling via mix-ins
 * [#113](../../jackson-annotations/issues/113): Add `@JsonMerge` to support (deep) merging of properties
+* [#116](../../jackson-annotations/issues/116): Add `@JsonAlias` annotation to allow specifying alternate names for a property
 * Allow use of `@JsonView` on classes, to specify Default View to use on non-annotated properties.
 
 #### [Streaming](../../jackson-core)
