@@ -38,6 +38,7 @@ And possibly
 * Protobuf: Schema building by hand
 * Comma-separated "ints in a String" [#1242](https://github.com/FasterXML/jackson-databind/issues/1242)
 * Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](https://github.com/FasterXML/jackson-databind/issues/1296)
+* Low-level `String` post-processor? [jackson-core#355](https://github.com/FasterXML/jackson-core/issues/355)
 
 ## Changes likely to be postponed
 
