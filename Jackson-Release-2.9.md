@@ -19,26 +19,26 @@ Note that the default String serialization will still default to `java.sql.Date.
 3. Per-property overwrite-vs-merge annotation/handling, to allow for merging of configuration information (for example) [#1399](https://github.com/FasterXML/jackson-databind/issues/1399)
     * note: on-going work to increase coverage; some types (arrays, tree nodes) not yet supported
 4. Ability to override handling of `null` for deserialization [#1402](https://github.com/FasterXML/jackson-databind/issues/1402)
+5. Aliases, to allow migration: alternate property id names to accept (but not write) [#1029](https://github.com/FasterXML/jackson-databind/issues/1029)
 
 ### Under construction
 
-1. Aliases, to allow migration: alternate property id names to accept (but not write) [#1029](https://github.com/FasterXML/jackson-databind/issues/1029)
+1. `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification")
 
 ### Planned
 
-1. `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification")
+1. Ability to force "inject-only" variant of `@JacksonInject` [#1381](https://github.com/FasterXML/jackson-databind/issues/1381) -- also solves a few related issues wrt un-deserializable injectable values (which are common)
 2. Non-blocking JSON/Smile parser?
-3. Ability to force "inject-only" variant of `@JacksonInject` [#1381](https://github.com/FasterXML/jackson-databind/issues/1381) -- also solves a few related issues wrt un-deserializable injectable values (which are common)
-4. Allow pre-defining Object Ids; pluggable Object Id converters? [#693](https://github.com/FasterXML/jackson-databind/issues/693)
-5. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type. [#789](https://github.com/FasterXML/jackson-databind/issues/789)
-6. "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
+3. Allow pre-defining Object Ids; pluggable Object Id converters? [#693](https://github.com/FasterXML/jackson-databind/issues/693)
+4. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type. [#789](https://github.com/FasterXML/jackson-databind/issues/789)
+5. Low-level `String` post-processor? [jackson-core#355](https://github.com/FasterXML/jackson-core/issues/355)
 
 And possibly
 
 * Protobuf: Schema building by hand
 * Comma-separated "ints in a String" [#1242](https://github.com/FasterXML/jackson-databind/issues/1242)
 * Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](https://github.com/FasterXML/jackson-databind/issues/1296)
-* Low-level `String` post-processor? [jackson-core#355](https://github.com/FasterXML/jackson-core/issues/355)
+* "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
 
 ## Changes likely to be postponed
 
@@ -81,6 +81,7 @@ Some things that we are aware of but that very likely get postponed:
 * [#476](../../jackson-databind/issues/476): Allow "Serialize as POJO" using `@JsonFormat(shape=Shape.OBJECT)` class annotation
 * [#507](../../jackson-databind/issues/507): Support for default `@JsonView` for a class
 * [#888](../../jackson-databind/issues/888): Allow specifying custom exclusion comparator via `@JsonInclude`, using `JsonInclude.Include.CUSTOM`
+* [#1029](../../jackson-databind/issues/1029): Add a way to define property name aliases
 * [#1035](../../jackson-databind/issues/1035): `@JsonAnySetter` assumes key of `String`, does not consider declared type
 * [#1284](../../jackson-databind/issues/1284): Make `StdKeySerializers` use new `JsonGenerator.writeFieldId()` for `int`/`long` keys 
 * [#1320](../../jackson-databind/issues/1320): Add `ObjectNode.put(String, BigInteger)`
