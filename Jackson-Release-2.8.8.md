@@ -10,6 +10,10 @@ Following fixes will be included.
 
 ### Changes, dataformats
 
+#### [protobuf](../../jackson-dataformats-binary/)
+
+* [#54](../../jackson-dataformats-binary/issues/54): Some fields are left null
+
 #### [YAML](../../jackson-dataformat-yaml)
 
 * [#72](../../jackson-dataformat-yaml/issues/72): Add `YAMLGenerator.Feature.LITERAL_BLOCK_STYLE` for String output
