@@ -4,6 +4,10 @@ Following fixes will be included.
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#359](../../jackson-core/issues/359): `FilteringGeneratorDelegate` does not override `writeStartObject(Object forValue)`
+
 #### [Databind](../../jackson-databind)
 
 * [#1533](../../jackson-databind/issues/1533): `AsPropertyTypeDeserializer` ignores `DeserializationFeature.ACCEPT_EMPTY_STRING_AS_NULL_OBJECT`
