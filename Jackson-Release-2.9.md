@@ -70,6 +70,7 @@ Some things that we are aware of but that very likely get postponed:
 
 * [#17](../../jackson-core/issues/17): Add 'JsonGenerator.writeString(Reader r, int charLength)'
 * [#312](../../jackson-core/issues/312): Add `JsonProcessingException.clearLocation()` to allow clearing possibly security-sensitive information
+* [#314](../../jackson-core/issues/314): Add a method in `JsonParser.isNan()` to allow checking for "NaN" values
 * [#323](../../jackson-core/issues/323): Add `JsonParser.ALLOW_TRAILING_COMMA` to work for Arrays and Objects
 * [#325](../../jackson-core/issues/325): `DataInput` backed parser should handle `EOFException` at end of doc
 * [#340](../../jackson-core/issues/340): Make `WriterBasedJsonGenerator` non-final
