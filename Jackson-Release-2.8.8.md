@@ -21,3 +21,9 @@ Following fixes will be included.
 #### [YAML](../../jackson-dataformat-yaml)
 
 * [#72](../../jackson-dataformat-yaml/issues/72): Add `YAMLGenerator.Feature.LITERAL_BLOCK_STYLE` for String output
+
+### Changes, other modules
+
+#### [Java 8 support](../../jackson-modules-java8)
+
+* [#17](../../jackson-modules-java8/issues/17): Cached `Optional` serializer does not apply annotations for POJO properties
