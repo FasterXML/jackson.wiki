@@ -11,6 +11,7 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#1533](../../jackson-databind/issues/1533): `AsPropertyTypeDeserializer` ignores `DeserializationFeature.ACCEPT_EMPTY_STRING_AS_NULL_OBJECT`
+* [#1543](../../jackson-databind/issues/1543): JsonFormat.Shape.NUMBER_INT does not work when defined on enum type in 2.8
 
 ### Changes, dataformats
 
