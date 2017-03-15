@@ -103,7 +103,11 @@ Some things that we are aware of but that very likely get postponed:
 
 #### [Avro](../../jackson-dataformats-binary)
 
+* [#13](../../jackson-dataformats-binary/issues/13): Add support for Avro default values
+* [#14](../../jackson-dataformats-binary/issues/14): Add support for Avro annotations via `AvroAnnotationIntrospector`
 * [#15](../../jackson-dataformats-binary/issues/15): Add a way to produce "file" style Avro output
+* [#57](../../jackson-dataformats-binary/issues/57): Add support for `@Stringable` annotation
+* Upgrade `avro-core` dep from 1.7.7 to 1.8.1
 
 #### [CSV](../../jackson-dataformat-csv)
 
