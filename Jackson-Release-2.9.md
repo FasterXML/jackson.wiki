@@ -121,8 +121,19 @@ Some things that we are aware of but that very likely get postponed:
 * [#67](../../jackson-dataformat-yaml/issues/67): Add `YAMLGenerator.Feature.INDENT_ARRAYS`
 * [#76](../../jackson-dataformat-yaml/issues/76): Add `YAMLGenerator.Feature.LITERAL_BLOCK_STYLE` for String output
 
+### Changes, datatypes
+
+#### [Java 8](../../jackson-modules/java8)
+
+* [#13](../../jackson-modules/java8/issues/13): `configureAbsentsAsNulls` not working for primitive optionals like `OptionalInt`
+* [#15](../../jackson-modules/java8/issues/15): Optional<Long> and OptionalLong deserialization are not consistent when deserializing from String
+* [#17](../../jackson-modules/java8/issues/17): Cached `Optional` serializer does not apply annotations for POJO properties
+* [#18](../../jackson-modules/java8/issues/18): `InstantDeserializer` is not working with offset of zero `+00:00` and `+00`
+
 ### Changes, other modules
 
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
 * [#119](../../jackson-module-jsonSchema/issues/119): `dependencies` property should not be an Array but Object
+
+
