@@ -118,6 +118,7 @@ Some things that we are aware of but that very likely get postponed:
 
 #### [YAML](../../jackson-dataformat-yaml)
 
+* [#67](../../jackson-dataformat-yaml/issues/67): Add `YAMLGenerator.Feature.INDENT_ARRAYS`
 * [#76](../../jackson-dataformat-yaml/issues/76): Add `YAMLGenerator.Feature.LITERAL_BLOCK_STYLE` for String output
 
 ### Changes, other modules
