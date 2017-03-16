@@ -113,6 +113,7 @@ Some things that we are aware of but that very likely get postponed:
 
 * [#127](../../jackson-dataformat-csv/issues/127): Add `CsvGenerator.Feature.ALWAYS_QUOTE_EMPTY_STRINGS` to allow forced quoting of empty Strings
 * [#130](../../jackson-dataformat-csv/issues/130): Add fluent addColumns operation to CsvSchema.Builder
+* [#137](../../jackson-dataformat-csv/issues/137): Inject "missing" trailing columns as `null`s (`JsonParser.Feature.INSERT_NULLS_FOR_MISSING_COLUMNS`)
 * [#139](../../jackson-dataformat-csv/issues/139): Add `CsvParser.Feature.ALLOW_TRAILING_COMMA` to allow enforcing strict handling
 
 #### [Properties](../../jackson-dataformat-properties)
