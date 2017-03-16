@@ -115,6 +115,8 @@ Some things that we are aware of but that very likely get postponed:
 * [#130](../../jackson-dataformat-csv/issues/130): Add fluent addColumns operation to CsvSchema.Builder
 * [#137](../../jackson-dataformat-csv/issues/137): Inject "missing" trailing columns as `null`s (`JsonParser.Feature.INSERT_NULLS_FOR_MISSING_COLUMNS`)
 * [#139](../../jackson-dataformat-csv/issues/139): Add `CsvParser.Feature.ALLOW_TRAILING_COMMA` to allow enforcing strict handling
+* [#140](../../jackson-dataformat-csv/issues/140): Fail for missing column values (`JsonParser.Feature.FAIL_ON_MISSING_COLUMNS`)
+* [#142](../../jackson-dataformat-csv/issues/142): Add methods for appending columns of a `CsvSchema` into another
 
 #### [Properties](../../jackson-dataformat-properties)
 
