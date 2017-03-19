@@ -117,9 +117,11 @@ Some things that we are aware of but that very likely get postponed:
 * [#139](../../jackson-dataformat-csv/issues/139): Add `CsvParser.Feature.ALLOW_TRAILING_COMMA` to allow enforcing strict handling
 * [#140](../../jackson-dataformat-csv/issues/140): Fail for missing column values (`JsonParser.Feature.FAIL_ON_MISSING_COLUMNS`)
 * [#142](../../jackson-dataformat-csv/issues/142): Add methods for appending columns of a `CsvSchema` into another
+* Add new exception type `CsvMappingException` to indicate CSV-mapping issues (and give access to effective Schema)
 
 #### [Properties](../../jackson-dataformat-properties)
 
+* [#1](../../jackson-dataformat-properties/issues/1): Add convenience method(s) for reading System properties
 * [#3](../../jackson-dataformat-properties/issues/3): Write into `Properties` instance (factory, mapper) using `JavaPropsMapper.writeValue()` with `Properties` and `JavaPropsMapper.writeValueAsProperties()`
 * [#4](../../jackson-dataformat-properties/issues/4): Allow binding from `Properties` instance
 
