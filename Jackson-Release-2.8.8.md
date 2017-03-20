@@ -15,6 +15,14 @@ Following fixes will be included.
 
 ### Changes, dataformats
 
+#### [Avro](../../jackson-dataformats-binary/)
+
+* [#58](../../jackson-dataformats-binary/issues/58): Regression due to changed namespace of inner enum types
+
+#### [CBOR](../../jackson-dataformats-binary/)
+
+* [#62](../../jackson-dataformats-binary/issues/62): `java.lang.ArrayIndexOutOfBoundsException` at `CBORGenerator.java:548`
+
 #### [protobuf](../../jackson-dataformats-binary/)
 
 * [#54](../../jackson-dataformats-binary/issues/54): Some fields are left null
