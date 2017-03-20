@@ -1,4 +1,4 @@
-Patch version of [2.8](Jackson Release 2.8), released February 21st, 2017.
+Patch version of [2.8](Jackson-Release-2.8), released February 21st, 2017.
 
 Following fixes are included.
 
