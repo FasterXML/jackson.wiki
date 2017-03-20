@@ -1,4 +1,6 @@
-Patch version of [2.7](Jackson Release 2.7), released on 04 February 2017.
+Patch version of [2.7](Jackson-Release-2.7), released on 04 February 2017.
+
+This is planned to be the last full 2.7 release of all components: further releases, if any, will be micro-releases (like next hypothetical one, `2.7.9.1`) of specific components with issues.
 
 Following fixes are included.
 
