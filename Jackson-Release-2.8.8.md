@@ -31,6 +31,12 @@ Following fixes will be included.
 
 * [#72](../../jackson-dataformat-yaml/issues/72): Add `YAMLGenerator.Feature.LITERAL_BLOCK_STYLE` for String output
 
+### Changes, datatypes
+
+#### [Guava](../../jackson-datatypes-collections)
+
+* [#12](../../jackson-datatypes-collection/issues/12): `Range` deserialization fails when `ObjectMapper` has default typing enabled
+
 ### Changes, other modules
 
 #### [Java 8 support](../../jackson-modules-java8)
