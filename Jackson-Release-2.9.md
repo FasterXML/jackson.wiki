@@ -107,6 +107,8 @@ Some things that we are aware of but that very likely get postponed:
 * [#14](../../jackson-dataformats-binary/issues/14): Add support for Avro annotations via `AvroAnnotationIntrospector`
 * [#15](../../jackson-dataformats-binary/issues/15): Add a way to produce "file" style Avro output
 * [#57](../../jackson-dataformats-binary/issues/57): Add support for `@Stringable` annotation
+* [#59](../../jackson-dataformats-binary/issues/59): Add support for `@AvroAlias` annotation for Record/Enum name evolution
+* [#60](../../jackson-dataformats-binary/issues/60): Add support for `@Union` and polymorphic types
 * Upgrade `avro-core` dep from 1.7.7 to 1.8.1
 
 #### [CSV](../../jackson-dataformat-csv)
