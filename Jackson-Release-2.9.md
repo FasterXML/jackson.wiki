@@ -1,4 +1,4 @@
-Version 2.9 development is on-going, as of March 2017, with goal of getting PR1 out during March 2016.
+Version 2.9 development is on-going, as of March 2017: second pre-release (2.9.0.pr2) was released on March 21, 2017, and the goal is to release final 2.9.0 in April.
 
 ## New Modules, status changes
 
