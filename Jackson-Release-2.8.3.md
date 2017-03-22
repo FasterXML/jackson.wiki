@@ -17,8 +17,6 @@ Following fixes are included; as well as all fixes from 2.7 branch up to 2.7.7 (
 
 ### Changes, other
 
-I made a change!
-
 #### [JAXB Annotations](../../jackson-module-jaxb-annotations/)
 
 * [#61](../../jackson-module-jaxb-annotations/issues/61): Transient fields serialized when `@XmlAccessorType(XmlAccessType.FIELD)` is present
