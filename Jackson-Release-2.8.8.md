@@ -13,6 +13,7 @@ Following fixes will be included.
 * [#1533](../../jackson-databind/issues/1533): `AsPropertyTypeDeserializer` ignores `DeserializationFeature.ACCEPT_EMPTY_STRING_AS_NULL_OBJECT`
 * [#1543](../../jackson-databind/issues/1543): JsonFormat.Shape.NUMBER_INT does not work when defined on enum type in 2.8
 * [#1570](../../jackson-databind/issues/1570): `Enum` key for `Map` ignores `SerializationFeature.WRITE_ENUMS_USING_INDEX`
+* [#1573](../../jackson-databind/issues/1573): Missing properties when deserializing using a builder class with a non-default constructor and a mutator annotated with `@JsonUnwrapped`
 * [#1575](../../jackson-databind/issues/1575): Problem with `@JsonIgnoreProperties` on recursive property (regression in 2.8)
 
 ### Changes, dataformats
