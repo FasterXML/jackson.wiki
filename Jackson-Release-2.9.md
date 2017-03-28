@@ -98,6 +98,7 @@ Some things that we are aware of but that very likely get postponed:
 * [#1407](../../jackson-databind/issues/1407): `@JsonFormat.pattern` is ignored for `java.sql.Date` valued properties
 * [#1428](../../jackson-databind/issues/1428): Allow `@JsonValue` on a field, not just getter
 * [#1454](../../jackson-databind/issues/1454): Support `@JsonFormat.lenient` for `java.util.Date`, `java.util.Calendar`
+* [#1480](../../jackson-databind/issues/1480): Add support for serializing `boolean`/`Boolean` as number (0 or 1)
 * [#1520](../../jackson-databind/issues/1520): Case insensitive enum deserialization feature.
 * [#1552](../../jackson-databind/issues/1552): Map key converted to byte array is not serialized as base64 string
 * [#1554](../../jackson-databind/issues/1554): Support deserialization of `Shape.OBJECT` ("as POJO") for `Map`s (and map-like types)
