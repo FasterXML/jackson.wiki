@@ -23,7 +23,7 @@ Note that the default String serialization will still default to `java.sql.Date.
 
 ### Under construction
 
-1. `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification")
+1. [#1583](https://github.com/FasterXML/jackson-databind/issues/1583) `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification")
 
 ### Planned
 
