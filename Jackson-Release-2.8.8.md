@@ -30,6 +30,7 @@ Following fixes will be included.
 #### [protobuf](../../jackson-dataformats-binary/)
 
 * [#54](../../jackson-dataformats-binary/issues/54): Some fields are left null
+* [#67](../../jackson-dataformats-binary/issues/67): Serialization of multiple nesting levels has issues
 
 #### [YAML](../../jackson-dataformat-yaml)
 
