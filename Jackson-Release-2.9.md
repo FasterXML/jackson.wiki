@@ -2,9 +2,13 @@ Version 2.9 development is on-going, as of March 2017: second pre-release (2.9.0
 
 ## New Modules, status changes
 
-## Changes: compatibility
+### Dataformat: Ion
 
-### `java.sql.Date`
+First official version of https://github.com/FasterXML/jackson-dataformat-ion -- supports [Amazon Ion](https://amznlabs.github.io/ion-docs/) binary data format.
+
+### Changes: compatibility
+
+#### `java.sql.Date`
 
 As per [databind#219](https://github.com/FasterXML/jackson-databind/issues/219) `java.sql.Date` will finally use same "timestamp-or-String" determination as `java.util.Date` and `java.util.Calendar`.
 This means that with vanilla, unchanged settings, values will be serialized as numeric timestamps.
