@@ -11,7 +11,8 @@ Beyond initial 2.8.0 (described here), following patch releases have been made o
 * [2.8.5](Jackson-Release-2.8.5) (14-Nov-2016)
 * [2.8.6](Jackson-Release-2.8.6) (12-Jan-2017)
 * [2.8.7](Jackson-Release-2.8.7) (21-Feb-2017)
-* [2.8.8](Jackson-Release-2.8.8) (not yet released)
+* [2.8.8](Jackson-Release-2.8.8) (05-Apr-2017)
+* [2.8.9](Jackson-Release-2.8.9) (not yet released)
 
 Branch is currently open and new patches are expected to be released.
 
