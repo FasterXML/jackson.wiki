@@ -119,6 +119,7 @@ Some things that we are aware of but that very likely get postponed:
 * [#57](../../jackson-dataformats-binary/issues/57): Add support for `@Stringable` annotation
 * [#59](../../jackson-dataformats-binary/issues/59): Add support for `@AvroAlias` annotation for Record/Enum name evolution
 * [#60](../../jackson-dataformats-binary/issues/60): Add support for `@Union` and polymorphic types
+* [#63](../../jackson-dataformats-binary/issues/63): Implement native `float` handling for parser
 * [#69](../../jackson-dataformats-binary/issues/69): Add support for @AvroEncode annotation
 * Upgrade `avro-core` dep from 1.7.7 to 1.8.1
 
@@ -131,6 +132,12 @@ Some things that we are aware of but that very likely get postponed:
 * [#140](../../jackson-dataformat-csv/issues/140): Fail for missing column values (`JsonParser.Feature.FAIL_ON_MISSING_COLUMNS`)
 * [#142](../../jackson-dataformat-csv/issues/142): Add methods for appending columns of a `CsvSchema` into another
 * Add new exception type `CsvMappingException` to indicate CSV-mapping issues (and give access to effective Schema)
+
+#### [Protobuf](../../jackson-dataformats-binary)
+
+* [#64](../../jackson-dataformats-binary/issues/64): Implement native `float` handling for parser
+* [#68](../../jackson-dataformats-binary/issues/68): Getting "type not supported as root type by protobuf" for serialization of short and UUID types
+* [#79](../../jackson-dataformats-binary/issues/79): Fix wire type for packed arrays
 
 #### [Properties](../../jackson-dataformat-properties)
 
