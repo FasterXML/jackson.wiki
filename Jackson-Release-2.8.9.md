@@ -7,6 +7,12 @@ Following fixes are included.
 
 #### [Databind](../../jackson-databind)
 
+### Changes, dataformats
+
+##### [Protobuf](../../jackson-dataformats-binary)
+
+* [#72](../../jackson-dataformats-binary/issues/72]: parser fails with /* comment */
+
 ### Changes, other
 
 #### [Jackson jr](../../jackson-jr)
