@@ -46,8 +46,10 @@ And possibly
 
 ## Changes likely to be postponed
 
-Some things that we are aware of but that very likely get postponed:
+Some things that we are aware of and would like to implement, but that very likely get postponed:
 
+* Support for automated `FormatSchema` configuration/lookup: [#1582](https://github.com/FasterXML/jackson-databind/issues/1582)
+    * Would be especially useful for cases where caller does not have full control; for example, when using as extension for frameworks like JAX-RS
 * `@JsonUnwrapped` improvements, which need major rewrite of unwrapped deserialization:
     * Support for `@JsonUnwrapped` as `@JsonCreator` parameter
     * Catching "unknown" properties
