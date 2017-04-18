@@ -26,8 +26,8 @@ At this point branch is still officially open, but it is not clear whether furth
 Following micro-patches have been released:
 
 * `jackson-databind` `2.7.9.1` (18-Apr-2017)
-    *
-
+    * [#1599](../../jackson-databind/issues/1599): Jackson Deserializer security vulnerability
+    * Minor robustification of method resolution in `AnnotatedClass` 
 
 ## Changes: compatibility
 
