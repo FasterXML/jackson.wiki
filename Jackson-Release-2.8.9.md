@@ -7,6 +7,10 @@ Following fixes are included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1585](../../jackson-databind/issues/1585): Invoke ServiceLoader.load() inside of a privileged block when loading modules using `ObjectMapper.findModules()`
+* [#1599](../../jackson-databind/issues/1599): Jackson Deserializer security vulnerability with default typing
+* [#1607](../../jackson-databind/issues/1607): `@JsonIdentityReference` not used when setup on class only
+
 ### Changes, dataformats
 
 ##### [Protobuf](../../jackson-dataformats-binary)
