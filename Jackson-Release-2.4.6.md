@@ -1,4 +1,4 @@
-Patch version of [2.4](Jackson Release 2.4), released on 23-Apr-2015.
+Patch version of [2.4](Jackson+Release+2.4), released on 23-Apr-2015.
 
 This is planned to be the last release version of 2.4.x branch, since 2.5.2 was released before this release; and since 2.3 will be a long-running branch (due to compatibility reasons).
 
