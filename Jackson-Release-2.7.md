@@ -20,6 +20,7 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 * [2.7.7](Jackson-Release-2.7.7) (27-Aug-2016)
 * [2.7.8](Jackson-Release-2.7.8) (26-Sep-2016)
 * [2.7.9](Jackson-Release-2.7.9) (04-Feb-2017)
+* [2.7.10](Jackson-Release-2.7.10) (not yet released)
 
 At this point branch is still officially open, but it is not clear whether further general patches (that is, unified 2.7.10) will be made. Micro-patches (2.7.9.1) are possible for critical fixes.
 
