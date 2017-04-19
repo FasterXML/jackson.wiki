@@ -46,4 +46,7 @@ Following fixes are included.
 
 #### [Java 8 support](../../jackson-modules-java8)
 
-* [#17](../../jackson-modules-java8/issues/17): Cached `Optional` serializer does not apply annotations for POJO properties
+* [#13](../../jackson-modules-java8/issues/13): (datatype) `configureAbsentsAsNulls` not working for primitive optionals like `OptionalInt`
+* [#15](../../jackson-modules-java8/issues/15): (datatype) Optional<Long> and OptionalLong deserialization are not consistent when deserializing from String
+* [#17](../../jackson-modules-java8/issues/17): (datatype) Cached `Optional` serializer does not apply annotations for POJO properties
+* [#18](../../jackson-modules-java8/issues/18): (datetime) `InstantDeserializer` is not working with offset of zero `+00:00` and `+00`
