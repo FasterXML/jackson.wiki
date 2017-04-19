@@ -156,10 +156,9 @@ Some things that we are aware of and would like to implement, but that very like
 
 #### [Java 8](../../jackson-modules/java8)
 
-* [#13](../../jackson-modules/java8/issues/13): `configureAbsentsAsNulls` not working for primitive optionals like `OptionalInt`
-* [#15](../../jackson-modules/java8/issues/15): Optional<Long> and OptionalLong deserialization are not consistent when deserializing from String
-* [#17](../../jackson-modules/java8/issues/17): Cached `Optional` serializer does not apply annotations for POJO properties
-* [#18](../../jackson-modules/java8/issues/18): `InstantDeserializer` is not working with offset of zero `+00:00` and `+00`
+* [#3](../../jackson-modules/java8/issues/3): (datatype) Add Serialization Support for Streams
+* [#20](../../jackson-modules/java8/issues/20): (datetime) Allow `LocalDate` to be serialized/deserialized as number (epoch day)
+* [#21](../../jackson-modules/java8/issues/21): (datetime) `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS` not respected
 
 ### Changes, other modules
 
