@@ -16,6 +16,7 @@ Following fixes are included.
 ##### [Protobuf](../../jackson-dataformats-binary)
 
 * [#72](../../jackson-dataformats-binary/issues/72): parser fails with /* comment */
+* [#85](../../jackson-dataformats-binary/issues/85): `_decode32Bits()` bug in `ProtobufParser`
 
 ### Changes, other
 
