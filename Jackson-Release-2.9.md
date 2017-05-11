@@ -147,6 +147,10 @@ Some things that we are aware of and would like to implement, but that very like
 * [#3](../../jackson-dataformat-properties/issues/3): Write into `Properties` instance (factory, mapper) using `JavaPropsMapper.writeValue()` with `Properties` and `JavaPropsMapper.writeValueAsProperties()`
 * [#4](../../jackson-dataformat-properties/issues/4): Allow binding from `Properties` instance
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#232](../../jackson-dataformat-xml/issues/232): Implement `writeRawValue` in `ToXmlGenerator`
+
 #### [YAML](../../jackson-dataformat-yaml)
 
 * [#67](../../jackson-dataformat-yaml/issues/67): Add `YAMLGenerator.Feature.INDENT_ARRAYS`
