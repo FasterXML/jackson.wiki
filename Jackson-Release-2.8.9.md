@@ -19,6 +19,11 @@ Following fixes are included.
 * [#72](../../jackson-dataformats-binary/issues/72): parser fails with /* comment */
 * [#85](../../jackson-dataformats-binary/issues/85): `_decode32Bits()` bug in `ProtobufParser`
 
+##### [XML](../../jackson-dataformat-xml)
+
+* [#228](../../jackson-dataformat-xml/issues/228): `XmlReadContext` should hold current value
+* [#233](../../jackson-dataformat-xml/issues/233): `XmlMapper.copy()` doesn't properly copy internal configurations
+
 ### Changes, other
 
 #### [Jackson jr](../../jackson-jr)
