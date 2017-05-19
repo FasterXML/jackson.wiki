@@ -9,8 +9,10 @@ Following fixes are included.
 
 * [#1585](../../jackson-databind/issues/1585): Invoke ServiceLoader.load() inside of a privileged block when loading modules using `ObjectMapper.findModules()`
 * [#1595](../../jackson-databind/issues/1595): `JsonIgnoreProperties.allowSetters` is not working in Jackson 2.8 
+* [#1597](../../jackson-databind/issues/1597): Escape JSONP breaking characters
 * [#1599](../../jackson-databind/issues/1599): Jackson Deserializer security vulnerability with default typing
 * [#1607](../../jackson-databind/issues/1607): `@JsonIdentityReference` not used when setup on class only
+* [#1629](../../jackson-databind/issues/1629): `FromStringDeserializer` ignores registered `DeserializationProblemHandler` for `java.util.UUID`
 
 ### Changes, dataformats
 
