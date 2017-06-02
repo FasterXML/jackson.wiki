@@ -5,6 +5,8 @@ Following fixes are included.
 
 #### [Streaming](../../jackson-core)
 
+* [#382](../../jackson-core/issues/382): ArrayIndexOutOfBoundsException from UTF32Reader.read on invalid input
+
 #### [Databind](../../jackson-databind)
 
 * [#1585](../../jackson-databind/issues/1585): Invoke ServiceLoader.load() inside of a privileged block when loading modules using `ObjectMapper.findModules()`
