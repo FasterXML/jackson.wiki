@@ -15,6 +15,7 @@ Following fixes are included.
 * [#1599](../../jackson-databind/issues/1599): Jackson Deserializer security vulnerability with default typing
 * [#1607](../../jackson-databind/issues/1607): `@JsonIdentityReference` not used when setup on class only
 * [#1629](../../jackson-databind/issues/1629): `FromStringDeserializer` ignores registered `DeserializationProblemHandler` for `java.util.UUID`
+* [#1642](../../jackson-databind/issues/1642): Support READ_UNKNOWN_ENUM_VALUES_AS_NULL with @JsonCreator
 
 ### Changes, dataformats
 
