@@ -5,7 +5,7 @@ Following fixes are included.
 
 #### [Streaming](../../jackson-core)
 
-* [#382](../../jackson-core/issues/382): ArrayIndexOutOfBoundsException from UTF32Reader.read on invalid input
+* [#382](../../jackson-core/issues/382): ArrayIndexOutOfBoundsException from `UTF32Reader.read()` on invalid input
 
 #### [Databind](../../jackson-databind)
 
