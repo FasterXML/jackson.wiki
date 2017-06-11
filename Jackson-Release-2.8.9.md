@@ -18,6 +18,7 @@ Following fixes are included.
 * [#1642](../../jackson-databind/issues/1642): Support READ_UNKNOWN_ENUM_VALUES_AS_NULL with @JsonCreator
 * [#1647](../../jackson-databind/issues/1647): Missing properties from base class when recursive types are involved
 * [#1648](../../jackson-databind/issues/1648): `DateTimeSerializerBase` ignores configured date format when creating contextual
+* [#1651](../../jackson-databind/issues/1651): `StdDateFormat` fails to parse 'zulu' date when TimeZone other than UTC
 
 ### Changes, dataformats
 
