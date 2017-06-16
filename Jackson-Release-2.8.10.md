@@ -1,0 +1,18 @@
+Patch version of [2.8](Jackson-Release-2.8), not yet released (as of June 2017)
+
+Following fixes are to be included.
+
+### Changes, core
+
+#### [Streaming](../../jackson-core)
+
+#### [Databind](../../jackson-databind)
+
+* [#1657](../../jackson-databind/issues/1657): `StdDateFormat` deserializes dates with no tz/offset as UTC instead of configured timezone
+* [#1658](../../jackson-databind/issues/1658): Infinite recursion when deserializing a class extending a Map, with a recursive value type
+
+### Changes, dataformats
+
+##### [Protobuf](../../jackson-dataformats-binary)
+
+* [#94](../../jackson-dataformats-binary/issues/94): Should _ensureRoom in ProtobufGenerator.writeString()
