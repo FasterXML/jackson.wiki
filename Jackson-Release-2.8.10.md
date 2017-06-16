@@ -16,3 +16,9 @@ Following fixes are to be included.
 ##### [Protobuf](../../jackson-dataformats-binary)
 
 * [#94](../../jackson-dataformats-binary/issues/94): Should _ensureRoom in ProtobufGenerator.writeString()
+
+### Changes, other
+
+#### [Jackson jr](../../jackson-jr)
+
+* [#53](../../jackson-jr/issues/53): `java.io.File` is not a valid source for anyFrom()/mapFrom()
