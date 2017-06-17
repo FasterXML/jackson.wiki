@@ -88,9 +88,14 @@ Some things that we are aware of and would like to implement, but that very like
 #### [Databind](../../jackson-databind)
 
 * [#219](../../jackson-databind/issues/219): `SqlDateSerializer` does not obey `SerializationConfig.Feature.WRITE_DATES_AS_TIMESTAMPS`
+* [#291](../../jackson-databind/issues/291): `@JsonTypeInfo` with `As.EXTERNAL_PROPERTY` doesn't work if external type property is referenced more than once
+* [#357](../../jackson-databind/issues/357): `StackOverflowError` with contentConverter that returns array type
+* [#383](../../jackson-databind/issues/383): Recursive `@JsonUnwrapped` (`child` with same type) fail: "No _valueDeserializer assigned"
+* [#403](../../jackson-databind/issues/403): Make FAIL_ON_NULL_FOR_PRIMITIVES apply to primitive arrays and other types that wrap primitives
 * [#476](../../jackson-databind/issues/476): Allow "Serialize as POJO" using `@JsonFormat(shape=Shape.OBJECT)` class annotation
 * [#507](../../jackson-databind/issues/507): Support for default `@JsonView` for a class
 * [#888](../../jackson-databind/issues/888): Allow specifying custom exclusion comparator via `@JsonInclude`, using `JsonInclude.Include.CUSTOM`
+* [#994](../../jackson-databind/issues/994): `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS` only works for POJOs, Maps
 * [#1029](../../jackson-databind/issues/1029): Add a way to define property name aliases
 * [#1035](../../jackson-databind/issues/1035): `@JsonAnySetter` assumes key of `String`, does not consider declared type
 * [#1106](../../jackson-databind/issues/1106): Add `MapperFeature.ALLOW_COERCION_OF_SCALARS` for enabling/disabling coercions
@@ -110,9 +115,11 @@ Some things that we are aware of and would like to implement, but that very like
 * [#1454](../../jackson-databind/issues/1454): Support `@JsonFormat.lenient` for `java.util.Date`, `java.util.Calendar`
 * [#1480](../../jackson-databind/issues/1480): Add support for serializing `boolean`/`Boolean` as number (0 or 1)
 * [#1520](../../jackson-databind/issues/1520): Case insensitive enum deserialization feature.
+* [#1522](../../jackson-databind/issues/1522): Global `@JsonInclude(Include.NON_NULL)` for all properties with a specific type
 * [#1552](../../jackson-databind/issues/1552): Map key converted to byte array is not serialized as base64 string
 * [#1554](../../jackson-databind/issues/1554): Support deserialization of `Shape.OBJECT` ("as POJO") for `Map`s (and map-like types)
 * [#1556](../../jackson-databind/issues/1556): Add `ObjectMapper.updateValue()` method to update instance with given overrides
+* [#1605](../../jackson-databind/issues/1605): Allow serialization of `InetAddress` as simple numeric host address
 
 ### Changes, data formats
 
@@ -126,6 +133,7 @@ Some things that we are aware of and would like to implement, but that very like
 * [#60](../../jackson-dataformats-binary/issues/60): Add support for `@Union` and polymorphic types
 * [#63](../../jackson-dataformats-binary/issues/63): Implement native `float` handling for parser
 * [#69](../../jackson-dataformats-binary/issues/69): Add support for @AvroEncode annotation
+* [#95](../../jackson-dataformats-binary/issues/95): Add new method, `withUnsafeReaderSchema` in `AvroSchema` to allow avoiding verification exception 
 * Upgrade `avro-core` dep from 1.7.7 to 1.8.1
 
 #### [CSV](../../jackson-dataformat-csv)
@@ -172,5 +180,3 @@ Some things that we are aware of and would like to implement, but that very like
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
 * [#119](../../jackson-module-jsonSchema/issues/119): `dependencies` property should not be an Array but Object
-
-
