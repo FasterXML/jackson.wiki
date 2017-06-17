@@ -4,7 +4,7 @@ Version 2.9 development is on-going, as of March 2017: second pre-release (2.9.0
 
 ### Dataformat: Ion
 
-First official version of https://github.com/FasterXML/jackson-dataformat-ion -- supports [Amazon Ion](https://amznlabs.github.io/ion-docs/) binary data format.
+First official version of `jackson-dataformat-ion` (under `jackson-dataformats-binary` repo) supports [Amazon Ion](https://amznlabs.github.io/ion-docs/) binary data format.
 
 ### Changes: compatibility
 
@@ -24,6 +24,7 @@ Note that the default String serialization will still default to `java.sql.Date.
     * note: on-going work to increase coverage; some types (arrays, tree nodes) not yet supported
 4. Ability to override handling of `null` for deserialization [#1402](https://github.com/FasterXML/jackson-databind/issues/1402)
 5. Aliases, to allow migration: alternate property id names to accept (but not write) [#1029](https://github.com/FasterXML/jackson-databind/issues/1029)
+6. Non-blocking JSON/Smile parser [#57](https://github.com/FasterXML/jackson-core/issues/57)
 
 ### Under construction
 
@@ -32,22 +33,21 @@ Note that the default String serialization will still default to `java.sql.Date.
 ### Planned
 
 1. Ability to force "inject-only" variant of `@JacksonInject` [#1381](https://github.com/FasterXML/jackson-databind/issues/1381) -- also solves a few related issues wrt un-deserializable injectable values (which are common)
-2. Non-blocking JSON/Smile parser?
-3. Allow pre-defining Object Ids; pluggable Object Id converters? [#693](https://github.com/FasterXML/jackson-databind/issues/693)
-4. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type. [#789](https://github.com/FasterXML/jackson-databind/issues/789)
-5. Low-level `String` post-processor? [jackson-core#355](https://github.com/FasterXML/jackson-core/issues/355)
+2. Allow pre-defining Object Ids; pluggable Object Id converters? [#693](https://github.com/FasterXML/jackson-databind/issues/693)
 
 And possibly
 
+* A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type. [#789](https://github.com/FasterXML/jackson-databind/issues/789)
+* Low-level `String` post-processor? [jackson-core#355](https://github.com/FasterXML/jackson-core/issues/355)
 * Protobuf: Schema building by hand
-* Comma-separated "ints in a String" [#1242](https://github.com/FasterXML/jackson-databind/issues/1242)
-* Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](https://github.com/FasterXML/jackson-databind/issues/1296)
 * "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
 
 ## Changes likely to be postponed
 
 Some things that we are aware of and would like to implement, but that very likely get postponed:
 
+* Comma-separated "ints in a String" [#1242](https://github.com/FasterXML/jackson-databind/issues/1242)
+* Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](https://github.com/FasterXML/jackson-databind/issues/1296)
 * Support for automated `FormatSchema` configuration/lookup: [#1582](https://github.com/FasterXML/jackson-databind/issues/1582)
     * Would be especially useful for cases where caller does not have full control; for example, when using as extension for frameworks like JAX-RS
 * `@JsonUnwrapped` improvements, which need major rewrite of unwrapped deserialization:
