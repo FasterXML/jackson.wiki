@@ -75,12 +75,15 @@ Some things that we are aware of and would like to implement, but that very like
 #### [Streaming](../../jackson-core)
 
 * [#17](../../jackson-core/issues/17): Add 'JsonGenerator.writeString(Reader r, int charLength)'
+* [#57](../../jackson-core/issues/57): Add support for non-blocking ("async") JSON parsing
+* [#208](../../jackson-core/issues/208): Make use of `_matchCount` in `FilteringParserDelegate`
+* [#306](../../jackson-core/issues/306): Add new method in `JsonStreamContext` to construct `JsonPointer`
 * [#312](../../jackson-core/issues/312): Add `JsonProcessingException.clearLocation()` to allow clearing possibly security-sensitive information
 * [#314](../../jackson-core/issues/314): Add a method in `JsonParser.isNan()` to allow checking for "NaN" values
 * [#323](../../jackson-core/issues/323): Add `JsonParser.ALLOW_TRAILING_COMMA` to work for Arrays and Objects
 * [#325](../../jackson-core/issues/325): `DataInput` backed parser should handle `EOFException` at end of doc
-* [#340](../../jackson-core/issues/340): Make `WriterBasedJsonGenerator` non-final
 * [#356](../../jackson-core/issues/356): Improve indication of "source reference" in `JsonLocation` wrt `byte[]`,`char[]`
+* [#374](../../jackson-core/issues/374): Minimal and DefaultPrettyPrinter with configurable separators 
 
 #### [Databind](../../jackson-databind)
 
