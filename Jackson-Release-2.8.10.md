@@ -17,6 +17,10 @@ Following fixes are to be included.
 
 * [#94](../../jackson-dataformats-binary/issues/94): Should _ensureRoom in ProtobufGenerator.writeString()
 
+### Changes, [Java 8 support](../../jackson-modules-java8/)
+
+* [#33](../../jackson-modules-java8/issues/33): `Jdk8Serializer.findReferenceSerializer()` leads to `StackOverflowError` in 2.8.9
+
 ### Changes, other
 
 #### [Jackson jr](../../jackson-jr)
