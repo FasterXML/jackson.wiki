@@ -120,6 +120,7 @@ Some things that we are aware of and would like to implement, but that very like
 * [#1554](../../jackson-databind/issues/1554): Support deserialization of `Shape.OBJECT` ("as POJO") for `Map`s (and map-like types)
 * [#1556](../../jackson-databind/issues/1556): Add `ObjectMapper.updateValue()` method to update instance with given overrides
 * [#1605](../../jackson-databind/issues/1605): Allow serialization of `InetAddress` as simple numeric host address
+* [#1678](../../jackson-databind/issues/1678): Rewrite `StdDateFormat` ISO-8601 deserialization functionality
 
 ### Changes, data formats
 
