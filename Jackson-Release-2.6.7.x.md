@@ -1,4 +1,4 @@
-After last full version of [2.6](Jackson-Release-2.6) -- [2.6.7](Jackson-Release-2.6.7) -- was released, branch was closed. However, following micro-patches have been released since.
+After last full version of [2.6](Jackson-Release-2.6), [2.6.7](Jackson-Release-2.6.7), was released branch was closed. However, following micro-patches have been released since.
 
 ### Databind, 2.6.7.1 (11-Jul-2017)
 
