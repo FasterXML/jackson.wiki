@@ -1,6 +1,6 @@
 Patch version of [2.6](Jackson-Release-2.6), released June 5th, 2016.
 
-This is planned to be the last full 2.6 release of all components: further releases, if any, will be micro-releases of specific components with issues. They will be listed under [2.6.7.x](Jackson-Release-2.6.x).
+This is planned to be the last full 2.6 release of all components: further releases, if any, will be micro-releases of specific components with issues. They will be listed under [2.6.7.x](Jackson-Release-2.6.7.x).
 
 ### Changes, core
 
