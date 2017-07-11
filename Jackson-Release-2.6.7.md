@@ -1,6 +1,15 @@
 Patch version of [2.6](Jackson-Release-2.6), released June 5th, 2016.
 
-This is planned to be the last full 2.6 release of all components: further releases, if any, will be micro-releases (like next hypothetical one, `2.6.7.1`) of specific components with issues.
+This is planned to be the last full 2.6 release of all components: further releases, if any, will be micro-releases of specific components with issues.
+
+## Micro-releases
+
+### 2.6.7.1
+
+After 2.6.7, an important security fix was backported into 2.6.x branch, resulting in a `jackson-databind` micro-patch. It contains following fixes
+
+* [#1383](../../jackson-databind/1383): Problem with `@JsonCreator` with 1-arg factory-method, implicit param names
+* [#1599](../../jackson-databind/1599): Backport the extra safety checks for polymorphic deserialization
 
 ### Changes, core
 
