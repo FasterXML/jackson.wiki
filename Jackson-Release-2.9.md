@@ -161,7 +161,11 @@ Some things that we are aware of and would like to implement, but that very like
 
 #### [XML](../../jackson-dataformat-xml)
 
+* [#162](../../jackson-dataformat-xml/issues/162): XML Empty tag to Empty string in the object during xml deserialization
 * [#232](../../jackson-dataformat-xml/issues/232): Implement `writeRawValue` in `ToXmlGenerator`
+* [#245](../../jackson-dataformat-xml/issues/245): Default `DeserializationFeature.ACCEPT_EMPTY_STRING_AS_NULL_OBJECT` to "enabled" for `XmlMapper`
+* [#246](../../jackson-dataformat-xml/issues/246): Add new feature, `FromXmlParser.Feature.EMPTY_ELEMENT_AS_NULL`
+* [#250](../../jackson-dataformat-xml/issues/250): Deserialization of `Exception` serialized as XML fails
 
 #### [YAML](../../jackson-dataformat-yaml)
 
