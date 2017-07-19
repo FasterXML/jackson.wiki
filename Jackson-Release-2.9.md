@@ -25,10 +25,7 @@ Note that the default String serialization will still default to `java.sql.Date.
 4. Ability to override handling of `null` for deserialization [#1402](https://github.com/FasterXML/jackson-databind/issues/1402)
 5. Aliases, to allow migration: alternate property id names to accept (but not write) [#1029](https://github.com/FasterXML/jackson-databind/issues/1029)
 6. Non-blocking JSON/Smile parser [#57](https://github.com/FasterXML/jackson-core/issues/57)
-
-### Under construction
-
-1. [#1583](https://github.com/FasterXML/jackson-databind/issues/1583) `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification")
+7. [#1583](https://github.com/FasterXML/jackson-databind/issues/1583) `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification")
 
 ### Planned
 
@@ -119,6 +116,7 @@ Some things that we are aware of and would like to implement, but that very like
 * [#1552](../../jackson-databind/issues/1552): Map key converted to byte array is not serialized as base64 string
 * [#1554](../../jackson-databind/issues/1554): Support deserialization of `Shape.OBJECT` ("as POJO") for `Map`s (and map-like types)
 * [#1556](../../jackson-databind/issues/1556): Add `ObjectMapper.updateValue()` method to update instance with given overrides
+* [#1583](../../jackson-databind/issues/1583]): Add a `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` to force reading of the whole input as single value
 * [#1605](../../jackson-databind/issues/1605): Allow serialization of `InetAddress` as simple numeric host address
 * [#1678](../../jackson-databind/issues/1678): Rewrite `StdDateFormat` ISO-8601 handling functionality
 
