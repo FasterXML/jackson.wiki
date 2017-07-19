@@ -25,7 +25,7 @@ Note that the default String serialization will still default to `java.sql.Date.
 4. Ability to override handling of `null` for deserialization [#1402](https://github.com/FasterXML/jackson-databind/issues/1402)
 5. Aliases, to allow migration: alternate property id names to accept (but not write) [#1029](https://github.com/FasterXML/jackson-databind/issues/1029)
 6. Non-blocking JSON/Smile parser [#57](https://github.com/FasterXML/jackson-core/issues/57)
-7. [#1583](https://github.com/FasterXML/jackson-databind/issues/1583) `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification")
+7. `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification") [#1583](https://github.com/FasterXML/jackson-databind/issues/1583)
 
 ### Planned
 
