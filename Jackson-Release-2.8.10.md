@@ -11,6 +11,7 @@ Following fixes are to be included.
 * [#1657](../../jackson-databind/issues/1657): `StdDateFormat` deserializes dates with no tz/offset as UTC instead of configured timezone
 * [#1658](../../jackson-databind/issues/1658): Infinite recursion when deserializing a class extending a Map, with a recursive value type
 * [#1679](../../jackson-databind/issues/1679): `StackOverflowError` in Dynamic `StdKeySerializer`
+* [#1711](../../jackson-databind/issues/1711): Delegating creator fails to work for binary data (`byte[]`) with binary formats (CBOR, Smile)
 
 ### Changes, dataformats
 
