@@ -127,6 +127,7 @@ Some things that we are aware of and would like to implement, but that very like
 * [#13](../../jackson-dataformats-binary/issues/13): Add support for Avro default values
 * [#14](../../jackson-dataformats-binary/issues/14): Add support for Avro annotations via `AvroAnnotationIntrospector`
 * [#15](../../jackson-dataformats-binary/issues/15): Add a way to produce "file" style Avro output
+* [#56](../../jackson-dataformats-binary/issues/56): Replace use of `BinaryDecoder` with direct access
 * [#57](../../jackson-dataformats-binary/issues/57): Add support for `@Stringable` annotation
 * [#59](../../jackson-dataformats-binary/issues/59): Add support for `@AvroAlias` annotation for Record/Enum name evolution
 * [#60](../../jackson-dataformats-binary/issues/60): Add support for `@Union` and polymorphic types
