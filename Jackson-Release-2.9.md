@@ -37,22 +37,20 @@ Note that the default String serialization will still default to `java.sql.Date.
 6. Non-blocking JSON/Smile parser [#57](https://github.com/FasterXML/jackson-core/issues/57)
 7. `DeserializationFeature` to automatically verify that value bound is full value and there is no trailing junk in input ("whole value verification") [#1583](https://github.com/FasterXML/jackson-databind/issues/1583)
 
-### Planned
+
+## Postponed Features
+
+From original "big items" list, a few were left out:
 
 1. Ability to force "inject-only" variant of `@JacksonInject` [#1381](https://github.com/FasterXML/jackson-databind/issues/1381) -- also solves a few related issues wrt un-deserializable injectable values (which are common)
 2. Allow pre-defining Object Ids; pluggable Object Id converters? [#693](https://github.com/FasterXML/jackson-databind/issues/693)
+3. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type. [#789](https://github.com/FasterXML/jackson-databind/issues/789)
+4. Protobuf: Schema building by hand
+5. "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
 
-And possibly
+In addition, during development of 2.9, couple of new great ideas surfaced, but could not yet be implemented due to time constraints:
 
-* A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type. [#789](https://github.com/FasterXML/jackson-databind/issues/789)
 * Low-level `String` post-processor? [jackson-core#355](https://github.com/FasterXML/jackson-core/issues/355)
-* Protobuf: Schema building by hand
-* "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
-
-## Changes likely to be postponed
-
-Some things that we are aware of and would like to implement, but that very likely get postponed:
-
 * Comma-separated "ints in a String" [#1242](https://github.com/FasterXML/jackson-databind/issues/1242)
 * Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](https://github.com/FasterXML/jackson-databind/issues/1296)
 * Support for automated `FormatSchema` configuration/lookup: [#1582](https://github.com/FasterXML/jackson-databind/issues/1582)
@@ -61,6 +59,8 @@ Some things that we are aware of and would like to implement, but that very like
     * Support for `@JsonUnwrapped` as `@JsonCreator` parameter
     * Catching "unknown" properties
 * Rewrite of property/creator introspection code, to resolve most open issues wrt Creator auto-detection and name-detection
+
+Ideally the next minor version (or, as the case may be, major...) -- 3.0 -- would start by considering these features as the starting Big Ticket item list.
 
 -----
 
