@@ -2,7 +2,7 @@ Version 2.7 development started in August 2015; and the first official release h
 
 ## New Modules, status changes
 
-* New datatype module: [jackson-datatype-collections](../../jackson-datatype-collections)
+* New datatype module: [jackson-datatype-pcollections](../../jackson-datatype-pcollections)
 * Kotlin module become official with 2.7.2, as that is the first version based on the official Kotlin 1.0
 * [jackson-module-jdk7](../../jackson-module-jdk7) was deprecated: all functionality was dynamically added directly in `jackson-databind`, as explained below.
     * no 2.7.x version was released (in retrospect, a no-op version might have made more sense)
