@@ -6,6 +6,10 @@ Following fixes are included.
 
 #### [Streaming](../../jackson-core)
 
+#### [Databind](../../jackson-databind)
+
+* [#1725](../../jackson-databind/issues/1725): `NPE` In `TypeFactory. constructParametricType(...)`
+
 ### Changes, dataformats
 
 #### Binary formats
