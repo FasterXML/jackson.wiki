@@ -1,4 +1,4 @@
-Version 2.9 was release on July 30th 2017.
+Version 2.9 was released on July 30th 2017.
 
 ## Patches
 
