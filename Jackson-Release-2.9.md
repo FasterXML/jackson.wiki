@@ -2,9 +2,9 @@ Version 2.9 was release on July 30th 2017.
 
 ## Patches
 
-Beyond initial 2.8.0 (described here), following patch releases have been made or are planned:
+Beyond initial 2.9.0 (described here), following patch releases have been made or are planned:
 
-* [2.8.1](Jackson-Release-2.8.1) (not released yet)
+* [2.9.1](Jackson-Release-2.9.1) (not released yet)
 
 Branch is currently open and new patches are expected to be released.
 
