@@ -183,14 +183,14 @@ Ideally the next minor version (or, as the case may be, major...) -- 3.0 -- woul
 
 ### Changes, datatypes
 
-#### [Java 8](../../jackson-modules/java8)
+#### [Java 8](../../../jackson-modules-java8)
 
-* [#3](../../jackson-modules/java8/issues/3): (datatype) Add Serialization Support for Streams
-* [#20](../../jackson-modules/java8/issues/20): (datetime) Allow `LocalDate` to be serialized/deserialized as number (epoch day)
-* [#21](../../jackson-modules/java8/issues/21): (datetime) `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS` not respected
+* [#3](../../../jackson-modules-java8/issues/3): (datatype) Add Serialization Support for Streams
+* [#20](../../../jackson-modules-java8/issues/20): (datetime) Allow `LocalDate` to be serialized/deserialized as number (epoch day)
+* [#21](../../../jackson-modules-java8/issues/21): (datetime) `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS` not respected
 
 ### Changes, other modules
 
-#### [JSON Schema](../../jackson-module-jsonSchema)
+#### [JSON Schema](../../../jackson-module-jsonSchema)
 
-* [#119](../../jackson-module-jsonSchema/issues/119): `dependencies` property should not be an Array but Object
+* [#119](../../../jackson-module-jsonSchema/issues/119): `dependencies` property should not be an Array but Object
