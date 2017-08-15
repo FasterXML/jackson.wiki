@@ -28,7 +28,7 @@ Note that the default String serialization will still default to `java.sql.Date.
 
 ### Implemented
 
-1. Add separate exception type for "pojo configuration problem" (`InvalidDefinitionException`), distinct from "json input" problem; in general to distinguish between bad configuration (server-side issue) and bad data (client issue) [#1356](https://github.com/FasterXML/jackson-databind/issues/1356)
+1. Add separate exception type for "pojo configuration problem" (`InvalidDefinitionException`), distinct from "json input" problem (`MismatchedInputException`); in general to distinguish between bad configuration (server-side issue) and bad data (client issue) [#1356](https://github.com/FasterXML/jackson-databind/issues/1356)
 2. Per-property custom serialization inclusion (`@JsonInclude(value=Include.CUSTOM, valueFilter=MyExcluder.class`) [#888](https://github.com/FasterXML/jackson-databind/issues/888)
 3. Per-property overwrite-vs-merge annotation/handling, to allow for merging of configuration information (for example) [#1399](https://github.com/FasterXML/jackson-databind/issues/1399)
     * note: on-going work to increase coverage; most types should work
@@ -44,21 +44,21 @@ From original "big items" list, a few were left out:
 
 1. Ability to force "inject-only" variant of `@JacksonInject` [#1381](https://github.com/FasterXML/jackson-databind/issues/1381) -- also solves a few related issues wrt un-deserializable injectable values (which are common)
 2. Allow pre-defining Object Ids; pluggable Object Id converters? [#693](https://github.com/FasterXML/jackson-databind/issues/693)
-3. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type. [#789](https://github.com/FasterXML/jackson-databind/issues/789)
-4. Protobuf: Schema building by hand
-5. "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
+3. Rewrite of property/creator introspection code, to resolve most open issues wrt Creator auto-detection and name-detection
+4. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type. [#789](https://github.com/FasterXML/jackson-databind/issues/789)
+5. Protobuf: Schema building by hand
+6. "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
+7. Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](https://github.com/FasterXML/jackson-databind/issues/1296)
 
 In addition, during development of 2.9, couple of new great ideas surfaced, but could not yet be implemented due to time constraints:
 
 * Low-level `String` post-processor? [jackson-core#355](https://github.com/FasterXML/jackson-core/issues/355)
 * Comma-separated "ints in a String" [#1242](https://github.com/FasterXML/jackson-databind/issues/1242)
-* Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](https://github.com/FasterXML/jackson-databind/issues/1296)
 * Support for automated `FormatSchema` configuration/lookup: [#1582](https://github.com/FasterXML/jackson-databind/issues/1582)
     * Would be especially useful for cases where caller does not have full control; for example, when using as extension for frameworks like JAX-RS
 * `@JsonUnwrapped` improvements, which need major rewrite of unwrapped deserialization:
     * Support for `@JsonUnwrapped` as `@JsonCreator` parameter
     * Catching "unknown" properties
-* Rewrite of property/creator introspection code, to resolve most open issues wrt Creator auto-detection and name-detection
 
 Ideally the next minor version (or, as the case may be, major...) -- 3.0 -- would start by considering these features as the starting Big Ticket item list.
 
