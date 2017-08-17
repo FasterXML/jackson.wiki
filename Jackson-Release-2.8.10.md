@@ -13,6 +13,7 @@ Following fixes are to be included.
 * [#1679](../../jackson-databind/issues/1679): `StackOverflowError` in Dynamic `StdKeySerializer`
 * [#1711](../../jackson-databind/issues/1711): Delegating creator fails to work for binary data (`byte[]`) with binary formats (CBOR, Smile)
 * [#1735](../../jackson-databind/issues/1735): Missing type checks when using polymorphic type ids
+* [#1737](../../jackson-databind/issues/1737): Block more JDK types from polymorphic deserialization
 
 ### Changes, dataformats
 
