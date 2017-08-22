@@ -14,4 +14,4 @@ Following fixes are included.
 
 #### Binary formats
 
-* [#102](../../../jackson-dataformats-binary/issues/102): [ion] Make `IonValueModule` public for use outside of `IonValueMapper`
+* [#102](../../jackson-dataformats-binary/issues/102): [ion] Make `IonValueModule` public for use outside of `IonValueMapper`
