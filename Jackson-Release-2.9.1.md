@@ -8,6 +8,7 @@ Following fixes are included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1705](../../jackson-databind/issues/1705): Non-generic interface method hides type resolution info from generic base class
 * [#1725](../../jackson-databind/issues/1725): `NPE` In `TypeFactory. constructParametricType(...)`
 
 ### Changes, dataformats
