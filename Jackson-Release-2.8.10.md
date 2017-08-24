@@ -1,6 +1,6 @@
-Patch version of [2.8](Jackson-Release-2.8), not yet released (as of June 2017)
+Patch version of [2.8](Jackson-Release-2.8), released on 24-Aug-2017.
 
-Following fixes are to be included.
+Following fixes are included.
 
 ### Changes, core
 
