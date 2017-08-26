@@ -1,6 +1,6 @@
 Patch version of [2.9](Jackson-Release-2.9), released on [NOT YET RELEASED].
 
-Following fixes are included; in addition to all fixes up to `2.8.10`
+Following fixes are included (in addition to all fixes included in [2.8.10](Jackson Release 2.8.10)).
 
 ### Changes, core
 
