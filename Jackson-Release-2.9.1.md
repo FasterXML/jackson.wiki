@@ -10,6 +10,7 @@ Following fixes are included.
 
 * [#1705](../../jackson-databind/issues/1705): Non-generic interface method hides type resolution info from generic base class
 * [#1725](../../jackson-databind/issues/1725): `NPE` In `TypeFactory. constructParametricType(...)`
+* [#1749](../../jackson-databind/issues/1749): StdDateFormat: performance improvement of '_format(..)' method
 
 ### Changes, dataformats
 
