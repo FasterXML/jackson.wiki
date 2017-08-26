@@ -5,8 +5,8 @@ This was the first official non-beta release of [[JacksonHome | Jackson]]. Given
 * Release date: May 9th, 2009.
 * Codename: "Hazelnut" (curious historical fact: lots of people choke on nuts -- this has something to do with choosing the codename)
 * Functionality:
-    * High-performance [[JacksonStreamingApi | streaming (incremental) parser/generator]]
-    * [[JacksonTreeModel | Tree Model]]
-    * Fully functional [[JacksonDataBinding | Data Binding]] between Java objects and JSON.
+    * High-performance [Streaming (incremental) parser/generator]
+    * [Tree Model]
+    * Fully functional [Data Binding] between Java objects and JSON.
         * Including basic set of annotations for configuring details like JSON property names.
-    * For full details check out [[http://jackson.codehaus.org/1.0.0/release-notes/VERSION | release notes]].
+    * Full details were as `http://jackson.codehaus.org/1.0.0/release-notes/VERSION` (but Codehaus long gone now)
