@@ -10,7 +10,8 @@ Following fixes are included, in addition to all fixes included in [2.8.10](Jack
 
 * [#1705](../../jackson-databind/issues/1705): Non-generic interface method hides type resolution info from generic base class
 * [#1725](../../jackson-databind/issues/1725): `NPE` In `TypeFactory. constructParametricType(...)`
-* [#1749](../../jackson-databind/issues/1749): StdDateFormat: performance improvement of '_format(..)' method
+* [#1745](../../jackson-databind/issues/1745): `StdDateFormat`: accept and truncate millis larger than 3 digits
+* [#1749](../../jackson-databind/issues/1749): `StdDateFormat`: performance improvement of '_format(..)' method
 
 ### Changes, dataformats
 
