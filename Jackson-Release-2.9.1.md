@@ -20,3 +20,7 @@ Following fixes are included, in addition to all fixes included in [2.8.10](Jack
 
 * [#102](../../jackson-dataformats-binary/issues/102): (ion) Make `IonValueModule` public for use outside of `IonValueMapper`
 * [#108](../../jackson-dataformats-binary/issues/108): (protobuf) fix NPE in skip unknown nested key
+
+#### Textual formats
+
+* [#34](../../jackson-dataformats-binary/issues/34): (yaml) Problem with `YAMLGenerator.Feature.INDENT_ARRAYS`, nested Objects
