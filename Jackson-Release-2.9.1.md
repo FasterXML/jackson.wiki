@@ -6,6 +6,8 @@ Following fixes are included, in addition to all fixes included in [2.8.10](Jack
 
 #### [Streaming](../../jackson-core)
 
+* [#397](../../jackson-core/issues/397): Add `Automatic-Module-Name` ("com.fasterxml.jackson.core") for JDK 9 module system
+
 #### [Databind](../../jackson-databind)
 
 * [#1705](../../jackson-databind/issues/1705): Non-generic interface method hides type resolution info from generic base class
