@@ -13,6 +13,7 @@ Following fixes are included, in addition to all fixes included in [2.8.10](Jack
 * [#1730](../../jackson-databind/issues/1730): InvalidFormatException` for `JsonToken.VALUE_EMBEDDED_OBJECT`
 * [#1745](../../jackson-databind/issues/1745): `StdDateFormat`: accept and truncate millis larger than 3 digits
 * [#1749](../../jackson-databind/issues/1749): `StdDateFormat`: performance improvement of '_format(..)' method
+* [#1759](../../jackson-databind/issues/1759): Reuse `Calendar` instance during parsing by `StdDateFormat`
 
 ### Changes, dataformats
 
