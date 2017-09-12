@@ -2,7 +2,7 @@
 
 Jackson 2.x releases
 
-* [2.9](Jackson-Release-2.9) (In development)
+* [2.9](Jackson-Release-2.9)
 * [2.8](Jackson-Release-2.8)
 * [2.7](Jackson-Release-2.7)
 * [2.6](Jackson-Release-2.6)
