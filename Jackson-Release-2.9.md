@@ -159,9 +159,9 @@ Ideally the next minor version (or, as the case may be, major...) -- 3.0 -- woul
 
 * [#127](../../jackson-dataformat-csv/issues/127): Add `CsvGenerator.Feature.ALWAYS_QUOTE_EMPTY_STRINGS` to allow forced quoting of empty Strings
 * [#130](../../jackson-dataformat-csv/issues/130): Add fluent addColumns operation to CsvSchema.Builder
-* [#137](../../jackson-dataformat-csv/issues/137): Inject "missing" trailing columns as `null`s (`JsonParser.Feature.INSERT_NULLS_FOR_MISSING_COLUMNS`)
+* [#137](../../jackson-dataformat-csv/issues/137): Inject "missing" trailing columns as `null`s (`CsvParser.Feature.INSERT_NULLS_FOR_MISSING_COLUMNS`)
 * [#139](../../jackson-dataformat-csv/issues/139): Add `CsvParser.Feature.ALLOW_TRAILING_COMMA` to allow enforcing strict handling
-* [#140](../../jackson-dataformat-csv/issues/140): Fail for missing column values (`JsonParser.Feature.FAIL_ON_MISSING_COLUMNS`)
+* [#140](../../jackson-dataformat-csv/issues/140): Fail for missing column values (`CsvParser.Feature.FAIL_ON_MISSING_COLUMNS`)
 * [#142](../../jackson-dataformat-csv/issues/142): Add methods for appending columns of a `CsvSchema` into another
 * Add new exception type `CsvMappingException` to indicate CSV-mapping issues (and give access to effective Schema)
 
