@@ -8,7 +8,7 @@ Following fixes are included.
 
 #### [Databind](../../jackson-databind)
 
-* [#1768](../../jackson-databind/issues/1768): Improve `TypeFactory.constructFromCanonical()` to work with `java.lang.reflect.Type.getTypeName()' format
+* [#1768](../../jackson-databind/issues/1768): Improve `TypeFactory.constructFromCanonical()` to work with `java.lang.reflect.Type.getTypeName()` format
 
 ### Changes, dataformats
 
