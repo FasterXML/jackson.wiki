@@ -19,4 +19,6 @@ Following fixes are included.
 
 #### Binary formats
 
+* [#102](../../jackson-dataformats-binary/issues/102): (avro) Incorrect deserialization of `long` with new `AvroFactory`
+
 #### Textual formats
