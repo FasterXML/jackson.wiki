@@ -14,6 +14,7 @@ Following fixes are included.
 * [#1768](../../jackson-databind/issues/1768): Improve `TypeFactory.constructFromCanonical()` to work with `java.lang.reflect.Type.getTypeName()` format
 * [#1771](../../jackson-databind/issues/1771): Pass missing argument for string formatting in `ObjectMapper`
 * [#1788](../../jackson-databind/issues/1788): `StdDateFormat._parseAsISO8601()` does not parse "fractional" timezone correctly
+* [#1793](../../jackson-databind/issues/1793): `java.lang.NullPointerException` in `ObjectArraySerializer.acceptJsonFormatVisitor()` for array value with `@JsonValue`
 
 ### Changes, dataformats
 
