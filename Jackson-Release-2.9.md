@@ -7,7 +7,7 @@ There is a longer [blog entry](https://medium.com/@cowtowncoder/jackson-2-9-feat
 Beyond initial 2.9.0 (described here), following patch releases have been made or are planned:
 
 * [2.9.1](Jackson-Release-2.9.1) (07-Sep-2017)
-* [2.9.2](Jackson-Release-2.9.2) (not released yet)
+* [2.9.2](Jackson-Release-2.9.2) (14-Oct-2017)
 
 Branch is currently open and new patches are expected to be released.
 
