@@ -8,6 +8,8 @@ Following fixes are included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1604](../../jackson-databind/issues/1604): Nested type arguments doesn't work with polymorphic types
+
 ### Modules, other
 
 #### [JAXB Annotations](../../jackson-modules-base/tree/master/jaxb)
