@@ -14,8 +14,9 @@ Beyond initial 2.8.0 (described here), following patch releases have been made o
 * [2.8.8](Jackson-Release-2.8.8) (05-Apr-2017)
 * [2.8.9](Jackson-Release-2.8.9) (12-Jun-2017)
 * [2.8.10](Jackson-Release-2.8.10) (24-Aug-2017)
+* [2.8.11](Jackson-Release-2.8.11) (not yet released)
 
-Branch is currently open and new patches are expected to be released.
+Branch is currently open, although it is not certain if new releases will be made as [2.9](Jackson-Release-2.9) is available.
 
 ## New Modules, status changes
 
