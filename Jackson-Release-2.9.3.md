@@ -25,6 +25,6 @@ Following fixes are included.
 
 #### [JAXB Annotations](../../jackson-modules-base/tree/master/jaxb)
 
-* [#31](../../jackson-modules-base/issues/31): `@JsonAppend` causes `IllegalStateException` `Unsupported annotated member'
+* [#31](../../jackson-modules-base/issues/31): `@JsonAppend` causes `IllegalStateException` `Unsupported annotated member`
   with `JaxbAnnotationModule`
 * [#32](../../jackson-modules-base/issues/32): Fix introspector chaining in `JaxbAnnotationIntrospector.hasRequiredMarker()`
