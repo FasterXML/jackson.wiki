@@ -17,3 +17,8 @@ Following fixes will be included.
 #### [Afterburner](../../jackson-modules-base/tree/master/afterburner)
 
 * [#33](../../jackson-modules-base/issues): `@JsonSerialize` with `nullUsing` option not working for `String` properties
+
+#### [JAXB Annotations](../../jackson-modules-base/tree/master/jaxb)
+
+* [#31](../../jackson-modules-base/issues/31): `@JsonAppend` causes 'IllegalStateException` `Unsupported annotated member'
+  with `JaxbAnnotationModule`
