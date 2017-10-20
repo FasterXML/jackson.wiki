@@ -10,7 +10,14 @@ Following fixes are included.
 
 * [#1604](../../jackson-databind/issues/1604): Nested type arguments doesn't work with polymorphic types
 
-### Modules, other
+### Changes, dataformats
+
+#### [Binary formats](../../jackson-dataformats-binary/)
+
+* [#114](../../jackson-dataformats-binary/issues/114): (cbor) copyStructure(): avoid duplicate tags when copying tagged binary
+* [#116](../../jackson-dataformats-binary/issues/116): (protobuf) Should skip the positive byte which is the last byte of an varint
+
+### Changes, other modules
 
 #### [JAXB Annotations](../../jackson-modules-base/tree/master/jaxb)
 
