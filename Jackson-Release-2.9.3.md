@@ -6,6 +6,8 @@ Following fixes are included.
 
 #### [Streaming](../../jackson-core)
 
+* [#418](../../jackson-databind/issues/418): `ArrayIndexOutOfBoundsException` from UTF32Reader.read on invalid input
+
 #### [Databind](../../jackson-databind)
 
 * [#1604](../../jackson-databind/issues/1604): Nested type arguments doesn't work with polymorphic types
