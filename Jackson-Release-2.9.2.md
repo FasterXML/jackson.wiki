@@ -22,8 +22,6 @@ Following fixes are included.
 
 * [#102](../../jackson-dataformats-binary/issues/102): (avro) Incorrect deserialization of `long` with new `AvroFactory`
 
-#### Textual formats
-
 ### Changes, other modules
 
 #### [Afterburner](../../jackson-modules-base/tree/master/afterburner)
