@@ -22,3 +22,7 @@ Following fixes are included.
 #### [JAXB Annotations](../../jackson-modules-base/tree/master/jaxb)
 
 * [#32](../../jackson-modules-base/issues): Fix introspector chaining in `JaxbAnnotationIntrospector.hasRequiredMarker()`
+
+#### [Afterburner](../../jackson-modules-base/tree/master/afterburner)
+
+* [#33](../../jackson-modules-base/issues): `@JsonSerialize` with `nullUsing` option not working for `String` properties
