@@ -12,3 +12,8 @@ Following fixes will be included.
 * [#1767](../../jackson-databind/issues/1767): Allow `DeserializationProblemHandler` to respond to primitive types
 * [#1768](../../jackson-databind/issues/1768): Improve `TypeFactory.constructFromCanonical()` to work with `java.lang.reflect.Type.getTypeName()` format
 
+### Changes, other modules
+
+#### [Afterburner](../../jackson-modules-base/tree/master/afterburner)
+
+* [#33](../../jackson-modules-base/issues): `@JsonSerialize` with `nullUsing` option not working for `String` properties
