@@ -14,13 +14,19 @@ Branch is currently open and new patches are expected to be released.
 
 -----
 
-## Changes: JDK compatibility
+## Changes, compatibility
+
+### JDK
 
 No changes from [2.8](Jackson-Release-2.8): Java 7 features available for all modules (meaning, need to compile on Java 7) except:
 
 * `jackson-annotations` and `jackson-core` (streaming) still Java 6 only
 * Java 8 modules, Kotlin module require Java 8 for building, runtime
 * Other modules SHOULD run on Java 6 with reduced features (i.e. avoid loading Java 7 types)
+
+### Android
+
+No changes: similar to Jackson 2.8 minimum is `Android 4.4`, API-level `19` (see [https://developer.android.com/about/dashboards/index.html] and 
 
 ## New Modules, status changes
 
