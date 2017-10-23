@@ -26,7 +26,9 @@ No changes from [2.8](Jackson-Release-2.8): Java 7 features available for all mo
 
 ### Android
 
-No changes: similar to Jackson 2.8 minimum is `Android 4.4`, API-level `19` (see [https://developer.android.com/about/dashboards/index.html] and 
+No changes: similar to Jackson 2.8 minimum is `Android 4.4`, API-level `19` (see [https://developer.android.com/about/dashboards/index.html] for example).
+
+Note that version `2.7` will work older Android versions; and there are some reports that even `2.8` may actually work (even if not specified to).
 
 ## New Modules, status changes
 
