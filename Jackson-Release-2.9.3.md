@@ -11,6 +11,7 @@ Following fixes are included.
 #### [Databind](../../jackson-databind)
 
 * [#1604](../../jackson-databind/issues/1604): Nested type arguments doesn't work with polymorphic types
+* [#1804](../../jackson-databind/issues/1804): `ValueInstantiator.canInstantiate()` ignores `canCreateUsingArrayDelegate()`
 
 ### Changes, dataformats
 
