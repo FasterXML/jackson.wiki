@@ -14,6 +14,7 @@ Following fixes are included.
 * [#1794](../../jackson-databind/issues/1794): `StackTraceElementDeserializer` not working if field visibility changed
 * [#1799](../../jackson-databind/issues/1799): Allow creation of custom sub-types of `NullNode`, `BooleanNode`, `MissingNode`
 * [#1804](../../jackson-databind/issues/1804): `ValueInstantiator.canInstantiate()` ignores `canCreateUsingArrayDelegate()`
+* [#1807](../../jackson-databind/issues/1807): Jackson-databind caches plain map deserializer and use it even map has `@JsonDeserializer`
 
 ### Changes, dataformats
 
