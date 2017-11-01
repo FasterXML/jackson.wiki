@@ -11,6 +11,7 @@ Following fixes are included.
 #### [Databind](../../jackson-databind)
 
 * [#1604](../../jackson-databind/issues/1604): Nested type arguments doesn't work with polymorphic types
+* [#1794](../../jackson-databind/issues/1794): `StackTraceElementDeserializer` not working if field visibility changed
 * [#1799](../../jackson-databind/issues/1799): Allow creation of custom sub-types of `NullNode`, `BooleanNode`, `MissingNode`
 * [#1804](../../jackson-databind/issues/1804): `ValueInstantiator.canInstantiate()` ignores `canCreateUsingArrayDelegate()`
 
