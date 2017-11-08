@@ -23,6 +23,10 @@ Following fixes are included.
 * [#114](../../jackson-dataformats-binary/issues/114): (cbor) copyStructure(): avoid duplicate tags when copying tagged binary
 * [#116](../../jackson-dataformats-binary/issues/116): (protobuf) Should skip the positive byte which is the last byte of an varint
 
+#### [Textual formats](../../jackson-dataformats-text/)
+
+* [#42](../../jackson-dataformats-binary/issues/42): (csv) Add support for escaping double quotes with the configured escape character
+
 ### Changes, other modules
 
 #### [Afterburner](../../jackson-modules-base/tree/master/afterburner)
