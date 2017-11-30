@@ -25,6 +25,7 @@ Following fixes are included.
 
 #### [Textual formats](../../jackson-dataformats-text/)
 
+* [#39](../../jackson-dataformats-binary/issues/39): (yaml) Binary data not recognized by YAML parser
 * [#42](../../jackson-dataformats-binary/issues/42): (csv) Add support for escaping double quotes with the configured escape character
 
 ### Changes, other modules
