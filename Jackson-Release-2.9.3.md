@@ -25,6 +25,7 @@ Following fixes are included.
 
 * [#114](../../jackson-dataformats-binary/issues/114): (cbor) copyStructure(): avoid duplicate tags when copying tagged binary
 * [#116](../../jackson-dataformats-binary/issues/116): (protobuf) Should skip the positive byte which is the last byte of an varint
+* [#124](../../jackson-dataformats-binary/issues/124): (cbor) Invalid value returned for negative int32 where the absolute value is > 2^31 - 1
 
 #### [Textual formats](../../jackson-dataformats-text/)
 
