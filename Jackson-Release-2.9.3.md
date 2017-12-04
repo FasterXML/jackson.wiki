@@ -18,6 +18,7 @@ Following fixes are included.
 * [#1823](../../jackson-databind/issues/1823): ClassNameIdResolver doesn't handle resolve Collections$SingletonMap, Collections$SingletonSet
 * [#1842](../../jackson-databind/issues/1842): `null` String for `Exception`s deserialized as String "null" instead of `null`
 * [#1843](../../jackson-databind/issues/1843): Include name of unsettable property in exception from `SetterlessProperty.set()`
+* [#1844](../../jackson-databind/issues/1844): Map "deep" merge only adds new items, but not override existing values
 
 ### Changes, dataformats
 
