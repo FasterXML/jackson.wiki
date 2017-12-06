@@ -16,6 +16,7 @@ Following fixes are included.
 * [#1804](../../jackson-databind/issues/1804): `ValueInstantiator.canInstantiate()` ignores `canCreateUsingArrayDelegate()`
 * [#1807](../../jackson-databind/issues/1807): Jackson-databind caches plain map deserializer and use it even map has `@JsonDeserializer`
 * [#1823](../../jackson-databind/issues/1823): ClassNameIdResolver doesn't handle resolve Collections$SingletonMap, Collections$SingletonSet
+* [#1835](../../jackson-databind/issues/1835): `ValueInjector` break from 2.8.x to 2.9.x
 * [#1842](../../jackson-databind/issues/1842): `null` String for `Exception`s deserialized as String "null" instead of `null`
 * [#1843](../../jackson-databind/issues/1843): Include name of unsettable property in exception from `SetterlessProperty.set()`
 * [#1844](../../jackson-databind/issues/1844): Map "deep" merge only adds new items, but not override existing values
