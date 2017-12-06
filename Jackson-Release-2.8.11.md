@@ -16,6 +16,14 @@ Following fixes will be included.
 * [#1804](../../jackson-databind/issues/1804): `ValueInstantiator.canInstantiate()` ignores `canCreateUsingArrayDelegate()`
 * [#1807](../../jackson-databind/issues/1807): Jackson-databind caches plain map deserializer and use it even map has `@JsonDeserializer`
 
+### Changes, data formats
+
+#### [Binary formats](../../jackson-dataformats-binary/)
+
+* [#106](../../jackson-dataformats-binary/issues/106): (protobuf) fix calling _skipUnknownValue() twice
+* [#108](../../jackson-dataformats-binary/issues/108): (protobuf) fix NPE in skip unknown nested key
+* [#126](../../jackson-dataformats-binary/issues/126): (protobuf) always call checkEnd() when skip unknown field
+
 ### Changes, other modules
 
 #### [Afterburner](../../jackson-modules-base/tree/master/afterburner)
