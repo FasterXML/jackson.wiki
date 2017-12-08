@@ -39,6 +39,12 @@ Following fixes are included.
 * [#42](../../jackson-dataformats-binary/issues/42): (csv) Add support for escaping double quotes with the configured escape character
 * [#53](../../jackson-dataformats-binary/issues/53): (yaml) Binary values written without type tag
 
+### Changes, datatypes
+
+#### [Java 8](../../jackson-modules-java8)
+
+* [#46](../../jackson-modules-java8/issues/46): (datetime) Double array serialization of `LocalDate` stored as an object with wrapper object typing enabled
+
 ### Changes, other modules
 
 #### [Afterburner](../../jackson-modules-base/tree/master/afterburner)
