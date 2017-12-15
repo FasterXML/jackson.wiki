@@ -7,3 +7,9 @@ Following fixes are included.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+### Changes, dataformats
+
+#### [Textual formats](../../jackson-dataformats-text/)
+
+* [#62](../../jackson-dataformats-binary/issues/62): (yaml) SnakeYAML base64Coder is not OSGI exported
