@@ -6,6 +6,8 @@ Following fixes are included.
 
 #### [Streaming](../../jackson-core)
 
+* [#414](../../jackson-core/issues/414): Base64 MIME variant does not ignore white space chars as per RFC2045
+
 #### [Databind](../../jackson-databind)
 
 ### Changes, dataformats
