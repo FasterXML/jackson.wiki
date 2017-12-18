@@ -10,6 +10,8 @@ Following fixes are included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1845](../../jackson-databind/issues/1845): NPE deserializing collection with `@JsonCreator` and `ACCEPT_CASE_INSENSITIVE_PROPERTIES`
+
 ### Changes, dataformats
 
 #### [Textual formats](../../jackson-dataformats-text/)
