@@ -21,13 +21,19 @@ Beyond initial 2.7.0 (described here), following patch releases have been made o
 * [2.7.8](Jackson-Release-2.7.8) (26-Sep-2016)
 * [2.7.9](Jackson-Release-2.7.9) (04-Feb-2017)
 
-At this point branch is still officially open, but it is not clear whether further general patches (that is, unified 2.7.10) will be made.
+At this point branch is not open any more (that is, no more full patch releases are planned).
 
 Following micro-patches have been released:
 
 * `jackson-databind` `2.7.9.1` (18-Apr-2017)
     * [#1599](../../jackson-databind/issues/1599): Jackson Deserializer security vulnerability
     * Minor robustification of method resolution in `AnnotatedClass` 
+* `jackson-databind` `2.7.9.1` (planned for Dec 2017)
+    * [#1607](../../jackson-databind/issues/1607): `@JsonIdentityReference` not used when setup on class only
+    * [#1628](../../jackson-databind/issues/1628): Don't print to error stream about failure to load JDK 7 types
+    * [#1680](../../jackson-databind/issues/1680): Blacklist couple more types for deserialization
+    * [#1737](../../jackson-databind/issues/1737): Block more JDK types from polymorphic deserialization
+    * [#1855](../../jackson-databind/issues/1855): Blacklist for more serialization gadgets (dbcp/tomcat, spring)
 
 ## Changes: compatibility
 
