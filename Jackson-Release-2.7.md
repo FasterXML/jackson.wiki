@@ -28,7 +28,7 @@ Following micro-patches have been released:
 * `jackson-databind` `2.7.9.1` (18-Apr-2017)
     * [#1599](../../jackson-databind/issues/1599): Jackson Deserializer security vulnerability
     * Minor robustification of method resolution in `AnnotatedClass` 
-* `jackson-databind` `2.7.9.1` (planned for Dec 2017)
+* `jackson-databind` `2.7.9.1` (20-Dec-2017)
     * [#1607](../../jackson-databind/issues/1607): `@JsonIdentityReference` not used when setup on class only
     * [#1628](../../jackson-databind/issues/1628): Don't print to error stream about failure to load JDK 7 types
     * [#1680](../../jackson-databind/issues/1680): Blacklist couple more types for deserialization
