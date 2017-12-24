@@ -11,6 +11,7 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#1604](../../jackson-databind/issues/1604): Nested type arguments doesn't work with polymorphic types
+* [#1680](../../jackson-databind/issues/1680): Blacklist couple more types for deserialization
 * [#1767](../../jackson-databind/issues/1767): Allow `DeserializationProblemHandler` to respond to primitive types
 * [#1768](../../jackson-databind/issues/1768): Improve `TypeFactory.constructFromCanonical()` to work with `java.lang.reflect.Type.getTypeName()` format
 * [#1804](../../jackson-databind/issues/1804): `ValueInstantiator.canInstantiate()` ignores `canCreateUsingArrayDelegate()`
