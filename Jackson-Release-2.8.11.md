@@ -1,6 +1,10 @@
-Patch version of [2.8](Jackson-Release-2.8), not yet released.
+Patch version of [2.8](Jackson-Release-2.8), released on 24-Dec-2017 (merry Christmas!).
 
-Following fixes will be included.
+This release is mostly important for security fixes contained; mostly as follow up for work start (and included) in 2.8.9 and 2.8.10.
+It is also very likely the last Full Release of Jackson for 2.8 branch. As usual, micro-patches for individual components are still possible for critical issues.
+
+Following fixes are included.
+
 
 ### Changes, core
 
