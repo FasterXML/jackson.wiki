@@ -14,9 +14,10 @@ Beyond initial 2.8.0 (described here), following patch releases have been made o
 * [2.8.8](Jackson-Release-2.8.8) (05-Apr-2017)
 * [2.8.9](Jackson-Release-2.8.9) (12-Jun-2017)
 * [2.8.10](Jackson-Release-2.8.10) (24-Aug-2017)
-* [2.8.11](Jackson-Release-2.8.11) (not yet released)
+* [2.8.11](Jackson-Release-2.8.11) (24-Dec-2017)
 
-Branch is currently open but `2.8.11` is likely to be the last full release; micro-patches possible after that (as usual).
+At this point branch is not open any more (that is, no more full patch releases are planned).
+As usual, micro-patches possible after this point for individual components: these may be made for critical security or stability issues.
 
 ## New Modules, status changes
 
