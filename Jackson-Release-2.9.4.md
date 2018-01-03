@@ -19,3 +19,9 @@ Following fixes are included.
 #### [Textual formats](../../jackson-dataformats-text/)
 
 * [#62](../../jackson-dataformats-binary/issues/62): (yaml) SnakeYAML base64Coder is not OSGI exported
+
+### Changes, other modules
+
+#### [Afterburner](../../jackson-modules-base/tree/master/afterburner)
+
+* [#38](../../jackson-modules-base/issues/38): (afterburner) Handle `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` correctly
