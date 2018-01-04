@@ -14,6 +14,7 @@ Following fixes are included.
 * [#1854](../../jackson-databind/issues/1854): NPE deserializing collection with `@JsonCreator` and `ACCEPT_CASE_INSENSITIVE_PROPERTIES`
 * [#1855](../../jackson-databind/issues/1855): Blacklist for more serialization gadgets (dbcp/tomcat, spring)
 * [#1868](../../jackson-databind/issues/1868): Class name handling for JDK unmodifiable Collection types changed
+* [#1870](../../jackson-databind/issues/1870): Remove `final` on inherited methods in `BuilderBasedDeserializer` to allow overriding by subclasses
 
 ### Changes, dataformats
 
