@@ -22,6 +22,7 @@ Following fixes are included.
 #### [Textual formats](../../jackson-dataformats-text/)
 
 * [#62](../../jackson-dataformats-binary/issues/62): (yaml) SnakeYAML base64Coder is not OSGI exported
+* [#65](../../jackson-dataformats-binary/issues/65): (yaml) `YAMLParser` incorrectly handles numbers with underscores in them
 
 ### Changes, other modules
 
