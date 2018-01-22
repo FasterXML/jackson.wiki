@@ -19,6 +19,7 @@ Following fixes are included.
 * [#1870](../../jackson-databind/issues/1870): Remove `final` on inherited methods in `BuilderBasedDeserializer` to allow overriding by subclasses
 * [#1878](../../jackson-databind/issues/1878): `@JsonBackReference` property is always ignored when deserializing since 2.9.0
 * [#1895](../../jackson-databind/issues/1895): Per-type config override "JsonFormat.Shape.OBJECT" for Map.Entry not working
+* [#1899](../../jackson-databind/issues/1899): Another two gadgets to exploit default typing issue in jackson-databind
 
 ### Changes, dataformats
 
