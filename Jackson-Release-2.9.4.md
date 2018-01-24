@@ -13,6 +13,7 @@ Following fixes are included.
 * [#1382](../../jackson-databind/issues/1382): `@JsonProperty(access=READ_ONLY)` unxepected behaviour with `Collections`
 * [#1673](../../jackson-databind/issues/1673): Serialising generic value classes via Reference Types (like Optional) fails to include type information
 * [#1729](../../jackson-databind/issues/1729): Integer bounds verification when calling `TokenBuffer.getIntValue()`
+* [#1853](../../jackson-databind/issues/1853): Deserialize from Object (using Creator methods) returns field name instead of value
 * [#1854](../../jackson-databind/issues/1854): NPE deserializing collection with `@JsonCreator` and `ACCEPT_CASE_INSENSITIVE_PROPERTIES`
 * [#1855](../../jackson-databind/issues/1855): Blacklist for more serialization gadgets (dbcp/tomcat, spring)
 * [#1859](../../jackson-databind/issues/1859): Issue handling unknown/unmapped Enum keys
@@ -28,7 +29,7 @@ Following fixes are included.
 
 #### [Textual formats](../../jackson-dataformats-text/)
 
-* [#62](../../jackson-dataformats-binary/issues/62): (yaml) SnakeYAML base64Coder is not OSGI exported
+* [#62](../../jackson-dataformats-binary/issues/62): (yaml) SnakeYAML `base64Coder` is not OSGI exported
 * [#65](../../jackson-dataformats-binary/issues/65): (yaml) `YAMLParser` incorrectly handles numbers with underscores in them
 
 ### Changes, other modules
