@@ -21,7 +21,6 @@ Following fixes are included.
 * [#1878](../../jackson-databind/issues/1878): `@JsonBackReference` property is always ignored when deserializing since 2.9.0
 * [#1895](../../jackson-databind/issues/1895): Per-type config override "JsonFormat.Shape.OBJECT" for Map.Entry not working
 * [#1899](../../jackson-databind/issues/1899): Another two gadgets to exploit default typing issue in jackson-databind
-* [#1906](../../jackson-databind/issues/1906): 
 * [#1906](../../jackson-databind/issues/1906): Add string format specifier for error message in `PropertyValueBuffer`
 * [#1907](../../jackson-databind/issues/1907): Remove `getClass()` from `_valueType` argument for error reporting
 
