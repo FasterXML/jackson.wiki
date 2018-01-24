@@ -10,6 +10,7 @@ Following fixes are included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1384](../../jackson-databind/issues/1384): `@JsonProperty(access=READ_ONLY)` unxepected behaviour with `Collections`
 * [#1673](../../jackson-databind/issues/1673): Serialising generic value classes via Reference Types (like Optional) fails to include type information
 * [#1729](../../jackson-databind/issues/1729): Integer bounds verification when calling `TokenBuffer.getIntValue()`
 * [#1854](../../jackson-databind/issues/1854): NPE deserializing collection with `@JsonCreator` and `ACCEPT_CASE_INSENSITIVE_PROPERTIES`
