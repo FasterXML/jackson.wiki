@@ -7,3 +7,6 @@ Following fixes are included.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+* [#1911](../../jackson-databind/issues/1911): Allow serialization of `BigDecimal` as String, using
+`@JsonFormat(shape=Shape.String)`, config overrides
