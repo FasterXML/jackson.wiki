@@ -31,3 +31,4 @@ Java 8 is now required for all components.
 * [#1888](../../jackson-databind/issues/1888): Merge `ResolvableSerializer` into `JsonSerializer`, `ResolvableDeserializer` into `JsonDeserializer`
 * [#1889](../../jackson-databind/issues/1889): Merge `ContextualSerializer` into `JsonSerializer`, `ContextualDeserializer` into `JsonDeserializer`
 * [#1916](../../jackson-databind/issues/1916): Change `MapperFeature.USE_GETTERS_AS_SETTERS)` default to `false`
+* [#1917](../../jackson-databind/issues/1917): Remove `canSerialize` and `canDeserialize` methods from `ObjectMapper`
