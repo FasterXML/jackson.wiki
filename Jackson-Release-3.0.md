@@ -16,7 +16,11 @@ Java 8 is now required for all components.
 
 #### [Streaming](../../jackson-core)
 
-* [#](../../jackson-core/issues/): 
+* [#378](../../jackson-core/issues/378): Change default for `TokenStreamFactory.Feature.INTERN_FIELD_NAMES` to `false`
+* [#402](../../jackson-core/issues/402): Remove dataformat-auto-detection functionality
+* [#411](../../jackson-core/issues/411): Rename `JsonStreamContext` as `TokenStreamContext` 
+* [#413](../../jackson-core/issues/413): Remove `ObjectCodec`: replace with `ObjectWriteContext` / `ObjectReadContext`
+* [#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories 
 
 #### [Databind](../../jackson-databind)
 
