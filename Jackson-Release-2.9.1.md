@@ -25,4 +25,4 @@ Following fixes are included, in addition to all fixes included in [2.8.10](Jack
 
 #### Textual formats
 
-* [#34](../../jackson-dataformats-binary/issues/34): (yaml) Problem with `YAMLGenerator.Feature.INDENT_ARRAYS`, nested Objects
+* [#34](../../../jackson-dataformats-text/issues/34): (yaml) Problem with `YAMLGenerator.Feature.INDENT_ARRAYS`, nested Objects
