@@ -10,3 +10,4 @@ Following fixes are included.
 
 * [#1911](../../jackson-databind/issues/1911): Allow serialization of `BigDecimal` as String, using
 `@JsonFormat(shape=Shape.String)`, config overrides
+* [#1912](../../jackson-databind/issues/1912): `BeanDeserializerModifier.updateBuilder()` not work to set custom deserializer on a property (since 2.9.0)
