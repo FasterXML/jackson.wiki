@@ -19,6 +19,11 @@ Beyond initial 2.8.0 (described here), following patch releases have been made o
 At this point branch is not open any more (that is, no more full patch releases are planned).
 As usual, micro-patches possible after this point for individual components: these may be made for critical security or stability issues.
 
+Following micro-patches have been released:
+
+* `jackson-module-kotlin` `2.8.11.1` (10-Feb-2018)
+    * Upgrade to work Kotlin 1.2(.21)
+
 ## New Modules, status changes
 
 ### Dataformat: Java Properties
