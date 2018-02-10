@@ -34,6 +34,8 @@ Following micro-patches have been released:
     * [#1680](../../jackson-databind/issues/1680): Blacklist couple more types for deserialization
     * [#1737](../../jackson-databind/issues/1737): Block more JDK types from polymorphic deserialization
     * [#1855](../../jackson-databind/issues/1855): Blacklist for more serialization gadgets (dbcp/tomcat, spring)
+* `jackson-module-kotlin` `2.7.9.1` (10-Feb-2018)
+    * Upgrade to work Kotlin 1.2(.21)
 
 ## Changes: compatibility
 
