@@ -25,15 +25,19 @@ At this point branch is not open any more (that is, no more full patch releases 
 
 Following micro-patches have been released:
 
-* `jackson-databind` `2.7.9.1` (18-Apr-2017)
-    * [#1599](../../jackson-databind/issues/1599): Jackson Deserializer security vulnerability
-    * Minor robustification of method resolution in `AnnotatedClass` 
-* `jackson-databind` `2.7.9.1` (20-Dec-2017)
-    * [#1607](../../jackson-databind/issues/1607): `@JsonIdentityReference` not used when setup on class only
-    * [#1628](../../jackson-databind/issues/1628): Don't print to error stream about failure to load JDK 7 types
-    * [#1680](../../jackson-databind/issues/1680): Blacklist couple more types for deserialization
-    * [#1737](../../jackson-databind/issues/1737): Block more JDK types from polymorphic deserialization
-    * [#1855](../../jackson-databind/issues/1855): Blacklist for more serialization gadgets (dbcp/tomcat, spring)
+* `jackson-databind`
+    * `2.7.9.1` (18-Apr-2017)
+        * [#1599](../../jackson-databind/issues/1599): Jackson Deserializer security vulnerability
+        * Minor robustification of method resolution in `AnnotatedClass` 
+    * `2.7.9.2` (20-Dec-2017)
+        * [#1607](../../jackson-databind/issues/1607): `@JsonIdentityReference` not used when setup on class only
+        * [#1628](../../jackson-databind/issues/1628): Don't print to error stream about failure to load JDK 7 types
+        * [#1680](../../jackson-databind/issues/1680): Blacklist couple more types for deserialization
+        * [#1737](../../jackson-databind/issues/1737): Block more JDK types from polymorphic deserialization
+        * [#1855](../../jackson-databind/issues/1855): Blacklist for more serialization gadgets (dbcp/tomcat, spring)
+    * `2.7.9.3` (11-Feb-2018)
+        * [#1872](../../jackson-databind/issues/1872): `NullPointerException` in `SubTypeValidator.validateSubType` when validating Spring interface
+        * [#1931](../../jackson-databind/issues/1931): Two more `c3p0` gadgets to exploit default typing issue
 * `jackson-module-kotlin` `2.7.9.1` (10-Feb-2018)
     * Upgrade to work Kotlin 1.2(.21)
 
