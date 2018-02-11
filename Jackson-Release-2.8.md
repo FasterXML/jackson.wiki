@@ -21,6 +21,10 @@ As usual, micro-patches possible after this point for individual components: the
 
 Following micro-patches have been released:
 
+* `jackson-databind` `2.8.11.1` (11-Feb-2018)
+    * [#1872](../../jackson-databind/issues/1872): `NullPointerException` in `SubTypeValidator.validateSubType` when validating Spring interface
+    * [#1899](../../jackson-databind/issues/1899): Another two gadgets to exploit default typing issue in jackson-databind
+    * [#1931](../../jackson-databind/issues/1931): Two more `c3p0` gadgets to exploit default typing issue
 * `jackson-module-kotlin` `2.8.11.1` (10-Feb-2018)
     * Upgrade to work Kotlin 1.2(.21)
 
