@@ -10,7 +10,7 @@ The last bigger general change was the introduction of {{{ValueInstantatior}}}s 
 
 === Related ===
 
-* [[http://www.cowtowncoder.com/blog/archives/2011/10/entry_463.html | Jackson 1.9 feature overview]] (at Cowtalk)
+* [Jackson 1.9 feature overview](http://www.cowtowncoder.com/blog/archives/2011/10/entry_463.html) (at Cowtalk)
 
 -----
 
@@ -61,7 +61,3 @@ Following features were considered for inclusion, but ended up getting deferred:
  * [[http://jira.codehaus.org/browse/JACKSON-490 | JACKSON-490]] Allow subclasses to "inherit" @JsonCreator annotation from superclass constructor
   * NOTE: should be high priority since it was already deferred from 1.8
  * [[http://jira.codehaus.org/browse/JACKSON-592 | JACKSON-592]] Allow inlining/unwrapping of value from single-component JSON array
-
-----
-
-CategoryJackson
