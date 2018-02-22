@@ -1,6 +1,6 @@
 # Jackson Release: 1.9
 
-Version 1.9 was released October 4, 2011, about 6 months after [JacksonRelease1.8].
+Version 1.9 was released October 4, 2011, about 6 months after [1.8](JacksonRelease1.8).
 
 The biggest general feature implemented was a complete rewrite of Bean Property introspection logic (see '''JACKSON-242''' below), which conceptually binds distinct accessors (getter, setter, field, constructor parametre) of a logical property, and merges all relevant annotations. This is good in that it removes need for redudant annotatons when renaming or ignoring properties, or defining type information.
 
