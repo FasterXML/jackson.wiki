@@ -15,6 +15,12 @@ Following fixes are included.
 * [#1940](../../jackson-databind/issues/1940): `Float` values with integer value beyond `int` lose precision if
 bound to `long`
 
+### Changes, dataformats
+
+#### [Textual formats](../../jackson-dataformats-text/)
+
+* [#74](../../jackson-dataformats-text/issues/74): (properties) `JavaPropsMapper` issue deserializing multiple byte array properties
+
 ### Changes, datatypes
 
 #### [Guava](../../jackson-datatypes-collections)
