@@ -8,7 +8,9 @@ Java 8 is now required for all components.
 
 ## Major features of 2.9
 
-[to be written]
+1. Full immutability of core entities, via Builder-style construction
+    * `TokenStreamFactory` (old `JsonFactory`)
+    * `ObjectMapper`
 
 ### Changes, core
 
