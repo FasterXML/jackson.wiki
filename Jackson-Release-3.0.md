@@ -50,6 +50,7 @@ Java 8 is now required for all components.
 * [#1781](../../jackson-databind/issues/1781): Add `createGenerator` methods in `ObjectMapper`, `ObjectWriter`
 * [#1790](../../jackson-databind/issues/1790): Add `createParser` methods in `ObjectMapper`, `ObjectReader`
 * [#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
+* [#1955](../../jackson-databind/issues/1955): Change the way `Module`s configure, interact with `ObjectMapper`
 
 ## Changes, dataformats
 
