@@ -14,6 +14,7 @@ Following fixes are included.
 * [#1931](../../jackson-databind/issues/1931): Two more `c3p0` gadgets to exploit default typing issue
 * [#1940](../../jackson-databind/issues/1940): `Float` values with integer value beyond `int` lose precision if
 bound to `long`
+* [#1941](../../jackson-databind/issues/1941): `TypeFactory.constructFromCanonical()` throws NPE for Unparameterized generic canonical strings
 
 ### Changes, dataformats
 
