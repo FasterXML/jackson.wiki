@@ -12,6 +12,7 @@ Following fixes are included.
 `@JsonFormat(shape=Shape.String)`, config overrides
 * [#1912](../../jackson-databind/issues/1912): `BeanDeserializerModifier.updateBuilder()` not work to set custom deserializer on a property (since 2.9.0)
 * [#1931](../../jackson-databind/issues/1931): Two more `c3p0` gadgets to exploit default typing issue
+* [#1932](../../jackson-databind/issues/1932): `EnumMap` cannot deserialize with type inclusion as property
 * [#1940](../../jackson-databind/issues/1940): `Float` values with integer value beyond `int` lose precision if
 bound to `long`
 * [#1941](../../jackson-databind/issues/1941): `TypeFactory.constructFromCanonical()` throws NPE for Unparameterized generic canonical strings
