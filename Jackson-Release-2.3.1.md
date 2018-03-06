@@ -29,7 +29,7 @@ No functional changes.
 
 #### [Joda](../../jackson-datatype-joda)
 
-* [#21](../../jackson-datatype-joda/21): `DateTimeSerializer` should take the configured time zone into account
+* [#21](../../jackson-datatype-joda/issues/21): `DateTimeSerializer` should take the configured time zone into account
 
 ### Changes, other modules
 
