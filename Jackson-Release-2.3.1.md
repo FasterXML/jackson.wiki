@@ -25,6 +25,12 @@ No functional changes.
 
 * [#84](../../jackson-dataformat-xml/issues/84): Problem with `@JacksonXmlText` when property output is suppressed
 
+### Changes, Datatypes
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#21](../../jackson-datatype-joda/21): `DateTimeSerializer` should take the configured time zone into account
+
 ### Changes, other modules
 
 #### [Afterburner](../../jackson-module-afterburner)
