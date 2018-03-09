@@ -1,10 +1,10 @@
 == Jackson Release: 1.4 ==
 
-[[JacksonHome | Jackson]] 1.4 was released on December 19th 2009.
+Jackson 1.4 was released on December 19th 2009.
 
 It is  classified as a "minor" update over [[JacksonRelease13 | 1.3]], since it will be fully backwards compatible (hence not a "major" version bump), but will introduce new features (hence not a "patch" release).
 
-Main focus of this release is on improving serialization side, to allow users to configure details of serialization. Secondary focus is on interoperability, trying to ensure Jackson works well with as many other libraries, platforms and JVM languages as possible (as per user reports).
+Main focus of this release is on improving serialization side, to allow users to configure details of serialization. Secondary focus is on inter-operability, trying to ensure Jackson works well with as many other libraries, platforms and JVM languages as possible (as per user reports).
 
 Following is the list of functionality that has been implemented for this release.
 
