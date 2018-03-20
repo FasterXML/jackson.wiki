@@ -17,6 +17,7 @@ Following fixes are included.
 bound to `long`
 * [#1941](../../jackson-databind/issues/1941): `TypeFactory.constructFromCanonical()` throws NPE for Unparameterized generic canonical strings
 * [#1947](../../jackson-databind/issues/1947): `MapperFeature.AUTO_DETECT_XXX` do not work if all disabled
+* [#1977](../../jackson-databind/issues/1977): Serializing `Iterator` with multiple sub-types fails after upgrading to 2.9.x
 
 ### Changes, dataformats
 
