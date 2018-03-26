@@ -1,4 +1,4 @@
-Patch version of [2.9](Jackson-Release-2.9), not yet released (as of March 2018).
+Patch version of [2.9](Jackson-Release-2.9), released on March 28, 2018.
 
 Following fixes are included.
 
