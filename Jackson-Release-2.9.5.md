@@ -31,3 +31,9 @@ bound to `long`
 #### [Guava](../../jackson-datatypes-collections)
 
 * [#27](../../jackson-datatypes-collections/27): Null value handling not supported for `Optional` within `Multimap`
+
+### Changes, other modeuls
+
+#### [Java 8 Date/Time](../../jackson-modules-java8)
+
+* [#98](../../jackson-modules-java8/issues/98): `OffsetDateTime` with `@JsonFormat(without=...)` doesn't seem to work
