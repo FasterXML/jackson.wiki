@@ -22,6 +22,11 @@ bound to `long`
 
 ### Changes, dataformats
 
+#### [Binary formats](../../jackson-dataformats-binary/)
+
+* [#128](../../jackson-dataformats-binary/issues/128): (protobuf) Fix skip unknown WireType.FIXED_64BIT value bug
+* [#129](../../jackson-dataformats-binary/issues/129): (cbor) Remove "final" modifier from `CBORParser`
+
 #### [Textual formats](../../jackson-dataformats-text/)
 
 * [#74](../../jackson-dataformats-text/issues/74): (properties) `JavaPropsMapper` issue deserializing multiple byte array properties
@@ -32,7 +37,11 @@ bound to `long`
 
 * [#27](../../jackson-datatypes-collections/27): Null value handling not supported for `Optional` within `Multimap`
 
-### Changes, other modeuls
+### Changes, other modules
+
+#### [Mr Bean](../../jackson-modules-base)
+
+* [#42](../../jackson-modules-base/issues/42): NPE from MrBean when `get()` or `set()` is though as property
 
 #### [Java 8 Date/Time](../../jackson-modules-java8)
 
