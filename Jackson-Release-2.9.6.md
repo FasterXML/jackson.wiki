@@ -7,3 +7,9 @@ Following fixes are included.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+### Changes, other modules
+
+#### [Java 8 Date/Time](../../jackson-modules-java8)
+
+* [#65](../../jackson-modules-java8/issues/65): Use `DeserializationContext.handleWeirdXxxValue()` for datetime deserializers
