@@ -28,6 +28,8 @@ Following micro-patches have been released:
 * `jackson-module-kotlin` `2.8.11.1` (10-Feb-2018)
     * Upgrade to work Kotlin 1.2(.21)
 
+and the latest `jackson-bom` that contains the very latest set including micro-patches is: `2.8.11.20180405`
+
 ## New Modules, status changes
 
 ### Dataformat: Java Properties
