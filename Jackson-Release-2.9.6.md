@@ -8,6 +8,8 @@ Following fixes are included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1565](../../jackson-databind/issues/1565): Deserialization failure with Polymorphism using JsonTypeInfo `defaultImpl`, subtype as target
+
 ### Changes, other modules
 
 #### [Java 8 Date/Time](../../jackson-modules-java8)
