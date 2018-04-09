@@ -2,6 +2,12 @@ Patch version of [2.9](Jackson-Release-2.9), released on 14-Oct-2017.
 
 Following fixes are included.
 
+### Compatibility
+
+Despite attempts to avoid regressions, there is an open issue for potential regression since 2.9.1:
+
+* [Java 8 module / #67](https://github.com/FasterXML/jackson-modules-java8/issues/67) -- it looks like there are issues with combination of `PropertyNamingStrategy`, Creator properties, and Java 8 constructor names
+
 ### Changes, core
 
 #### [Streaming](../../jackson-core)
