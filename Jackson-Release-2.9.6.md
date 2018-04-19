@@ -9,6 +9,7 @@ Following fixes are included.
 #### [Databind](../../jackson-databind)
 
 * [#1565](../../jackson-databind/issues/1565): Deserialization failure with Polymorphism using JsonTypeInfo `defaultImpl`, subtype as target
+* [#1998](../../jackson-databind/issues/1998): Removing "type" attribute with Mixin not taken in account if using ObjectMapper.copy()
 
 ### Changes, other modules
 
