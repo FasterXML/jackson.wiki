@@ -6,6 +6,8 @@ Following fixes are included.
 
 #### [Streaming](../../jackson-core)
 
+* [#400](../../jackson-core/issues/400): Add mechanism for forcing `BufferRecycler` released (to call on shutdown)
+
 #### [Databind](../../jackson-databind)
 
 * [#1565](../../jackson-databind/issues/1565): Deserialization failure with Polymorphism using JsonTypeInfo `defaultImpl`, subtype as target
