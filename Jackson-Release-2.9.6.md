@@ -13,6 +13,7 @@ Following fixes are included.
 * [#1565](../../jackson-databind/issues/1565): Deserialization failure with Polymorphism using JsonTypeInfo `defaultImpl`, subtype as target
 * [#1964](../../jackson-databind/issues/1964): Failed to specialize `Map` type during serialization where type key type incompatibility overidden via "raw" types
 * [#1998](../../jackson-databind/issues/1998): Removing "type" attribute with Mixin not taken in account if using ObjectMapper.copy()
+* [#1999](../../jackson-databind/issues/1999): "Duplicate property" issue should mention which class it complains about
 
 ### Changes, other modules
 
