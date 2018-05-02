@@ -15,6 +15,7 @@ Following fixes are included.
 * [#1990](../../jackson-databind/issues/1990): MixIn `@JsonProperty` for `Object.hashCode()` is ignored
 * [#1998](../../jackson-databind/issues/1998): Removing "type" attribute with Mixin not taken in account if using ObjectMapper.copy()
 * [#1999](../../jackson-databind/issues/1999): "Duplicate property" issue should mention which class it complains about
+* [#2019](../../jackson-databind/issues/2019): Abstract Type mapping in 2.9 fails when multiple modules are registered
 
 ### Changes, other modules
 
