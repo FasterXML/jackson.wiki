@@ -18,6 +18,7 @@ Following fixes are included.
 * [#2001](../../jackson-databind/issues/2001): Deserialization issue with `@JsonIgnore` and `@JsonCreator` + `@JsonProperty` for same property name
 * [#2016](../../jackson-databind/issues/2016): Delegating JsonCreator disregards JsonDeserialize info
 * [#2019](../../jackson-databind/issues/2019): Abstract Type mapping in 2.9 fails when multiple modules are registered
+* [#2023](../../jackson-databind/issues/2023): `JsonFormat.Feature.ACCEPT_EMPTY_STRING_AS_NULL_OBJECT` not working with `null` coercion with `@JsonSetter`
 
 ### Changes, other modules
 
