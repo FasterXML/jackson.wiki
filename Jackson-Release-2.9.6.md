@@ -26,3 +26,7 @@ Following fixes are included.
 #### [Java 8 Date/Time](../../jackson-modules-java8)
 
 * [#65](../../jackson-modules-java8/issues/65): Use `DeserializationContext.handleWeirdXxxValue()` for datetime deserializers
+
+#### [JAXB](../../jackson-modules-base)
+
+* [#44](../../jackson-modules-base/issues/44): (jaxb) `@XmlElements` does not work with `@XmlAccessorType(XmlAccessType.NONE)`
