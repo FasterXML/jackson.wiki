@@ -20,6 +20,7 @@ Following fixes are included.
 * [#2016](../../jackson-databind/issues/2016): Delegating JsonCreator disregards JsonDeserialize info
 * [#2019](../../jackson-databind/issues/2019): Abstract Type mapping in 2.9 fails when multiple modules are registered
 * [#2023](../../jackson-databind/issues/2023): `JsonFormat.Feature.ACCEPT_EMPTY_STRING_AS_NULL_OBJECT` not working with `null` coercion with `@JsonSetter`
+* [#2027](../../jackson-databind/issues/2027): Concurrency error causes `IllegalStateException` on `BeanPropertyMap`
 
 ### Changes, other modules
 
