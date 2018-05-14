@@ -21,6 +21,8 @@ Following fixes are included.
 * [#2019](../../jackson-databind/issues/2019): Abstract Type mapping in 2.9 fails when multiple modules are registered
 * [#2023](../../jackson-databind/issues/2023): `JsonFormat.Feature.ACCEPT_EMPTY_STRING_AS_NULL_OBJECT` not working with `null` coercion with `@JsonSetter`
 * [#2027](../../jackson-databind/issues/2027): Concurrency error causes `IllegalStateException` on `BeanPropertyMap`
+* [#2032](../../jackson-databind/issues/2032): Blacklist another serialization gadget (ibatis)
+* [#2034](../../jackson-databind/issues/2034): Serialization problem with type specialization of nested generic types
 
 ### Changes, other modules
 
