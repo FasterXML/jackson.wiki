@@ -30,6 +30,15 @@ Following fixes are included.
 
 * [#84](../../jackson-dataformats-text/issues/84): Add option to allow use of platform-linefeed (`YAMLGenerator.Feature.USE_PLATFORM_LINE_BREAKS`)
 
+### Changes, datatypes
+
+#### [Eclipse Collections](../../jackson-datatypes-collections)
+
+** NEW DATATYPE!!! ***
+
+* [#29]((../../jackson-datatypes-collections/29): Initial datatype module implementation for [Eclipse Collections](https://github.com/eclipse/eclipse-collections)
+
+
 ### Changes, other modules
 
 #### [Java 8 Date/Time](../../jackson-modules-java8)
