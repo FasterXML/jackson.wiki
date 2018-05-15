@@ -24,6 +24,12 @@ Following fixes are included.
 * [#2032](../../jackson-databind/issues/2032): Blacklist another serialization gadget (ibatis)
 * [#2034](../../jackson-databind/issues/2034): Serialization problem with type specialization of nested generic types
 
+### Changes, dataformats
+
+#### [YAML](../../jackson-dataformats-text)
+
+* [#84)(../../jackson-dataformats-text/issues/84): Add option to allow use of platform-linefeed (`YAMLGenerator.Feature.USE_PLATFORM_LINE_BREAKS`)
+
 ### Changes, other modules
 
 #### [Java 8 Date/Time](../../jackson-modules-java8)
