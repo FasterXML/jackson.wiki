@@ -28,7 +28,7 @@ Following fixes are included.
 
 #### [YAML](../../jackson-dataformats-text)
 
-* [#84)(../../jackson-dataformats-text/issues/84): Add option to allow use of platform-linefeed (`YAMLGenerator.Feature.USE_PLATFORM_LINE_BREAKS`)
+* [#84](../../jackson-dataformats-text/issues/84): Add option to allow use of platform-linefeed (`YAMLGenerator.Feature.USE_PLATFORM_LINE_BREAKS`)
 
 ### Changes, other modules
 
