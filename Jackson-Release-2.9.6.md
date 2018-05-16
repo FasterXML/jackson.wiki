@@ -7,6 +7,7 @@ Following fixes are included.
 #### [Streaming](../../jackson-core)
 
 * [#400](../../jackson-core/issues/400): Add mechanism for forcing `BufferRecycler` released (to call on shutdown)
+* [#460](../../jackson-core/issues/460): Failing to link `ObjectCodec` with `JsonFactory` copy constructor
 
 #### [Databind](../../jackson-databind)
 
