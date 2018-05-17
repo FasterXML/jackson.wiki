@@ -28,6 +28,10 @@ Following fixes are included.
 
 ### Changes, dataformats
 
+#### [Protobuf](../../jackson-dataformats-binary)
+
+* [#135](../../jackson-dataformats-binary/issues/135): Infinite sequence of `END_OBJECT` tokens returned at end of streaming read
+
 #### [YAML](../../jackson-dataformats-text)
 
 * [#84](../../jackson-dataformats-text/issues/84): Add option to allow use of platform-linefeed (`YAMLGenerator.Feature.USE_PLATFORM_LINE_BREAKS`)
