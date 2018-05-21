@@ -46,7 +46,7 @@ Following fixes are included.
 
 ** NEW DATATYPE!!! ***
 
-* [#29]((../../jackson-datatypes-collections/29): Initial datatype module implementation for [Eclipse Collections](https://github.com/eclipse/eclipse-collections)
+* [#29](../../jackson-datatypes-collections/29): Initial datatype module implementation for [Eclipse Collections](https://github.com/eclipse/eclipse-collections)
 
 
 ### Changes, other modules
