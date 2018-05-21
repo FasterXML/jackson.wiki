@@ -32,6 +32,10 @@ Following fixes are included.
 
 * [#135](../../jackson-dataformats-binary/issues/135): Infinite sequence of `END_OBJECT` tokens returned at end of streaming read
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#282](../../jackson-dataformat-xml/issues/282): `@JacksonXmlRootElement` malfunction when using it with multiple `XmlMapper`s and disabling annotations
+
 #### [YAML](../../jackson-dataformats-text)
 
 * [#84](../../jackson-dataformats-text/issues/84): Add option to allow use of platform-linefeed (`YAMLGenerator.Feature.USE_PLATFORM_LINE_BREAKS`)
