@@ -29,6 +29,10 @@ Following fixes are included.
 
 ### Changes, dataformats
 
+#### [Avro](../../jackson-dataformats-binary)
+
+* [#136](../../jackson-dataformats-binary/issues/136): Fix MapWriteContext not correctly resolving union values
+
 #### [Protobuf](../../jackson-dataformats-binary)
 
 * [#135](../../jackson-dataformats-binary/issues/135): Infinite sequence of `END_OBJECT` tokens returned at end of streaming read
