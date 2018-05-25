@@ -15,6 +15,7 @@ Following fixes are included.
 * [#1565](../../jackson-databind/issues/1565): Deserialization failure with Polymorphism using JsonTypeInfo `defaultImpl`, subtype as target
 * [#1964](../../jackson-databind/issues/1964): Failed to specialize `Map` type during serialization where type key type incompatibility overidden via "raw" types
 * [#1990](../../jackson-databind/issues/1990): MixIn `@JsonProperty` for `Object.hashCode()` is ignored
+* [#1991](../../jackson-databind/issues/1991): Context attributes are not passed/available to custom serializer if object is in POJO
 * [#1998](../../jackson-databind/issues/1998): Removing "type" attribute with Mixin not taken in account if using ObjectMapper.copy()
 * [#1999](../../jackson-databind/issues/1999): "Duplicate property" issue should mention which class it complains about
 * [#2001](../../jackson-databind/issues/2001): Deserialization issue with `@JsonIgnore` and `@JsonCreator` + `@JsonProperty` for same property name
