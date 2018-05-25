@@ -26,6 +26,7 @@ Following fixes are included.
 * [#2032](../../jackson-databind/issues/2032): Blacklist another serialization gadget (ibatis)
 * [#2034](../../jackson-databind/issues/2034): Serialization problem with type specialization of nested generic types
 * [#2038](../../jackson-databind/issues/2038): JDK Serializing and using Deserialized `ObjectMapper` loses linkage back from `JsonParser.getCodec()`
+* [#20351](../../jackson-databind/issues/2051): Implicit constructor property names are not renamed properly with `PropertyNamingStrategy`
 
 ### Changes, dataformats
 
