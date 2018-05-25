@@ -62,6 +62,10 @@ Following fixes are included.
 
 * [#65](../../jackson-modules-java8/issues/65): Use `DeserializationContext.handleWeirdXxxValue()` for datetime deserializers
 
+#### [Java 8 Parameter Names(../../jackson-modules-java8)
+
+* [#67](../../jackson-modules-java8/issues/67): `ParameterNamesModule` does not deserialize with a single parameter constructor when using `SnakeCase` `PropertyNamingStrategy`
+
 #### [JAXB](../../jackson-modules-base)
 
 * [#44](../../jackson-modules-base/issues/44): (jaxb) `@XmlElements` does not work with `@XmlAccessorType(XmlAccessType.NONE)`
