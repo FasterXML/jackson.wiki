@@ -35,6 +35,10 @@ Following fixes are included.
 
 * [#136](../../jackson-dataformats-binary/issues/136): Fix MapWriteContext not correctly resolving union values
 
+#### [CBOR](../../jackson-dataformats-binary)
+
+* [#93](../../jackson-dataformats-binary/issues/93): `CBORParser` does not accept "undefined value"
+
 #### [Protobuf](../../jackson-dataformats-binary)
 
 * [#135](../../jackson-dataformats-binary/issues/135): Infinite sequence of `END_OBJECT` tokens returned at end of streaming read
