@@ -12,6 +12,7 @@ Following fixes are included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1328](../../jackson-databind/issues/1328): External property polymorphic deserialization does not work with enums
 * [#1565](../../jackson-databind/issues/1565): Deserialization failure with Polymorphism using JsonTypeInfo `defaultImpl`, subtype as target
 * [#1964](../../jackson-databind/issues/1964): Failed to specialize `Map` type during serialization where type key type incompatibility overidden via "raw" types
 * [#1990](../../jackson-databind/issues/1990): MixIn `@JsonProperty` for `Object.hashCode()` is ignored
