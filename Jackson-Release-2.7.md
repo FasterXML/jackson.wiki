@@ -38,6 +38,10 @@ Following micro-patches have been released:
     * `2.7.9.3` (11-Feb-2018)
         * [#1872](../../jackson-databind/issues/1872): `NullPointerException` in `SubTypeValidator.validateSubType` when validating Spring interface
         * [#1931](../../jackson-databind/issues/1931): Two more `c3p0` gadgets to exploit default typing issue
+    * `2.7.9.4` (08-Jun-2018)
+         * [#2032](../../jackson-databind/issues/2032): CVE-2018-11307: Potential information exfiltration with default typing, serialization gadget from MyBatis
+         * [#2052](../../jackson-databind/issues/2052): CVE-2018-12022: Block polymorphic deserialization of types from Jodd-db library
+         * [#2058](../../jackson-databind/issues/2058): CVE-2018-12023: Block polymorphic deserialization of types from Oracle JDBC driver
 * `jackson-module-kotlin` `2.7.9.1` (10-Feb-2018)
     * Upgrade to work Kotlin 1.2(.21)
 
