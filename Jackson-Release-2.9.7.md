@@ -7,3 +7,8 @@ Following fixes will be included.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+* [#2060](../../jackson-databind/issues/2060): `UnwrappingBeanPropertyWriter` incorrectly assumes the found serializer is of type `UnwrappingBeanSerializer`
+* [#2082](../../jackson-databind/issues/2082): `FactoryBasedEnumDeserializer` should be cachable
+* [#2096](../../jackson-databind/issues/2096): `TreeTraversingParser` does not take base64 variant into account
+* [#2109](../../jackson-databind/issues/2109): Canonical string for reference type is built incorrectly
