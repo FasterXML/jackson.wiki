@@ -13,3 +13,9 @@ Following fixes will be included.
 * [#2082](../../jackson-databind/issues/2082): `FactoryBasedEnumDeserializer` should be cachable
 * [#2096](../../jackson-databind/issues/2096): `TreeTraversingParser` does not take base64 variant into account
 * [#2109](../../jackson-databind/issues/2109): Canonical string for reference type is built incorrectly
+
+### Changes, datatypes
+
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#111](../../jackson-datatype-hibernate/issues/111): Class cast exception on hibernate5 module (with Hibernate 5.1+)
