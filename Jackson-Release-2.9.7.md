@@ -19,3 +19,7 @@ Following fixes will be included.
 #### [Hibernate](../../jackson-datatype-hibernate)
 
 * [#111](../../jackson-datatype-hibernate/issues/111): Class cast exception on hibernate5 module (with Hibernate 5.1+)
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#99](../../jackson-datatype-joda/issues/99): Binary compatibility broken in 2.9.x in `DateTimeSerializer`
