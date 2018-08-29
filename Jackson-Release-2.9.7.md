@@ -11,7 +11,9 @@ Following fixes will be included.
 * [#2060](../../jackson-databind/issues/2060): `UnwrappingBeanPropertyWriter` incorrectly assumes the found serializer is of type `UnwrappingBeanSerializer`
 * [#2079](../../jackson-databind/issues/2079): NPE when visiting StaticListSerializerBase
 * [#2082](../../jackson-databind/issues/2082): `FactoryBasedEnumDeserializer` should be cachable
+* [#2088](../../jackson-databind/issues/2088): `@JsonUnwrapped` fields are skipped when using `PropertyBasedCreator` if they appear after the last creator property
 * [#2096](../../jackson-databind/issues/2096): `TreeTraversingParser` does not take base64 variant into account
+* [#2097](../../jackson-databind/issues/2097): Block more classes from polymorphic deserialization (CVE-2018-14718 - CVE-2018-14721)
 * [#2109](../../jackson-databind/issues/2109): Canonical string for reference type is built incorrectly
 
 ### Changes, datatypes
