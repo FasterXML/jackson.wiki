@@ -32,3 +32,9 @@ Following fixes will be included.
 
 * [#99](../../jackson-datatype-joda/issues/99): Binary compatibility broken in 2.9.x in `DateTimeSerializer`
 
+### Changes, other modules
+
+#### [Afterburner](../../jackson-modules-base)
+
+* [#54](../../jackson-modules-base/issues/54): Afterburner` SuperSonicBeanDeserializer` does not handle JSON Object valued Object Ids (like json)
+
