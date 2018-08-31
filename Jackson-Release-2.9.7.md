@@ -16,6 +16,12 @@ Following fixes will be included.
 * [#2097](../../jackson-databind/issues/2097): Block more classes from polymorphic deserialization (CVE-2018-14718 - CVE-2018-14721)
 * [#2109](../../jackson-databind/issues/2109): Canonical string for reference type is built incorrectly
 
+### Changes, data formats
+
+#### [YAML](../../jackson-dataformats-text)
+
+* [#81](../../jackson-dataformats-text/issues/91): Jackson 2.9.5, 2.9.6 incompatible with snakeyaml 1.20, 1.21
+
 ### Changes, datatypes
 
 #### [Hibernate](../../jackson-datatype-hibernate)
@@ -25,3 +31,4 @@ Following fixes will be included.
 #### [Joda](../../jackson-datatype-joda)
 
 * [#99](../../jackson-datatype-joda/issues/99): Binary compatibility broken in 2.9.x in `DateTimeSerializer`
+
