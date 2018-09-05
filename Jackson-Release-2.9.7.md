@@ -18,6 +18,10 @@ Following fixes will be included.
 
 ### Changes, data formats
 
+#### [Ion](../../jackson-dataformats-binary)
+
+* [#142](../../jackson-dataformats-binary/issues/142): `IonParser.getNumberType()` returns `null` for `IonType.FLOAT`
+
 #### [YAML](../../jackson-dataformats-text)
 
 * [#81](../../jackson-dataformats-text/issues/91): Jackson 2.9.5, 2.9.6 incompatible with snakeyaml 1.20, 1.21
