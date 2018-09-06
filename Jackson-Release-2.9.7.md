@@ -15,6 +15,7 @@ Following fixes will be included.
 * [#2096](../../jackson-databind/issues/2096): `TreeTraversingParser` does not take base64 variant into account
 * [#2097](../../jackson-databind/issues/2097): Block more classes from polymorphic deserialization (CVE-2018-14718 - CVE-2018-14721)
 * [#2109](../../jackson-databind/issues/2109): Canonical string for reference type is built incorrectly
+* [#2128](../../jackson-databind/issues/2128): Location information included twice for some `JsonMappingException`s
 
 ### Changes, data formats
 
