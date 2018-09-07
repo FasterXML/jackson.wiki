@@ -6,6 +6,8 @@ Following fixes will be included.
 
 #### [Streaming](../../jackson-core)
 
+* [#477](../../jackson-core/issues/477): Exception while decoding Base64 value with escaped `=` character
+
 #### [Databind](../../jackson-databind)
 
 * [#2060](../../jackson-databind/issues/2060): `UnwrappingBeanPropertyWriter` incorrectly assumes the found serializer is of type `UnwrappingBeanSerializer`
