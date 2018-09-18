@@ -45,6 +45,7 @@ Following fixes will be included.
 #### [Joda](../../jackson-datatype-joda)
 
 * [#99](../../jackson-datatype-joda/issues/99): Binary compatibility broken in 2.9.x in `DateTimeSerializer`
+* [#101](../../jackson-datatype-joda/issues/101): Instant, YearMonth and MonthDay not use pattern in @JsonFormat
 
 ### Changes, other modules
 
