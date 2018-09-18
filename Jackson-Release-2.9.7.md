@@ -6,6 +6,7 @@ Following fixes will be included.
 
 #### [Streaming](../../jackson-core)
 
+* [#476](../../jackson-core/issues/476): Problem with `BufferRecycler` via async parser (or when sharing parser across threads)
 * [#477](../../jackson-core/issues/477): Exception while decoding Base64 value with escaped `=` character
 
 #### [Databind](../../jackson-databind)
