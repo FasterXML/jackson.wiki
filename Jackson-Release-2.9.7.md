@@ -12,6 +12,7 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#2060](../../jackson-databind/issues/2060): `UnwrappingBeanPropertyWriter` incorrectly assumes the found serializer is of type `UnwrappingBeanSerializer`
+* [#2064](../../jackson-databind/issues/2064): Cannot set custom format for `SqlDateSerialize
 * [#2079](../../jackson-databind/issues/2079): NPE when visiting StaticListSerializerBase
 * [#2082](../../jackson-databind/issues/2082): `FactoryBasedEnumDeserializer` should be cachable
 * [#2088](../../jackson-databind/issues/2088): `@JsonUnwrapped` fields are skipped when using `PropertyBasedCreator` if they appear after the last creator property
@@ -36,6 +37,10 @@ Following fixes will be included.
 #### [Hibernate](../../jackson-datatype-hibernate)
 
 * [#111](../../jackson-datatype-hibernate/issues/111): Class cast exception on hibernate5 module (with Hibernate 5.1+)
+
+#### [Java 8 date/time](../jackson-modules-java8/)
+
+* [#78](../jackson-modules-java8/issues/78): Year deserialization ignores `@JsonFormat` pattern
 
 #### [Joda](../../jackson-datatype-joda)
 
