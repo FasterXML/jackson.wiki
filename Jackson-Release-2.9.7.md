@@ -30,7 +30,7 @@ Following fixes are included.
 
 #### [YAML](../../jackson-dataformats-text)
 
-* [#81](../../jackson-dataformats-text/issues/91): Jackson 2.9.5, 2.9.6 incompatible with snakeyaml 1.20, 1.21
+* [#81](../../jackson-dataformats-text/issues/81): Jackson 2.9.5, 2.9.6 incompatible with snakeyaml 1.20, 1.21
 
 ### Changes, datatypes
 
