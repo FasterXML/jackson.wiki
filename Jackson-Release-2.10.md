@@ -30,6 +30,7 @@ None
 
 #### [Collections](../../jackson-datatypes-collections)
 
+* [#34](../../jackson-datatypes-collections/issues/34): (guava) Allow use of Guava versions up to 25 (from 22)
 * [#37](../../jackson-datatypes-collections/issues/37): (eclipse-collections) Implement pair deserialization
 
 ### Changes, other modules
