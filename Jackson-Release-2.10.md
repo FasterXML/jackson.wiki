@@ -28,11 +28,9 @@ None
 
 ### Changes, datatypes
 
-#### [Eclipse Collections](../../jackson-datatypes-collections)
+#### [Collections](../../jackson-datatypes-collections)
 
-* [#3](../../jackson-modules-java8/issues/3): (datatype) Add Serialization Support for Streams
-* [#20](../../jackson-modules-java8/issues/20): (datetime) Allow `LocalDate` to be serialized/deserialized as number (epoch day)
-* [#21](../../jackson-modules-java8/issues/21): (datetime) `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS` not respected
+* [#37](../../jackson-datatypes-collections/issues/37): (eclipse-collections) Implement pair deserialization
 
 ### Changes, other modules
 
