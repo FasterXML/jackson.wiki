@@ -6,7 +6,9 @@ No changes planned so far.
 
 ## New Modules, status changes
 
-None
+### Datatype: Eclipse-collection
+
+First official version of the `jackson-datatype-eclipse-collections` (for [Eclipse Collections](https://www.eclipse.org/collections/) was introduced in 2.10 (preview version included since 2.9.5)
 
 ### Changes: compatibility
 
