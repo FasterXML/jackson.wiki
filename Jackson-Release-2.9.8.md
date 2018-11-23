@@ -6,9 +6,16 @@ Following fixes will be included.
 
 #### [Streaming](../../jackson-core)
 
+* [#488](../../jackson-core/issues/488): Fail earlier on coercions from "too big" `BigInteger` into fixed-size types (`int`, `long`, `short`)
+* Improve exception message for missing Base64 padding
+
 #### [Databind](../../jackson-databind)
 
-* [#1662](../../jackson-databind): `ByteBuffer` serialization is broken if offset is not 0
+* [#1662](../../jackson-databind/issues/1662): `ByteBuffer` serialization is broken if offset is not 0
+* [#2155](../../jackson-databind/issues/2155): Type parameters are checked for equality while isAssignableFrom expected
+* [#2167](../../jackson-databind/issues/2167): Large ISO-8601 Dates are formatted/serialized incorrectly
+* [#2183](../../jackson-databind/issues/2183): Base64 JsonMappingException: Unexpected end-of-input
+* [#2186](../../jackson-databind/issues/2186): Block more classes from polymorphic deserialization (CVE-2018-19360, CVE-2018-19361, CVE-2018-19362)
 
 ### Changes, data formats
 
@@ -16,4 +23,9 @@ Following fixes will be included.
 
 * [#99](../../jackson-dataformats-text/issues/99): `YamlGenerator` closes the target stream when configured not to
 
+### Changes, datatypes
+
+#### [Java 8](../../jackson-modules-java8)
+
+* [#90](../../jackson-modules-java8/issues/90): Performance issue with malicious `BigDecimal` input, `InstantDeserializer`, `DurationDeserializer`
 
