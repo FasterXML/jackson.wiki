@@ -9,7 +9,7 @@ Version 2.7 development started in August 2015; and the first official release h
 
 ## Patches
 
-Beyond initial 2.7.0 (described here), following patch releases have been made or are planned:
+Beyond initial 2.7.0 (described here), following patch releases have been made:
 
 * [2.7.1](Jackson-Release-2.7.1) (02-Feb-2016)
 * [2.7.2](Jackson-Release-2.7.2) (27-Feb-2016)
@@ -42,6 +42,10 @@ Following micro-patches have been released:
          * [#2032](../../jackson-databind/issues/2032): CVE-2018-11307: Potential information exfiltration with default typing, serialization gadget from MyBatis
          * [#2052](../../jackson-databind/issues/2052): CVE-2018-12022: Block polymorphic deserialization of types from Jodd-db library
          * [#2058](../../jackson-databind/issues/2058): CVE-2018-12023: Block polymorphic deserialization of types from Oracle JDBC driver
+    * `2.7.9.5` (23-Nov-2018)
+         * [#1899](../../jackson-databind/issues/1899): Another two gadgets to exploit default typing issue in jackson-databind
+         * [#2097](../../jackson-databind/issues/2097): Block more classes from polymorphic deserialization (CVE-2018-14718 - CVE-2018-14721)
+         * [#2186](../../jackson-databind/issues/2186): Block more classes from polymorphic deserialization (CVE-2018-19360, CVE-2018-19361, CVE-2018-19362)
 * `jackson-module-kotlin` `2.7.9.1` (10-Feb-2018)
     * Upgrade to work Kotlin 1.2(.21)
 
