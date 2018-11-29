@@ -20,6 +20,10 @@ Following fixes will be included.
 
 ### Changes, data formats
 
+#### [Smile](../../jackson-dataformats-binary)
+
+* [#153](../../jackson-dataformats-binary/issues/153): Unable to set a compression input/output decorator to a `SmileFactory`
+
 #### [YAML](../../jackson-dataformats-text)
 
 * [#99](../../jackson-dataformats-text/issues/99): `YamlGenerator` closes the target stream when configured not to
