@@ -20,6 +20,10 @@ Following fixes will be included.
 
 ### Changes, data formats
 
+#### [Protobuf](../../jackson-dataformats-binary)
+
+* [#140](../../jackson-dataformats-binary/issues/140): Stack overflow when generating Protobuf schema  on class containing cyclic type definition
+
 #### [Smile](../../jackson-dataformats-binary)
 
 * [#153](../../jackson-dataformats-binary/issues/153): Unable to set a compression input/output decorator to a `SmileFactory`
