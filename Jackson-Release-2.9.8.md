@@ -31,6 +31,7 @@ Following fixes will be included.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#270](../../jackson-dataformat-xml/issues/270): Add support for `writeBinary()` with `InputStream` to `ToXMLGenerator`
+* [#323](../../jackson-dataformat-xml/issues/323): Replace slow string concatenation with faster `StringBuilder` (for long text content)
 
 #### [YAML](../../jackson-dataformats-text)
 
