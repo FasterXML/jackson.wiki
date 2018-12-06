@@ -28,6 +28,10 @@ Following fixes will be included.
 
 * [#153](../../jackson-dataformats-binary/issues/153): Unable to set a compression input/output decorator to a `SmileFactory`
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#270](../../jackson-dataformat-xml/issues/270): Add support for `writeBinary()` with `InputStream` to `ToXMLGenerator`
+
 #### [YAML](../../jackson-dataformats-text)
 
 * [#99](../../jackson-dataformats-text/issues/99): `YamlGenerator` closes the target stream when configured not to
