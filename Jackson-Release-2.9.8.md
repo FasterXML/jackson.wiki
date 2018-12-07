@@ -14,9 +14,10 @@ Following fixes will be included.
 * [#1662](../../jackson-databind/issues/1662): `ByteBuffer` serialization is broken if offset is not 0
 * [#2155](../../jackson-databind/issues/2155): Type parameters are checked for equality while isAssignableFrom expected
 * [#2167](../../jackson-databind/issues/2167): Large ISO-8601 Dates are formatted/serialized incorrectly
+* [#2181](../../jackson-databind/issues/2181): Don't re-use dynamic serializers for property-updating copy constructors
 * [#2183](../../jackson-databind/issues/2183): Base64 JsonMappingException: Unexpected end-of-input
 * [#2186](../../jackson-databind/issues/2186): Block more classes from polymorphic deserialization (CVE-2018-19360, CVE-2018-19361, CVE-2018-19362)
-* [#2181](../../jackson-databind/issues/2181): Don't re-use dynamic serializers for property-updating copy constructors
+* [#2197](../../jackson-databind/issues/2197): Illegal reflective access operation warning when using `java.lang.Void` as value type
 
 ### Changes, data formats
 
