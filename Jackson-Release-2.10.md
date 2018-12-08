@@ -20,11 +20,20 @@ Much of additional functionality mirrors changes that 3.0 developments are makin
 
 ### Builder-based construction of streaming factories and `ObjectMapper`
 
-Although full moved to immutable factories, mappers, by (only) using builder-style construction will only be included in 3.0, 2.10 does introduce builder-pattern itself (but does not force strict immutability beyond what 2.x API supports). Following issues outline changes
+Although full moved to immutable factories, mappers, by (only) using builder-style construction will only be included in 3.0, 2.10 does introduce builder-pattern itself (but does not force strict immutability beyond what 2.x API supports). The main benefits of this addition are:
 
-* [databind/#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
-    * also add `JsonMapper` as explicit type, through which builders are created and that exposes json-specific configuration
-* [core#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories
+* Easier migration to 3.0 since change to builder-based construction can be made in 2.10 already
+* More convenient configurability; ability to expose format-specific configuration beyond simple on/off features
+
+Example of builder style:
+
+```java
+// TO BE WRITTEN
+```
+
+### Separate of general / JSON-specific features
+
+
 
 -----
 
@@ -34,7 +43,28 @@ Although full moved to immutable factories, mappers, by (only) using builder-sty
 
 #### [Streaming](../../jackson-core)
 
+* [core#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories
+
+* [core#467](../../jackson-core/issues/467): Create `JsonReadFeature` to move JSON-specific `JsonParser.Feature`s to
+* [core#480](../../jackson-core/issues/480): `SerializableString` value can not directly render to Writer
+ (requested by Philippe M)
+* [core#481](../../jackson-core/issues/481): Create `JsonWriteFeature` to move JSON-specific `JsonGenerator.Feature`s to
+* [core#484](../../jackson-core/issues/484): Implement `UTF8JsonGenerator.writeRawValue(SerializableString)` (and
+  `writeRaw(..)`) more efficiently
+* [core#495](../../jackson-core/issues/495): Create `StreamReadFeature` to move non-json specific `JsonParser.Feature`s to
+* [core#496](../../jackson-core/issues/496): Create `StreamWriteFeature` to take over non-json-specific `JsonGenerator.Feature`s
+
 #### [Databind](../../jackson-databind)
+
+* [databind/#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
+    * also add `JsonMapper` as explicit type, through which builders are created and that exposes json-specific configuration
+* [databind/#2059](../../jackson-databind/issues/2059) Remove `final` modifier for `TypeFactory`
+ (requested by Thibaut R)
+* [databind/#2115](../../jackson-databind/issues/2115): Support naive deserialization of `Serializable` values as "untyped", same as `java.lang.Object`
+* [databind/#2116](../../jackson-databind/issues/2116): Make NumberSerializers.Base public and its inherited classes not final
+ (requested by Édouard M)
+* [databind/#2126](../../jackson-databind/issues/2126): `DeserializationContext.instantiationException()` throws `InvalidDefinitionException`
+* [databind/#2153](../../jackson-databind/issues/2153): Add `JsonMapper` to replace generic `ObjectMapper` usage
 
 ### Changes, data formats
 
