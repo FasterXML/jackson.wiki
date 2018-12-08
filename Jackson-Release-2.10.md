@@ -16,6 +16,12 @@ None
 
 ## Major features of 2.10
 
+### Builder-based construction of streaming factories and `ObjectMapper`
+
+* [databind/#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
+* (streaming factories)
+* (add `JsonMapper` type)
+
 -----
 
 ## Change list
