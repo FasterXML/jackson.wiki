@@ -33,7 +33,22 @@ Example of builder style:
 
 ### Separate of general / JSON-specific features
 
+Another change geared towards 3.0 compatibility is the creation of 4 new format feature types, to replace 2 existing features (`JsonParser.Feature`, `JsonGenerator.Feature`):
 
+* `StreamReadFeature`: format-agnostic (general) features for stream readers (parsers)
+* `StreamWriteFeature`: format-agnostic (general) features for stream writers (generators)
+* `JsonReadFeature`: JSON-specific stream reader (parser) features
+* `JsonWriteFeature`: JSON-specific stream writer (generator) features
+
+For 2.10 these features will act as aliases to matching `JsonParser.Feature`s and `JsonGenerator.Feature`s: in 3.0 they will be the only stream-level features (`JsonParser.Feature`s, `JsonGenerator.Feature` being removed)
+
+Example of using new configuration features:
+
+```java
+// TO BE WRITTEN
+```
+
+### Pluggable `ClassNameValidator`
 
 -----
 
