@@ -42,5 +42,5 @@ Following fixes are included.
 
 #### [Java 8](../../jackson-modules-java8)
 
-* [#90](../../jackson-modules-java8/issues/90): Performance issue with malicious `BigDecimal` input, `InstantDeserializer`, `DurationDeserializer`
+* [#90](../../jackson-modules-java8/issues/90): Performance issue with malicious `BigDecimal` input, `InstantDeserializer`, `DurationDeserializer` (note: `CVE-2018-1000873`)
 
