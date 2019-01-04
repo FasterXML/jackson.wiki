@@ -7,7 +7,7 @@ An important security fix (see `1599` below) was backported into 2.6.x branch, r
 * [#1383](../../jackson-databind/1383): Problem with `@JsonCreator` with 1-arg factory-method, implicit param names
 * [#1599](../../jackson-databind/1599): Backport the extra safety checks for polymorphic deserialization
 
-### Databind, 2.6.7.2 (not yet released as of Feb 2018)
+## Databind, 2.6.7.2 (13-Nov-2018)
 
 As per earlier cases, CVE-related backport(s):
 
