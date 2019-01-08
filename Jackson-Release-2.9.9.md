@@ -7,3 +7,10 @@ Following fixes will be included.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+### Changes, datatypes
+
+#### [json-org](../../jackson-datatype-json-org)
+
+[#15](../../jackson-datatype-json-org/issues/15): Misleading exception when trying to deserialize JSON String as `org.json.JSONArray` value
+
