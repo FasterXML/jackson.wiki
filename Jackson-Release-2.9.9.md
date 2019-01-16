@@ -8,6 +8,8 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind)
 
+* [#1408](../../jackson-databind/issues/1408): Call to `TypeVariable.getBounds()` without synchronization unsafe on some platforms
+
 ### Changes, data formats
 
 * [#155](../../jackson-dataformats-binary/issues/155): (multiple) Inconsistent support for `StreamWriteFeature.FLUSH_PASSED_TO_STREAM`
