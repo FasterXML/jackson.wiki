@@ -9,6 +9,7 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#1408](../../jackson-databind/issues/1408): Call to `TypeVariable.getBounds()` without synchronization unsafe on some platforms
+* [#2221](../../jackson-databind/issues/2221): `DeserializationProblemHandler.handleUnknownTypeId()` returning `Void.class`, enableDefaultTyping causing NPE
 
 ### Changes, data formats
 
