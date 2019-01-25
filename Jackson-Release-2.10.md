@@ -90,6 +90,10 @@ Example of using new configuration features:
 * [#34](../../jackson-datatypes-collections/issues/34): (guava) Allow use of Guava versions up to 25 (from 22)
 * [#37](../../jackson-datatypes-collections/issues/37): (eclipse-collections) Implement pair deserialization
 
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#125](../../jackson-datatype-hibernate/issues/125): Ignore missing entities when lazy loading is enabled, if newly added `Feature.WRITE_MISSING_ENTITIES_AS_NULL` is enabled
+
 ### Changes, other modules
 
 
