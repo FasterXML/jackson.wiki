@@ -19,5 +19,10 @@ Following fixes will be included.
 
 #### [json-org](../../jackson-datatype-json-org)
 
-[#15](../../jackson-datatype-json-org/issues/15): Misleading exception when trying to deserialize JSON String as `org.json.JSONArray` value
+* [#15](../../jackson-datatype-json-org/issues/15): Misleading exception when trying to deserialize JSON String as `org.json.JSONArray` value
 
+### Changes, other modules
+
+#### [Afterburner](../../jackson-modules-base/afterburner)
+
+* [#69](../../jackson-modules-base/issues/69): `ALLOW_COERCION_OF_SCALARS` ignored deserializing scalars with Afterburner
