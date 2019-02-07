@@ -29,4 +29,4 @@ Following fixes will be included.
 
 #### [Mr Bean](../../jackson-modules-base/mrbean)
 
-* [#76](../../jackson-modules-base/issues/76): MrBean module should not materialize `java.io.Serializable`
+* [#74](../../jackson-modules-base/issues/74): MrBean module should not materialize `java.io.Serializable`
