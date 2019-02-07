@@ -26,3 +26,7 @@ Following fixes will be included.
 #### [Afterburner](../../jackson-modules-base/afterburner)
 
 * [#69](../../jackson-modules-base/issues/69): `ALLOW_COERCION_OF_SCALARS` ignored deserializing scalars with Afterburner
+
+#### [Mr Bean](../../jackson-modules-base/mrbean)
+
+* [#76](../../jackson-modules-base/issues/76): MrBean module should not materialize `java.io.Serializable`
