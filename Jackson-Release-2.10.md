@@ -59,7 +59,6 @@ Example of using new configuration features:
 #### [Streaming](../../jackson-core)
 
 * [core#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories
-
 * [core#467](../../jackson-core/issues/467): Create `JsonReadFeature` to move JSON-specific `JsonParser.Feature`s to
 * [core#480](../../jackson-core/issues/480): `SerializableString` value can not directly render to Writer
  (requested by Philippe M)
@@ -71,15 +70,22 @@ Example of using new configuration features:
 
 #### [Databind](../../jackson-databind)
 
-* [databind/#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
+* [#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
     * also add `JsonMapper` as explicit type, through which builders are created and that exposes json-specific configuration
-* [databind/#2059](../../jackson-databind/issues/2059) Remove `final` modifier for `TypeFactory`
+* [#2059](../../jackson-databind/issues/2059) Remove `final` modifier for `TypeFactory`
  (requested by Thibaut R)
-* [databind/#2115](../../jackson-databind/issues/2115): Support naive deserialization of `Serializable` values as "untyped", same as `java.lang.Object`
-* [databind/#2116](../../jackson-databind/issues/2116): Make NumberSerializers.Base public and its inherited classes not final
- (requested by Édouard M)
-* [databind/#2126](../../jackson-databind/issues/2126): `DeserializationContext.instantiationException()` throws `InvalidDefinitionException`
-* [databind/#2153](../../jackson-databind/issues/2153): Add `JsonMapper` to replace generic `ObjectMapper` usage
+* [#2115](../../jackson-databind/issues/2115): Support naive deserialization of `Serializable` values as "untyped", same as `java.lang.Object`
+* [#2116](../../jackson-databind/issues/2116): Make NumberSerializers.Base public and its inherited classes not final
+* [#2126](../../jackson-databind/issues/2126): `DeserializationContext.instantiationException()` throws `InvalidDefinitionException`
+* [#2153](../../jackson-databind/issues/2153): Add `JsonMapper` to replace generic `ObjectMapper` usage
+* [#2187](../../jackson-databind/issues/2187): Make `JsonNode.toString()` use shared `ObjectMapper` to produce valid json
+* [#2204](../../jackson-databind/issues/2204): Add `JsonNode.isEmpty()` as convenience alias
+* [#2211](../../jackson-databind/issues/2211): Change of behavior (2.8 -> 2.9) with `ObjectMapper.readTree(input)` with no content
+* [#2220](../../jackson-databind/issues/2220): Force serialization always for `convertValue()`; avoid short-cuts
+* [#2223](../../jackson-databind/issues/2223): Add `missingNode()` method in `JsonNodeFactory`
+* [#2230](../../jackson-databind/issues/2230):  `WRITE_BIGDECIMAL_AS_PLAIN` is ignored if `@JsonFormat` is used
+* [#2236](../../jackson-databind/issues/2236): Type id not provided on `Double.NaN`, `Infinity` with `@JsonTypeInfo`
+* [#2241](../../jackson-databind/issues/2241): Add `JsonPropertyNamingStrategy.LOWER_DOT_CASE` for dot-delimited names
 
 ### Changes, data formats
 
