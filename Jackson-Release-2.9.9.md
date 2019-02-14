@@ -6,6 +6,8 @@ Following fixes will be included.
 
 #### [Streaming](../../jackson-core)
 
+* [#516](../../jackson-core/issues/516): _inputPtr off-by-one in UTF8StreamJsonParser._parseNumber2()
+
 #### [Databind](../../jackson-databind)
 
 * [#1408](../../jackson-databind/issues/1408): Call to `TypeVariable.getBounds()` without synchronization unsafe on some platforms
