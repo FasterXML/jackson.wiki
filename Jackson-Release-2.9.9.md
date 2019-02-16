@@ -28,8 +28,8 @@ Following fixes will be included.
 
 #### [Afterburner](../../jackson-modules-base/afterburner)
 
+* [#49](../../jackson-modules-base/issues/49): Afterburner `MyClassLoader#loadAndResolve()` is not idempotent when `tryToUseParent` is true
 * [#69](../../jackson-modules-base/issues/69): `ALLOW_COERCION_OF_SCALARS` ignored deserializing scalars with Afterburner
-* [#74](../../jackson-modules-base/issues/74): Afterburner `MyClassLoader#loadAndResolve()` is not idempotent when `tryToUseParent` is true
 
 #### [Mr Bean](../../jackson-modules-base/mrbean)
 
