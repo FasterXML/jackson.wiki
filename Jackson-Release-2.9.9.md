@@ -16,7 +16,13 @@ Following fixes will be included.
 
 ### Changes, data formats
 
+#### Binary
+
 * [#155](../../jackson-dataformats-binary/issues/155): (multiple) Inconsistent support for `StreamWriteFeature.FLUSH_PASSED_TO_STREAM`
+
+#### CSV
+
+* [#122](../../jackson-dataformats-text/122): `readValues(null)` causes infinite loop
 
 ### Changes, datatypes
 
