@@ -40,3 +40,7 @@ Following fixes will be included.
 #### [Mr Bean](../../jackson-modules-base/mrbean)
 
 * [#74](../../jackson-modules-base/issues/74): MrBean module should not materialize `java.io.Serializable`
+
+### Changes, jackson-jr
+
+* [#63](../../jackson-jr/issues/63): Change default for `JSON.Feature.USE_FIELDS` to `true` (from false) in 2.10
