@@ -24,6 +24,10 @@ Following fixes will be included.
 
 * [#122](../../jackson-dataformats-text/122): `readValues(null)` causes infinite loop
 
+#### XML
+
+* [#333](../../jackson-dataformat-xml/333): `OutputDecorator` not called with `XmlMapper`
+
 ### Changes, datatypes
 
 #### [json-org](../../jackson-datatype-json-org)
