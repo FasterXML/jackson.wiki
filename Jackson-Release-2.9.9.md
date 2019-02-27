@@ -28,6 +28,12 @@ Following fixes will be included.
 
 * [#333](../../jackson-dataformat-xml/333): `OutputDecorator` not called with `XmlMapper`
 
+#### YAML
+
+* [#63](../../jackson-dataformats-text/63): `null` Object Id serialized as anchor for YAML
+* [#90](../../jackson-dataformats-text/90): Exception when decoding Jackson-encoded `Base64` binary value in YAML
+* [#123](../../jackson-dataformats-text/123): YAML Anchor, reference fails with simple example
+
 ### Changes, datatypes
 
 #### [json-org](../../jackson-datatype-json-org)
