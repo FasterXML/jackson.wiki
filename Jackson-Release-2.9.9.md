@@ -31,6 +31,7 @@ Following fixes will be included.
 #### YAML
 
 * [#63](../../jackson-dataformats-text/63): `null` Object Id serialized as anchor for YAML
+* [#68](../../jackson-dataformats-text/68): When field names are reserved words, they should be written out with quotes
 * [#90](../../jackson-dataformats-text/90): Exception when decoding Jackson-encoded `Base64` binary value in YAML
 * [#123](../../jackson-dataformats-text/123): YAML Anchor, reference fails with simple example
 
