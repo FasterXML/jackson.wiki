@@ -56,9 +56,9 @@ Example of using new configuration features:
 
 ### Changes, core
 
-#### [Annotations](../../jackson-annotation)
+#### [Annotations](../../jackson-annotations)
 
-* [#51](
+* [#51](../../jackson-annotations/issues/51): Add basic Java 9+ module info
 
 #### [Streaming](../../jackson-core)
 
@@ -70,6 +70,7 @@ Example of using new configuration features:
   `writeRaw(..)`) more efficiently
 * [#495](../../jackson-core/issues/495): Create `StreamReadFeature` to move non-json specific `JsonParser.Feature`s to
 * [#496](../../jackson-core/issues/496): Create `StreamWriteFeature` to take over non-json-specific `JsonGenerator.Feature`s
+* [#527](../../jackson-core/issues/527): Add simple module-info for JDK9+, using Moditect
 
 #### [Databind](../../jackson-databind)
 
