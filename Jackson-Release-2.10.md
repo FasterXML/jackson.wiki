@@ -56,17 +56,20 @@ Example of using new configuration features:
 
 ### Changes, core
 
+#### [Annotations](../../jackson-annotation)
+
+* [#51](
+
 #### [Streaming](../../jackson-core)
 
-* [core#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories
-* [core#467](../../jackson-core/issues/467): Create `JsonReadFeature` to move JSON-specific `JsonParser.Feature`s to
-* [core#480](../../jackson-core/issues/480): `SerializableString` value can not directly render to Writer
- (requested by Philippe M)
-* [core#481](../../jackson-core/issues/481): Create `JsonWriteFeature` to move JSON-specific `JsonGenerator.Feature`s to
-* [core#484](../../jackson-core/issues/484): Implement `UTF8JsonGenerator.writeRawValue(SerializableString)` (and
+* [#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories
+* [#467](../../jackson-core/issues/467): Create `JsonReadFeature` to move JSON-specific `JsonParser.Feature`s to
+* [#480](../../jackson-core/issues/480): `SerializableString` value can not directly render to Writer
+* [#481](../../jackson-core/issues/481): Create `JsonWriteFeature` to move JSON-specific `JsonGenerator.Feature`s to
+* [#484](../../jackson-core/issues/484): Implement `UTF8JsonGenerator.writeRawValue(SerializableString)` (and
   `writeRaw(..)`) more efficiently
-* [core#495](../../jackson-core/issues/495): Create `StreamReadFeature` to move non-json specific `JsonParser.Feature`s to
-* [core#496](../../jackson-core/issues/496): Create `StreamWriteFeature` to take over non-json-specific `JsonGenerator.Feature`s
+* [#495](../../jackson-core/issues/495): Create `StreamReadFeature` to move non-json specific `JsonParser.Feature`s to
+* [#496](../../jackson-core/issues/496): Create `StreamWriteFeature` to take over non-json-specific `JsonGenerator.Feature`s
 
 #### [Databind](../../jackson-databind)
 
