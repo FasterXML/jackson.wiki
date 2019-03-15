@@ -2,17 +2,15 @@ Version 2.10 is under development, as of late-October 2018. It will potentially 
 
 ## Changes, compatibility
 
-No changes planned so far.
+No changes to minimum JDK baselines for use, but 2.10 will include JDK 9+ compliant `module-info.class` which should improve forward-compatibility.
+
+JDK 8 will be required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8)
 
 ## New Modules, status changes
 
 ### Datatype: Eclipse-collection
 
 First official version of the `jackson-datatype-eclipse-collections` (for [Eclipse Collections](https://www.eclipse.org/collections/) was introduced in 2.10 (preview version included since 2.9.5)
-
-### Changes: compatibility
-
-None
 
 ## Major features of 2.10
 
@@ -49,6 +47,11 @@ Example of using new configuration features:
 ```
 
 ### Pluggable `ClassNameValidator`
+
+### JDK 9 Module info
+
+All standard components will include `module-info.class`, generated using Moditect Maven plug-in.
+Resulting jars will therefore have proper module information for Java 9 and beyond but still be usable on JDK 7 (or, in case of `jackson-core` and `jackson-annotations`, JDK 6)
 
 -----
 
