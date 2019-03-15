@@ -61,7 +61,7 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 #### [Annotations](../../jackson-annotations)
 
-* [#51](../../jackson-annotations/issues/51): Add basic Java 9+ module info
+* [#151](../../jackson-annotations/issues/151): Add basic Java 9+ module info
 
 #### [Streaming](../../jackson-core)
 
