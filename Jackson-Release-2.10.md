@@ -102,6 +102,7 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 * [#34](../../jackson-datatypes-collections/issues/34): (guava) Allow use of Guava versions up to 25 (from 22)
 * [#37](../../jackson-datatypes-collections/issues/37): (eclipse-collections) Implement pair deserialization
+* [#48](../../jackson-datatypes-collections/issues/48): (all) Add simple module-info for JDK9+, using Moditect
 
 #### [Hibernate](../../jackson-datatype-hibernate)
 
@@ -109,5 +110,8 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 ### Changes, other modules
 
+#### [Base modules](../../jackson-modules-base)
 
+* [#79](../../jackson-modules-base/issues/79): Add simple module-info for JDK9+, using Moditect
+* Update `asm` version 5.2 -> 7.0 for JDK 11 support
 
