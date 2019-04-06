@@ -66,6 +66,7 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 #### [Streaming](../../jackson-core)
 
 * [#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories
+* [#464](../../jackson-core/issues/464): Add "maximum unescaped char" configuration option for `JsonFactory` via builder
 * [#467](../../jackson-core/issues/467): Create `JsonReadFeature` to move JSON-specific `JsonParser.Feature`s to
 * [#480](../../jackson-core/issues/480): `SerializableString` value can not directly render to Writer
 * [#481](../../jackson-core/issues/481): Create `JsonWriteFeature` to move JSON-specific `JsonGenerator.Feature`s to
@@ -73,6 +74,9 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
   `writeRaw(..)`) more efficiently
 * [#495](../../jackson-core/issues/495): Create `StreamReadFeature` to move non-json specific `JsonParser.Feature`s to
 * [#496](../../jackson-core/issues/496): Create `StreamWriteFeature` to take over non-json-specific `JsonGenerator.Feature`s
+* [#502](../../jackson-core/issues/502): Make `DefaultPrettyPrinter.createInstance()` to fail for sub-classes
+* [#506](../../jackson-core/issues/506): Add missing type parameter for `TypeReference` in `ObjectCodec`
+* [#508](../../jackson-core/issues/508): Add new exception type `InputCoercionException` to be used for failed coercions like overflow for `int`
 * [#527](../../jackson-core/issues/527): Add simple module-info for JDK9+, using Moditect
 
 #### [Databind](../../jackson-databind)
