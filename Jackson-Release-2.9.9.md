@@ -7,6 +7,7 @@ Following fixes will be included.
 #### [Streaming](../../jackson-core)
 
 * [#516](../../jackson-core/issues/516): _inputPtr off-by-one in UTF8StreamJsonParser._parseNumber2()
+* [#531](../../jackson-core/issues/531): Non-blocking parser reports incorrect locations when fed with non-zero offset
 
 #### [Databind](../../jackson-databind)
 
