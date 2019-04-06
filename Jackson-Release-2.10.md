@@ -93,6 +93,7 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 * [#2230](../../jackson-databind/issues/2230):  `WRITE_BIGDECIMAL_AS_PLAIN` is ignored if `@JsonFormat` is used
 * [#2236](../../jackson-databind/issues/2236): Type id not provided on `Double.NaN`, `Infinity` with `@JsonTypeInfo`
 * [#2241](../../jackson-databind/issues/2241): Add `JsonPropertyNamingStrategy.LOWER_DOT_CASE` for dot-delimited names
+* [#2273](../../jackson-databind/issues/2273): Add basic Java 9+ module info
 
 ### Changes, data formats
 
@@ -114,4 +115,8 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 * [#79](../../jackson-modules-base/issues/79): Add simple module-info for JDK9+, using Moditect
 * Update `asm` version 5.2 -> 7.0 for JDK 11 support
+
+### Changes, jackson-jr
+
+* [#63](../../jackson-jr/issues/63): Change default for `JSON.Feature.USE_FIELDS` to `true` (from false) in 2.10
 
