@@ -59,4 +59,4 @@ Following fixes will be included.
 
 ### Changes, jackson-jr
 
-* [#63](../../jackson-jr/issues/63): Change default for `JSON.Feature.USE_FIELDS` to `true` (from false) in 2.10
+* Fix an issue with Maps-of-Lists, Lists-of-Maps
