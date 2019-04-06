@@ -42,6 +42,10 @@ Following fixes will be included.
 
 ### Changes, datatypes
 
+#### [Guava](../../jackson-datatypes-collections)
+
+* [#45](../../jackson-datatypes-collections/issues/45): HostAndPortDeserializer rely on older version property name
+
 #### [json-org](../../jackson-datatype-json-org)
 
 * [#15](../../jackson-datatype-json-org/issues/15): Misleading exception when trying to deserialize JSON String as `org.json.JSONArray` value
