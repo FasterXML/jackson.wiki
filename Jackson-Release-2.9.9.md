@@ -25,7 +25,7 @@ Following fixes will be included.
 #### CSV
 
 * [#122](../../jackson-dataformats-text/122): `readValues(null)` causes infinite loop
-* [#125](../../jackson-dataformats-text/125): Add `CsvGenerator.Feature.ESCAPE_CONTROL_CHARS_WITH_ESCAPE_CHAR` for escaping non-printable characters in CSV output/input
+* [#124](../../jackson-dataformats-text/124): Add `CsvGenerator.Feature.ESCAPE_CONTROL_CHARS_WITH_ESCAPE_CHAR` for escaping non-printable characters in CSV output/input
 
 #### XML
 
