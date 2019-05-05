@@ -120,6 +120,12 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 * [#79](../../jackson-modules-base/issues/79): Add simple module-info for JDK9+, using Moditect
 * Update `asm` version 5.2 -> 7.0 for JDK 11 support
 
+### Changes, JAX-RS
+
+#### JAX-RS, base
+
+* [#111](../../jackson-jaxrs-providers/issues/111): AnnotationBundleKey equality fails for Parameter Annotations
+
 ### Changes, jackson-jr
 
 * [#63](../../jackson-jr/issues/63): Change default for `JSON.Feature.USE_FIELDS` to `true` (from false) in 2.10
