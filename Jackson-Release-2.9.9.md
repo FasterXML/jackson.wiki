@@ -23,7 +23,7 @@ does not provide "Type(Type(null))"
 #### Binary
 
 * [#155](../../jackson-dataformats-binary/issues/155): (multiple) Inconsistent support for `StreamWriteFeature.FLUSH_PASSED_TO_STREAM`
-* [#155](../../jackson-dataformats-binary/issues/159): (cbor) Use of longer-than-optimal encoding for String lengths (06-May-2019)
+* [#159](../../jackson-dataformats-binary/issues/159): (cbor) Use of longer-than-optimal encoding for String lengths
 
 #### CSV
 
