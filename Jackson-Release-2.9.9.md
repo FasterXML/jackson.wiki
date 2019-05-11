@@ -17,6 +17,7 @@ Following fixes will be included.
 * [#2265](../../jackson-databind/issues/2265): Inconsistent handling of Collections$UnmodifiableList vs Collections$UnmodifiableRandomAccessList
 * [#2303](../../jackson-databind/issues/2303): Deserialize null, when java type is "TypeRef of TypeRef of T",
 does not provide "Type(Type(null))"
+* [#2324](../../jackson-databind/issues/2324): `StringCollectionDeserializer` fails with custom collection
 
 ### Changes, data formats
 
