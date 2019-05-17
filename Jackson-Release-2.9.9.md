@@ -16,9 +16,11 @@ Following fixes are included.
 * [#2221](../../jackson-databind/issues/2221): `DeserializationProblemHandler.handleUnknownTypeId()` returning `Void.class`, enableDefaultTyping causing NPE
 * [#2251](../../jackson-databind/issues/2251): Getter that returns an abstract collection breaks a delegating `@JsonCreator`
 * [#2265](../../jackson-databind/issues/2265): Inconsistent handling of Collections$UnmodifiableList vs Collections$UnmodifiableRandomAccessList
+* [#2299](../../jackson-databind/issues/2299): Fix for using jackson-databind in an OSGi environment under Android
 * [#2303](../../jackson-databind/issues/2303): Deserialize null, when java type is "TypeRef of TypeRef of T",
 does not provide "Type(Type(null))"
 * [#2324](../../jackson-databind/issues/2324): `StringCollectionDeserializer` fails with custom collection
+* [#2326](../../jackson-databind/issues/2326): Block one more gadget type (CVE-2019-12086)
 
 ### Changes, data formats
 
