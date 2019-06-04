@@ -7,7 +7,7 @@ Jackson 2.x releases
 * [2.7](Jackson-Release-2.7)
 * [2.6](Jackson-Release-2.6)
 * [2.5](Jackson-Release-2.5)
-* [2.4](Jackson-Release-2.4)
+* [2.4](Jackson-Release-2.4
 * [2.3](Jackson-Release-2.3)
 * [2.2](http://wiki.fasterxml.com/JacksonRelease22)
 * [2.1](http://wiki.fasterxml.com/JacksonRelease21)
