@@ -81,8 +81,9 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 #### [Databind](../../jackson-databind)
 
+* [#18](../../jackson-databind/issues/18):  Make `JsonNode` serializable
 * [#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
-    * also add `JsonMapper` as explicit type, through which builders are created and that exposes json-specific configuration
+    * also add `JsonMapper` as explicit type, through which builders are created and that exposes JSON-specific configuration
 * [#2059](../../jackson-databind/issues/2059) Remove `final` modifier for `TypeFactory`
  (requested by Thibaut R)
 * [#2115](../../jackson-databind/issues/2115): Support naive deserialization of `Serializable` values as "untyped", same as `java.lang.Object`
