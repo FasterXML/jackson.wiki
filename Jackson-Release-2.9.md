@@ -16,7 +16,14 @@ Beyond initial 2.9.0 (described here), following patch releases have been made o
 * [2.9.2](Jackson-Release-2.9.2) (14-Oct-2017)
 * [2.9.1](Jackson-Release-2.9.1) (07-Sep-2017)
 
-Branch is currently open and new patches are expected to be released.
+At this point branch is still open and possibly one more full patch (2.9.10) MAY be released, although expectation is that either that or `2.9.9` will be the last full patch release.
+As usual, micro-patches possible after this point for individual components: these may be made for critical security or stability issues.
+
+Following micro-patches have been or will be released:
+
+* `jackson-databind` `2.9.9.1` (not yet released)
+    * [#2326](../../jackson-databind/issues/2326): Block one more gadget type (CVE-2019-12384)
+    * [#2341](../../jackson-databind/issues/2341): Block one more gadget type (CVE-2019-12814)
 
 -----
 
