@@ -19,11 +19,14 @@ Beyond initial 2.9.0 (described here), following patch releases have been made o
 At this point branch is still open and possibly one more full patch (2.9.10) MAY be released, although expectation is that either that or `2.9.9` will be the last full patch release.
 As usual, micro-patches possible after this point for individual components: these may be made for critical security or stability issues.
 
+### Micro-patches
+
 Following micro-patches have been or will be released:
 
-* `jackson-databind` `2.9.9.1` (not yet released)
-    * [#2326](../../jackson-databind/issues/2326): Block one more gadget type (CVE-2019-12384)
+* `jackson-databind` `2.9.9.1` (03-Jul-2019)
+    * [#2334](../../jackson-databind/issues/2334): Block one more gadget type (CVE-2019-12384)
     * [#2341](../../jackson-databind/issues/2341): Block one more gadget type (CVE-2019-12814)
+    * [#2375](../../jackson-databind/issues/2374): `ObjectMapper. getRegisteredModuleIds()` throws NPE if no modules registered
 
 -----
 
