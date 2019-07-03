@@ -81,16 +81,18 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 #### [Databind](../../jackson-databind)
 
-* [#18](../../jackson-databind/issues/18):  Make `JsonNode` serializable
+* [#18](../../jackson-databind/issues/18): Make `JsonNode` serializable
+* [#1675](../../jackson-databind/issues/1675): Remove "impossible" `IOException` in `readTree()` and `readValue()` `ObjectMapper` methods which accept Strings
 * [#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
     * also add `JsonMapper` as explicit type, through which builders are created and that exposes JSON-specific configuration
+* [#1995](../../jackson-databind/issues/1995): Limit size of `DeserializerCache`, auto-flush on exceeding
 * [#2059](../../jackson-databind/issues/2059) Remove `final` modifier for `TypeFactory`
- (requested by Thibaut R)
 * [#2115](../../jackson-databind/issues/2115): Support naive deserialization of `Serializable` values as "untyped", same as `java.lang.Object`
 * [#2116](../../jackson-databind/issues/2116): Make NumberSerializers.Base public and its inherited classes not final
 * [#2126](../../jackson-databind/issues/2126): `DeserializationContext.instantiationException()` throws `InvalidDefinitionException`
 * [#2153](../../jackson-databind/issues/2153): Add `JsonMapper` to replace generic `ObjectMapper` usage
 * [#2187](../../jackson-databind/issues/2187): Make `JsonNode.toString()` use shared `ObjectMapper` to produce valid json
+* [#2195](../../jackson-databind/issues/2195): Add abstraction `PolymorphicTypeValidator`, for limiting subtypes allowed by default typing, `@JsonTypeInfo`
 * [#2204](../../jackson-databind/issues/2204): Add `JsonNode.isEmpty()` as convenience alias
 * [#2211](../../jackson-databind/issues/2211): Change of behavior (2.8 -> 2.9) with `ObjectMapper.readTree(input)` with no content
 * [#2220](../../jackson-databind/issues/2220): Force serialization always for `convertValue()`; avoid short-cuts
