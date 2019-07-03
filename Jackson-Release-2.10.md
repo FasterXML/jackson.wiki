@@ -16,6 +16,11 @@ First official version of the `jackson-datatype-eclipse-collections` (for [Eclip
 
 Much of additional functionality mirrors changes that 3.0 developments are making, in form that will get some of the benefits, and should ease migration to 3.0.
 
+### Safe Default typing
+
+Due to numerous CVEs for one specific kind of Polymorphic Deserialization (see [this blog post](https://medium.com/@cowtowncoder/on-jackson-cves-dont-panic-here-is-what-you-need-to-know-54cd0d6e8062) for details), block-list approach has proven insufficient to prevent issues.
+As a result, [#2195](../../jackson-databind/issues/2195) -- add abstraction `PolymorphicTypeValidator`, for limiting allowed polymorphic subtypes -- was added.
+
 ### Builder-based construction of streaming factories and `ObjectMapper`
 
 Although full moved to immutable factories, mappers, by (only) using builder-style construction will only be included in 3.0, 2.10 does introduce builder-pattern itself (but does not force strict immutability beyond what 2.x API supports). The main benefits of this addition are:
@@ -29,7 +34,7 @@ Example of builder style:
 // TO BE WRITTEN
 ```
 
-### Separate of general / JSON-specific features
+### Separation of general / JSON-specific features
 
 Another change geared towards 3.0 compatibility is the creation of 4 new format feature types, to replace 2 existing features (`JsonParser.Feature`, `JsonGenerator.Feature`):
 
@@ -45,8 +50,6 @@ Example of using new configuration features:
 ```java
 // TO BE WRITTEN
 ```
-
-### Pluggable `ClassNameValidator`
 
 ### JDK 9 Module info
 
