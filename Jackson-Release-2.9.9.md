@@ -31,19 +31,19 @@ does not provide "Type(Type(null))"
 
 #### CSV
 
-* [#122](../../jackson-dataformats-text/122): `readValues(null)` causes infinite loop
-* [#124](../../jackson-dataformats-text/124): Add `CsvGenerator.Feature.ESCAPE_CONTROL_CHARS_WITH_ESCAPE_CHAR` for escaping non-printable characters in CSV output/input
+* [#122](../../jackson-dataformats-text/issues/122): `readValues(null)` causes infinite loop
+* [#124](../../jackson-dataformats-text/issues/124): Add `CsvGenerator.Feature.ESCAPE_CONTROL_CHARS_WITH_ESCAPE_CHAR` for escaping non-printable characters in CSV output/input
 
 #### XML
 
-* [#333](../../jackson-dataformat-xml/333): `OutputDecorator` not called with `XmlMapper`
+* [#333](../../jackson-dataformat-xml/issues/333): `OutputDecorator` not called with `XmlMapper`
 
 #### YAML
 
-* [#63](../../jackson-dataformats-text/63): `null` Object Id serialized as anchor for YAML
-* [#68](../../jackson-dataformats-text/68): When field names are reserved words, they should be written out with quotes
-* [#90](../../jackson-dataformats-text/90): Exception when decoding Jackson-encoded `Base64` binary value in YAML
-* [#123](../../jackson-dataformats-text/123): YAML Anchor, reference fails with simple example
+* [#63](../../jackson-dataformats-text/issues/63): `null` Object Id serialized as anchor for YAML
+* [#68](../../jackson-dataformats-text/issues/68): When field names are reserved words, they should be written out with quotes
+* [#90](../../jackson-dataformats-text/issues/90): Exception when decoding Jackson-encoded `Base64` binary value in YAML
+* [#123](../../jackson-dataformats-text/issues/123): YAML Anchor, reference fails with simple example
 
 ### Changes, datatypes
 
