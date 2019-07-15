@@ -6,6 +6,7 @@ There is a longer [blog entry](https://medium.com/@cowtowncoder/jackson-2-9-feat
 
 Beyond initial 2.9.0 (described here), following patch releases have been made or are planned:
 
+* [2.9.10](Jackson-Release-2.9.10) (not yet released)
 * [2.9.9](Jackson-Release-2.9.9) (16-May-2019)
 * [2.9.8](Jackson-Release-2.9.8) (15-Dec-2018)
 * [2.9.7](Jackson-Release-2.9.7) (19-Sep-2018)
