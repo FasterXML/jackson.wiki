@@ -17,5 +17,6 @@ Following fixes are included.
 
 #### [XML](../../jackson-dataformat-xml)
 
-* [#340](../../jackson-dataformat-xml/issues/340): Woodstox vs stax2 version issue for 2.9.9
+* [#336](../../jackson-dataformat-xml/issues/336): WRITE_BIGDECIMAL_AS_PLAIN Not Used When Writing Pretty
+* [#340](../../jackson-dataformat-xml/issues/340): Incompatible woodstox-core and stax2-api dependencies (upgrade to `woodstox-core` 5.3.0)
 
