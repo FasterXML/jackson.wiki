@@ -7,9 +7,15 @@ Following fixes are included.
 
 #### [Streaming](../../jackson-core)
 
-
 #### [Databind](../../jackson-databind)
 
 * [#2334](../../jackson-databind/issues/): Block one more gadget type (CVE-2019-12384)
 * [#2341](../../jackson-databind/issues/): Block one more gadget type (CVE-2019-12814)
 * [#2374](../../jackson-databind/issues/): `ObjectMapper. getRegisteredModuleIds()` throws NPE if no modules registered
+
+### Changes, dataformats
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#340](../../jackson-dataformat-xml/issues/340): Woodstox vs stax2 version issue for 2.9.9
+
