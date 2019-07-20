@@ -151,10 +151,16 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 ### Changes, other modules
 
-#### [Base modules](../../jackson-modules-base)
+#### Java 8 support
 
-* [#79](../../jackson-modules-base/issues/79): Add simple module-info for JDK9+, using Moditect
-* Update `asm` version 5.2 -> 7.0 for JDK 11 support
+* [#75](../../jackson-modules-java8/issues/75): (datetime) Use `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` for configuring `Duration` serialization
+* [#82](../../jackson-modules-java8/issues/82): (datetime) Typo in YearMothKeyDeserializer class name
+* [#105](../../jackson-modules-java8/issues105/): `LocalTime` should generate "time" schema instead of "date-time"
+* [#121](../../jackson-modules-java8/issues/121): Array representation of `MonthDay` can not be deserialized
+
+#### Mr Bean
+
+* [#52](../../jackson-modules-base/issues/52): Interfaces may have non-abstract methods (since java8)
 
 ### Changes, JAX-RS
 
