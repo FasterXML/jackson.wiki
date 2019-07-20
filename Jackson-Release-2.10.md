@@ -111,26 +111,31 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 #### CBOR
 
-* [#139](../../jackson-datatypes-binary/issues/139): Incorrect decimal fraction representation
-* [#155](../../jackson-datatypes-binary/issues/155): Inconsistent support for FLUSH_PASSED_TO_STREAM
+* [#139](../../jackson-dataformats-binary/issues/139): Incorrect decimal fraction representation
+* [#155](../../jackson-dataformats-binary/issues/155): Inconsistent support for FLUSH_PASSED_TO_STREAM
 
 #### CSV
 
-* [#108](../../jackson-datatypes-text/issues/108): Add new `CsvParser.Feature.ALLOW_COMMENTS` to replace use of deprecated
+* [#108](../../jackson-dataformats-text/issues/108): Add new `CsvParser.Feature.ALLOW_COMMENTS` to replace use of deprecated
  `JsonParser.Feature.ALLOW_YAML_COMMENTS`
-* [#134](../../jackson-datatypes-text/issues/134): `CSVParserBootstrapper` creates `UTF8Reader` which is incorrectly not auto-closed
+* [#134](../../jackson-dataformats-text/issues/134): `CSVParserBootstrapper` creates `UTF8Reader` which is incorrectly not auto-closed
  (reported by iuliu-b@github)
 
 #### Properties
 
-* [#100](../../jackson-datatypes-text/issues/100): Add an option to specify properties prefix
+* [#100](../../jackson-dataformats-text/issues/100): Add an option to specify properties prefix
+
+#### XML
+
+* [#336](../../jackson-dataformat-xml/issues/336): WRITE_BIGDECIMAL_AS_PLAIN Not Used When Writing Pretty
+* [#350](../../jackson-dataformat-xml/issues/350): Wrap Xerces/Stax (JDK-bundled) exceptions during parser initialization
 
 #### YAML
 
-* [#50](../../jackson-datatypes-text/issues/50): Empty string serialized without quotes if MINIMIZE_QUOTES is enabled
-* [#101](../../jackson-datatypes-text/issues/101): Use latest SnakeYAML version 1.24 and get rid of deprecated methods
-* [#116](../../jackson-datatypes-text/issues/116): Error handling "null" String when Feature.MINIMIZE_QUOTES is active
-* [#129](../../jackson-datatypes-text/issues/129): Convert YAML string issue
+* [#50](../../jackson-dataformats-text/issues/50): Empty string serialized without quotes if MINIMIZE_QUOTES is enabled
+* [#101](../../jackson-dataformats-text/issues/101): Use latest SnakeYAML version 1.24 and get rid of deprecated methods
+* [#116](../../jackson-dataformats-text/issues/116): Error handling "null" String when Feature.MINIMIZE_QUOTES is active
+* [#129](../../jackson-dataformats-text/issues/129): Convert YAML string issue
 
 ### Changes, datatypes
 
