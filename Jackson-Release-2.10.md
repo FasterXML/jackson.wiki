@@ -81,6 +81,8 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 * [#506](../../jackson-core/issues/506): Add missing type parameter for `TypeReference` in `ObjectCodec`
 * [#508](../../jackson-core/issues/508): Add new exception type `InputCoercionException` to be used for failed coercions like overflow for `int`
 * [#527](../../jackson-core/issues/527): Add simple module-info for JDK9+, using Moditect
+* [#533](../../jackson-core/issues/533): UTF-8 BOM not accounted for in JsonLocation.getByteOffset()
+* [#539](../../jackson-core/issues/539): Reduce max size of recycled byte[]/char[] blocks by `TextBuffer`, `ByteArrayBuilder`
 
 #### [Databind](../../jackson-databind)
 
