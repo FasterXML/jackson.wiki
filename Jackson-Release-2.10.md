@@ -109,6 +109,29 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 ### Changes, data formats
 
+#### CBOR
+
+* [#139](../../jackson-datatypes-binary/issues/139): Incorrect decimal fraction representation
+* [#155](../../jackson-datatypes-binary/issues/155): Inconsistent support for FLUSH_PASSED_TO_STREAM
+
+#### CSV
+
+* [#108](../../jackson-datatypes-text/issues/108): Add new `CsvParser.Feature.ALLOW_COMMENTS` to replace use of deprecated
+ `JsonParser.Feature.ALLOW_YAML_COMMENTS`
+* [#134](../../jackson-datatypes-text/issues/134): `CSVParserBootstrapper` creates `UTF8Reader` which is incorrectly not auto-closed
+ (reported by iuliu-b@github)
+
+#### Properties
+
+* [#100](../../jackson-datatypes-text/issues/100): Add an option to specify properties prefix
+
+#### YAML
+
+* [#50](../../jackson-datatypes-text/issues/50): Empty string serialized without quotes if MINIMIZE_QUOTES is enabled
+* [#101](../../jackson-datatypes-text/issues/101): Use latest SnakeYAML version 1.24 and get rid of deprecated methods
+* [#116](../../jackson-datatypes-text/issues/116): Error handling "null" String when Feature.MINIMIZE_QUOTES is active
+* [#129](../../jackson-datatypes-text/issues/129): Convert YAML string issue
+
 ### Changes, datatypes
 
 #### [Collections](../../jackson-datatypes-collections)
