@@ -104,7 +104,7 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 * [#2223](../../jackson-databind/issues/2223): Add `missingNode()` method in `JsonNodeFactory`
 * [#2230](../../jackson-databind/issues/2230):  `WRITE_BIGDECIMAL_AS_PLAIN` is ignored if `@JsonFormat` is used
 * [#2236](../../jackson-databind/issues/2236): Type id not provided on `Double.NaN`, `Infinity` with `@JsonTypeInfo`
-* [#2241](../../jackson-databind/issues/2241): Add `JsonPropertyNamingStrategy.LOWER_DOT_CASE` for dot-delimited names
+* [#2241](../../jackson-databind/issues/2241): Add `PropertyNamingStrategy.LOWER_DOT_CASE` for dot-delimited names
 * [#2273](../../jackson-databind/issues/2273): Add basic Java 9+ module info
 
 ### Changes, data formats
