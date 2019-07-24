@@ -6,6 +6,40 @@ No changes to minimum JDK baselines for use, but 2.10 will include JDK 9+ compli
 
 JDK 8 will be required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8)
 
+### Reported problems
+
+With `2.10.0.pr1` we have released following problem reports
+
+#### 2.10.0.pr1 on JDK 8
+
+
+```
+I just tried to run my tests. When my application server tried to start, I got errors:
+
+ Suppressed: java.lang.RuntimeException: Error scanning entry module-info.class from jar file:/home/ruwen/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.0.pr1/jackson-core-2.10.0.pr1.jar
+        at org.eclipse.jetty.annotations.AnnotationParser.parseJar(AnnotationParser.java:913)
+        at org.eclipse.jetty.annotations.AnnotationParser.parse(AnnotationParser.java:831)
+        at org.eclipse.jetty.annotations.AnnotationConfiguration$ParserTask.call(AnnotationConfiguration.java:163)
+        at org.eclipse.jetty.annotations.AnnotationConfiguration$1.run(AnnotationConfiguration.java:548)
+        at org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:635)
+        at org.eclipse.jetty.util.thread.QueuedThreadPool$3.run(QueuedThreadPool.java:555)
+        at java.lang.Thread.run(Thread.java:748)
+    Caused by: java.lang.IllegalArgumentException
+        at org.objectweb.asm.ClassReader.<init>(Unknown Source)
+        at org.eclipse.jetty.annotations.AnnotationParser.scanClass(AnnotationParser.java:973)
+        at org.eclipse.jetty.annotations.AnnotationParser.parseJarEntry(AnnotationParser.java:956)
+        at org.eclipse.jetty.annotations.AnnotationParser.parseJar(AnnotationParser.java:909)
+        ... 6 more
+
+11:05 xxx@yyy:~$ java -version
+openjdk version "1.8.0_212"
+OpenJDK Runtime Environment (build 1.8.0_212-8u212-b03-2~deb9u1-b03)
+OpenJDK 64-Bit Server VM (build 25.212-b03, mixed mode)
+
+The blame was on an older version of Jetty. Since this was used only in test, the version was quite old. But other people might get similar problems with byte-code manipulating libraries.     
+```
+
+
 ## New Modules, status changes
 
 ### Datatype: Eclipse-collection
