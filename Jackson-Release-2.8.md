@@ -34,6 +34,12 @@ Following micro-patches have been released:
     * [#2097](../../jackson-databind/issues/2097): Block more classes from polymorphic deserialization (CVE-2018-14718 - CVE-2018-14721)
     * [#2109](../../jackson-databind/issues/2109): Canonical string for reference type is built incorrectly
     * [#2186](../../jackson-databind/issues/2186): Block more classes from polymorphic deserialization (CVE-2018-19360, CVE-2018-19361, CVE-2018-19362)
+* `jackson-databind` `2.8.11.4` (25-Jul-2019)
+    * [#2326](../../jackson-databind/issues/2326): Block class for CVE-2019-12086
+    * [#2334](../../jackson-databind/issues/2334): Block class for CVE-2019-12384
+    * [#2341](../../jackson-databind/issues/2341): Block class for CVE-2019-12814
+    * [#2387](../../jackson-databind/issues/2387): Block yet another deserialization gadget (CVE to be allocated)
+    * [#2389](../../jackson-databind/issues/2389): Block yet another deserialization gadget (CVE to be 
 * `jackson-module-kotlin` `2.8.11.1` (10-Feb-2018)
     * Upgrade to work Kotlin 1.2(.21)
 
