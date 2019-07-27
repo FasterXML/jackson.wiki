@@ -28,6 +28,9 @@ Following micro-patches have been or will be released:
     * [#2334](../../jackson-databind/issues/2334): Block one more gadget type (CVE-2019-12384)
     * [#2341](../../jackson-databind/issues/2341): Block one more gadget type (CVE-2019-12814)
     * [#2375](../../jackson-databind/issues/2374): `ObjectMapper. getRegisteredModuleIds()` throws NPE if no modules registered
+* `jackson-databind` `2.9.9.2` (27-Jul-2019)
+    * [#2387](../../jackson-databind/issues/2387): Block yet another deserialization gadget (CVE to be allocated)
+    * [#2389](../../jackson-databind/issues/2389): Block yet another deserialization gadget (CVE to be allocated)
 
 -----
 
