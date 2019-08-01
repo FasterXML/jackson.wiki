@@ -185,6 +185,12 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 * [#125](../../jackson-datatype-hibernate/issues/125): Ignore missing entities when lazy loading is enabled, if newly added `Feature.WRITE_MISSING_ENTITIES_AS_NULL` is enabled
 
+### Changes, JVM languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#239](../../jackson-module-kotlin/issues/239): Auto-detect sealed classes (similar to `@JsonSubTypes`)
+
 ### Changes, other modules
 
 #### Java 8 support
