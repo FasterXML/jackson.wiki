@@ -32,7 +32,7 @@ Following micro-patches have been or will be released:
     * [#2331](../../jackson-databind/issues/2331): `JsonMappingException` through nested getter with generic wildcard return type
     * [#2387](../../jackson-databind/issues/2387): Block one more gadget type (CVE-2019-14379)
     * [#2389](../../jackson-databind/issues/2389): Block one more gadget type (CVE-2019-14439)
-* `jackson-databind` `2.9.9.3` (06-Aug-2019) -- with `jackson-bom` version `2.9.9.20190806`
+* `jackson-databind` `2.9.9.3` (06-Aug-2019) -- with `jackson-bom` version `2.9.9.20190807`
     * [#2395](../../jackson-databind/issues/2395): `NullPointerException` from `ResolvedRecursiveType` (regression due to fix for #2331)
 
 -----
