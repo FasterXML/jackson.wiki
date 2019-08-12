@@ -1,7 +1,7 @@
 Patch version of [2.9](Jackson-Release-2.9), released on May 16th 2019.
 Likely the last full 2.9.x release.
 
-Following fixes are included.
+Following fixes are included (note: this includes fixes that intermediate `2.9.9.x` micro-patches had)
 
 ### Changes, core
 
@@ -9,9 +9,14 @@ Following fixes are included.
 
 #### [Databind](../../jackson-databind)
 
-* [#2334](../../jackson-databind/issues/): Block one more gadget type (CVE-2019-12384)
-* [#2341](../../jackson-databind/issues/): Block one more gadget type (CVE-2019-12814)
-* [#2374](../../jackson-databind/issues/): `ObjectMapper. getRegisteredModuleIds()` throws NPE if no modules registered
+* [#2331](../../jackson-databind/issues/2331): `JsonMappingException` through nested getter with generic wildcard return type
+* [#2334](../../jackson-databind/issues/2334): Block one more gadget type (CVE-2019-12384)
+* [#2341](../../jackson-databind/issues/2341): Block one more gadget type (CVE-2019-12814)
+* [#2374](../../jackson-databind/issues/2374): `ObjectMapper. getRegisteredModuleIds()` throws NPE if no modules registered
+* [#2387](../../jackson-databind/issues/2387): Block one more gadget type (CVE-2019-14379)
+* [#2389](../../jackson-databind/issues/2389): Block one more gadget type (CVE-2019-14439)
+* [#2410](../../jackson-databind/issues/2410): Block one more gadget type (CVE-2019-14540)
+* [#2420](../../jackson-databind/issues/2420): Block one more gadget type (no CVE allocated yet)
 
 ### Changes, dataformats
 
