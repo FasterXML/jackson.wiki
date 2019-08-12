@@ -200,6 +200,7 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 * [#82](../../jackson-modules-java8/issues/82): (datetime) Typo in YearMothKeyDeserializer class name
 * [#105](../../jackson-modules-java8/issues105/): `LocalTime` should generate "time" schema instead of "date-time"
 * [#121](../../jackson-modules-java8/issues/121): Array representation of `MonthDay` can not be deserialized
+* [#126](../../jackson-modules-java8/issues/126): Change auto-registration in 2.10 to provide "new" (JavaTimeModule) instead of legacy module
 
 #### Mr Bean
 
