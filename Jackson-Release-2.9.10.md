@@ -8,6 +8,8 @@ Following fixes are included (note: this includes fixes that intermediate `2.9.9
 
 #### [Streaming](../../jackson-core)
 
+* [#540](../../jackson-core/issues/540): UTF8StreamJsonParser: fix byte to int conversion for malformed escapes
+
 #### [Databind](../../jackson-databind)
 
 * [#2331](../../jackson-databind/issues/2331): `JsonMappingException` through nested getter with generic wildcard return type
