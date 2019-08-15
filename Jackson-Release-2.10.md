@@ -144,6 +144,11 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 ### Changes, data formats
 
+#### Avro
+
+* [#168](../../jackson-dataformats-binary/issues/168): `JsonMappingException` for union types with multiple Record types
+* [#](../../jackson-dataformats-binary/issues/): 
+
 #### CBOR
 
 * [#139](../../jackson-dataformats-binary/issues/139): Incorrect decimal fraction representation
