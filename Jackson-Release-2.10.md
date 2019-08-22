@@ -1,4 +1,5 @@
-Version 2.10 is under development, as of late-October 2018. It will potentially be the last 2.x minor release.
+Version 2.10 is under development, as of late-August 2019.
+It could potentially be the last 2.x minor release.
 
 ## Changes, compatibility
 
