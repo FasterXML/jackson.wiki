@@ -115,9 +115,13 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 * [#502](../../jackson-core/issues/502): Make `DefaultPrettyPrinter.createInstance()` to fail for sub-classes
 * [#506](../../jackson-core/issues/506): Add missing type parameter for `TypeReference` in `ObjectCodec`
 * [#508](../../jackson-core/issues/508): Add new exception type `InputCoercionException` to be used for failed coercions like overflow for `int`
+* [#517](../../jackson-core/issues/517): Add `JsonGenerator.writeStartObject(Object, int)` (needed by CBOR, maybe Avro)
 * [#527](../../jackson-core/issues/527): Add simple module-info for JDK9+, using Moditect
 * [#533](../../jackson-core/issues/533): UTF-8 BOM not accounted for in JsonLocation.getByteOffset()
 * [#539](../../jackson-core/issues/539): Reduce max size of recycled byte[]/char[] blocks by `TextBuffer`, `ByteArrayBuilder`
+* [#547](../../jackson-core/issues/547): `CharsToNameCanonicalizer`: Internal error on `SymbolTable.rehash()` with high number of hash collisions
+* [#548](../../jackson-core/issues/548): ByteQuadsCanonicalizer: ArrayIndexOutOfBoundsException in addName
+* [#549](../../jackson-core/issues/549): Add configurability of "quote character" for JSON factory
 
 #### [Databind](../../jackson-databind)
 
