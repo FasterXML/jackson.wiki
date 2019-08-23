@@ -142,6 +142,15 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 * [#2241](../../jackson-databind/issues/2241): Add `PropertyNamingStrategy.LOWER_DOT_CASE` for dot-delimited names
 * [#2273](../../jackson-databind/issues/2273): Add basic Java 9+ module info
 * [#2331](../../jackson-databind/issues/2331): `JsonMappingException` through nested getter with generic wildcard return type
+* [#2336](../../jackson-databind/issues/2336): `MapDeserializer` can not merge `Map`s with polymorphic values
+* [#2390](../../jackson-databind/issues/2390): `Iterable` serialization breaks when adding `@JsonFilter` annotation
+* [#2392](../../jackson-databind/issues/2392): `BeanDeserializerModifier.modifyDeserializer()` not applied to custom bean deserializers
+* [#2393](../../jackson-databind/issues/2393): `TreeTraversingParser.getLongValue()` incorrectly checks `canConvertToInt()`
+* [#2415](../../jackson-databind/issues/2415): Builder-based POJO deserializer should pass builder instance, not type, to `handleUnknownVanilla()`
+* [#2416](../../jackson-databind/issues/2416): Optimize `ValueInstantiator` construction for default `Collection`, `Map` types
+* [#2422](../../jackson-databind/issues/2422): `scala.collection.immutable.ListMap` fails to serialize since 2.9.3
+* [#2425](../../jackson-databind/issues/2425): Add global config override setting for `@JsonFormat.lenient()`
+* [#2430](../../jackson-databind/issues/2430): Change `ObjectMapper.valueToTree()` to convert `null` to `NullNode`
 
 ### Changes, data formats
 
