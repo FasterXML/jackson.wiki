@@ -11,8 +11,39 @@ JDK 8 will be required to build all components, however, as module info inclusio
 
 With `2.10.0.pr1` we have released following problem reports
 
-#### 2.10.0.pr1 on JDK 8
+#### 2.10.0.pr1: `TypeReference` assignment compatibility for `readValue()`
 
+Due to changes:
+
+* [jackson-core#506](https://github.com/FasterXML/jackson-core/issues/506)
+* [jackson-databind#2196](https://github.com/FasterXML/jackson-databind/pull/2196)
+
+Generic type assignment compatibility is now expected for `TypeReference`: so, for example, following code:
+
+```java
+    MyType value = mapper.readValue(src, new TypeReference<SomeUnrelatedType>() { });
+```
+
+used to compile ok but obviously fail on runtype when type cast fails.
+With 2.10 code will not compile, and that is intentional.
+
+But there is a problem with generic type co-variance (?): although you can assign to subtype like
+
+```java
+    Map<String, Object> value = mapper.readValue(src, new TypeReference<HashMap<String, Object>() { });
+```
+
+you CAN NOT use subtype of a type variable, so this DOES NOT compile, unfortunatel:
+
+```java
+    Map<String, List<String> value = mapper.readValue(src, new TypeReference<Map<String, ArrayList<String>>() { });
+```
+
+which used to be allowed and actually does work. This is unfortunate, and we are not aware of a way to allow above case.
+
+One thing to note is that this change IS binary-compatible (so anything compiled against 2.9 will still link fine against 2.10), but NOT source-compatible. This means that change should not cause any issues with transitive dependencies; but will cause compilation failure.
+
+#### 2.10.0.pr1 on JDK 8: Module info
 
 ```
 I just tried to run my tests. When my application server tried to start, I got errors:
