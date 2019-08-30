@@ -216,6 +216,7 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 #### Java 8 support
 
+* [#69](../../jackson-modules-java8/issues/69): `ZonedDateTime` for times before the epoch do not serialize correctly
 * [#75](../../jackson-modules-java8/issues/75): (datetime) Use `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` for configuring `Duration` serialization
 * [#82](../../jackson-modules-java8/issues/82): (datetime) Typo in YearMothKeyDeserializer class name
 * [#105](../../jackson-modules-java8/issues105/): `LocalTime` should generate "time" schema instead of "date-time"
