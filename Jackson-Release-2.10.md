@@ -250,12 +250,14 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 #### Java 8 support
 
-* [#69](../../jackson-modules-java8/issues/69): `ZonedDateTime` for times before the epoch do not serialize correctly
+* [#51](../../jackson-modules-java8/issues/51): (datetime) `YearKeyDeserializer` doesn't work with non-padded year values 
+* [#69](../../jackson-modules-java8/issues/69): (datetime) `ZonedDateTime` for times before the epoch do not serialize correctly
 * [#75](../../jackson-modules-java8/issues/75): (datetime) Use `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` for configuring `Duration` serialization
 * [#82](../../jackson-modules-java8/issues/82): (datetime) Typo in YearMothKeyDeserializer class name
 * [#105](../../jackson-modules-java8/issues105/): `LocalTime` should generate "time" schema instead of "date-time"
 * [#121](../../jackson-modules-java8/issues/121): Array representation of `MonthDay` can not be deserialized
 * [#126](../../jackson-modules-java8/issues/126): Change auto-registration in 2.10 to provide "new" (JavaTimeModule) instead of legacy module
+* [#129](../../jackson-modules-java8/issues/129): Support `lenient` setting with `LocalDateDeserializer`
 
 #### Mr Bean
 
