@@ -233,6 +233,8 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 * [#37](../../jackson-datatypes-collections/issues/37): (eclipse-collections) Implement pair deserialization
 * [#48](../../jackson-datatypes-collections/issues/48): (all) Add simple module-info for JDK9+, using Moditect
 * [#53](../../jackson-datatypes-collections/issues/53): (guava) GuavaImmutableCollectionDeserializer` cannot deserialize an empty `Optional` from null
+* [#56](../../jackson-datatypes-collections/issues/56): (guava) Range property name (de)serialisation doesn't respect property naming strategy
+* [#58](../../jackson-datatypes-collections/issues/58): (guava) Drop support for Guava v10 - v13 to simplify `RangeFactory`
 
 #### [Hibernate](../../jackson-datatype-hibernate)
 
