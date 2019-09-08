@@ -212,6 +212,7 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 #### Properties
 
 * [#100](../../jackson-dataformats-text/issues/100): Add an option to specify properties prefix
+* [#139](../../jackson-dataformats-text/issues/139): Support for Map<String, String> in `JavaPropsMapper`
 
 #### XML
 
@@ -227,6 +228,7 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 * [#101](../../jackson-dataformats-text/issues/101): Use latest SnakeYAML version 1.24 and get rid of deprecated methods
 * [#116](../../jackson-dataformats-text/issues/116): Error handling "null" String when Feature.MINIMIZE_QUOTES is active
 * [#129](../../jackson-dataformats-text/issues/129): Convert YAML string issue
+* [#140](../../jackson-dataformats-text/issues/140): Implement `JsonGenerator.writeFieldId(...)` for `YAMLGenerator`
 
 ### Changes, datatypes
 
