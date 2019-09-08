@@ -194,7 +194,8 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 #### Avro
 
 * [#168](../../jackson-dataformats-binary/issues/168): `JsonMappingException` for union types with multiple Record types
-* [#](../../jackson-dataformats-binary/issues/): 
+* [#174](../../jackson-dataformats-binary/issues/173): Improve Union type serialization performance
+* [#177](../../jackson-dataformats-binary/issues/177): Deserialization of "empty" Records as root values fails
 
 #### CBOR
 
