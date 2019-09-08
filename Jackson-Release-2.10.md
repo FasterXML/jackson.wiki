@@ -214,9 +214,11 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 
 #### XML
 
+* [#242](../../jackson-dataformat-xml/issues/242): Deserialization of class inheritance depends on attributes order
 * [#336](../../jackson-dataformat-xml/issues/336): WRITE_BIGDECIMAL_AS_PLAIN Not Used When Writing Pretty
 * [#350](../../jackson-dataformat-xml/issues/350): Wrap Xerces/Stax (JDK-bundled) exceptions during parser initialization
 * [#351](../../jackson-dataformat-xml/issues/351): XmlBeanSerializer serializes AnyGetters field even with FilterExceptFilter
+* [#354](../../jackson-dataformat-xml/issues/354): Support mapping `xsi:nul` marked elements as `null`s (`JsonToken.VALUE_NULL`)
 
 #### YAML
 
