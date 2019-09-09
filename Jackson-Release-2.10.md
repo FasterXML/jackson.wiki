@@ -279,3 +279,4 @@ Resulting jars will therefore have proper module information for Java 9 and beyo
 * [#60](../../jackson-jr/issues/60): Add support for reading "root value" streams (linefeed separated/concatenated)
 * [#63](../../jackson-jr/issues/63): Change default for `JSON.Feature.USE_FIELDS` to `true` (from false) in 2.10
 * [#65](../../jackson-jr/issues/65): Allow registration of custom readers, writers (to support 3rd party, custom types)
+* [#66](../../jackson-jr/issues/66): Add `Json.mapOfFrom(Class)` to support binding POJO-valued maps
