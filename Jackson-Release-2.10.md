@@ -226,6 +226,10 @@ A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
 * [#100](../../jackson-dataformats-text/issues/100): Add an option to specify properties prefix
 * [#139](../../jackson-dataformats-text/issues/139): Support for Map<String, String> in `JavaPropsMapper`
 
+#### Protobuf
+
+* [#148](../../jackson-dataformats-binary/issues/148): Add `ProtobufMapper.generateSchemaFor(TypeReference<?>)` overload
+
 #### XML
 
 * [#242](../../jackson-dataformat-xml/issues/242): Deserialization of class inheritance depends on attributes order
