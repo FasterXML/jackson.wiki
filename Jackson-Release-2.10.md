@@ -122,6 +122,18 @@ Example of using new configuration features:
 All standard components will include `module-info.class`, generated using Moditect Maven plug-in.
 Resulting jars will therefore have proper module information for Java 9 and beyond but still be usable on JDK 7 (or, in case of `jackson-core` and `jackson-annotations`, JDK 6)
 
+### "Most Improved" non-core modules
+
+Beyond core functionality most modules got some updates; here's a sampling of most notable
+
+#### Jackson-jr
+
+Root value sequence reading; reading typed `Map`s; ability to plug-in custom `ValueReader`s and `ValueWriter`s (similar to databind `JsonSerializer`, `JsonDeserializer`
+
+#### `jackson-dataformat-xml`
+
+A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
+
 -----
 
 ## Change list
