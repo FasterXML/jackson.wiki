@@ -201,6 +201,7 @@ A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
 * [#2422](../../jackson-databind/issues/2422): `scala.collection.immutable.ListMap` fails to serialize since 2.9.3
 * [#2425](../../jackson-databind/issues/2425): Add global config override setting for `@JsonFormat.lenient()`
 * [#2430](../../jackson-databind/issues/2430): Change `ObjectMapper.valueToTree()` to convert `null` to `NullNode`
+* [#2432](../../jackson-databind/issues/2432): Add support for module bundles
 
 ### Changes, data formats
 
