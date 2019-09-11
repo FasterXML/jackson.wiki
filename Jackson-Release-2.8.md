@@ -47,6 +47,14 @@ and the latest `jackson-bom` that contains the very latest set including above m
 
     jackson-bom-2.8.11.20181123
 
+## JDK Compatibility
+
+JDK compatibility changed since Jackson 2.7 so that
+
+* JDK baseline: JDK 7 (up from JDK 6 for 2.7)
+* JDK 6 still for: `jackson-annotations`, `jackson-core`
+* JDK 8 still for: Java 8 - specific modules (Java 8 datatypes, parameter names, date/time)
+
 ## New Modules, status changes
 
 ### Dataformat: Java Properties
