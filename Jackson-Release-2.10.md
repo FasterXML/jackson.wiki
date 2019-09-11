@@ -271,6 +271,10 @@ A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
 
 * [#239](../../jackson-module-kotlin/issues/239): Auto-detect sealed classes (similar to `@JsonSubTypes`)
 
+#### [Scala](../../jackson-module-scala)
+
+[TO BE FILLED]
+
 ### Changes, other modules
 
 #### Java 8 support
