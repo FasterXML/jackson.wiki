@@ -3,9 +3,12 @@ It could potentially be the last 2.x minor release.
 
 ## Changes, compatibility
 
-No changes to minimum JDK baselines for use, but 2.10 will include JDK 9+ compliant `module-info.class` which should improve forward-compatibility.
+No changes to minimum JDK baselines for use since [2.9](Jackson-Release-2.9), but 2.10 will include JDK 9+ compliant `module-info.class` which should improve forward-compatibility. Older versions of tools may have issues with this class.
 
-JDK 8 will be required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8)
+JDK 8 will be required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8), but runtime environment of JDK/JVM 7 is needed with exception of:
+
+* `jackson-annotations`, `jackson-core`, `jackson-jr` only require JDK/JVM 6
+* Kotlin, Scala and Java 8 modules require JDK/JVM 8 or higher
 
 ### Reported problems
 
