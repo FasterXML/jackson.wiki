@@ -41,11 +41,13 @@ Following micro-patches have been or will be released:
 
 ### JDK
 
-No changes from [2.8](Jackson-Release-2.8): Java 7 features available for all modules (meaning, need to compile on Java 7) except:
+No changes from [2.8](Jackson-Release-2.8): Java 7 features available for all modules (meaning, need to compile on Java 7), JDK/JVM 7 is the baseline, except:
 
 * `jackson-annotations` and `jackson-core` (streaming) still Java 6 only
 * Java 8 modules, Kotlin module require Java 8 for building, runtime
-* Other modules SHOULD run on Java 6 with reduced features (i.e. avoid loading Java 7 types)
+
+Other modules could theoretically run on Java 6 with reduced features (i.e. avoid loading Java 7 types), but have compiled compiled with `-target 1.7` setting so bytecode unfortunately requires JDK 7.
+It should be possible to post-process jars, however, to produce JDK 6 - compatible jars.
 
 ### Android
 
