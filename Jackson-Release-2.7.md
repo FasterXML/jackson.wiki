@@ -1,5 +1,7 @@
 Version 2.7 development started in August 2015; and the first official release happened on January 10, 2016.
 
+## Status
+
 Branch is closed and no new releases are planned: it is possible that micro-patch releases could be made but no full release.
 
 ## New Modules, status changes
