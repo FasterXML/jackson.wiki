@@ -2,7 +2,7 @@ Version 2.9 was released on July 30th 2017.
 
 There is a longer [blog entry](https://medium.com/@cowtowncoder/jackson-2-9-features-b2a19029e9ff) on major features, above and beyond information here.
 
-### Status
+## Status
 
 Branch is still open and at least one full version release is expected.
 
