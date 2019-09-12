@@ -1,5 +1,7 @@
 Version 2.8 was released 4th of July, 2016.
 
+## Status
+
 2.8 branch is closed and no new releases are planned: it is possible that micro-patch releases could be made but no full release.
 
 ## Patches
