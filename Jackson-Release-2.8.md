@@ -45,7 +45,7 @@ Following micro-patches have been released:
 
 and the latest `jackson-bom` that contains the very latest set including above micro-patches is: 
 
-    jackson-bom-2.8.11.20181123
+* [2.8.11.20190726](https://mvnrepository.com/artifact/com.fasterxml.jackson/jackson-bom/2.8.11.20190726)
 
 ## JDK Compatibility
 
