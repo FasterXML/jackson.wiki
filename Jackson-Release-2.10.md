@@ -10,6 +10,8 @@ JDK 8 will be required to build all components, however, as module info inclusio
 * `jackson-annotations`, `jackson-core`, `jackson-jr` only require JDK/JVM 6
 * Kotlin, Scala and Java 8 modules require JDK/JVM 8 or higher
 
+Enum serialization changed slightly by introduction of `SerializationFeature.WRITE_ENUM_KEYS_USING_TO_STRING` which takes over `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` for specific case of serializing `Enum` values of `java.util.Map` keys (see [databind#2129](../../jackson-databind/issues/2129) for details)
+
 ### Reported problems
 
 With `2.10.0.pr1` we have released following problem reports
