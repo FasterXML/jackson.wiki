@@ -180,6 +180,7 @@ A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
 * [#2115](../../jackson-databind/issues/2115): Support naive deserialization of `Serializable` values as "untyped", same as `java.lang.Object`
 * [#2116](../../jackson-databind/issues/2116): Make NumberSerializers.Base public and its inherited classes not final
 * [#2126](../../jackson-databind/issues/2126): `DeserializationContext.instantiationException()` throws `InvalidDefinitionException`
+* [#2129](../../jackson-databind/issues/2129): Add `SerializationFeature.WRITE_ENUM_KEYS_USING_INDEX`, separate from value setting
 * [#2149](../../jackson-databind/issues/2149): Add `MapperFeature.ACCEPT_CASE_INSENSITIVE_VALUES`
 * [#2153](../../jackson-databind/issues/2153): Add `JsonMapper` to replace generic `ObjectMapper` usage
 * [#2187](../../jackson-databind/issues/2187): Make `JsonNode.toString()` use shared `ObjectMapper` to produce valid json
