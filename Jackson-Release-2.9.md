@@ -21,7 +21,7 @@ Beyond initial 2.9.0 (described here), following patch releases have been made o
 * [2.9.2](Jackson-Release-2.9.2) (14-Oct-2017)
 * [2.9.1](Jackson-Release-2.9.1) (07-Sep-2017)
 
-At this point branch is still open and possibly one more full patch (2.9.10) MAY be released, although expectation is that either that or `2.9.9` will be the last full patch release.
+At this point branch is still open and  one more full patch (2.9.10) will be released, but expectation is that it will be the last full patch release.
 As usual, micro-patches possible after this point for individual components: these may be made for critical security or stability issues.
 
 ### Micro-patches
