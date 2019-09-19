@@ -154,6 +154,7 @@ A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
 * [#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories
 * [#464](../../jackson-core/issues/464): Add "maximum unescaped char" configuration option for `JsonFactory` via builder
 * [#467](../../jackson-core/issues/467): Create `JsonReadFeature` to move JSON-specific `JsonParser.Feature`s to
+* [#479](../../jackson-core/issues/479): Improve thread-safety of buffer recycling
 * [#480](../../jackson-core/issues/480): `SerializableString` value can not directly render to Writer
 * [#481](../../jackson-core/issues/481): Create `JsonWriteFeature` to move JSON-specific `JsonGenerator.Feature`s to
 * [#484](../../jackson-core/issues/484): Implement `UTF8JsonGenerator.writeRawValue(SerializableString)` (and
@@ -170,6 +171,8 @@ A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
 * [#547](../../jackson-core/issues/547): `CharsToNameCanonicalizer`: Internal error on `SymbolTable.rehash()` with high number of hash collisions
 * [#548](../../jackson-core/issues/548): ByteQuadsCanonicalizer: ArrayIndexOutOfBoundsException in addName
 * [#549](../../jackson-core/issues/549): Add configurability of "quote character" for JSON factory
+* [#561](../../jackson-core/issues/561): Misleading exception for unquoted String parsing
+* [#563](../../jackson-core/issues/563): Async parser does not keep track of Array context properly
 
 #### [Databind](../../jackson-databind)
 
