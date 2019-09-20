@@ -2,6 +2,7 @@
 
 ## General
 
+
 ### What is the License?
 
 [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0) for Jackson 2.0 and later.
@@ -22,4 +23,8 @@ and serves no useful purpose. Instead, the license information is contained in m
 * `pom.xml` of the project (in some case parent pom)
 * Included in project Wiki pages
 
+### Is there (commercial) support available?
 
+Yes! Starting with version 2.10 (released around end of September 2019), primary mechanism is through
+[Tidelift](https://tidelift.com) subscriptions. You can subscribe to any number of Jackson components, and each component repo links to specific subscription: most common one being
+[Tidelift subscription for 'jackson-databind'](https://tidelift.com/subscription/pkg/maven-com-fasterxml-jackson-core-jackson-databind?utm_source=maven-com-fasterxml-jackson-core-jackson-databind&utm_medium=referral&utm_campaign=readme)
