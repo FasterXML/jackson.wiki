@@ -24,6 +24,7 @@ Following fixes are included (note: this includes fixes that intermediate `2.9.9
 * [#2449](../../jackson-databind/issues/2449): Block one more gadget type (CVE-2019-14540)
 * [#2460](../../jackson-databind/issues/2460): Block one mode gadget type (ehcache, no CVE allocated yet)
 * [#2462](../../jackson-databind/issues/2462): Block two more gadget types (commons-configuration)
+* [#2469](../../jackson-databind/issues/2469): Block one mode gadget type (xalan2)
 
 ### Changes, dataformats
 
