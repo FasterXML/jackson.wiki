@@ -21,12 +21,14 @@ Following fixes are included (note: this includes fixes that intermediate `2.9.9
 * [#2404](../../jackson-databind/issues/2404): FAIL_ON_MISSING_EXTERNAL_TYPE_ID_PROPERTY setting ignored when creator properties are buffered
 * [#2410](../../jackson-databind/issues/2410): Block one more gadget type (CVE-2019-14540)
 * [#2420](../../jackson-databind/issues/2420): Block one more gadget type (no CVE allocated yet)
-* [#2429](../../jackson-databind/issues/2429): Block one more gadget type (CVE-2019-14540)
+* [#2449](../../jackson-databind/issues/2449): Block one more gadget type (CVE-2019-14540)
+* [#2460](../../jackson-databind/issues/2460): Block one mode gadget type (ehcache, no CVE allocated yet)
+* [#2462](../../jackson-databind/issues/2462): Block two more gadget types (commons-configuration)
 
 ### Changes, dataformats
 
 #### [XML](../../jackson-dataformat-xml)
 
-* [#336](../../jackson-dataformat-xml/issues/336): WRITE_BIGDECIMAL_AS_PLAIN Not Used When Writing Pretty
+* [#336](../../jackson-dataformat-xml/issues/336): `WRITE_BIGDECIMAL_AS_PLAIN` Not Used When Writing Pretty
 * [#340](../../jackson-dataformat-xml/issues/340): Incompatible woodstox-core and stax2-api dependencies (upgrade to `woodstox-core` 5.3.0)
 
