@@ -4,13 +4,13 @@ There is a longer [blog entry](https://medium.com/@cowtowncoder/jackson-2-9-feat
 
 ## Status
 
-Branch is still open and at least one full version release is expected.
+Branch is still open but expectation is that it will soon be closed (after 2.10.0 release) and `2.9.10` will be the last full patch release.
 
 ## Patches
 
 Beyond initial 2.9.0 (described here), following patch releases have been made or are planned:
 
-* [2.9.10](Jackson-Release-2.9.10) (not yet released)
+* [2.9.10](Jackson-Release-2.9.10) (21-Sep-2019)
 * [2.9.9](Jackson-Release-2.9.9) (16-May-2019)
 * [2.9.8](Jackson-Release-2.9.8) (15-Dec-2018)
 * [2.9.7](Jackson-Release-2.9.7) (19-Sep-2018)
