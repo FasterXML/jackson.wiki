@@ -181,7 +181,8 @@ A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
 * [#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
     * also add `JsonMapper` as explicit type, through which builders are created and that exposes JSON-specific configuration
 * [#1995](../../jackson-databind/issues/1995): Limit size of `DeserializerCache`, auto-flush on exceeding
-* [#2059](../../jackson-databind/issues/2059) Remove `final` modifier for `TypeFactory`
+* [#2059](../../jackson-databind/issues/2059): Remove `final` modifier for `TypeFactory`
+* [#2077](../../jackson-databind/issues/2077): `JsonTypeInfo` with a subtype having `JsonFormat.Shape.ARRAY` and no fields generates `{}` not `[]`
 * [#2115](../../jackson-databind/issues/2115): Support naive deserialization of `Serializable` values as "untyped", same as `java.lang.Object`
 * [#2116](../../jackson-databind/issues/2116): Make NumberSerializers.Base public and its inherited classes not final
 * [#2126](../../jackson-databind/issues/2126): `DeserializationContext.instantiationException()` throws `InvalidDefinitionException`
