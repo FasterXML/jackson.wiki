@@ -14,13 +14,13 @@ Following fixes are included (note: this includes fixes that intermediate `2.9.9
 #### [Databind](../../jackson-databind)
 
 * [#2331](../../jackson-databind/issues/2331): `JsonMappingException` through nested getter with generic wildcard return type
-* [#2334](../../jackson-databind/issues/2334): Block one more gadget type (CVE-2019-12384)
-* [#2341](../../jackson-databind/issues/2341): Block one more gadget type (CVE-2019-12814)
+* [#2334](../../jackson-databind/issues/2334): Block one more gadget type (logback, CVE-2019-12384)
+* [#2341](../../jackson-databind/issues/2341): Block one more gadget type (jdom, CVE-2019-12814)
 * [#2374](../../jackson-databind/issues/2374): `ObjectMapper. getRegisteredModuleIds()` throws NPE if no modules registered
-* [#2387](../../jackson-databind/issues/2387): Block one more gadget type (CVE-2019-14379)
-* [#2389](../../jackson-databind/issues/2389): Block one more gadget type (CVE-2019-14439)
+* [#2387](../../jackson-databind/issues/2387): Block one more gadget type (ehcache, CVE-2019-14379)
+* [#2389](../../jackson-databind/issues/2389): Block one more gadget type (logback, CVE-2019-14439)
 * [#2404](../../jackson-databind/issues/2404): FAIL_ON_MISSING_EXTERNAL_TYPE_ID_PROPERTY setting ignored when creator properties are buffered
-* [#2410](../../jackson-databind/issues/2410): Block one more gadget type (CVE-2019-14540)
+* [#2410](../../jackson-databind/issues/2410): Block one more gadget type (HikariCP, CVE-2019-14540)
 * [#2420](../../jackson-databind/issues/2420): Block one more gadget type (no CVE allocated yet)
 * [#2449](../../jackson-databind/issues/2449): Block one more gadget type (HikariCP, CVE-2019-14439 / CVE-2019-16335)
 * [#2460](../../jackson-databind/issues/2460): Block one mode gadget type (ehcache, no CVE allocated yet)
