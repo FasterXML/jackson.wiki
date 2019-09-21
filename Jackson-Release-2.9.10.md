@@ -9,6 +9,7 @@ Following fixes are included (note: this includes fixes that intermediate `2.9.9
 #### [Streaming](../../jackson-core)
 
 * [#540](../../jackson-core/issues/540): UTF8StreamJsonParser: fix byte to int conversion for malformed escapes
+* [#556](../../jackson-core/issues/556): 'IndexOutOfBoundsException' in UTF8JsonGenerator.writeString(Reader, len) when using a negative length
 
 #### [Databind](../../jackson-databind)
 
