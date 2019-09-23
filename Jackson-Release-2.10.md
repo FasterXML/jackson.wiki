@@ -214,6 +214,9 @@ A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
 * [#2430](../../jackson-databind/issues/2430): Change `ObjectMapper.valueToTree()` to convert `null` to `NullNode`
 * [#2432](../../jackson-databind/issues/2432): Add support for module bundles
 * [#2442](../../jackson-databind/issues/2442): `ArrayNode.addAll()` adds raw `null` values which cause NPE on `deepCopy()`
+* [#2458](../../jackson-databind/issues/2458): `Nulls` property metadata ignored for creators
+* [#2467](../../jackson-databind/issues/2467): Accept `JsonTypeInfo.As.WRAPPER_ARRAY` with no second argument to
+deserialize as "null value"
 
 ### Changes, data formats
 
