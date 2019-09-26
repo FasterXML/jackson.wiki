@@ -1,5 +1,6 @@
-Version 2.10 is under development, as of late-August 2019.
-It could potentially be the last 2.x minor release.
+Version 2.10 was released on September 26, 2019.
+
+A blog post will be written to give an overview of features with usage examples of more noteworthy new features.
 
 ## Changes, compatibility
 
