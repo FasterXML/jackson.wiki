@@ -4,14 +4,16 @@ A blog post will be written to give an overview of features with usage examples 
 
 ## Changes, compatibility
 
-No changes to minimum JDK baselines for use since [2.9](Jackson-Release-2.9), but 2.10 will include JDK 9+ compliant `module-info.class` which should improve forward-compatibility. Older versions of tools may have issues with this class.
+No changes to minimum JDK baselines for use since [2.9](Jackson-Release-2.9), but 2.10 includes JDK 9+ compliant `module-info.class` which should improve forward-compatibility.
+Older versions of tools may have issues with this class.
 
-JDK 8 will be required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8), but runtime environment of JDK/JVM 7 is needed with exception of:
+JDK 8 is required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8), but runtime environment of JDK/JVM 7 is needed with exception of:
 
 * `jackson-annotations`, `jackson-core`, `jackson-jr` only require JDK/JVM 6
 * Kotlin, Scala and Java 8 modules require JDK/JVM 8 or higher
 
-Enum serialization changed slightly by introduction of `SerializationFeature.WRITE_ENUM_KEYS_USING_TO_STRING` which takes over `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` for specific case of serializing `Enum` values of `java.util.Map` keys (see [databind#2129](../../jackson-databind/issues/2129) for details)
+Enum serialization has changed slightly by introduction of 
+`SerializationFeature.WRITE_ENUM_KEYS_USING_TO_STRING` which takes over `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` for specific case of serializing `Enum` values of `java.util.Map` keys (see [databind#2129](../../jackson-databind/issues/2129) for details)
 
 ### Reported problems
 
@@ -30,7 +32,7 @@ Generic type assignment compatibility is now expected for `TypeReference`: so, f
     MyType value = mapper.readValue(src, new TypeReference<SomeUnrelatedType>() { });
 ```
 
-used to compile ok but obviously fail on runtype when type cast fails.
+used to compile ok but obviously fail on run type when type cast fails.
 With 2.10 code will not compile, and that is intentional.
 
 But there is a problem with generic type co-variance (?): although you can assign to subtype like
@@ -39,7 +41,7 @@ But there is a problem with generic type co-variance (?): although you can assig
     Map<String, Object> value = mapper.readValue(src, new TypeReference<HashMap<String, Object>() { });
 ```
 
-you CAN NOT use subtype of a type variable, so this DOES NOT compile, unfortunatel:
+you CAN NOT use subtype of a type variable, so this DOES NOT compile, unfortunately:
 
 ```java
     Map<String, List<String> value = mapper.readValue(src, new TypeReference<Map<String, ArrayList<String>>() { });
@@ -103,7 +105,15 @@ Although full moved to immutable factories, mappers, by (only) using builder-sty
 Example of builder style:
 
 ```java
-// TO BE WRITTEN
+JsonFactory f = JsonFactory.builder()
+    // Change per-factory setting to prevent use of `String.intern()` on symbols
+    .disable(JsonFactory.Feature.INTERN_FIELD_NAMES, false)
+    // Disable json-specific setting to produce non-standard "unquoted" field names:
+    .disable(JsonWriteFeature.QUOTE_FIELD_NAMES, true)
+    .build();
+ObjectMapper mapper = JsonMapper.builder(f)
+    .configure(MapperFeature.DEFAULT_VIEW_INCLUSION, false)    
+    .build();
 ```
 
 ### Separation of general / JSON-specific features
@@ -120,7 +130,9 @@ For 2.10 these features will act as aliases to matching `JsonParser.Feature`s an
 Example of using new configuration features:
 
 ```java
-// TO BE WRITTEN
+JsonFactory f = JsonFactory.builder()
+    .disable(JsonWriteFeature.QUOTE_FIELD_NAMES, true)
+    .build();
 ```
 
 ### JDK 9 Module info
