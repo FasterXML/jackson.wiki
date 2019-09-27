@@ -299,7 +299,8 @@ deserialize as "null value"
 
 #### [Scala](../../jackson-module-scala)
 
-[TO BE FILLED]
+Full support for Scala 2.13 (and still supports 2.10, 2.11, 2.12).
+Fixes from 2.9.10 merged
 
 ### Changes, other modules
 
