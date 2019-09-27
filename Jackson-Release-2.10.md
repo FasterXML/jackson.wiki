@@ -223,7 +223,7 @@ A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
 * [#2415](../../jackson-databind/issues/2415): Builder-based POJO deserializer should pass builder instance, not type, to `handleUnknownVanilla()`
 * [#2416](../../jackson-databind/issues/2416): Optimize `ValueInstantiator` construction for default `Collection`, `Map` types
 * [#2422](../../jackson-databind/issues/2422): `scala.collection.immutable.ListMap` fails to serialize since 2.9.3
-* [#2425](../../jackson-databind/issues/2425): Add global config override setting for `@JsonFormat.lenient()`
+* [#2424](../../jackson-databind/issues/2424): Add global config override setting for `@JsonFormat.lenient()`
 * [#2430](../../jackson-databind/issues/2430): Change `ObjectMapper.valueToTree()` to convert `null` to `NullNode`
 * [#2432](../../jackson-databind/issues/2432): Add support for module bundles
 * [#2442](../../jackson-databind/issues/2442): `ArrayNode.addAll()` adds raw `null` values which cause NPE on `deepCopy()`
