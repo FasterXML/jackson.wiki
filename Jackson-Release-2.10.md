@@ -286,7 +286,7 @@ deserialize as "null value"
 * [#50](../../jackson-datatypes-collections/issues/50): (guava) Add Serializer and Deserializer for `RangeSet`
 * [#53](../../jackson-datatypes-collections/issues/53): (guava) GuavaImmutableCollectionDeserializer` cannot deserialize an empty `Optional` from null
 * [#56](../../jackson-datatypes-collections/issues/56): (guava) Range property name (de)serialisation doesn't respect property naming strategy
-* [#59](../../jackson-datatypes-collections/issues/59): (guava) Drop support for Guava v10 - v13 to simplify `RangeFactory`
+* [#58](../../jackson-datatypes-collections/issues/58): (guava) Drop support for Guava v10 - v13 to simplify `RangeFactory`
 
 #### [Hibernate](../../jackson-datatype-hibernate)
 
