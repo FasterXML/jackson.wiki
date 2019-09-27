@@ -300,7 +300,9 @@ deserialize as "null value"
 #### [Scala](../../jackson-module-scala)
 
 Full support for Scala 2.13 (and still supports 2.10, 2.11, 2.12).
-Fixes from [2.9.10](Jackson-release-2.9.10) merged
+Fixes from [2.9.10](Jackson-release-2.9.10) merged, plus:
+
+* (via `databind#2422`) `scala.collection.immutable.ListMap` fails to serialize since 2.9.3
 
 ### Changes, other modules
 
