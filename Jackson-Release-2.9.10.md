@@ -42,4 +42,3 @@ The first release to support Scala 2.13. Thanks to Adriaan Moors and Seth Tisue!
 
 * [#399](../../jackson-module-scala/issues/399): JsonScalaEnumeration annotation not picked up when using a Mixin
 * [#429](../../jackson-module-scala/issues/429): Serialization behavior of case objects is different when using scala 2.13
-* (via `databind#2422`) `scala.collection.immutable.ListMap` fails to serialize since 2.9.3
