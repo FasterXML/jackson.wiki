@@ -9,4 +9,5 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#2457](../../jackson-databind/issues/2457): Extended enum values are not handled as enums when used as Map keys
+* [#2473](../../jackson-databind/issues/2473): Array index missing in path of `JsonMappingException` for `Collection<String>`, with custom deserializer
 * [#2475](../../jackson-databind/issues/2475): `StringCollectionSerializer` calls `JsonGenerator.setCurrentValue(value)`, which messes up current value for sibling properties
