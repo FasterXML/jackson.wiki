@@ -1,0 +1,12 @@
+Patch version of [2.10](Jackson-Release-2.10), not yet released.
+
+Following fixes will be included.
+
+### Changes, core
+
+#### [Streaming](../../jackson-core)
+
+#### [Databind](../../jackson-databind)
+
+* [#2457](../../jackson-databind/issues/2457): Extended enum values are not handled as enums when used as Map keys
+* [#2475](../../jackson-databind/issues/2475): `StringCollectionSerializer` calls `JsonGenerator.setCurrentValue(value)`, which messes up current value for sibling properties
