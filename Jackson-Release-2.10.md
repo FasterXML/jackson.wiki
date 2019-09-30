@@ -1,6 +1,18 @@
 Version 2.10 was released on September 26, 2019.
 
-A blog post will be written to give an overview of features with usage examples of more noteworthy new features.
+This wiki page gives a list of links to all changes, but there is also 
+a [blog entry](https://medium.com/@cowtowncoder/jackson-2-10-features-cd880674d8a2) that covers major
+features in more detail.
+
+## Status
+
+Branch is open for new minor versions
+
+## Patches
+
+Beyond initial 2.9.0 (described here), following patch releases have been made or are planned:
+
+* [2.10.1](Jackson-Release-2.10.1) (not yet released)
 
 ## Changes, compatibility
 
