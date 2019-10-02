@@ -17,6 +17,12 @@ This is just a manually maintained page to actual issues: I have created/will cr
 
 ## Datatype modules
 
+### Java 8 Date/Time:
+
+* [#108](https://github.com/FasterXML/jackson-modules-java8/issues/108): Default string formats that will deserialise successfully to an Instant?
+* [#127](https://github.com/FasterXML/jackson-modules-java8/issues/127): ZonedDateTime in map keys ignores option to write Zone IDs
+* [#128](https://github.com/FasterXML/jackson-modules-java8/issues/128): Timestamp keys from ZonedDateTime
+
 ## Dataformat Modules
 
 ### YAML
