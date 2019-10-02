@@ -6,6 +6,8 @@ Following fixes will be included.
 
 #### [Streaming](../../jackson-core)
 
+* [#2457](../../jackson-databind/issues/2457): 
+
 #### [Databind](../../jackson-databind)
 
 * [#2457](../../jackson-databind/issues/2457): Extended enum values are not handled as enums when used as Map keys
