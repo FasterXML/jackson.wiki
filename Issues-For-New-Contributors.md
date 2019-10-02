@@ -28,7 +28,7 @@ This is just a manually maintained page to actual issues: I have created/will cr
 ### YAML
 
 * [#146](https://github.com/FasterXML/jackson-dataformats-text/issues/146): Jackson can't handle underscores in numbers
-
+* [#151](https://github.com/FasterXML/jackson-dataformats-text/issues/151): `YAMLParser._locationFor()` does not use index available from `Mark` object of Event
 
 
 
