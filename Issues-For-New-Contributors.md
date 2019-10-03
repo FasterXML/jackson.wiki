@@ -30,6 +30,10 @@ This is just a manually maintained page to actual issues: I have created/will cr
 
 ## Dataformat Modules
 
+### XML
+
+* [#302](https://github.com/FasterXML/jackson-dataformat-xml/issues/302): Unable to serialize top-level Java8 Stream
+
 ### YAML
 
 * [#146](https://github.com/FasterXML/jackson-dataformats-text/issues/146): Jackson can't handle underscores in numbers
