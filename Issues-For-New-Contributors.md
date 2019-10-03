@@ -25,7 +25,8 @@ This is just a manually maintained page to actual issues: I have created/will cr
 
 ### Joda
 
-* [#108](https://github.com/FasterXML/jackson-datatype-joda/issues/108): `JodaDateSerialize`r Discards Shape Override Preference
+* [#98](https://github.com/FasterXML/jackson-datatype-joda/issues/98): `JsonFormat` timezone attribute effect overwritten if pattern attribute present
+* [#108](https://github.com/FasterXML/jackson-datatype-joda/issues/108): `JodaDateSerializer` Discards Shape Override Preference
 
 ## Dataformat Modules
 
