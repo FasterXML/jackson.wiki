@@ -7,6 +7,13 @@ that are considered "New Contributor Friendly": something that may be easy to re
 
 This is just a manually maintained page to actual issues: I have created/will create `new-contributor-friendly` label on all Jackson component repos, and whenever labeling, will try to add link here. I encourage everyone else to do the same -- I intent to keep this Wiki as open as possible (either fully open, or via Team that has access, adding anyone who wants to be added)
 
+## Want to be a Meta-Helper?
+
+Besides obvious help by working on issues in some form, we could ALSO use help in maintaining this page.
+
+One challenge with Github Wikis is that they are either fully open -- so anyone can change anything -- or must be gated by coarse Repo settings. Although ideally we would leave this Wiki wide open there are some security concerns by malicious changes here leading users to bad web sites or mis-information so Wiki here is only editable by users that belong to `Wiki` team of `FasterXML` organization.
+But we trust our community so if you would like to help add/update/delete entries here, please contact us either via Issue in this repo, or by sending email note to `info` at fasterxml dot com, and we will give you access.
+
 -----
 
 ## Jackson Core Components
