@@ -33,6 +33,7 @@ This is just a manually maintained page to actual issues: I have created/will cr
 ### XML
 
 * [#302](https://github.com/FasterXML/jackson-dataformat-xml/issues/302): Unable to serialize top-level Java8 Stream
+* [#329](https://github.com/FasterXML/jackson-dataformat-xml/issues/329): Jackson ignores JacksonXmlElementWrapper on Stream
 
 ### YAML
 
