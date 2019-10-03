@@ -172,7 +172,9 @@ A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
 
 #### [Annotations](../../jackson-annotations)
 
-* [#151](../../jackson-annotations/issues/151): Add basic Java 9+ module info
+* [#51](../../jackson-annotations/issues/51): Add basic Java 9+ module info
+* [#141](../../jackson-annotations/issues/141): Add `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`
+* [#159](../../jackson-annotations/issues/159): Add `JsonFormat.Shape.BINARY`
 
 #### [Streaming](../../jackson-core)
 
