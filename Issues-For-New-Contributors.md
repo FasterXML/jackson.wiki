@@ -5,7 +5,7 @@ that are considered "New Contributor Friendly": something that may be easy to re
 
 ## How does it work?
 
-This is just a manually maintained page to actual issues: I have created/will create `new-contributor-friendly` label on all Jackson component repos, and whenever labeling, will try to add link here. I encourage everyone else to do the same -- I intent to keep this Wiki as open as possible (either fully open, or via Team that has access, adding anyone who wants to be added)
+This is just a manually maintained page to actual issues: I have created/will create `good-first-issue` label on all Jackson component repos, and whenever labeling, will try to add link here. I encourage everyone else to do the same -- I intent to keep this Wiki as open as possible (either fully open, or via Team that has access, adding anyone who wants to be added)
 
 ## Want to be a Meta-Helper?
 
