@@ -7,6 +7,14 @@ that are considered "New Contributor Friendly": something that may be easy to re
 
 This is just a manually maintained page to actual issues: I have created/will create `good-first-issue` label on all Jackson component repos, and whenever labeling, will try to add link here. I encourage everyone else to do the same -- I intent to keep this Wiki as open as possible (either fully open, or via Team that has access, adding anyone who wants to be added)
 
+## What if they do not look all that easy?
+
+That is understandable -- classification is inexact science, and they may only appear less complex than truly complicated ones. Sometimes things are more difficult than they appear, as well.
+
+But if you are not unsure about either problem, or possible ways to fix the problem, don't be afraid to ask.
+Sometimes a small but vital piece of information from project owners can help a lot; maintainers do not always remember to add all contextual information (or assume reader is more familiar with the project).
+Asking clarifying questions is encouraged, especially when including notes on parts that you (think you) understand.
+
 ## Want to be a Meta-Helper?
 
 Besides obvious help by working on issues in some form, we could ALSO use help in maintaining this page.
