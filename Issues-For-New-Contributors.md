@@ -33,7 +33,6 @@ But we trust our community so if you would like to help add/update/delete entrie
 ### Joda
 
 * [#98](https://github.com/FasterXML/jackson-datatype-joda/issues/98): `JsonFormat` timezone attribute effect overwritten if pattern attribute present
-* [#108](https://github.com/FasterXML/jackson-datatype-joda/issues/108): `JodaDateSerializer` Discards Shape Override Preference
 
 ## Dataformat Modules
 
