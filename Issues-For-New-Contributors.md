@@ -31,6 +31,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 ### Databind
 
 * [#1114](https://github.com/FasterXML/jackson-databind/issues/1114): Support `@JsonFormat` for `String`, numbers, using String.format()
+* [#1983](https://github.com/FasterXML/jackson-databind/issues/1983): Polymorphic deserialization should handle case-insensitive Type Id property name if `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES` is enabled
 
 ## Datatype modules
 
