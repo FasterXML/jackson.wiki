@@ -30,6 +30,8 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Databind
 
+* [#1114](https://github.com/FasterXML/jackson-databind/issues/1114): Support `@JsonFormat` for `String`, numbers, using String.format()
+
 ## Datatype modules
 
 ### Java 8 Date/Time
