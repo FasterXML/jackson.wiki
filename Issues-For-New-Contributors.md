@@ -49,6 +49,10 @@ Resolved (closed)
 
 * [#98](https://github.com/FasterXML/jackson-datatype-joda/issues/98): `JsonFormat` timezone attribute effect overwritten if pattern attribute present
 
+### JSR-353 (JSON-P)
+
+* [#13](https://github.com/FasterXML/jackson-datatype-jsr353/issues/13): Support for `JsonPatch` and `JsonMergePatch` defined in JSON-P 1.1
+
 ## Dataformat Modules
 
 ### XML
