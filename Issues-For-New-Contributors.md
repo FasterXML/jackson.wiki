@@ -43,7 +43,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 Resolved (closed)
 
 * [#127](https://github.com/FasterXML/jackson-modules-java8/issues/127): ZonedDateTime in map keys ignores option to write Zone IDs (06-Oct-2019)
-* [#128](https://github.com/FasterXML/jackson-modules-java8/issues/128): Timestamp keys from ZonedDateTime *07-Oct-2019)
+* [#128](https://github.com/FasterXML/jackson-modules-java8/issues/128): Timestamp keys from ZonedDateTime (07-Oct-2019)
 
 ### Joda
 
