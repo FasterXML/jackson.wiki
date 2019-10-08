@@ -32,6 +32,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 * [#1114](https://github.com/FasterXML/jackson-databind/issues/1114): Support `@JsonFormat` for `String`, numbers, using String.format()
 * [#1983](https://github.com/FasterXML/jackson-databind/issues/1983): Polymorphic deserialization should handle case-insensitive Type Id property name if `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES` is enabled
+* [#2482](https://github.com/FasterXML/jackson-databind/issues/2482): `JSONMappingException` `Location` column number is one line Behind the actual syntax Error
 
 ## Datatype modules
 
