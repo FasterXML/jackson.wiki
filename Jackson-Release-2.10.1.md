@@ -15,6 +15,12 @@ Following fixes will be included.
 * [#2473](../../jackson-databind/issues/2473): Array index missing in path of `JsonMappingException` for `Collection<String>`, with custom deserializer
 * [#2475](../../jackson-databind/issues/2475): `StringCollectionSerializer` calls `JsonGenerator.setCurrentValue(value)`, which messes up current value for sibling properties
 
+### Changes, data formats
+
+#### [CSV](../../jackson-dataformats-text)
+
+* [#15](../../jackson-dataformats-text/issues/15): Add a `CsvParser.Feature.SKIP_EMPTY_LINES` to allow skipping empty rows
+
 ### Changes, datatypes
 
 #### [Joda](../../jackson-datatype-joda)
