@@ -66,5 +66,10 @@ Resolved (closed)
 * [#146](https://github.com/FasterXML/jackson-dataformats-text/issues/146): Jackson can't handle underscores in numbers
 * [#151](https://github.com/FasterXML/jackson-dataformats-text/issues/151): `YAMLParser._locationFor()` does not use index available from `Mark` object of Event
 
+## JVM Languages
+
+### Kotlin
+
+* [#254](https://github.com/FasterXML/jackson-module-kotlin/issues/254): Add Serializer for `Sequence`s 
 
 
