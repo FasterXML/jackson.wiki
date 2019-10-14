@@ -26,3 +26,10 @@ Following fixes will be included.
 #### [Joda](../../jackson-datatype-joda)
 
 [#108](../../jackson-datatype-joda/issues/108): `JodaDateSerializer` Discards Shape Override Preference
+
+### Changes, other JVM languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+[#176](../../jackson-module-kotlin/issues/176): Version 2.9.7 breaks compatibility with Android minSdk < 24
+
