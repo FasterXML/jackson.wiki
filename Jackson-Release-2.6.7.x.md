@@ -12,3 +12,27 @@ An important security fix (see `1599` below) was backported into 2.6.x branch, r
 As per earlier cases, CVE-related backport(s):
 
 * [#1737](../../jackson-databind/issues/1737): Block more JDK types from polymorphic deserialization
+
+## Databind, 2.6.7.3 (16-Oct-2019)
+
+Backported all CVE fixes up to 2.9.10
+
+* [#1680](../../jackson-databind/issues/1680): Block more JDK gadget types (com.sun.rowset)
+* [#1855](../../jackson-databind/issues/1855): Block more serialization gadgets (dbcp/tomcat, spring / CVE-2017-17485]
+* [#1899](../../jackson-databind/issues/1899): 
+* [#2032](../../jackson-databind/issues/2032): 
+* [#2052](../../jackson-databind/issues/2052): 
+* [#2058](../../jackson-databind/issues/2058): 
+* [#2097](../../jackson-databind/issues/2097)
+* [#2186](../../jackson-databind/issues/2186)
+* [#2326](../../jackson-databind/issues/2326)
+* [#2334](../../jackson-databind/issues/2334)
+* [#2341](../../jackson-databind/issues/2341)
+* [#2387](../../jackson-databind/issues/2387)
+* [#2389](../../jackson-databind/issues/2389)
+* [#2410](../../jackson-databind/issues/2410)
+* [#2420](../../jackson-databind/issues/2420)
+* [#2449](../../jackson-databind/issues/2449)
+* [#2462](../../jackson-databind/issues/2462)
+* [#2478](../../jackson-databind/issues/2478)
+* [#2498](../../jackson-databind/issues/2498)
