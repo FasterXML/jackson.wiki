@@ -33,4 +33,17 @@ overrides in case textual representation is needed.
 
 -
 
+-----
 
+## Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+#### [Streaming](../../jackson-core)
+
+#### [Databind](../../jackson-databind)
+
+* [#2487](../../jackson-databind/issues/2487): BeanDeserializerBuilder Protected Factory Method for Extension
+* [#2503](../../jackson-databind/issues/): Support `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` on Key class
