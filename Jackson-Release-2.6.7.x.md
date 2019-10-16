@@ -19,10 +19,10 @@ Backported all CVE fixes up to 2.9.10
 
 * [#1680](../../jackson-databind/issues/1680): Block more JDK gadget types (com.sun.rowset)
 * [#1855](../../jackson-databind/issues/1855): Block more serialization gadgets (dbcp/tomcat, spring / CVE-2017-17485]
-* [#1899](../../jackson-databind/issues/1899): 
-* [#2032](../../jackson-databind/issues/2032): 
-* [#2052](../../jackson-databind/issues/2052): 
-* [#2058](../../jackson-databind/issues/2058): 
+* [#1899](../../jackson-databind/issues/1899): Another two gadgets to exploit default typing issue in jackson-databind (CVE-2018-5968)
+* [#2032](../../jackson-databind/issues/2032): Block one more gadget type (mybatis, CVE-2018-11307)
+* [#2052](../../jackson-databind/issues/2052): Block one more gadget type (jodd-db, CVE-2018-12022)
+* [#2058](../../jackson-databind/issues/2058): Block one more gadget type (oracle-jdbc, CVE-2018-12023)
 * [#2097](../../jackson-databind/issues/2097)
 * [#2186](../../jackson-databind/issues/2186)
 * [#2326](../../jackson-databind/issues/2326)
