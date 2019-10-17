@@ -47,3 +47,9 @@ overrides in case textual representation is needed.
 
 * [#2487](../../jackson-databind/issues/2487): BeanDeserializerBuilder Protected Factory Method for Extension
 * [#2503](../../jackson-databind/issues/): Support `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` on Key class
+
+### Changes, data formats
+
+#### [CSV](../../jackson-dataformats-text/csv)
+
+* [#7](../../jackson-dataformats-text/issues/7): Add `CsvParser.Feature.EMPTY_STRING_AS_NULL` to allow coercing empty Strings into `null` values
