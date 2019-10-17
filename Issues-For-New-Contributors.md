@@ -70,6 +70,7 @@ Resolved (closed)
 
 ### Kotlin
 
+* [#253](https://github.com/FasterXML/jackson-module-kotlin/issues/253): https://github.com/FasterXML/jackson-module-kotlin/issues/253
 * [#254](https://github.com/FasterXML/jackson-module-kotlin/issues/254): Add Serializer for `Sequence`s 
 
 
