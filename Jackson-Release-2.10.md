@@ -230,6 +230,7 @@ A bunch of fixes, plus support of XML Schema `xsi:nil` concept.
 * [#2309](../../jackson-databind/issues/2309): READ_ENUMS_USING_TO_STRING doesn't support null values
 * [#2331](../../jackson-databind/issues/2331): `JsonMappingException` through nested getter with generic wildcard return type
 * [#2336](../../jackson-databind/issues/2336): `MapDeserializer` can not merge `Map`s with polymorphic values
+* [#2348](../../jackson-databind/issues/2348): Add sanity checks for `ObjectMapper.readXXX()` methods
 * [#2390](../../jackson-databind/issues/2390): `Iterable` serialization breaks when adding `@JsonFilter` annotation
 * [#2392](../../jackson-databind/issues/2392): `BeanDeserializerModifier.modifyDeserializer()` not applied to custom bean deserializers
 * [#2393](../../jackson-databind/issues/2393): `TreeTraversingParser.getLongValue()` incorrectly checks `canConvertToInt()`
