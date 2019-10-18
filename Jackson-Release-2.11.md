@@ -58,3 +58,9 @@ Parts of [JSTE-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3
 #### [CSV](../../jackson-dataformats-text/csv)
 
 * [#7](../../jackson-dataformats-text/issues/7): Add `CsvParser.Feature.EMPTY_STRING_AS_NULL` to allow coercing empty Strings into `null` values
+
+### Changes, datatypes
+
+#### [Java 8 date/time](../../jackson-modules-java8/datetime)
+
+* [#138](../../jackson-modules-java8/issues/138): Prevent deserialization of "" as `null` for `Duration`, `Instant`, `LocalTime`, `OffsetTime` and `YearMonth` in "strict" (non-lenient) mode
