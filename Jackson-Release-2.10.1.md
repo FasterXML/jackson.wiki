@@ -14,6 +14,8 @@ Following fixes will be included.
 * [#2457](../../jackson-databind/issues/2457): Extended enum values are not handled as enums when used as Map keys
 * [#2473](../../jackson-databind/issues/2473): Array index missing in path of `JsonMappingException` for `Collection<String>`, with custom deserializer
 * [#2475](../../jackson-databind/issues/2475): `StringCollectionSerializer` calls `JsonGenerator.setCurrentValue(value)`, which messes up current value for sibling properties
+* [#2485](../../jackson-databind/issues/2485): Add `uses` for `Module` in module-info
+* [#2513](../../jackson-databind/issues/2513): BigDecimalAsStringSerializer in NumberSerializer throws IllegalStateException in 2.10
 
 ### Changes, data formats
 
