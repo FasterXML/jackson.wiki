@@ -67,7 +67,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Kotlin
 
-* [#253](https://github.com/FasterXML/jackson-module-kotlin/issues/253): https://github.com/FasterXML/jackson-module-kotlin/issues/253
+* [#253](https://github.com/FasterXML/jackson-module-kotlin/issues/253): `@JsonIgnore`, `@JsonIgnoreType`, not working on kotlin computed property with enum class
 * [#254](https://github.com/FasterXML/jackson-module-kotlin/issues/254): Add Serializer for `Sequence`s 
 
 
