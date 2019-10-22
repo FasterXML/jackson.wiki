@@ -42,7 +42,6 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 * [#108](https://github.com/FasterXML/jackson-modules-java8/issues/108): Default string formats that will deserialise successfully to an Instant?
 * [#118](https://github.com/FasterXML/jackson-modules-java8/issues/118): Deserialization of `ZonedDateTime` may lose zone information
-* [#146](https://github.com/FasterXML/jackson-modules-java8/issues/146): LocalDateTime double quotation on (de)serialization
 
 ### Joda
 
