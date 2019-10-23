@@ -6,8 +6,8 @@ Following fixes will be included.
 
 #### [Streaming](../../jackson-core)
 
-* [#455](../../jackson-cor/issues/455): Jackson reports wrong locations for JsonEOFException
-* [#567](../../jackson-cor/issues/567): Add `uses` for `ObjectCodec` in module-info
+* [#455](../../jackson-core/issues/455): Jackson reports wrong locations for JsonEOFException
+* [#567](../../jackson-core/issues/567): Add `uses` for `ObjectCodec` in module-info
 
 #### [Databind](../../jackson-databind)
 
