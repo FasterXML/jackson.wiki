@@ -34,5 +34,6 @@ Following fixes will be included.
 
 #### [Kotlin](../../jackson-module-kotlin)
 
+* [#80](../../jackson-module-kotlin/issues/80): Boolean property name starting with 'is' not serialized/deserialized properly
 * [#176](../../jackson-module-kotlin/issues/176): Version 2.9.7 breaks compatibility with Android minSdk '<' 24
 * [#225](../../jackson-module-kotlin/issues/225): Don't instantiate new instances of Kotlin singleton objects
