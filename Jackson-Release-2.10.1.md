@@ -17,6 +17,7 @@ Following fixes will be included.
 * [#2485](../../jackson-databind/issues/2485): Add `uses` for `Module` in module-info
 * [#2513](../../jackson-databind/issues/2513): BigDecimalAsStringSerializer in NumberSerializer throws IllegalStateException in 2.10
 * [#2519](../../jackson-databind/issues/2519): Serializing `BigDecimal` values inside containers ignores shape override
+* [#2529](../../jackson-databind/issues/2529): Add tests to ensure `EnumSet` and `EnumMap` work correctly with "null-as-empty"
 
 ### Changes, data formats
 
