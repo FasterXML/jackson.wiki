@@ -1,6 +1,6 @@
 Patch version of [2.9](Jackson-Release-2.9), released 2019-09-21.
 
-It will probably be the last full 2.9.x release.
+It will likely remain the last full 2.9.x release.
 
 Following fixes are included (note: this includes fixes that intermediate `2.9.9.x` micro-patches had)
 
