@@ -41,6 +41,8 @@ Following micro-patches have been or will be released:
 * `jackson-databind` `2.9.10.1` (20-Oct-2019) -- with `jackson-bom` version `2.9.10.20191020`
    * [#2478](../../jackson-databind/issues/2478): Block two more gadget types (commons-dbcp, p6spy, CVE-2019-16942 / CVE-2019-16943)
    * [#2498](../../jackson-databind/issues/2498): Block one more gadget type (log4j-extras/1.2, CVE-2019-17531)
+* `jackson-databind` `2.9.10.2` (not yet released)
+    * [#2526](../../jackson-databind/issues/2526): Block two more gadget types (ehcache/JNDI - CVEs to be allocated)
 
 -----
 
