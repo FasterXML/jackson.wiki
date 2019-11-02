@@ -27,6 +27,10 @@ Following fixes will be included.
 
 ### Changes, datatypes
 
+#### [Java 8 date/time](../../jackson-datamodules-java8)
+
+* [#148](../../jackson-datamodules-java8/issues/148): Allow strict `LocalDate` parsing
+
 #### [Joda](../../jackson-datatype-joda)
 
 [#108](../../jackson-datatype-joda/issues/108): `JodaDateSerializer` Discards Shape Override Preference
