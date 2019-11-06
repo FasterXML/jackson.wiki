@@ -50,10 +50,13 @@ Parts of [JSTE-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3
 
 #### [Databind](../../jackson-databind)
 
+* [#2049](../../jackson-databind/issues/2049): TreeTraversingParser and UTF8StreamJsonParser create contexts differently
 * [#2487](../../jackson-databind/issues/2487): BeanDeserializerBuilder Protected Factory Method for Extension
 * [#2503](../../jackson-databind/issues/2503): Support `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` on Key class
 * [#2511](../../jackson-databind/issues/2511): Add `SerializationFeature.WRITE_SELF_REFERENCES_AS_NULL`
 * [#2515](../../jackson-databind/issues/2515): `ObjectMapper.registerSubtypes(NamedType...)` doesn't allow to register the same POJO for two different type ids
+* [#2522](../../jackson-databind/issues/2522): `DeserializationContext.handleMissingInstantiator()` throws `MismatchedInputException` for non-static inner classes
+* [#2525](../../jackson-databind/issues/2525): Incorrect `JsonStreamContext` for `TokenBuffer` and `TreeTraversingParser`
 
 ### Changes, data formats
 
