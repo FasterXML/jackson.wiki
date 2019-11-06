@@ -53,6 +53,7 @@ Parts of [JSTE-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3
 * [#2487](../../jackson-databind/issues/2487): BeanDeserializerBuilder Protected Factory Method for Extension
 * [#2503](../../jackson-databind/issues/2503): Support `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` on Key class
 * [#2511](../../jackson-databind/issues/2511): Add `SerializationFeature.WRITE_SELF_REFERENCES_AS_NULL`
+* [#2515](../../jackson-databind/issues/2515): `ObjectMapper.registerSubtypes(NamedType...)` doesn't allow to register the same POJO for two different type ids
 
 ### Changes, data formats
 
