@@ -14,6 +14,12 @@ Beyond initial 2.9.0 (described here), following patch releases have been made o
 
 * [2.10.1](Jackson-Release-2.10.1) (not yet released)
 
+## Documentation
+
+* [Jackson 2.10 Features](https://medium.com/@cowtowncoder/jackson-2-10-features-cd880674d8a2)
+    * [Jackson 2.10: Safe Default Typing](https://medium.com/@cowtowncoder/jackson-2-10-safe-default-typing-2d018f0ce2ba)
+    * [Jackson 2.10: JsonNode improvements](https://medium.com/@cowtowncoder/jackson-2-10-feature-jsonnode-improvements-18894c3ac3b5)
+
 ## Changes, compatibility
 
 No changes to minimum JDK baselines for use since [2.9](Jackson-Release-2.9), but 2.10 includes JDK 9+ compliant `module-info.class` which should improve forward-compatibility.
@@ -90,7 +96,6 @@ OpenJDK 64-Bit Server VM (build 25.212-b03, mixed mode)
 
 The blame was on an older version of Jetty. Since this was used only in test, the version was quite old. But other people might get similar problems with byte-code manipulating libraries.     
 ```
-
 
 ## New Modules, status changes
 
