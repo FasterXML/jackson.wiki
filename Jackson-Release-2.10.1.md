@@ -17,7 +17,10 @@ Following fixes will be included.
 * [#2485](../../jackson-databind/issues/2485): Add `uses` for `Module` in module-info
 * [#2513](../../jackson-databind/issues/2513): BigDecimalAsStringSerializer in NumberSerializer throws IllegalStateException in 2.10
 * [#2519](../../jackson-databind/issues/2519): Serializing `BigDecimal` values inside containers ignores shape override
+* [#2520](../../jackson-databind/issues/2520): Sub-optimal exception message when failing to deserialize non-static inner classes
 * [#2529](../../jackson-databind/issues/2529): Add tests to ensure `EnumSet` and `EnumMap` work correctly with "null-as-empty"
+* [#2534](../../jackson-databind/issues/2534): Add `BasicPolymorphicTypeValidator.Builder.allowIfSubTypeIsArray()`
+* [#2535](../../jackson-databind/issues/2535): Allow String-to-byte[] coercion for String-value collections
 
 ### Changes, data formats
 
