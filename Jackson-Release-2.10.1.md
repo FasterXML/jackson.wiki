@@ -1,6 +1,6 @@
-Patch version of [2.10](Jackson-Release-2.10), released 2019-11-09.
+Patch version of [2.10](Jackson-Release-2.10), released on 2019-11-09.
 
-Following fixes are be included.
+Following fixes are included.
 
 ### Changes, core
 
