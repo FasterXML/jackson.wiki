@@ -12,13 +12,15 @@ Branch is open for new minor versions
 
 Beyond initial 2.9.0 (described here), following patch releases have been made or are planned:
 
-* [2.10.1](Jackson-Release-2.10.1) (not yet released)
+* [2.10.1](Jackson-Release-2.10.1) (09-Nov-2019)
+* [2.10.2](Jackson-Release-2.10.2) (not yet released)
 
 ## Documentation
 
 * [Jackson 2.10 Features](https://medium.com/@cowtowncoder/jackson-2-10-features-cd880674d8a2)
     * [Jackson 2.10: Safe Default Typing](https://medium.com/@cowtowncoder/jackson-2-10-safe-default-typing-2d018f0ce2ba)
     * [Jackson 2.10: JsonNode improvements](https://medium.com/@cowtowncoder/jackson-2-10-feature-jsonnode-improvements-18894c3ac3b5)
+    * [Jackson 2.10: jackson-jr improvements](https://medium.com/@cowtowncoder/jackson-2-10-jackson-jr-improvements-9eb5bb7b35f)
 
 ## Changes, compatibility
 
