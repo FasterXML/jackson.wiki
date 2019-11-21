@@ -46,6 +46,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 ### Joda
 
 * [#98](https://github.com/FasterXML/jackson-datatype-joda/issues/98): `JsonFormat` timezone attribute effect overwritten if pattern attribute present
+* [#113](https://github.com/FasterXML/jackson-datatype-joda/issues/113): ObjectMapper.setDefaultLeniency() is causing NullPointerException in JacksonJodaDateFormat
 
 ### JSR-353 (JSON-P)
 
