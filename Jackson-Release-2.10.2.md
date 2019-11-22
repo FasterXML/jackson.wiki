@@ -7,3 +7,5 @@ Following fixes will be included.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+* [#2544](../../jackson-databind/issues/2544): `java.lang.NoClassDefFoundError` Thrown for compact profile1
