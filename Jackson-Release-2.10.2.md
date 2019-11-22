@@ -6,6 +6,8 @@ Following fixes will be included.
 
 #### [Streaming](../../jackson-core)
 
+* [#580](../../jackson-core/issues/580): FilteringGeneratorDelegate writeRawValue delegate to `writeRaw()` instead of `writeRawValue()`
+
 #### [Databind](../../jackson-databind)
 
 * [#2544](../../jackson-databind/issues/2544): `java.lang.NoClassDefFoundError` Thrown for compact profile1
