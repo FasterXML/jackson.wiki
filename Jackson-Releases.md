@@ -1,17 +1,32 @@
 ## Public releases
 
-Jackson 2.x releases
+### Open branches
 
-* [2.9](Jackson-Release-2.9)
+These are branches for which new releases are planned.
+
+* [2.10](Jackson-Release-2.10): open branch: supported with full patch sets
+* [2.9](Jackson-Release-2.9): maintenance branch: only micro-patches for urgent security issues
+
+### Closed branches
+
+These are branches for which new releases are no longer planned: it is possible that in some rare cases micro-patches of components might get released.
+
 * [2.8](Jackson-Release-2.8)
 * [2.7](Jackson-Release-2.7)
-* [2.6](Jackson-Release-2.6)
 * [2.5](Jackson-Release-2.5)
 * [2.4](Jackson-Release-2.4)
 * [2.3](Jackson-Release-2.3)
-* [2.2](http://wiki.fasterxml.com/JacksonRelease22)
-* [2.1](http://wiki.fasterxml.com/JacksonRelease21)
-* [2.0](http://wiki.fasterxml.com/JacksonRelease20Features)
+* [2.2]
+* [2.1]
+* [2.0]
+
+### Legacy
+
+Jackson 1.x branches are not supported: source code can be found from
+
+https://github.com/FasterXML/jackson-1
+
+but there is no currently working mechanism for making new releases (original sources were migrated from Codehaus SVN, build used Ant with Maven task which does not appear to work with Sonatype OSS Nexus any more).
 
 ## General
 
