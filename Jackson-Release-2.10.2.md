@@ -11,3 +11,4 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#2544](../../jackson-databind/issues/2544): `java.lang.NoClassDefFoundError` Thrown for compact profile1
+* [#2553](../../jackson-databind/issues/2553): JsonDeserialize(contentAs=...) broken with raw collections
