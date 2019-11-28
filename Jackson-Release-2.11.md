@@ -8,7 +8,7 @@ Under development
 
 -
 
-## Changes, compatibility
+## Changes, JDK requirements
 
 No changes to minimum JDK baselines for use since [2.10](Jackson-Release-2.10)
 
@@ -16,6 +16,10 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 * `jackson-annotations`, `jackson-core`, `jackson-jr` only require JDK/JVM 6
 * Kotlin, Scala and Java 8 modules require JDK/JVM 8 or higher
+
+## Changes, behavior
+
+* Default serialization ordering now considers `@JsonProperty(index = )` (see `databind#2555` below)
 
 ## New Modules, status changes
 
