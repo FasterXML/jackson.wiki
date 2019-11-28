@@ -65,6 +65,7 @@ Databind:
 * [#2522](../../jackson-databind/issues/2522): `DeserializationContext.handleMissingInstantiator()` throws `MismatchedInputException` for non-static inner classes
 * [#2525](../../jackson-databind/issues/2525): Incorrect `JsonStreamContext` for `TokenBuffer` and `TreeTraversingParser`
 * [#2532](../../jackson-databind/issues/2532): Support use of `@JsonAlias` for enum values
+* [#2555](../../jackson-databind/issues/2555): Use `@JsonProperty(index)` for sorting properties on serialization
 
 ### Changes, data formats
 
