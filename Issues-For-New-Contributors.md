@@ -67,3 +67,10 @@ But we trust our community so if you would like to help add/update/delete entrie
 ## JVM Languages
 
 ### Kotlin
+
+## Friends of Jackson projects
+
+### Woodstox
+
+* [#95](https://github.com/FasterXML/woodstox/issues/95): BaseStreamWriter.writeSpace(String) should not close open element
+
