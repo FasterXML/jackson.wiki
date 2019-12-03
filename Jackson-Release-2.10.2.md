@@ -7,6 +7,7 @@ Following fixes will be included.
 #### [Streaming](../../jackson-core)
 
 * [#580](../../jackson-core/issues/580): FilteringGeneratorDelegate writeRawValue delegate to `writeRaw()` instead of `writeRawValue()`
+* [#582](../../jackson-core/issues/582): `FilteringGeneratorDelegate` bug when filtering arrays (in 2.10.1)
 
 #### [Databind](../../jackson-databind)
 
