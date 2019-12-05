@@ -82,3 +82,9 @@ Databind:
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#138](../../jackson-modules-java8/issues/138): Prevent deserialization of "" as `null` for `Duration`, `Instant`, `LocalTime`, `OffsetTime` and `YearMonth` in "strict" (non-lenient) mode
+
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+#### [Scala](../../jackson-module-scala)
