@@ -13,3 +13,5 @@ Following fixes will be included.
 
 * [#2544](../../jackson-databind/issues/2544): `java.lang.NoClassDefFoundError` Thrown for compact profile1
 * [#2553](../../jackson-databind/issues/2553): JsonDeserialize(contentAs=...) broken with raw collections
+* [#2556](../../jackson-databind/issues/2556): Contention in `TypeNameIdResolver.idFromClass()`
+* [#2560](../../jackson-databind/issues/2560): Check `WRAP_EXCEPTIONS` in `CollectionDeserializer.handleNonArray()`
