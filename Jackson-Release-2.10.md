@@ -35,6 +35,9 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 Enum serialization has changed slightly by introduction of 
 `SerializationFeature.WRITE_ENUM_KEYS_USING_TO_STRING` which takes over `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` for specific case of serializing `Enum` values of `java.util.Map` keys (see [databind#2129](../../jackson-databind/issues/2129) for details)
 
+Another functional change is with Java 8 `Duration` type, which formerly ignored setting `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` but now uses it as originally planned (see
+[java8-modules#75](https://github.com/FasterXML/jackson-modules-java8/pull/75) for details).
+
 ### Reported problems
 
 With `2.10.0.pr1` we have released following problem reports
