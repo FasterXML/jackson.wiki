@@ -17,3 +17,14 @@ Following fixes will be included.
 * [#2560](../../jackson-databind/issues/2560): Check `WRAP_EXCEPTIONS` in `CollectionDeserializer.handleNonArray()`
 * [#2564](../../jackson-databind/issues/2564): Fix `IllegalArgumentException` on empty input collection for `ArrayBlockingQueue`
 * [#2567](../../jackson-databind/issues/2567): Incorrect target type for arrays when providing nulls and nulls are disabled
+
+### Changes, data formats
+
+#### [CSV](../../jackson-dataformats-text)
+
+* [#166](../../jackson-dataformats-text/issues/166): Incorrect `JsonParseException` Message for missing separator char
+
+### Changes, [JAX-RS](../../jackson-jaxrs-providers)
+
+* [#122](../../jackson-jaxrs-providers/issues/122): Allow multiple implementations of ws.rs
+
