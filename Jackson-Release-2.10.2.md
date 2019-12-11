@@ -24,7 +24,9 @@ Following fixes will be included.
 
 * [#166](../../jackson-dataformats-text/issues/166): Incorrect `JsonParseException` Message for missing separator char
 
-### Changes, [JAX-RS](../../jackson-jaxrs-providers)
+### Changes, other
+
+#### [JAX-RS](../../jackson-jaxrs-providers)
 
 * [#122](../../jackson-jaxrs-providers/issues/122): Allow multiple implementations of ws.rs
 
