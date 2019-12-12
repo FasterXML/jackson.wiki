@@ -24,6 +24,10 @@ Following fixes will be included.
 
 * [#166](../../jackson-dataformats-text/issues/166): Incorrect `JsonParseException` Message for missing separator char
 
+#### [YAML](../../jackson-dataformats-text)
+
+* [#163](../../jackson-dataformats-text/issues/163): `SequenceWriter` does not create multiple docs in a single yaml file
+
 ### Changes, other
 
 #### [JAX-RS](../../jackson-jaxrs-providers)
