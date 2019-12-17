@@ -24,6 +24,10 @@ Following fixes will be included.
 
 * [#166](../../jackson-dataformats-text/issues/166): Incorrect `JsonParseException` Message for missing separator char
 
+#### [Ion](../../jackson-dataformats-binary)
+
+* [#189](../../jackson-dataformats-binary/issues/189): `IonObjectMapper` close()s the provided `IonWriter` unnecessarily
+
 #### [YAML](../../jackson-dataformats-text)
 
 * [#163](../../jackson-dataformats-text/issues/163): `SequenceWriter` does not create multiple docs in a single yaml file
