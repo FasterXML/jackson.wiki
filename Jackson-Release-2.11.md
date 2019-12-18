@@ -81,6 +81,11 @@ Databind:
 * [#115](../../jackson-dataformats-text/issues/115): JsonProperty index is not honored by CsvSchema builder
 (actually fixed by `databind#2555`)
 
+#### [Ion](../../jackson-dataformats-binary/ion)
+
+* [#192](https://github.com/FasterXML/jackson-dataformats-binary/pull/192): Allow `IonObjectMapper` with class name annotation introspector to deserialize generic subtypes
+
+
 ### Changes, datatypes
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
