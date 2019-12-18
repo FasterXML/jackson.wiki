@@ -27,20 +27,17 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 ## Planned features (work-in-progress) for 2.11
 
+### More `JsonNode` improvements: configuration?
+
+Parts of [JSTE-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3), and in particular new configuration features specific to Tree Model might be nice addition. Main question is whether this can be done in 2.x or not -- if not, it'll need to go in 3.0 (master).
+
+## Major features of 2.11
+
 ### Improve handling of `java.util.UUID`, binary types
 
 Need to properly serialize/deserialize `UUID`s in Avro was determined late, but will also affect Protobuf.
 Beyond more compact binary representation, generating usable schema, it would be nice to also allow Shape
 overrides in case textual representation is needed.
-
-### More `JsonNode` improvements: configuration?
-
-Parts of [JSTE-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3), and in particular new configuration features specific to Tree Model might be nice addition. Main question is whether this can be done in 2.x or not -- if not, it'll need to go in 3.0 (master).
-
-
-## Major features of 2.11
-
--
 
 ## Significant other features of 2.11
 
@@ -72,6 +69,10 @@ Databind:
 * [#2555](../../jackson-databind/issues/2555): Use `@JsonProperty(index)` for sorting properties on serialization
 
 ### Changes, data formats
+
+#### [Avro](../../jackson-dataformats-binary/avro)
+
+* [#179](../../jackson-dataformats-binary/issues/179): Add `AvroGenerator.canWriteBinaryNatively()` to support binary writes, fix `java.util.UUID` representation
 
 #### [CSV](../../jackson-dataformats-text/csv)
 
