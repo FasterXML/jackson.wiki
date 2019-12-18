@@ -78,6 +78,8 @@ Databind:
 #### [CSV](../../jackson-dataformats-text/csv)
 
 * [#7](../../jackson-dataformats-text/issues/7): Add `CsvParser.Feature.EMPTY_STRING_AS_NULL` to allow coercing empty Strings into `null` values
+* [#115](../../jackson-dataformats-text/issues/115): JsonProperty index is not honored by CsvSchema builder
+(actually fixed by `databind#2555`)
 
 ### Changes, datatypes
 
