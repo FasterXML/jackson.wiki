@@ -20,6 +20,7 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 ## Changes, behavior
 
 * Default serialization ordering now considers `@JsonProperty(index = )` (see `databind#2555` below)
+* `Avro` format backend now identifies as capable of embedding binary data: will change schema type indicated for `byte[]`, `java.util.UUID` (see `dataformats-binary/avro#179` below)
 
 ## New Modules, status changes
 
