@@ -38,3 +38,6 @@ Following fixes will be included.
 
 * [#122](../../jackson-jaxrs-providers/issues/122): Allow multiple implementations of ws.rs
 
+#### [Jackson-jr](../../jackson-jr)
+
+* [#71](../../jackson-jr/issues/71): Jackson-jr 2.10 accidentally uses `UncheckedIOException` only available on JDK 8
