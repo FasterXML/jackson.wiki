@@ -18,6 +18,7 @@ Following fixes will be included.
 * [#2564](../../jackson-databind/issues/2564): Fix `IllegalArgumentException` on empty input collection for `ArrayBlockingQueue`
 * [#2566](../../jackson-databind/issues/2566): `MissingNode.toString()` returns `null` (4 character token) instead of empty string
 * [#2567](../../jackson-databind/issues/2567): Incorrect target type for arrays when providing nulls and nulls are disabled
+* [#2573](../../jackson-databind/issues/2573): Problem with `JsonInclude` config overrides for `java.util.Map`
 * [#2576](../../jackson-databind/issues/2576): Fail to serialize `Enum` instance which includes a method override as POJO (shape = Shape.OBJECT)
 
 ### Changes, data formats
