@@ -96,4 +96,6 @@ Databind:
 
 #### [Kotlin](../../jackson-module-kotlin)
 
+* [#284](../../jackson-module-kotlin/issues/284): Use `AnnotationIntrospector.findRenameByField()` to support "is properties"
+
 #### [Scala](../../jackson-module-scala)
