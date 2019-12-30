@@ -11,6 +11,7 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind)
 
+* [#2101](../../jackson-databind/issues/2101): `FAIL_ON_NULL_FOR_PRIMITIVES` failure does not indicate field name in exception message
 * [#2544](../../jackson-databind/issues/2544): `java.lang.NoClassDefFoundError` Thrown for compact profile1
 * [#2553](../../jackson-databind/issues/2553): JsonDeserialize(contentAs=...) broken with raw collections
 * [#2556](../../jackson-databind/issues/2556): Contention in `TypeNameIdResolver.idFromClass()`
