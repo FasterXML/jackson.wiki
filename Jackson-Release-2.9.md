@@ -10,7 +10,7 @@ Branch is still open but expectation is that it will soon be closed (after 2.10.
 
 Beyond initial 2.9.0 (described here), following patch releases have been made or are planned:
 
-* [2.9.10](Jackson-Release-2.9.10) (21-Sep-2019)
+* [2.9.10](Jackson-Release-2.9.10) (21-Sep-2019) -- see notes below on micro-patches
 * [2.9.9](Jackson-Release-2.9.9) (16-May-2019)
 * [2.9.8](Jackson-Release-2.9.8) (15-Dec-2018)
 * [2.9.7](Jackson-Release-2.9.7) (19-Sep-2018)
