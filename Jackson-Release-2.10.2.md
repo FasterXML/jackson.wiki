@@ -51,7 +51,7 @@ Following fixes will be included.
 
 #### [JAX-RS](../../jackson-jaxrs-providers)
 
-* [#122](../../jackson-jaxrs-providers/issues/122): Allow multiple implementations of ws.rs
+* [#121](../../jackson-jaxrs-providers/issues/121): Allow multiple implementations of ws.rs
 
 #### [Jackson-jr](../../jackson-jr)
 
