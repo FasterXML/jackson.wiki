@@ -34,6 +34,7 @@ Following fixes will be included.
 
 #### [XML](../../jackson-dataformat-xml)
 
+* [#366](../../jackson-dataformat-xml/issues/366): XML containing xsi:nil is improperly parsed
 * [#378](../../jackson-dataformat-xml/issues/378): Jackson 2.10.x fails to deserialize xsi:nil with multiple child elements
 
 #### [YAML](../../jackson-dataformats-text)
