@@ -32,6 +32,10 @@ Following fixes will be included.
 
 * [#189](../../jackson-dataformats-binary/issues/189): `IonObjectMapper` close()s the provided `IonWriter` unnecessarily
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#378](../../jackson-dataformat-xml/issues/378): Jackson 2.10.x fails to deserialize xsi:nil with multiple child elements
+
 #### [YAML](../../jackson-dataformats-text)
 
 * [#163](../../jackson-dataformats-text/issues/163): `SequenceWriter` does not create multiple docs in a single yaml file
