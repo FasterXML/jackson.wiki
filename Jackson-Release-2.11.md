@@ -30,7 +30,7 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 ### More `JsonNode` improvements: configuration?
 
-Parts of [JSTE-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3), and in particular new configuration features specific to Tree Model might be nice addition. Main question is whether this can be done in 2.x or not -- if not, it'll need to go in 3.0 (master).
+Parts of [JSTEP-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3), and in particular new configuration features specific to Tree Model might be nice addition. Main question is whether this can be done in 2.x or not -- if not, it'll need to go in 3.0 (master).
 
 ## Major features of 2.11
 
