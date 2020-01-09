@@ -40,6 +40,15 @@ Need to properly serialize/deserialize `UUID`s in Avro was determined late, but 
 Beyond more compact binary representation, generating usable schema, it would be nice to also allow Shape
 overrides in case textual representation is needed.
 
+### More support for safe Polymorphic deserialization
+
+New `MapperFeature`, `BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` added: if enabled, will impose limits on allowed basetypes for:
+
+1. Legacy Default Typing enabling methods (`ObjectMapper.enableDefaultTyping()`), which, while deprecated may still be in use
+2. Polymorphic deserialization using `@JsonTypeInfo` with class name as is, without explicitly configured `PolymorphicTypeValidator`
+
+This is basically a one-line addition that can force safe defaults, similar to ones that Jackson 3.0 will have by default: overridable as needed, but strict(er) by default.
+
 ## Significant other features of 2.11
 
 Databind:
@@ -68,6 +77,7 @@ Databind:
 * [#2525](../../jackson-databind/issues/2525): Incorrect `JsonStreamContext` for `TokenBuffer` and `TreeTraversingParser`
 * [#2532](../../jackson-databind/issues/2532): Support use of `@JsonAlias` for enum values
 * [#2555](../../jackson-databind/issues/2555): Use `@JsonProperty(index)` for sorting properties on serialization
+* [#2573](../../jackson-databind/issues/2573): Add `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` to allow blocking use of unsafe base type for polymorphic deserialization
 
 ### Changes, data formats
 
