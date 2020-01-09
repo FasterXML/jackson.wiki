@@ -53,8 +53,8 @@ This is basically a one-line addition that can force safe defaults, similar to o
 
 Databind:
 
+* `@JsonAlias` works for Enums ([2352](../../jackson-databind/issues/2352))
 * `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` work on (Map) key class ([#2503](../../jackson-databind/issues/2503))
-* `@JsonAlias` works for Enums ([databind#2352](../../jackson-databind/issues/2352))
 
 -----
 
