@@ -72,7 +72,7 @@ Databind:
 * [#2049](../../jackson-databind/issues/2049): `TreeTraversingParser` and `UTF8StreamJsonParser` create contexts differently
 * [#2352](../../jackson-databind/issues/2352): Support use of `@JsonAlias` for enum values
 * [#2365](../../jackson-databind/issues/2365): `declaringClass` of "enum-as-POJO" not removed for `ObjectMapper` with a naming strategy
-* [#](../../jackson-databind/issues/): 
+* [#2480](../../jackson-databind/issues/2480): Fix `JavaType.isEnumType()` to support sub-classes
 * [#2487](../../jackson-databind/issues/2487): `BeanDeserializerBuilder` Protected Factory Method for Extension
 * [#2503](../../jackson-databind/issues/2503): Support `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` on Key class
 * [#2511](../../jackson-databind/issues/2511): Add `SerializationFeature.WRITE_SELF_REFERENCES_AS_NULL`
