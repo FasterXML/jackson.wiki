@@ -58,7 +58,7 @@ Databind:
 
 -----
 
-## Change list
+## Full Change list
 
 ### Changes, core
 
@@ -68,15 +68,20 @@ Databind:
 
 #### [Databind](../../jackson-databind)
 
+* [#953](../../jackson-databind/issues/953): i-I case conversion problem in Turkish locale with case-insensitive deserialization
 * [#2049](../../jackson-databind/issues/2049): `TreeTraversingParser` and `UTF8StreamJsonParser` create contexts differently
+* [#2352](../../jackson-databind/issues/2352): Support use of `@JsonAlias` for enum values
+* [#2365](../../jackson-databind/issues/2365): `declaringClass` of "enum-as-POJO" not removed for `ObjectMapper` with a naming strategy
+* [#](../../jackson-databind/issues/): 
 * [#2487](../../jackson-databind/issues/2487): `BeanDeserializerBuilder` Protected Factory Method for Extension
 * [#2503](../../jackson-databind/issues/2503): Support `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` on Key class
 * [#2511](../../jackson-databind/issues/2511): Add `SerializationFeature.WRITE_SELF_REFERENCES_AS_NULL`
 * [#2515](../../jackson-databind/issues/2515): `ObjectMapper.registerSubtypes(NamedType...)` doesn't allow to register the same POJO for two different type ids
 * [#2522](../../jackson-databind/issues/2522): `DeserializationContext.handleMissingInstantiator()` throws `MismatchedInputException` for non-static inner classes
 * [#2525](../../jackson-databind/issues/2525): Incorrect `JsonStreamContext` for `TokenBuffer` and `TreeTraversingParser`
-* [#2532](../../jackson-databind/issues/2532): Support use of `@JsonAlias` for enum values
+* [#2527](../../jackson-databind/issues/2527): Add `AnnotationIntrospector.findRenameByField()` to support Kotlin's "is-getter" naming convention
 * [#2555](../../jackson-databind/issues/2555): Use `@JsonProperty(index)` for sorting properties on serialization
+* [#2565](../../jackson-databind/issues/2565): Java 8 `Optional` not working with `@JsonUnwrapped` on unwrappable type
 * [#2573](../../jackson-databind/issues/2573): Add `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` to allow blocking use of unsafe base type for polymorphic deserialization
 
 ### Changes, data formats
