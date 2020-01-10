@@ -42,7 +42,7 @@ overrides in case textual representation is needed.
 
 ### More support for safe Polymorphic deserialization
 
-New `MapperFeature`, `BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` added: if enabled, will impose limits on allowed basetypes for:
+New `MapperFeature`, `BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` added (see [#2587](../../jackson-databind/issues/2587)): if enabled, will impose limits on allowed base types for:
 
 1. Legacy Default Typing enabling methods (`ObjectMapper.enableDefaultTyping()`), which, while deprecated may still be in use
 2. Polymorphic deserialization using `@JsonTypeInfo` with class name as is, without explicitly configured `PolymorphicTypeValidator`
@@ -82,7 +82,7 @@ Databind:
 * [#2527](../../jackson-databind/issues/2527): Add `AnnotationIntrospector.findRenameByField()` to support Kotlin's "is-getter" naming convention
 * [#2555](../../jackson-databind/issues/2555): Use `@JsonProperty(index)` for sorting properties on serialization
 * [#2565](../../jackson-databind/issues/2565): Java 8 `Optional` not working with `@JsonUnwrapped` on unwrappable type
-* [#2573](../../jackson-databind/issues/2573): Add `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` to allow blocking use of unsafe base type for polymorphic deserialization
+* [#2587](../../jackson-databind/issues/2587): Add `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` to allow blocking use of unsafe base type for polymorphic deserialization
 
 ### Changes, data formats
 
