@@ -114,3 +114,12 @@ Databind:
 * [#284](../../jackson-module-kotlin/issues/284): Use `AnnotationIntrospector.findRenameByField()` to support "is properties"
 
 #### [Scala](../../jackson-module-scala)
+
+### Changes, other
+
+#### [jackson-jr](../../jackson-jr)
+
+* [#70](../../jackson-jr/issues/70): Add extension point (`ReaderWriterModifier`) to allow more customization of
+POJO readers, writers
+
+
