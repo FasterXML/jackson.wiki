@@ -5,3 +5,12 @@ Following fixes will be included.
 ### Changes, core
 
 #### [Streaming](../../jackson-core)
+
+#### [Databind](../../jackson-databind)
+
+* [#2599](../../jackson-databind/issues/2599): NoClassDefFoundError at DeserializationContext.<init> on Android 4.1.2 and Jackson 2.10.0
+
+### Changes, [JAX-RS](../../jackson-jaxrs-providers)
+
+* [#120](../../jackson-jaxrs-providers/issues/120): Incorrect export of `com.fasterxml.jackson.jaxrs.json` for JSON provider
+
