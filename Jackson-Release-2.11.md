@@ -1,4 +1,4 @@
-Version 2.11 is being developed, as of November 2019.
+Version 2.11 is being developed, as of January 2020.
 
 ## Status
 
