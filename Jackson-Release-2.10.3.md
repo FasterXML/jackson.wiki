@@ -9,6 +9,7 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#2599](../../jackson-databind/issues/2599): NoClassDefFoundError at DeserializationContext.<init> on Android 4.1.2 and Jackson 2.10.0
+* [#2602](../../jackson-databind/issues/2602): ByteBufferSerializer produces unexpected results with a duplicated ByteBuffer and a position > 0
 
 ### Changes, [JAX-RS](../../jackson-jaxrs-providers)
 
