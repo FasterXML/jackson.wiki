@@ -17,3 +17,11 @@ Following fixes will be included.
 
 * [#120](../../jackson-jaxrs-providers/issues/120): Incorrect export of `com.fasterxml.jackson.jaxrs.json` for JSON provider
 
+### Changes, JVM Languages
+
+#### [Scala](../../jackson-module-scala)
+
+* [#218](../../../../jackson-module-scala/218): Serialization of case class with overridden attributes not working
+
+
+
