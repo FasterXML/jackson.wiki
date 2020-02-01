@@ -119,6 +119,8 @@ Databind:
 
 #### [Scala](../../jackson-module-scala)
 
+* [#87](../../../../jackson-module-scala/87): Case class with Seq parameter default = Nil and not supported, deserialized to null
+
 ### Changes, other
 
 #### [jackson-jr](../../jackson-jr)
