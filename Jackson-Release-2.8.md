@@ -59,15 +59,16 @@ Following micro-patches have been released:
 * `jackson-module-kotlin` `2.8.11.1` (10-Feb-2018)
     * Upgrade to work Kotlin 1.2(.21)
 
-and the latest `jackson-bom` that contains the very latest set including above micro-patches is: 
+and the latest `jackson-bom`s that contain the very latest set including above micro-patches is: 
 
-* [2.8.11.20190726](https://mvnrepository.com/artifact/com.fasterxml.jackson/jackson-bom/2.8.11.20190726)
+* [2.8.11.20200210](https://mvnrepository.com/artifact/com.fasterxml.jackson/jackson-bom/2.8.11.20200210) -- up to `jackson-databind` 2.8.11.5
+* [2.8.11.20190726](https://mvnrepository.com/artifact/com.fasterxml.jackson/jackson-bom/2.8.11.20190726) -- up to `jackson-databind` 2.8.11.4
 
 ## JDK Compatibility
 
 JDK compatibility changed since Jackson 2.7 so that
 
-* JDK baseline: JDK 7 (up from JDK 6 for 2.7)
+* JDK baseline: JDK 7 (up from JDK 6 for 2.7) for most components
 * JDK 6 still for: `jackson-annotations`, `jackson-core`
 * JDK 8 still for: Java 8 - specific modules (Java 8 datatypes, parameter names, date/time)
 
