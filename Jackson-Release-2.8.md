@@ -54,7 +54,7 @@ Following micro-patches have been released:
     * [#2478](../../jackson-databind/issues/): Block two more gadget types (commons-dbcp, p6spy, CVE-2019-16942 / CVE-2019-16943)
     * [#2498](../../jackson-databind/issues/): Block one more gadget type (apache-log4j-extras/1.2, CVE-2019-17531)
     * [#2526](../../jackson-databind/issues/): Block two more gadget types (ehcache/JNDI - CVE-2019-20330)
-    * [#2620](../../jackson-databind/issues/): Block one more gadget type (xbean-reflect/JNDI)
+    * [#2620](../../jackson-databind/issues/): Block one more gadget type (xbean-reflect/JNDI - CVE-2020-8840)
 
 * `jackson-module-kotlin` `2.8.11.1` (10-Feb-2018)
     * Upgrade to work Kotlin 1.2(.21)
