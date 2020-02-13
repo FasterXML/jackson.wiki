@@ -10,8 +10,10 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind)
 
+* [#2482](../../jackson-databind/issues/2482): `JSONMappingException` `Location` column number is one line Behind the actual location
 * [#2599](../../jackson-databind/issues/2599): NoClassDefFoundError at DeserializationContext.<init> on Android 4.1.2 and Jackson 2.10.0
 * [#2602](../../jackson-databind/issues/2602): ByteBufferSerializer produces unexpected results with a duplicated ByteBuffer and a position > 0
+* [#2605](../../jackson-databind/issues/2605): Failure to deserialize polymorphic subtypes of base type `Enum`
 * [#2610](../../jackson-databind/issues/2610): `EXTERNAL_PROPERTY` doesn't work with `@JsonIgnoreProperties`
 
 ### Changes, [JAX-RS](../../jackson-jaxrs-providers)
