@@ -126,6 +126,7 @@ Databind:
 
 #### [jackson-jr](../../jackson-jr)
 
+* [#32](../../jackson-jr/issues/32): Add support for subset of jackson annotations
 * [#70](../../jackson-jr/issues/70): Add extension point (`ReaderWriterModifier`) to allow more customization of
 POJO readers, writers
 
