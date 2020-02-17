@@ -71,6 +71,7 @@ Databind:
 
 #### [Streaming](../../jackson-core)
 
+* [#504](../../jackson-core/issues/504): Add a String Array write method in the Streaming API
 * [#565](../../jackson-core/issues/565): Synchronize variants of `JsonGenerator#writeNumberField` with `JsonGenerator#writeNumber`
 * [#587](../../jackson-core/issues/587): Add JsonGenerator#writeNumber(char[], int, int) method
 
