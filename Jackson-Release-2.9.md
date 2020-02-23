@@ -4,7 +4,8 @@ There is a longer [blog entry](https://medium.com/@cowtowncoder/jackson-2-9-feat
 
 ## Status
 
-Branch is still open but expectation is that it will soon be closed (after 2.10.0 release) and `2.9.10` will be the last full patch release.
+Branch is not open for general releases and `2.9.10` will very likely be the last full patch release.
+Some micro-patch releases have been released and will likely continue to be sporadically released.
 
 ## Patches
 
