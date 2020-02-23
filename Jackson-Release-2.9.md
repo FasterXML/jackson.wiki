@@ -44,6 +44,8 @@ Following micro-patches have been or will be released:
 * `jackson-databind` `2.9.10.2` (03-Jan-2020)
     * [#2526](../../jackson-databind/issues/2526): Block two more gadget types (ehcache/JNDI -CVE-2019-20330)
     * [#2544](../../jackson-databind/issues/2544): java.lang.NoClassDefFoundError Thrown for compact profile1
+* `jackson-databind` `2.9.10.3` (23-Feb-2020) -- with `jackson-bom` version `2.9.10.20200223`)
+    * [#2620](../../jackson-databind/issues/2620): Block one more gadget type (xbean-reflect/JNDI - CVE-2020-8840)
 
 -----
 
