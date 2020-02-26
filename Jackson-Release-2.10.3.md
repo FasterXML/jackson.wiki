@@ -7,6 +7,7 @@ Following fixes will be included.
 #### [Streaming](../../jackson-core)
 
 * [#592](../../jackson-core/issues/592): DataFormatMatcher#getMatchedFormatName throws NPE when no match exists
+* [#603](../../jackson-core/issues/603): 'JsonParser.getCurrentLocation()` byte/char offset update incorrectly for big payloads
 
 #### [Databind](../../jackson-databind)
 
