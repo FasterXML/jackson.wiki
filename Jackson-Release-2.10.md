@@ -14,7 +14,8 @@ Beyond initial 2.9.0 (described here), following patch releases have been made o
 
 * [2.10.1](Jackson-Release-2.10.1) (09-Nov-2019)
 * [2.10.2](Jackson-Release-2.10.2) (05-Jan-2020)
-* [2.10.3](Jackson-Release-2.10.3) (not yet released)
+* [2.10.3](Jackson-Release-2.10.3) (03-Mar-2020)
+* [2.10.4](Jackson-Release-2.10.4) (not yet released)
 
 ## Documentation
 
