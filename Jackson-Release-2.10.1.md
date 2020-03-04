@@ -32,7 +32,7 @@ Following fixes are included.
 
 #### [Java 8 date/time](../../jackson-modules-java8)
 
-* [#148](../../jackson-modules-java8/issues/148): Allow strict `LocalDate` parsing
+* [#127](../../jackson-modules-java8/issues/127): ZonedDateTime in map keys ignores option to write Zone IDs
 
 #### [Joda](../../jackson-datatype-joda)
 
