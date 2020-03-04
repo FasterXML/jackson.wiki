@@ -7,3 +7,9 @@ Following fixes will be included.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+### Changes, datatypes
+
+#### [JSR-353](../../jackson-datatype-jsr353)
+
+* [#16](../../jackson-datatype-jsr353/issues/16): Null being deserialized as null literal instead of JsonValue.NULL
