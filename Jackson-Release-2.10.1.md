@@ -30,9 +30,9 @@ Following fixes are included.
 
 ### Changes, datatypes
 
-#### [Java 8 date/time](../../jackson-datatypes-java8)
+#### [Java 8 date/time](../../jackson-modules-java8)
 
-* [#148](../../jackson-datatypes-java8/issues/148): Allow strict `LocalDate` parsing
+* [#148](../../jackson-modules-java8/issues/148): Allow strict `LocalDate` parsing
 
 #### [Joda](../../jackson-datatype-joda)
 
