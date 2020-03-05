@@ -21,16 +21,13 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 * Default serialization ordering now considers `@JsonProperty(index = )` (see `databind#2555` below)
 * `Avro` format backend now identifies as capable of embedding binary data: will change schema type indicated for `byte[]`, `java.util.UUID` (see `dataformats-binary/avro#179` below)
+* Timezone offset in default `java.util.Date`, `java.util.Calendar` serialization will now include colon (like `+00:00`) by default (see `databind#2643` below)
 
 ## New Modules, status changes
 
 * `jackson-jr` now has one more component, `jr-annotation-support` (see issue `jackson-jr#32` below)
 
 ## Planned features (work-in-progress) for 2.11
-
-### More `JsonNode` improvements: configuration?
-
-Parts of [JSTEP-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3), and in particular new configuration features specific to Tree Model might be nice addition. Main question is whether this can be done in 2.x or not -- if not, it'll need to go in 3.0 (master).
 
 ## Major features of 2.11
 
