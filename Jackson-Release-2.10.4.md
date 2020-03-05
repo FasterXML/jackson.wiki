@@ -6,6 +6,8 @@ Following fixes will be included.
 
 #### [Streaming](../../jackson-core)
 
+[#605](../../jackson-core/issues/605): Handle case when system property access is restricted
+
 #### [Databind](../../jackson-databind)
 
 ### Changes, datatypes
