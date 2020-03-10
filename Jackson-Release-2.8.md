@@ -55,14 +55,20 @@ Following micro-patches have been released:
     * [#2498](../../jackson-databind/issues/): Block one more gadget type (apache-log4j-extras/1.2, CVE-2019-17531)
     * [#2526](../../jackson-databind/issues/): Block two more gadget types (ehcache/JNDI - CVE-2019-20330)
     * [#2620](../../jackson-databind/issues/): Block one more gadget type (xbean-reflect/JNDI - CVE-2020-8840)
+* `jackson-databind` `2.8.11.6` (10-Mar-2020)
+    * [#2526](../../jackson-databind/issues/2526): Block two more gadget types (ehcache/JNDI - CVE-2019-20330)
+    * [#2620](../../jackson-databind/issues/2620): Block one more gadget type (xbean-reflect/JNDI - CVE-2020-8840)
+    * [#2631](../../jackson-databind/issues/2631): Block one more gadget type (shaded-hikari-config, CVE-2020-9546)
+    * [#2634](../../jackson-databind/issues/2634): Block two more gadget types (ibatis-sqlmap, anteros-core; CVE-2020-9547 / CVE-2020-9548)
+    * [#2642](../../jackson-databind/issues/2642): Block one more gadget type (javax.swing, CVE-to-be-allocated)
+    * [#2648](../../jackson-databind/issues/2648): Block one more gadget type (shiro-core, CVE-to-be-allocated)
 
 * `jackson-module-kotlin` `2.8.11.1` (10-Feb-2018)
     * Upgrade to work Kotlin 1.2(.21)
 
-and the latest `jackson-bom`s that contain the very latest set including above micro-patches is: 
+and the latest `jackson-bom` that contain the very latest set including above micro-patches is: 
 
-* [2.8.11.20200210](https://mvnrepository.com/artifact/com.fasterxml.jackson/jackson-bom/2.8.11.20200210) -- up to `jackson-databind` 2.8.11.5
-* [2.8.11.20190726](https://mvnrepository.com/artifact/com.fasterxml.jackson/jackson-bom/2.8.11.20190726) -- up to `jackson-databind` 2.8.11.4
+* [2.8.11.20200310](https://mvnrepository.com/artifact/com.fasterxml.jackson/jackson-bom/2.8.11.20200310) -- up to `jackson-databind` 2.8.11.6, `jackson-module-kotlin` 2.8.11.1
 
 ## JDK Compatibility
 
