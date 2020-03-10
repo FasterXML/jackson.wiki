@@ -56,6 +56,13 @@ Following micro-patches have been released:
         * [#2341](../../jackson-databind/issues/2341): Block class for CVE-2019-12814
         * [#2387](../../jackson-databind/issues/2387): Block class for CVE-2019-14379
         * [#2389](../../jackson-databind/issues/2389): Block class for (CVE-2019-14439
+    * `2.7.9.7` (10-Mar-2020)
+        * [#2526](../../jackson-databind/issues/2526): Block two more gadget types (ehcache/JNDI - CVE-2019-20330)
+        * [#2620](../../jackson-databind/issues/2620): Block one more gadget type (xbean-reflect/JNDI - CVE-2020-8840)
+        * [#2631](../../jackson-databind/issues/2631): Block one more gadget type (shaded-hikari-config, CVE-2020-9546)
+        * [#2634](../../jackson-databind/issues/2634): Block two more gadget types (ibatis-sqlmap, anteros-core; CVE-2020-9547 / CVE-2020-9548)
+        * [#2642](../../jackson-databind/issues/2642): Block one more gadget type (javax.swing, CVE-to-be-allocated)
+        * [#2648](../../jackson-databind/issues/2648): Block one more gadget type (shiro-core, CVE-to-be-allocated)
 * `jackson-module-kotlin` `2.7.9.1` (10-Feb-2018)
     * Upgrade to work Kotlin 1.2(.21)
 
