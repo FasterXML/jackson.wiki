@@ -54,6 +54,7 @@ Following micro-patches have been or will be released:
     * [#2648](../../jackson-databind/issues/2648): Block one more gadget type (shiro-core)
     * [#2653](../../jackson-databind/issues/2653): Block one more gadget type (shiro-core)
     * [#2658](../../jackson-databind/issues/2658): Block one more gadget type (ignite-jta)
+    * [#2659](../../jackson-databind/issues/2659): Block one more gadget type (aries.transaction.jms)
 
 -----
 
