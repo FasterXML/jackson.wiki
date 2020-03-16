@@ -47,6 +47,13 @@ Following micro-patches have been or will be released:
     * [#2544](../../jackson-databind/issues/2544): java.lang.NoClassDefFoundError Thrown for compact profile1
 * `jackson-databind` `2.9.10.3` (23-Feb-2020) -- with `jackson-bom` version `2.9.10.20200223`)
     * [#2620](../../jackson-databind/issues/2620): Block one more gadget type (xbean-reflect/JNDI - CVE-2020-8840)
+* `jackson-databind` `2.9.10.4` (NOT YET RELEASED)
+    * [#2631](../../jackson-databind/issues/2631): Block one more gadget type (shaded-hikari-config, CVE-2020-9546)
+    * [#2634](../../jackson-databind/issues/2634): Block two more gadget types (ibatis-sqlmap, anteros-core; CVE-2020-9547 / CVE-2020-9548)
+    * [#2642](../../jackson-databind/issues/2642): Block one more gadget type (javax.swing, CVE-to-be-allocated)
+    * [#2648](../../jackson-databind/issues/2648): Block one more gadget type (shiro-core)
+    * [#2653](../../jackson-databind/issues/2653): Block one more gadget type (shiro-core)
+    * [#2658](../../jackson-databind/issues/2658): Block one more gadget type (ignite-jta)
 
 -----
 
