@@ -10,6 +10,17 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind)
 
+### Changes, data formats
+
+#### [Properties](../../jackson-dataformats-text)
+
+* [#179](../../jackson-dataformats-text/issues/179): `JavaPropsMapper` doesn't close the .properties file
+properly after reading
+
+#### [YAML](../../jackson-dataformats-text)
+
+* [#182](../../jackson-dataformats-text/issues/182): Negative numbers not quoted correctly wrt `ALWAYS_QUOTE_NUMBERS_AS_STRINGS
+
 ### Changes, datatypes
 
 #### [JSR-353](../../jackson-datatype-jsr353)
