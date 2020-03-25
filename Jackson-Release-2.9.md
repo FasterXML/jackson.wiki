@@ -56,6 +56,9 @@ Following micro-patches have been or will be released:
     * [#2658](../../jackson-databind/issues/2658): Block one more gadget type (ignite-jta)
     * [#2659](../../jackson-databind/issues/2659): Block one more gadget type (aries.transaction.jms)
     * [#2660](../../jackson-databind/issues/2660): Block one more gadget type (com.caucho:quercus)
+    * [#2662](../../jackson-databind/issues/2662): Block one more gadget type (bus-proxy)
+    * [#2664](../../jackson-databind/issues/2664): Block one more gadget type (activemq-jms)
+    * [#2666](../../jackson-databind/issues/2666): Block one more gadget type (apache/commons-proxy)
 
 -----
 
