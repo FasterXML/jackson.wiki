@@ -96,6 +96,8 @@ Databind:
 * [#2636](../../jackson-databind/issues/2636): ObjectReader readValue lacks Class<T> argument
 * [#2643](../../jackson-databind/issues/2643): Change default textual serialization of `java.util.Date`/`Calendar` to include colon in timezone offset
 * [#2647](../../jackson-databind/issues/2647): Add `ObjectMapper.createParser()` and `createGenerator()` methods
+* [#2657](../../jackson-databind/issues/2657): Allow serialization of `Properties` with non-String values
+* [#2663](../../jackson-databind/issues/2663): Add new factory method for creating custom `EnumValues` to pass to `EnumDeserializer
 
 ### Changes, data formats
 
