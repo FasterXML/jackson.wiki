@@ -50,15 +50,16 @@ Following micro-patches have been or will be released:
 * `jackson-databind` `2.9.10.4` (NOT YET RELEASED)
     * [#2631](../../jackson-databind/issues/2631): Block one more gadget type (shaded-hikari-config, CVE-2020-9546)
     * [#2634](../../jackson-databind/issues/2634): Block two more gadget types (ibatis-sqlmap, anteros-core; CVE-2020-9547 / CVE-2020-9548)
-    * [#2642](../../jackson-databind/issues/2642): Block one more gadget type (javax.swing, CVE-to-be-allocated)
+    * [#2642](../../jackson-databind/issues/2642): Block one more gadget type (javax.swing, CVE-2020-10969)
     * [#2648](../../jackson-databind/issues/2648): Block one more gadget type (shiro-core)
     * [#2653](../../jackson-databind/issues/2653): Block one more gadget type (shiro-core)
-    * [#2658](../../jackson-databind/issues/2658): Block one more gadget type (ignite-jta)
-    * [#2659](../../jackson-databind/issues/2659): Block one more gadget type (aries.transaction.jms)
-    * [#2660](../../jackson-databind/issues/2660): Block one more gadget type (com.caucho:quercus)
-    * [#2662](../../jackson-databind/issues/2662): Block one more gadget type (bus-proxy)
+    * [#2658](../../jackson-databind/issues/2658): Block one more gadget type (ignite-jta, CVE-2020-10650)
+    * [#2659](../../jackson-databind/issues/2659): Block one more gadget type (aries.transaction.jms, CVE-2020-10672)
+    * [#2660](../../jackson-databind/issues/2660): Block one more gadget type (com.caucho:quercus, CVE-2020-10673)
+    * [#2662](../../jackson-databind/issues/2662): Block one more gadget type (bus-proxy, CVE-2020-10968)
     * [#2664](../../jackson-databind/issues/2664): Block one more gadget type (activemq-jms)
     * [#2666](../../jackson-databind/issues/2666): Block one more gadget type (apache/commons-proxy)
+    * [#2670](../../jackson-databind/issues/2670): Block one more gadget type (openjpa)
 
 -----
 
