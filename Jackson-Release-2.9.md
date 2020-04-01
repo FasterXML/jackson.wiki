@@ -57,9 +57,9 @@ Following micro-patches have been or will be released:
     * [#2659](../../jackson-databind/issues/2659): Block one more gadget type (aries.transaction.jms, CVE-2020-10672)
     * [#2660](../../jackson-databind/issues/2660): Block one more gadget type (com.caucho:quercus, CVE-2020-10673)
     * [#2662](../../jackson-databind/issues/2662): Block one more gadget type (bus-proxy, CVE-2020-10968)
-    * [#2664](../../jackson-databind/issues/2664): Block one more gadget type (activemq-jms)
-    * [#2666](../../jackson-databind/issues/2666): Block one more gadget type (apache/commons-proxy)
-    * [#2670](../../jackson-databind/issues/2670): Block one more gadget type (openjpa)
+    * [#2664](../../jackson-databind/issues/2664): Block one more gadget type (activemq-jms, CVE-2020-11111)
+    * [#2666](../../jackson-databind/issues/2666): Block one more gadget type (apache/commons-proxy, CVE-2020-11112)
+    * [#2670](../../jackson-databind/issues/2670): Block one more gadget type (openjpa, CVE-2020-11113)
 
 -----
 
