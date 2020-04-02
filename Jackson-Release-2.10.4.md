@@ -16,10 +16,12 @@ Following fixes will be included.
 
 * [#179](../../jackson-dataformats-text/issues/179): `JavaPropsMapper` doesn't close the .properties file
 properly after reading
+* [#184](../../jackson-dataformats-text/issues/184): `jackson-databind` should not be optional/provided dependency
 
 #### [YAML](../../jackson-dataformats-text)
 
 * [#182](../../jackson-dataformats-text/issues/182): Negative numbers not quoted correctly wrt `ALWAYS_QUOTE_NUMBERS_AS_STRINGS
+* [#187](../../jackson-dataformats-text/issues/187): Update to SnakeYAML to 1.26 (from 1.24) to address CVE-2017-18640
 
 ### Changes, datatypes
 
