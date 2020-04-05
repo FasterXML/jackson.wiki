@@ -10,6 +10,8 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind)
 
+[#2679](../../jackson-databind/issues/2679): `ObjectMapper.readValue("123", Void.TYPE)` throws "should never occur"
+
 ### Changes, data formats
 
 #### [Properties](../../jackson-dataformats-text)
