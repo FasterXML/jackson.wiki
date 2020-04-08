@@ -60,8 +60,8 @@ Following micro-patches have been or will be released:
     * [#2664](../../jackson-databind/issues/2664): Block one more gadget type (activemq-jms, CVE-2020-11111)
     * [#2666](../../jackson-databind/issues/2666): Block one more gadget type (apache/commons-proxy, CVE-2020-11112)
     * [#2670](../../jackson-databind/issues/2670): Block one more gadget type (openjpa, CVE-2020-11113)
-    * [#2680](../../jackson-databind/issues/2680): Block one more gadget type (spring-jpa)
-    * [#2682](../../jackson-databind/issues/2682): Block one more gadget type (commons-jelly)
+    * [#2680](../../jackson-databind/issues/2680): Block one more gadget type (spring-jpa, CVE-2020-11619)
+    * [#2682](../../jackson-databind/issues/2682): Block one more gadget type (commons-jelly, CVE-2020-11620)
 
 -----
 
