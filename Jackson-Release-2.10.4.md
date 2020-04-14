@@ -20,6 +20,10 @@ Following fixes will be included.
 properly after reading
 * [#184](../../jackson-dataformats-text/issues/184): `jackson-databind` should not be optional/provided dependency
 
+#### [Protobuf](../../jackson-dataformats-binary)
+
+* [#202](../../jackson-dataformats-binary/issues/202): Parsing a protobuf message doesn't properly skip unknown fields
+
 #### [YAML](../../jackson-dataformats-text)
 
 * [#182](../../jackson-dataformats-text/issues/182): Negative numbers not quoted correctly wrt `ALWAYS_QUOTE_NUMBERS_AS_STRINGS
