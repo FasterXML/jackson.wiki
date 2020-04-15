@@ -76,6 +76,7 @@ Databind:
 #### [Databind](../../jackson-databind)
 
 * [#953](../../jackson-databind/issues/953): i-I case conversion problem in Turkish locale with case-insensitive deserialization
+* [#962](../../jackson-databind/issues/962): `@JsonInject` fails on trying to find deserializer even if inject-only
 * [#1983](../../jackson-databind/issues/1983): Polymorphic deserialization should handle case-insensitive Type Id property name if `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES` is enabled
 * [#2049](../../jackson-databind/issues/2049): `TreeTraversingParser` and `UTF8StreamJsonParser` create contexts differently
 * [#2352](../../jackson-databind/issues/2352): Support use of `@JsonAlias` for enum values
