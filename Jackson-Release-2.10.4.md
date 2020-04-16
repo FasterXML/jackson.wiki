@@ -31,6 +31,10 @@ properly after reading
 
 ### Changes, datatypes
 
+#### [Joda](../../jackson-datatype-joda)
+
+* [#113](../../jackson-datatype-joda/issues/113): `ObjectMapper.setDefaultLeniency()` is causing `NullPointerException` in `JacksonJodaDateFormat`
+
 #### [JSR-353](../../jackson-datatype-jsr353)
 
 * [#16](../../jackson-datatype-jsr353/issues/16): Null being deserialized as null literal instead of JsonValue.NULL
