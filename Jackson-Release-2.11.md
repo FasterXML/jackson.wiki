@@ -127,6 +127,10 @@ Databind:
 
 * [#138](../../jackson-modules-java8/issues/138): Prevent deserialization of "" as `null` for `Duration`, `Instant`, `LocalTime`, `OffsetTime` and `YearMonth` in "strict" (non-lenient) mode
 
+#### [JSR-353 (JSON-P)](../../jackson-datatype-jsr353)
+
+* [#13](../../jackson-datatype-jsr353/issues/13): Support for `JsonPatch` and `JsonMergePatch` defined in JSON-P 1.1
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
