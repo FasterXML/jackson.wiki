@@ -72,6 +72,7 @@ Databind:
 * [#565](../../jackson-core/issues/565): Synchronize variants of `JsonGenerator#writeNumberField` with `JsonGenerator#writeNumber`
 * [#587](../../jackson-core/issues/587): Add JsonGenerator#writeNumber(char[], int, int) method
 * [#606](../../jackson-core/issues/606): Do not clear aggregated contents of `TextBuffer` when `releaseBuffers()` called
+* [#609](../../jackson-core/issues/609): `FilteringGeneratorDelegate` does not handle `writeString(Reader, int)`
 
 #### [Databind](../../jackson-databind)
 
