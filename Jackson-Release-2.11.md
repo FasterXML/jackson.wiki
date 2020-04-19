@@ -25,9 +25,10 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 ## New Modules, status changes
 
-* `jackson-jr` now has one more component, `jr-annotation-support` (see issue `jackson-jr#32` below)
 * New datatype module -- `jackson-datatype-joda-money` for [Joda Money](https://www.joda.org/joda-money/) datatypes
     * Added as part of multi-project [Jackson Misc Datatypes](https://github.com/FasterXML/jackson-datatypes-misc) (https://github.com/FasterXML/jackson-datatypes-misc) repo
+    * Contributed by Iurii Ignatko
+* `jackson-jr` now has one more component, `jr-annotation-support` (see issue `jackson-jr#32` below)
 
 ## Planned features (work-in-progress) for 2.11
 
