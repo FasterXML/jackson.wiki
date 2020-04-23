@@ -1,4 +1,4 @@
-Version 2.11 is being developed, as of January 2020.
+Version 2.11 is being developed, as of April 2020.
 
 ## Status
 
@@ -141,6 +141,7 @@ Databind:
 #### [Kotlin](../../jackson-module-kotlin)
 
 * [#284](../../jackson-module-kotlin/issues/284): Use `AnnotationIntrospector.findRenameByField()` to support "is properties"
+* [#321](../../jackson-module-kotlin/issues/321): `MissingKotlinParameterException` should extend `MismatchedInputException`
 
 #### [Scala](../../jackson-module-scala)
 
