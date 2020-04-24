@@ -105,6 +105,7 @@ Databind:
 * [#2647](../../jackson-databind/issues/2647): Add `ObjectMapper.createParser()` and `createGenerator()` methods
 * [#2657](../../jackson-databind/issues/2657): Allow serialization of `Properties` with non-String values
 * [#2663](../../jackson-databind/issues/2663): Add new factory method for creating custom `EnumValues` to pass to `EnumDeserializer
+* [#2693](../../jackson-databind/issues/2693): Add convenience methods for creating `List`, `Map` valued `ObjectReader`s (ObjectMapper.readerForListOf())
 
 ### Changes, data formats
 
