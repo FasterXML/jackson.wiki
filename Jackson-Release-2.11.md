@@ -1,8 +1,10 @@
-Version 2.11 is being developed, as of April 2020.
+Version 2.10 was released on April 26, 2020.
+
+This wiki page gives a list of links to all changes; there should be a blog post in near future to cover some of the changes in more detail.
 
 ## Status
 
-Under development
+Branch is open for new minor versions
 
 ## Patches
 
