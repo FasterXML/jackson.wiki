@@ -1,6 +1,10 @@
 Version 2.5.0 was released January 1st, 2015.
 It is a "minor" release following 2.4, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
+## Status
+
+Branch is closed for all new releases (including micro-patches)
+
 ## Patches
 
 Beyond initial 2.5.0 (described here), following patch releases have been made or are planned:
@@ -10,9 +14,6 @@ Beyond initial 2.5.0 (described here), following patch releases have been made o
 * [2.5.3](Jackson-Release-2.5.3) (24-Apr-2015)
 * [2.5.4](Jackson-Release-2.5.4) (09-Jun-2015)
 * [2.5.5](Jackson-Release-2.5.5) (07-Dec-2015)
-
-Branch is now closed, meaning that no further full patch releases are planned.
-Micro-patches for individual components are still possible, in case of uncovering critical flaws.
 
 ### Changes: compatibility
 
