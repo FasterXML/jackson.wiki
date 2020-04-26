@@ -134,7 +134,11 @@ Databind:
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
+* [#58](../../jackson-modules-java8/issues/58): Should not parse `LocalDate`s from number (timestamp), or at least should have an option preventing
+* [#128](../../jackson-modules-java8/issues/128): Timestamp keys from `ZonedDateTime`
 * [#138](../../jackson-modules-java8/issues/138): Prevent deserialization of "" as `null` for `Duration`, `Instant`, `LocalTime`, `OffsetTime` and `YearMonth` in "strict" (non-lenient) mode
+* [#148](../../jackson-modules-java8/issues/148): Allow strict `LocalDate` parsing
+* Add explicit `ZoneId` serializer to force use of `ZoneId` as Type Id, and not inaccessible subtype (`ZoneRegion`): this to avoid JDK9+ Module Access problem
 
 #### [JSR-353 (JSON-P)](../../jackson-datatype-jsr353)
 
