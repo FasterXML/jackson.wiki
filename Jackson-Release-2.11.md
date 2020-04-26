@@ -154,8 +154,10 @@ Databind:
 
 #### [Kotlin](../../jackson-module-kotlin)
 
+* [#281](../../jackson-module-kotlin/issues/281): Hide singleton deserialization support behind a setting on the module, `singletonSupport` and enum `SingletonSupport`.  Defaults to pre-2.10 behavior.
 * [#284](../../jackson-module-kotlin/issues/284): Use `AnnotationIntrospector.findRenameByField()` to support "is properties"
 * [#321](../../jackson-module-kotlin/issues/321): `MissingKotlinParameterException` should extend `MismatchedInputException`
+* Add Builder for KotlinModule
 
 #### [Scala](../../jackson-module-scala)
 
