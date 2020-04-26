@@ -7,7 +7,7 @@ Branch is closed for all new releases (including micro-patches)
 
 ## Patches
 
-Beyond initial 2.5.0 (described here), following patch releases have been made or are planned:
+Beyond initial 2.5.0 (described here), following patch releases were made:
 
 * [2.5.1](Jackson-Release-2.5.1) (06-Feb-2015)
 * [2.5.2](Jackson-Release-2.5.2) (29-Mar-2015)
