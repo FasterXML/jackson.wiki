@@ -1,6 +1,10 @@
 Version 2.6.0 was released July 17th, 2015.
 It is a "minor" release following 2.5, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
+## Status
+
+Branch is closed for all new releases (including micro-patches)
+
 ## New Modules
 
 This version introduced 2 new FasterXML-maintained standard modules:
@@ -20,7 +24,7 @@ Beyond initial 2.6.0 (described here), following patch releases have been made o
 * [2.6.6](Jackson-Release-2.6.6) (05-Apr-2016)
 * [2.6.7](Jackson-Release-2.6.7) (05-Jun-2016)
 
-At this point, branch is officially closed, but there are further micro-patches of
+At this point, branch was officially closed for full releases, but there are further micro-patches of:
 
 * [Databind 2.6.7.x](Jackson-Release-2.6.7.x)
 
