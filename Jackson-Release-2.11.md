@@ -102,11 +102,14 @@ Databind:
 * [#2589](../../jackson-databind/issues/2589): `DOMDeserializer`: setExpandEntityReferences(false) may not prevent external entity expansion in all cases
 * [#2592](../../jackson-databind/issues/2592): `ObjectMapper.setSerializationInclusion()` is ignored for `JsonAnyGetter`
 * [#2608](../../jackson-databind/issues/2608): `ValueInstantiationException` when deserializing using a builder and `UNWRAP_SINGLE_VALUE_ARRAYS`
+* [#2627](../../jackson-databind/issues/2627): JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level
+* [#2632](../../jackson-databind/issues/2632): Failure to resolve generic type parameters on serialization
 * [#2636](../../jackson-databind/issues/2636): ObjectReader readValue lacks Class<T> argument
 * [#2643](../../jackson-databind/issues/2643): Change default textual serialization of `java.util.Date`/`Calendar` to include colon in timezone offset
 * [#2647](../../jackson-databind/issues/2647): Add `ObjectMapper.createParser()` and `createGenerator()` methods
 * [#2657](../../jackson-databind/issues/2657): Allow serialization of `Properties` with non-String values
 * [#2663](../../jackson-databind/issues/2663): Add new factory method for creating custom `EnumValues` to pass to `EnumDeserializer
+* [#2668](../../jackson-databind/issues/2668): `IllegalArgumentException` thrown for mismatched subclass deserialization
 * [#2693](../../jackson-databind/issues/2693): Add convenience methods for creating `List`, `Map` valued `ObjectReader`s (ObjectMapper.readerForListOf())
 
 ### Changes, data formats
