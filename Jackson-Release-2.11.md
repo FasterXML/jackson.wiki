@@ -142,6 +142,10 @@ Databind:
 * [#148](../../jackson-modules-java8/issues/148): Allow strict `LocalDate` parsing
 * Add explicit `ZoneId` serializer to force use of `ZoneId` as Type Id, and not inaccessible subtype (`ZoneRegion`): this to avoid JDK9+ Module Access problem
 
+#### [Joda)](../../jackson-datatype-joda)
+
+* [#104](../../jackson-datatype-joda/issues/104): Deserializing Interval discards timezone information
+
 #### [JSR-353 (JSON-P)](../../jackson-datatype-jsr353)
 
 * [#13](../../jackson-datatype-jsr353/issues/13): Support for `JsonPatch` and `JsonMergePatch` defined in JSON-P 1.1
