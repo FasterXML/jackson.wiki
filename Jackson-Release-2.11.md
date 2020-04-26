@@ -120,6 +120,8 @@ Databind:
 * [#7](../../jackson-dataformats-text/issues/7): Add `CsvParser.Feature.EMPTY_STRING_AS_NULL` to allow coercing empty Strings into `null` values
 * [#115](../../jackson-dataformats-text/issues/115): JsonProperty index is not honored by CsvSchema builder
 (actually fixed by `databind#2555`)
+* [#174](../../jackson-dataformats-text/issues/174): `CsvParser.Feature.SKIP_EMPTY_LINES` results in a mapping error
+* [#191](../../jackson-dataformats-text/issues/191): `ArrayIndexOutOfBoundsException` when skipping empty lines, comments
 * [#195](../../jackson-dataformats-text/issues/195): Add schema creating csv schema with View
 
 #### [Ion](../../jackson-dataformats-binary/ion)
