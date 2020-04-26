@@ -4,8 +4,10 @@ There is a longer [blog entry](https://medium.com/@cowtowncoder/jackson-2-9-feat
 
 ## Status
 
-Branch is not open for general releases and `2.9.10` will very likely be the last full patch release.
+Branch is not open for general releases and `2.9.10` was be the last full patch release.
 Some micro-patch releases have been released and will likely continue to be sporadically released.
+
+Currently branch is planned to be closed for good in June 2020.
 
 ## Patches
 
