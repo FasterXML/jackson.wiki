@@ -1,7 +1,9 @@
 Version 2.4.0 was released in June 2014.
 It is a "minor" release following 2.3, meaning that it adds new functionality but be backwards compatible with earlier 2.x releases.
 
-The last full release of the branch is expected to be `2.4.6`; it is possible that micro-releases of form `2.4.6.x` may be made to target individual critical fixes, as necessary.
+## Status
+
+Branch is closed for all new releases (including micro-patches)
 
 ### Patches
 
