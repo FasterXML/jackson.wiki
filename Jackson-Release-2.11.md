@@ -117,6 +117,11 @@ Databind:
 #### [Avro](../../jackson-dataformats-binary/avro)
 
 * [#179](../../jackson-dataformats-binary/issues/179): Add `AvroGenerator.canWriteBinaryNatively()` to support binary writes, fix `java.util.UUID` representation
+* [#195](../../jackson-dataformats-binary/issues/195): Remove dependencies upon Jackson 1.X and Avro's JacksonUtils
+
+#### [CBOR](../../jackson-dataformats-binary/cbor)
+
+* [#201](../../jackson-dataformats-binary/issues/201): `CBORGenerator.Feature.WRITE_MINIMAL_INTS` does not write most compact form for all integers
 
 #### [CSV](../../jackson-dataformats-text/csv)
 
