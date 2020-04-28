@@ -51,10 +51,21 @@ New `MapperFeature`, `BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` added (see [#2587](..
 
 This is basically a one-line addition that can force safe defaults, similar to ones that Jackson 3.0 will have by default: overridable as needed, but strict(er) by default.
 
+```
+ObjectMapper mapper = JsonMapper.builder()
+    .enable(MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES)
+    .build();
+```
+
 ### Jackson-jr support for (some of) core Jackson annotations
 
 With new `jr-annotation-support` component (`JacksonAnnotationExtension`), it is now possible use some of core Jackson annotations for changing basic property inclusion/ignoral and naming rules.
-See `jackson-jr#32` below for details.
+See `jackson-jr#32` below for details; basic usage is by registering extension like so:
+
+```
+JSON j = JSON.builder().register(JacksonAnnotationExtension.std).build();
+MyValue v = j.beanFrom(source, MyValue.class);
+```
 
 ## Significant other features of 2.11
 
