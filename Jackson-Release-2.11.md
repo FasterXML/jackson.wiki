@@ -36,8 +36,6 @@ JDK 8 is required to build all components, however, as module info inclusion plu
     * Contributed by Iurii Ignatko
 * `jackson-jr` now has one more component, `jr-annotation-support` (see issue `jackson-jr#32` below)
 
-## Planned features (work-in-progress) for 2.11
-
 ## Major features of 2.11
 
 ### Improve handling of `java.util.UUID`, binary types
