@@ -1,6 +1,6 @@
 Version 2.10 was released on April 26, 2020.
 
-This wiki page gives a list of links to all changes; there should be a blog post in near future to cover some of the changes in more detail.
+This wiki page gives a list of links to all changes (with brief descriptions); there is also [Jackson 2.11 features](https://medium.com/@cowtowncoder/jackson-2-11-features-40cdc1d2bdf3) blog post that covers some of the highlights.
 
 ## Status
 
@@ -9,6 +9,10 @@ Branch is open for new minor versions
 ## Patches
 
 -
+
+## Documentation
+
+* [Jackson 2.11 features](https://medium.com/@cowtowncoder/jackson-2-11-features-40cdc1d2bdf3)
 
 ## Changes, JDK requirements
 
