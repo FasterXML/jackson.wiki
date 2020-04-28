@@ -1,0 +1,78 @@
+Version 2.12 is under development, as of April 2020.
+
+This wiki page gives a list of links to all changes (with brief descriptions) included so far.
+
+## Status
+
+Branch is under development.
+
+## Patches
+
+-
+
+## Documentation
+
+## Changes, JDK requirements
+
+No changes planned to minimum JDK baselines for use since [2.11](Jackson-Release-2.11)
+
+JDK 8 is required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8), but runtime environment of JDK/JVM jacis needed with exception of:
+
+* `jackson-annotations`, `jackson-core`, `jackson-jr` only require JDK/JVM 6
+* Kotlin, Scala and Java 8 modules require JDK/JVM 8 or higher
+
+## Changes, behavior
+
+## New Modules, status changes
+
+## Planned features (work-in-progress) for 2.12
+
+-
+
+## Major features of 2.12
+
+## Significant other features of 2.12
+
+-----
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+#### [Streaming](../../jackson-core)
+
+#### [Databind](../../jackson-databind)
+
+### Changes, data formats
+
+#### [Avro](../../jackson-dataformats-binary/avro)
+
+#### [CBOR](../../jackson-dataformats-binary/cbor)
+
+#### [CSV](../../jackson-dataformats-text/csv)
+
+#### [Ion](../../jackson-dataformats-binary/ion)
+
+#### [YAML](../../jackson-dataformats-text/yaml)
+
+
+### Changes, datatypes
+
+#### [Java 8 date/time](../../jackson-modules-java8/datetime)
+
+#### [Joda)](../../jackson-datatype-joda)
+
+#### [JSR-353 (JSON-P)](../../jackson-datatype-jsr353)
+
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+#### [Scala](../../jackson-module-scala)
+
+### Changes, other
+
+#### [jackson-jr](../../jackson-jr)
+
