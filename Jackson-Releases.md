@@ -1,5 +1,10 @@
 ## Public releases
 
+### Under development
+
+* [3.0](Jackson-Release-3.0): under development; not expected to be released before end of 2020
+* [2.12](Jackson-Release-2.12): currently actively developed; release likely towards October 2020
+
 ### Open branches
 
 These are branches for which new releases are planned.
