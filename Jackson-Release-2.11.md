@@ -84,6 +84,8 @@ Databind:
 
 #### [Annotations](../../jackson-annotations)
 
+No changes since 2.10.
+
 #### [Streaming](../../jackson-core)
 
 * [#504](../../jackson-core/issues/504): Add a String Array write method in the Streaming API
