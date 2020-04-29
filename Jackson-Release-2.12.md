@@ -45,6 +45,8 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 #### [Databind](../../jackson-databind)
 
+* [#921](../../jackson-databind/issues/921): Deserialization Not Working Right with Generic Types and Builders
+
 ### Changes, data formats
 
 #### [Avro](../../jackson-dataformats-binary/avro)
