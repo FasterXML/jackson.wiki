@@ -57,6 +57,10 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 #### [Ion](../../jackson-dataformats-binary/ion)
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#318](../../jackson-dataformat-xml/issues/318): XMLMapper fails to deserialize null (POJO reference) from blank tag
+
 #### [YAML](../../jackson-dataformats-text/yaml)
 
 
