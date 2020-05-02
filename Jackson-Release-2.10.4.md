@@ -7,6 +7,7 @@ Following fixes will be included.
 #### [Streaming](../../jackson-core)
 
 [#605](../../jackson-core/issues/605): Handle case when system property access is restricted
+[#609](../../jackson-core/issues/609): (partial fix) `FilteringGeneratorDelegate` does not handle `writeString(Reader, int)`
 
 #### [Databind](../../jackson-databind)
 
