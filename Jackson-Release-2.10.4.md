@@ -24,6 +24,10 @@ properly after reading
 
 * [#202](../../jackson-dataformats-binary/issues/202): Parsing a protobuf message doesn't properly skip unknown fields
 
+#### [XML](../../jackson-dataformat-xml)
+
+* Upgrade Woodstox dependency to 6.2.0 (minor improvement to MSV shading)
+
 #### [YAML](../../jackson-dataformats-text)
 
 * [#182](../../jackson-dataformats-text/issues/182): Negative numbers not quoted correctly wrt `ALWAYS_QUOTE_NUMBERS_AS_STRINGS`
