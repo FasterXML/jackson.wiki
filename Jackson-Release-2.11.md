@@ -131,16 +131,16 @@ No changes since 2.10.
 
 ### Changes, data formats
 
-#### [Avro](../../jackson-dataformats-binary/avro)
+#### [Avro](../../jackson-dataformats-binary/)
 
 * [#179](../../jackson-dataformats-binary/issues/179): Add `AvroGenerator.canWriteBinaryNatively()` to support binary writes, fix `java.util.UUID` representation
 * [#195](../../jackson-dataformats-binary/issues/195): Remove dependencies upon Jackson 1.X and Avro's JacksonUtils
 
-#### [CBOR](../../jackson-dataformats-binary/cbor)
+#### [CBOR](../../jackson-dataformats-binary/)
 
 * [#201](../../jackson-dataformats-binary/issues/201): `CBORGenerator.Feature.WRITE_MINIMAL_INTS` does not write most compact form for all integers
 
-#### [CSV](../../jackson-dataformats-text/csv)
+#### [CSV](../../jackson-dataformats-text/)
 
 * [#7](../../jackson-dataformats-text/issues/7): Add `CsvParser.Feature.EMPTY_STRING_AS_NULL` to allow coercing empty Strings into `null` values
 * [#115](../../jackson-dataformats-text/issues/115): JsonProperty index is not honored by CsvSchema builder
@@ -149,7 +149,7 @@ No changes since 2.10.
 * [#191](../../jackson-dataformats-text/issues/191): `ArrayIndexOutOfBoundsException` when skipping empty lines, comments
 * [#195](../../jackson-dataformats-text/issues/195): Add schema creating csv schema with View
 
-#### [Ion](../../jackson-dataformats-binary/ion)
+#### [Ion](../../jackson-dataformats-binary/)
 
 * [#192](../../jackson-dataformats-binary/pull/192): Allow `IonObjectMapper` with class name annotation introspector to deserialize generic subtypes
 
