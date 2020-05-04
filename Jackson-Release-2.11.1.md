@@ -9,3 +9,9 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#2486](../../jackson-databind/issues/2486): Builder Deserialization with JsonCreator Value vs Array
+
+### Changes, data formats
+
+#### [YAML](../../jackson-dataformats-text/yaml)
+
+* [#51](../../jackson-dataformats-text/issues/51): `YAMLParser._locationFor()` does not use index available from `Mark`
