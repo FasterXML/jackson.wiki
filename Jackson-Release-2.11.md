@@ -8,7 +8,9 @@ Branch is open for new minor versions
 
 ## Patches
 
--
+Beyond initial 2.11.0 (described here), following patch releases have been made or are planned:
+
+* [2.11.1](Jackson-Release-2.11.1) (not yet released)
 
 ## Documentation
 
