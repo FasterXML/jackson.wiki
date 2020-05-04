@@ -153,9 +153,9 @@ No changes since 2.10.
 
 * [#192](../../jackson-dataformats-binary/pull/192): Allow `IonObjectMapper` with class name annotation introspector to deserialize generic subtypes
 
-#### [YAML](../../jackson-dataformats-text/yaml)
+#### [YAML](../../jackson-dataformats-text/)
 
-* [#180](../../jackson-dataformats-text/yaml/issues/180): YAMLGenerator serializes string with special chars unquoted when using `MINIMIZE_QUOTES` mode
+* [#180](../../jackson-dataformats-text/issues/180): YAMLGenerator serializes string with special chars unquoted when using `MINIMIZE_QUOTES` mode
 
 ### Changes, datatypes
 
