@@ -46,6 +46,8 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 #### [Databind](../../jackson-databind)
 
 * [#921](../../jackson-databind/issues/921): Deserialization Not Working Right with Generic Types and Builders
+* [#2683](../../jackson-databind/issues/2683): Explicitly fail (de)serialization of `java.time.*` types in absence of registered custom (de)serializers
+* [#2707](../../jackson-databind/issues/2707): Improve description included in by `DeserializationContext.handleUnexpectedToken()`
 
 ### Changes, data formats
 
