@@ -46,6 +46,8 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 #### [Databind](../../jackson-databind)
 
 * [#921](../../jackson-databind/issues/921): Deserialization Not Working Right with Generic Types and Builders
+* [#1886](../../jackson-databind/issues/1886): Allow use of `@JsonFormat(with=JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES)` on Class
+* [#1919](../../jackson-databind/issues/1919): Abstract class included as part of known type ids for error message
 * [#2091](../../jackson-databind/issues/2091): `ReferenceType` does not expose valid containedType
 * [#2675](../../jackson-databind/issues/2675): Support use of `Void` valued properties (`MapperFeature.ALLOW_VOID_VALUED_PROPERTIES`)
 * [#2683](../../jackson-databind/issues/2683): Explicitly fail (de)serialization of `java.time.*` types in absence of registered custom (de)serializers
