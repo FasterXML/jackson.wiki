@@ -30,10 +30,9 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Databind
 
-* [#1114](https://github.com/FasterXML/jackson-databind/issues/1114): Support `@JsonFormat` for `String`, numbers, using String.format()
-* [#1983](https://github.com/FasterXML/jackson-databind/issues/1983): Polymorphic deserialization should handle case-insensitive Type Id property name if `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES` is enabled
-* [#2482](https://github.com/FasterXML/jackson-databind/issues/2482): `JSONMappingException` `Location` column number is one line Behind the actual syntax Error
-* [#2515](https://github.com/FasterXML/jackson-databind/issues/2515): `ObjectMapper.registerSubtypes(NamedType...)` doesn't allow to register the same POJO for two different type ids
+* [#1864](https://github.com/FasterXML/jackson-databind/issues/1864): Snake case strategy should consider numerics as capital letters
+* [#2066](https://github.com/FasterXML/jackson-databind/issues/2066): Distinguish null from empty string for UUID deserialization
+* [#2215](https://github.com/FasterXML/jackson-databind/issues/2215): Support BigDecimal in StdValueInstantiator
 
 ## Datatype modules
 
@@ -49,8 +48,6 @@ But we trust our community so if you would like to help add/update/delete entrie
 * [#113](https://github.com/FasterXML/jackson-datatype-joda/issues/113): ObjectMapper.setDefaultLeniency() is causing NullPointerException in JacksonJodaDateFormat
 
 ### JSR-353 (JSON-P)
-
-* [#13](https://github.com/FasterXML/jackson-datatype-jsr353/issues/13): Support for `JsonPatch` and `JsonMergePatch` defined in JSON-P 1.1
 
 ## Dataformat Modules
 
