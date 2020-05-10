@@ -23,15 +23,28 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 ## Changes, behavior
 
-## New Modules, status changes
-
-## Planned features (work-in-progress) for 2.12
-
 -
 
-## Major features of 2.12
+## New Modules, status changes
+
+## Major features of 2.12 (implemented)
 
 ## Significant other features of 2.12
+
+-----
+
+## Planned features for 2.12
+
+### Planned features: Most Wanted by Users
+
+* `@JsonIncludedProperties` ( https://github.com/FasterXML/jackson-databind/issues/1296) (to match `@JsonIgnoreProperties`, opt-in vs opt-out)
+* Annotation-less Constructor Auto-Detection (https://github.com/FasterXML/jackson-databind/issues/1498), Single-arg creator; properties/delegating
+* Java 14 Record type support (https://github.com/FasterXML/jackson-databind/issues/2709)
+
+### Planned features: Considered important
+
+* `JsonNodeFeature`/`-Config` [JSTEP-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3): configuring reading/writing of `JsonNode`
+* `@PreSerialize` / `@PostDeserialize` method annotations (https://github.com/FasterXML/jackson-databind/issues/2045)
 
 -----
 
