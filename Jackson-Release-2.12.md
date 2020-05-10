@@ -45,6 +45,11 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 * `JsonNodeFeature`/`-Config` [JSTEP-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3): configuring reading/writing of `JsonNode`
 * `@PreSerialize` / `@PostDeserialize` method annotations (https://github.com/FasterXML/jackson-databind/issues/2045)
+* XML module bug fixes in general (was planning for 2.11 revamp but ran out of time)
+* Other format module fixes:
+    * Protobuf 3?
+    * CSV, structured?
+    * Avro, logical types?
 
 -----
 
