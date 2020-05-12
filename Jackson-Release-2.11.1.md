@@ -12,6 +12,10 @@ Following fixes will be included.
 
 ### Changes, data formats
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#393](../../jackson-dataformat-xml/issues/393): `MismatchedInputException` for nested repeating element name in `List`
+
 #### [YAML](../../jackson-dataformats-text/yaml)
 
 * [#51](../../jackson-dataformats-text/issues/51): `YAMLParser._locationFor()` does not use index available from `Mark`
