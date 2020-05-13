@@ -83,6 +83,7 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 #### [XML](../../jackson-dataformat-xml)
 
+* [#86](../../jackson-dataformat-xml/issues/86): Can not deserialize unwrapped list when `@JacksonXmlProperty` localName matches `@JacksonXmlRootElement` localName
 * [#273](../../jackson-dataformat-xml/issues/273): Input mismatch with case-insensitive properties
 * [#318](../../jackson-dataformat-xml/issues/318): `XMLMapper` fails to deserialize null (POJO reference) from blank tag
 
