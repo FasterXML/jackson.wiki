@@ -79,6 +79,8 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 #### [CSV](../../jackson-dataformats-text/csv)
 
+* [#199](../../jackson-dataformats-text/issues/199): Empty Lists can only be String-typed in CSV
+
 #### [Ion](../../jackson-dataformats-binary/ion)
 
 #### [XML](../../jackson-dataformat-xml)
