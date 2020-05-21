@@ -92,6 +92,7 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 * [#318](../../jackson-dataformat-xml/issues/318): `XMLMapper` fails to deserialize null (POJO reference) from blank tag
 * [#377](../../jackson-dataformat-xml/issues/377): `ToXmlGenerator` ignores `Base64Variant` while serializing `byte[]`
 * [#397](../../jackson-dataformat-xml/issues/397): `XmlReadContext` does not keep track of array index
+* [#403](../../jackson-dataformat-xml/issues/403): Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements
 
 #### [YAML](../../jackson-dataformats-text/yaml)
 
