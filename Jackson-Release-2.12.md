@@ -31,6 +31,9 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 ## Significant other features of 2.12
 
+* XML handling:
+    * [dataformat-xml#403](https://github.com/FasterXML/jackson-dataformat-xml/issues/403): Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements (aka "Make JsonNode work with XML")
+
 -----
 
 ## Planned features for 2.12
