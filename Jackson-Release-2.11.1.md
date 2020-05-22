@@ -21,6 +21,7 @@ Following fixes will be included.
 * [#389](../../jackson-dataformat-xml/issues/389): Exception when serializing with type via mapper.writerFor(type).write(...)
 * [#393](../../jackson-dataformat-xml/issues/393): `MismatchedInputException` for nested repeating element name in `List`
 * [#399](../../jackson-dataformat-xml/issues/399): Can not deserialize unwrapped list when `@JacksonXmlProperty` localName matches the parent's localName
+* [#404](../../jackson-dataformat-xml/issues/404): Make `@JacksonXmlElementWrapper` indicate XML property
 
 #### [YAML](../../jackson-dataformats-text/yaml)
 
