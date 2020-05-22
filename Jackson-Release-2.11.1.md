@@ -18,6 +18,7 @@ Following fixes will be included.
 * [#86](../../jackson-dataformat-xml/issues/86): Can not deserialize unwrapped list when `@JacksonXmlProperty` localName matches `@JacksonXmlRootElement` localName
 * [#294](../../jackson-dataformat-xml/issues/294): XML parser error with nested same element names
 * [#301](../../jackson-dataformat-xml/issues/301): Problem deserializing POJO with unwrapped `List`, ignorable attribute value
+* [#389](../../jackson-dataformat-xml/issues/389): Exception when serializing with type via mapper.writerFor(type).write(...)
 * [#393](../../jackson-dataformat-xml/issues/393): `MismatchedInputException` for nested repeating element name in `List`
 * [#399](../../jackson-dataformat-xml/issues/399): Can not deserialize unwrapped list when `@JacksonXmlProperty` localName matches the parent's localName
 
