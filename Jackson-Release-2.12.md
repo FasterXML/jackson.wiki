@@ -99,6 +99,7 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 * [#377](../../jackson-dataformat-xml/issues/377): `ToXmlGenerator` ignores `Base64Variant` while serializing `byte[]`
 * [#397](../../jackson-dataformat-xml/issues/397): `XmlReadContext` does not keep track of array index
 * [#403](../../jackson-dataformat-xml/issues/403): Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements
+* [#405](../../jackson-dataformat-xml/issues/405): Mixed content not exposed through `FromXmlParser`, lost by `JsonNode`
 
 #### [YAML](../../jackson-dataformats-text/yaml)
 
