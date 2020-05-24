@@ -26,3 +26,9 @@ Following fixes will be included.
 #### [YAML](../../jackson-dataformats-text/yaml)
 
 * [#51](../../jackson-dataformats-text/issues/51): `YAMLParser._locationFor()` does not use index available from `Mark`
+
+### Changes, other modules
+
+#### Afterburner
+
+* [#97](../../jackson-modules-base/issues/97): (partial fix) Afterburner breaks serialization of ObjectMapper 
