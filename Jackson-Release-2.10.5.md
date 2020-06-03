@@ -15,3 +15,9 @@ Following fixes will be included.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#395](../../jackson-dataformat-xml/issues/395): Namespace repairing generates xmlns definitions for xml: prefix (which is implicit)
+
+### Changes, datatypes
+
+#### [JSR-353](../../jackson-datatype-jsr353)
+
+* [#18](../../jackson-datatype-jsr353/issues/18): Deserialization of `JsonObject` from `null` broken since 2.10.4
