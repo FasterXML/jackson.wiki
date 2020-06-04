@@ -26,7 +26,7 @@ Following fixes will be included.
 #### [YAML](../../jackson-dataformats-text/yaml)
 
 * [#51](../../jackson-dataformats-text/issues/51): `YAMLParser._locationFor()` does not use index available from `Mark`
-* [#201](../../jackson-dataformats-text/issues/201): Improve `MINIMIZE_QUOTES` handling to avoid quoting for some use of `#` and `:`
+* [#201](../../jackson-dataformats-text/issues/201): Improve `MINIMIZE_QUOTES` handling to avoid quoting for some uses of `#` and `:`
 
 ### Changes, other modules
 
