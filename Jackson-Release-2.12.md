@@ -23,7 +23,15 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 ## Changes, behavior
 
--
+### XML module
+
+* Default for `FromXmlParser.Feature.EMPTY_ELEMENT_AS_NULL` changed from `true` (2.9 - 2.11) to `false`, so that no automatic coercion done from empty elements like `<empty/>` into `null`
+   * see [jackson-dataformat-xml#411](jackson-dataformat-xml#411](https://github.com/FasterXML/jackson-dataformat-xml/issues/411)
+
+### JSR-353
+
+* Input `null` value will be deserialized as `JsonValue.NULL`
+    * see [datatypes-misc#2](https://github.com/FasterXML/jackson-datatypes-misc/issues/2)
 
 ## New Modules, status changes
 
