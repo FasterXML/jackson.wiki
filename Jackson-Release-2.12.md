@@ -102,12 +102,16 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 #### [XML](../../jackson-dataformat-xml)
 
 * [#205](../../jackson-dataformat-xml/issues/205): `XmlMapper`/`UntypedObjectDeserializer` swallows duplicated elements in XML documents
+* [#226](../../jackson-dataformat-xml/issues/226): XML to JSON - IOException when parsing XML with XMLMapper
+* [#262](../../jackson-dataformat-xml/issues/262): Make `ToXmlGenerator` non-final
 * [#273](../../jackson-dataformat-xml/issues/273): Input mismatch with case-insensitive properties
 * [#318](../../jackson-dataformat-xml/issues/318): `XMLMapper` fails to deserialize null (POJO reference) from blank tag
+* [#319](../../jackson-dataformat-xml/issues/319): Empty root tag into `List` deserialization bug
 * [#377](../../jackson-dataformat-xml/issues/377): `ToXmlGenerator` ignores `Base64Variant` while serializing `byte[]`
 * [#397](../../jackson-dataformat-xml/issues/397): `XmlReadContext` does not keep track of array index
 * [#403](../../jackson-dataformat-xml/issues/403): Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements
 * [#405](../../jackson-dataformat-xml/issues/405): Mixed content not exposed through `FromXmlParser`, lost by `JsonNode`
+* [#411](../../jackson-dataformat-xml/issues/411): Change default setting of `FromXmlParser.Feature.EMPTY_ELEMENT_AS_NULL` from `true` to `false`
 
 #### [YAML](../../jackson-dataformats-text/yaml)
 
