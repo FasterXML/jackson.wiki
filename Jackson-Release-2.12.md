@@ -105,9 +105,11 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 * [#226](../../jackson-dataformat-xml/issues/226): XML to JSON - IOException when parsing XML with XMLMapper
 * [#262](../../jackson-dataformat-xml/issues/262): Make `ToXmlGenerator` non-final
 * [#273](../../jackson-dataformat-xml/issues/273): Input mismatch with case-insensitive properties
+* [#314](../../jackson-dataformat-xml/issues/314): Jackson gets confused by parent list element
 * [#318](../../jackson-dataformat-xml/issues/318): `XMLMapper` fails to deserialize null (POJO reference) from blank tag
 * [#319](../../jackson-dataformat-xml/issues/319): Empty root tag into `List` deserialization bug
 * [#377](../../jackson-dataformat-xml/issues/377): `ToXmlGenerator` ignores `Base64Variant` while serializing `byte[]`
+* [#390](../../jackson-dataformat-xml/issues/390): Unexpected attribute at string fields causes extra objects to be created in parent list
 * [#397](../../jackson-dataformat-xml/issues/397): `XmlReadContext` does not keep track of array index
 * [#403](../../jackson-dataformat-xml/issues/403): Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements
 * [#405](../../jackson-dataformat-xml/issues/405): Mixed content not exposed through `FromXmlParser`, lost by `JsonNode`
