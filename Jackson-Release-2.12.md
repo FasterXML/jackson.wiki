@@ -101,8 +101,11 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 #### [XML](../../jackson-dataformat-xml)
 
+* [#124](../../jackson-dataformat-xml/issues/124): Deserialization if an empty list (with empty XML tag) results in `null`
 * [#205](../../jackson-dataformat-xml/issues/205): `XmlMapper`/`UntypedObjectDeserializer` swallows duplicated elements in XML documents
 * [#226](../../jackson-dataformat-xml/issues/226): XML to JSON - IOException when parsing XML with XMLMapper
+* [#252](../../jackson-dataformat-xml/issues/252): Empty (or self-closing) Element representing `List` is incorrectly deserialized as null, not Empty List
+* [#257](../../jackson-dataformat-xml/issues/257): Deserialization fails of lists containing elements with `xml:space` attribute
 * [#262](../../jackson-dataformat-xml/issues/262): Make `ToXmlGenerator` non-final
 * [#273](../../jackson-dataformat-xml/issues/273): Input mismatch with case-insensitive properties
 * [#314](../../jackson-dataformat-xml/issues/314): Jackson gets confused by parent list element
