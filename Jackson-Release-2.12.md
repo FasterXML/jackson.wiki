@@ -39,8 +39,22 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 ### `CoercionConfig` system
 
-[#2113](../../jackson-databind/issues/2113) adds `CoercionConfig` system which allows indicating which of 4 `CoercionActions`
+[#2113](../../jackson-databind/issues/2113) adds `CoercionConfig` system which allows indicating which of 4 `CoercionActions` to take for given input shape, target type:
 
+* `Fail`: not allowed, throw exception
+* `AsNull`: allow, coerce to `null` (although may be further mapped via other mechanisms)
+* `AsEmpty`: allow, coerce to "empty" value of type (empty `Collection`, POJO with no properties set)
+* `TryConvert`: allow if there is logical conversion (for example String "123" can be parsed, converted to `int` value `123`)
+
+Input shapes are defined with `CoercionInputShape` enum which roughly corresponds to `JsonToken` values, but also has 3 logical types for "empty" String, Array and Object as special cases.
+
+Target type is specific both by concrete (specific type), `Class` and new `LogicalType` that has a smaller set of values.
+
+This feature allows defining coercion rules like:
+
+* Let empty String value become POJO similar to being deserialized from `{ }` JSON Input (especially useful for XML)
+* Let empty String value become `null` for specified type(s)
+* Prevent coercion from JSON Numbers into Java `boolean`s (by default non-zero JSON Integers map to Boolean values as `true`)
 
 ## Significant other features of 2.12
 
