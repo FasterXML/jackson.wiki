@@ -37,6 +37,11 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 ## Major features of 2.12 (implemented)
 
+### `CoercionConfig` system
+
+[#2113](../../jackson-databind/issues/2113) adds `CoercionConfig` system which allows indicating which of 4 `CoercionActions`
+
+
 ## Significant other features of 2.12
 
 * XML handling:
@@ -78,6 +83,7 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 * [#1886](../../jackson-databind/issues/1886): Allow use of `@JsonFormat(with=JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES)` on Class
 * [#1919](../../jackson-databind/issues/1919): Abstract class included as part of known type ids for error message
 * [#2091](../../jackson-databind/issues/2091): `ReferenceType` does not expose valid containedType
+* [#2113](../../jackson-databind/issues/2113): : Add `CoercionConfig[s]` mechanism for configuring allowed coercions
 * [#2118](../../jackson-databind/issues/2118): `JsonProperty.Access.READ_ONLY` does not work with "getter-as-setter" `Collection`s
 * [#2283](../../jackson-databind/issues/2283): `JsonProperty.Access.READ_ONLY` fails with collections when a property name is specified
 * [#2675](../../jackson-databind/issues/2675): Support use of `Void` valued properties (`MapperFeature.ALLOW_VOID_VALUED_PROPERTIES`)
