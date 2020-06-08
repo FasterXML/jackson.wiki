@@ -39,7 +39,7 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 ### `CoercionConfig` system
 
-[#2113](../../jackson-databind/issues/2113) adds `CoercionConfig` system which allows indicating which of 4 `CoercionActions` to take for given input shape, target type:
+[#2113](../../jackson-databind/issues/2113) adds `CoercionConfig` system which allows indicating which of 4 `CoercionAction`s to take for given input shape, target type:
 
 * `Fail`: not allowed, throw exception
 * `AsNull`: allow, coerce to `null` (although may be further mapped via other mechanisms)
@@ -49,6 +49,12 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 Input shapes are defined with `CoercionInputShape` enum which roughly corresponds to `JsonToken` values, but also has 3 logical types for "empty" String, Array and Object as special cases.
 
 Target type is specific both by concrete (specific type), `Class` and new `LogicalType` that has a smaller set of values.
+
+Rules can be targeted at 3 levels:
+
+1. For specific concrete type (`Class`), input shape
+2. For logical type (like `LogicalType.Boolean`) -- covers `boolean`, `Boolean`, elements in `boolean[]`, `AtomicBoolean` -- and input shape
+3. Default action for coercions from input shape, used if no per-type (concrete or logical) specified -- most commonly used for input shape of `EmptyString`
 
 This feature allows defining coercion rules like:
 
