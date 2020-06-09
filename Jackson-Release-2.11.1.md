@@ -33,3 +33,9 @@ Following fixes will be included.
 #### Afterburner
 
 * [#97](../../jackson-modules-base/issues/97): (partial fix) Afterburner breaks serialization of ObjectMapper 
+
+### Changes, other
+
+#### [jackson-jr](../../jackson-jr)
+
+* [#72](../../jackson-jr/issues/72): Duplicate classes from `com.fasterxml.jackson.jr.ob` and `com.fasterxml.jackson.jr.type` in 2.11.0
