@@ -151,6 +151,8 @@ This feature allows defining coercion rules like:
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
+* [#166](../../jackson-modules-java8/issues/166): Cannot deserialize `OffsetDateTime.MIN` or `OffsetDateTime.MAX` with `ADJUST_DATES_TO_CONTEXT_TIME_ZONE` enabled
+
 #### [Joda)](../../jackson-datatype-joda)
 
 #### [JSR-353 (JSON-P)](../../jackson-datatype-jsr353)
