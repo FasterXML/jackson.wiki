@@ -161,6 +161,8 @@ This feature allows defining coercion rules like:
 
 #### [Scala](../../jackson-module-scala)
 
+* [#449](../../jackson-module-scala/issues/449): Remove `jackson-module-paranamer` dependency. Scala 2.10 and 2.11 releases use Paranamer directly still. Scala 2.12 and 2.13 releases no longer use Paranamer.
+
 ### Changes, other
 
 #### [jackson-jr](../../jackson-jr)
