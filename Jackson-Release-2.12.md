@@ -83,7 +83,7 @@ This feature allows defining coercion rules like:
 * `@PreSerialize` / `@PostDeserialize` method annotations (https://github.com/FasterXML/jackson-databind/issues/2045)
 * XML module bug fixes in general (was planning for 2.11 revamp but ran out of time)
 * Other format module fixes:
-    * Protobuf 3?
+    * Protobuf: proto3, use of [Wire/schema](https://github.com/square/wire/tree/master/wire-library/wire-schema) for protoc parsing
     * CSV, structured?
     * Avro, logical types?
 
