@@ -10,6 +10,7 @@ Following fixes will be included.
 
 * [#2486](../../jackson-databind/issues/2486): Builder Deserialization with JsonCreator Value vs Array
 * [#2725](../../jackson-databind/issues/2725): JsonCreator on static method in Enum and Enum used as key in map fails randomly
+* [#2755](../../jackson-databind/issues/2755): `StdSubtypeResolver` is not thread safe (possibly due to copy not being made with `ObjectMapper.copy()`)
 
 ### Changes, data formats
 
