@@ -65,11 +65,10 @@ Following micro-patches have been or will be released:
     * [#2680](../../jackson-databind/issues/2680): Block one more gadget type (spring-jpa, CVE-2020-11619)
     * [#2682](../../jackson-databind/issues/2682): Block one more gadget type (commons-jelly, CVE-2020-11620)
 * `jackson-databind` `2.9.10.5` (not yet released) -- with `jackson-bom` version [to be added]
-    * [#2688](../../jackson-databind/issues/2688): Block one more gadget type
-    * [#2698](../../jackson-databind/issues/2698): Block one more gadget type
-    * [#2704](../../jackson-databind/issues/2704): Block one more gadget type
-    * [#2765](../../jackson-databind/issues/2765): Block one more gadget type
-
+    * [#2688](../../jackson-databind/issues/2688): Block one more gadget type (apache-drill, CVE-2020-14060)
+    * [#2698](../../jackson-databind/issues/2698): Block one more gadget type (weblogic/oracle-aqjms, CVE-2020-14061)
+    * [#2704](../../jackson-databind/issues/2704): Block one more gadget type (jaxp-ri, CVE-2020-14062)
+    * [#2765](../../jackson-databind/issues/2765): Block one more gadget type (org.jsecurity, CVE-2020-14195)
 -----
 
 ## Changes, compatibility
