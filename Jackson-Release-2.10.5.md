@@ -12,6 +12,14 @@ Following fixes will be included.
 
 ### Changes, data formats
 
+#### [Avro](../jackson-dataformats-binary)
+
+* [#211](../jackson-dataformats-binary/issues/211): Fix schema evolution involving maps of non-scalar
+
+#### [Ion](../jackson-dataformats-binary)
+
+* [#204](../jackson-dataformats-binary/issues/204): Add `IonFactory.getIonSystem()` accessor
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#395](../../jackson-dataformat-xml/issues/395): Namespace repairing generates xmlns definitions for xml: prefix (which is implicit)
