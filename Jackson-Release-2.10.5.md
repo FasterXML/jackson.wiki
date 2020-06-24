@@ -23,6 +23,7 @@ Following fixes will be included.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#395](../../jackson-dataformat-xml/issues/395): Namespace repairing generates xmlns definitions for xml: prefix (which is implicit)
+* [#413](../../jackson-dataformat-xml/issues/413): Null String field serialization through ToXmlGenerator causes NullPointerException
 
 ### Changes, datatypes
 
