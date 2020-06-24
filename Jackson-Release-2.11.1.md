@@ -12,6 +12,7 @@ Following fixes will be included.
 * [#2725](../../jackson-databind/issues/2725): JsonCreator on static method in Enum and Enum used as key in map fails randomly
 * [#2755](../../jackson-databind/issues/2755): `StdSubtypeResolver` is not thread safe (possibly due to copy not being made with `ObjectMapper.copy()`)
 * [#2757](../../jackson-databind/issues/2757): "Conflicting setter definitions for property" exception for `Map` subtype during deserialization
+* [#2758](../../jackson-databind/issues/2758): Fail to deserialize local Records
 * [#2759](../../jackson-databind/issues/2759): Rearranging of props when property-based generator is in use leads to incorrect output
 * [#2767](../../jackson-databind/issues/2767): `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS` don't support `Map` type field
 * [#2770](../../jackson-databind/issues/2770): JsonParser from MismatchedInputException cannot getText() for floating-point value
