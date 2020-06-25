@@ -100,6 +100,7 @@ This feature allows defining coercion rules like:
 #### [Databind](../../jackson-databind)
 
 * [#921](../../jackson-databind/issues/921): Deserialization Not Working Right with Generic Types and Builders
+* [#1852](../../jackson-databind/issues/1852): Allow case insensitive deserialization of String value into `boolean`/`Boolean` (esp for Excel)
 * [#1886](../../jackson-databind/issues/1886): Allow use of `@JsonFormat(with=JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES)` on Class
 * [#1919](../../jackson-databind/issues/1919): Abstract class included as part of known type ids for error message
 * [#2091](../../jackson-databind/issues/2091): `ReferenceType` does not expose valid containedType
