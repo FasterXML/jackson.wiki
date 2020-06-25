@@ -25,6 +25,10 @@ Following fixes will be included.
 * [#395](../../jackson-dataformat-xml/issues/395): Namespace repairing generates xmlns definitions for xml: prefix (which is implicit)
 * [#413](../../jackson-dataformat-xml/issues/413): Null String field serialization through ToXmlGenerator causes NullPointerException
 
+#### [YAML](../../jackson-dataformats-text)
+
+* [#146](../../jackson-dataformats-text/issues/146): Jackson can't handle underscores in numbers
+
 ### Changes, datatypes
 
 #### [JSR-353](../../jackson-datatype-jsr353)
