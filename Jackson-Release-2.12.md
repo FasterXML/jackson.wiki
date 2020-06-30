@@ -132,6 +132,8 @@ This feature allows defining coercion rules like:
 * [#205](../../jackson-dataformat-xml/issues/205): `XmlMapper`/`UntypedObjectDeserializer` swallows duplicated elements in XML documents
 * [#226](../../jackson-dataformat-xml/issues/226): XML to JSON - IOException when parsing XML with XMLMapper
 * [#252](../../jackson-dataformat-xml/issues/252): Empty (or self-closing) Element representing `List` is incorrectly deserialized as null, not Empty List
+* [#254](../../jackson-dataformat-xml/issues/254): No String-argument constructor/factory method to deserialize from
+String value when it is a Integer
 * [#257](../../jackson-dataformat-xml/issues/257): Deserialization fails of lists containing elements with `xml:space` attribute
 * [#262](../../jackson-dataformat-xml/issues/262): Make `ToXmlGenerator` non-final
 * [#273](../../jackson-dataformat-xml/issues/273): Input mismatch with case-insensitive properties
