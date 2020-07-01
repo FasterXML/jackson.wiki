@@ -14,12 +14,14 @@ Branch is under development.
 
 ## Changes, JDK requirements
 
-No changes planned to minimum JDK baselines for use since [2.11](Jackson-Release-2.11)
+JDK baseline for use since [2.11](Jackson-Release-2.11) is retained with following exceptions:
 
-JDK 8 is required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8), but runtime environment of JDK/JVM jacis needed with exception of:
+1. `Ion` dataformat module (part of `jackson-dataformats-binary`) now requires Java 8 due to new optional `IonJavaTimeModule`
+
+JDK 8 is required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8), but minimum runtime version is JDK/JVM 7 with following exceptions:
 
 * `jackson-annotations`, `jackson-core`, `jackson-jr` only require JDK/JVM 6
-* Kotlin, Scala and Java 8 modules require JDK/JVM 8 or higher
+* Kotlin, Scala, Java 8 and Ion dataformat modules require JDK/JVM 8 or higher
 
 ## Changes, behavior
 
@@ -127,6 +129,7 @@ This feature allows defining coercion rules like:
 #### [Ion](../../jackson-dataformats-binary)
 
 * [#212](../../jackson-dataformats-binary/212): Optimize `IonParser.getNumberType()` using `IonReader.getIntegerSize()`
+* [#213](../../jackson-dataformats-binary/213): Add support to (de)serialize Ion timestamps to/from `java.time` classes
 
 #### [XML](../../jackson-dataformat-xml)
 
