@@ -66,8 +66,13 @@ This feature allows defining coercion rules like:
 
 ## Significant other features of 2.12
 
-* XML handling:
-    * [dataformat-xml#403](https://github.com/FasterXML/jackson-dataformat-xml/issues/403): Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements (aka "Make JsonNode work with XML")
+### XML handling
+
+* [dataformat-xml#403](https://github.com/FasterXML/jackson-dataformat-xml/issues/403): Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements (aka "Make JsonNode work with XML")
+
+### Ion 
+
+* [dataformats-binary#213](../../jackson-dataformats-binary/213): There is new optional `IonJavaTimeModule` that allows use of native Ion datatypes with Java 8 Date/Time types (JSR-310)
 
 -----
 
@@ -129,7 +134,7 @@ This feature allows defining coercion rules like:
 #### [Ion](../../jackson-dataformats-binary)
 
 * [#212](../../jackson-dataformats-binary/212): Optimize `IonParser.getNumberType()` using `IonReader.getIntegerSize()`
-* [#213](../../jackson-dataformats-binary/213): Add support to (de)serialize Ion timestamps to/from `java.time` classes
+* [#213]: Add support to (de)serialize Ion timestamps to/from `java.time` classes
 
 #### [XML](../../jackson-dataformat-xml)
 
