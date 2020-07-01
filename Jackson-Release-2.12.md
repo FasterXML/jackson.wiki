@@ -124,7 +124,9 @@ This feature allows defining coercion rules like:
 
 * [#199](../../jackson-dataformats-text/issues/199): Empty Lists can only be String-typed in CSV
 
-#### [Ion](../../jackson-dataformats-binary/ion)
+#### [Ion](../../jackson-dataformats-binary)
+
+* [#212](../../jackson-dataformats-binary/212): Optimize `IonParser.getNumberType()` using `IonReader.getIntegerSize()`
 
 #### [XML](../../jackson-dataformat-xml)
 
