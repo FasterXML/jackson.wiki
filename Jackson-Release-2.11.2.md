@@ -7,3 +7,5 @@ Following fixes will be included.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+* [#2783](../../jackson-databind/issues/2783): Parser/Generator features not set when using `ObjectMapper.createParser()`, `createGenerator()`
