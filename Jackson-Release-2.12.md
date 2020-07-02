@@ -152,6 +152,7 @@ String value when it is a Integer
 * [#314](../../jackson-dataformat-xml/issues/314): Jackson gets confused by parent list element
 * [#318](../../jackson-dataformat-xml/issues/318): `XMLMapper` fails to deserialize null (POJO reference) from blank tag
 * [#319](../../jackson-dataformat-xml/issues/319): Empty root tag into `List` deserialization bug
+* [#374](../../jackson-dataformat-xml/issues/374): Deserialization fails with `XmlMapper` and `DeserializationFeature.UNWRAP_ROOT_VALUE`
 * [#377](../../jackson-dataformat-xml/issues/377): `ToXmlGenerator` ignores `Base64Variant` while serializing `byte[]`
 * [#390](../../jackson-dataformat-xml/issues/390): Unexpected attribute at string fields causes extra objects to be created in parent list
 * [#397](../../jackson-dataformat-xml/issues/397): `XmlReadContext` does not keep track of array index
