@@ -9,3 +9,4 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#2783](../../jackson-databind/issues/2783): Parser/Generator features not set when using `ObjectMapper.createParser()`, `createGenerator()`
+* [#2785](../../jackson-databind/issues/2785): Polymorphic subtypes not registering on copied ObjectMapper (2.11.1)
