@@ -31,6 +31,10 @@ Following fixes will be included.
 
 ### Changes, datatypes
 
+#### [Collections](../../jackson-datatypes-collections)
+
+* [#67](../../jackson-datatypes-collections/issues/67): (guava) Guava collection deserialization failure with `Nulls.AS_EMPTY`
+
 #### [JSR-353](../../jackson-datatype-jsr353)
 
 * [#18](../../jackson-datatype-jsr353/issues/18): Deserialization of `JsonObject` from `null` broken since 2.10.4
