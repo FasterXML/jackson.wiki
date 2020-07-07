@@ -38,3 +38,8 @@ Following fixes will be included.
 #### [JSR-353](../../jackson-datatype-jsr353)
 
 * [#18](../../jackson-datatype-jsr353/issues/18): Deserialization of `JsonObject` from `null` broken since 2.10.4
+
+### Changes, jackson-jr
+
+* [#73](../../jackson-jr/issues/73): Allow for reading `null` fields when reading simple objects
+
