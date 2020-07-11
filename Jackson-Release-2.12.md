@@ -69,6 +69,8 @@ This feature allows defining coercion rules like:
 ### XML handling
 
 * [dataformat-xml#403](https://github.com/FasterXML/jackson-dataformat-xml/issues/403): Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements (aka "Make JsonNode work with XML")
+* Fully support root values, including scalar types
+* Support deserialization of scalars even for elements that contain additional attributes
 
 ### Ion 
 
