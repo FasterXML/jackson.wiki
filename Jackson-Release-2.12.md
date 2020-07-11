@@ -104,6 +104,13 @@ This feature allows defining coercion rules like:
 
 #### [Streaming](../../jackson-core)
 
+* [#618](../../jackson-core/issues/618): Publish Gradle Module Metadata
+* [#619](../../jackson-core/issues/619): Add `StreamReadCapability` for further format-based/format-agnostic handling improvements
+* [#627](../../jackson-core/issues/627): Add `JsonParser.isExpectedNumberIntToken()` convenience method
+* [#630](../../jackson-core/issues/630): Add `StreamWriteCapability` for further format-based/format-agnostic
+handling improvements
+* [#631](../../jackson-core/issues/631): Add `JsonParser.getNumberValueExact()` to allow precision-retaining buffering
+
 #### [Databind](../../jackson-databind)
 
 * [#921](../../jackson-databind/issues/921): Deserialization Not Working Right with Generic Types and Builders
@@ -165,6 +172,11 @@ String value when it is a Integer
 
 
 ### Changes, datatypes
+
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#136](../../jackson-datatype-hibernate/issues/136): Add feature `WRAP_IDENTIFIER_IN_OBJECT` to allow disabling of wrapping
+  of "id" attribute
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
