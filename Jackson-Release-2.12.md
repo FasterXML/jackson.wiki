@@ -186,6 +186,9 @@ String value when it is a Integer
 
 #### [Joda)](../../jackson-datatype-joda)
 
+* [#116](../../jackson-datatype-joda/issues/116): Improve schema support for DateTimeZone type
+* [#117](../../jackson-datatype-joda/issues/117): Timestamp deserialization not working for CSV, Properties or XML
+
 #### [JSR-353 (JSON-P)](../../jackson-datatype-jsr353)
 
 ### Changes, JVM Languages
