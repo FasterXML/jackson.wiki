@@ -10,6 +10,8 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind)
 
+* [#2787](../../jackson-databind/issues/2787): (partial fix): NPE after add mixin for enum
+
 ### Changes, data formats
 
 #### [Avro](../jackson-dataformats-binary)
