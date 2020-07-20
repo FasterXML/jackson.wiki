@@ -18,3 +18,9 @@ Following fixes will be included.
 #### [Hibernate](../../jackson-datatype-hibernate)
 
 * [#97](../../jackson-datatype-hibernate/issues/97): `@JsonUnwrapped` fails for HibernateProxy instances
+
+### Changes, other
+
+#### [jackson-jr](../../jackson-jr)
+
+* [#71](../../jackson-jr/issues/71): jackson-jr-stree-2.11.1.jar is missing util package classes
