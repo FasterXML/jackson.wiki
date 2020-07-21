@@ -18,6 +18,10 @@ Following fixes will be included.
 
 * [#211](../jackson-dataformats-binary/issues/211): Fix schema evolution involving maps of non-scalar
 
+#### [CSV](../../jackson-dataformats-text)
+
+* [#204](../../jackson-dataformats-text/issues/204): `CsvParser.Feature.ALLOW_TRAILING_COMMA` doesn't work with header columns
+
 #### [Ion](../jackson-dataformats-binary)
 
 * [#204](../jackson-dataformats-binary/issues/204): Add `IonFactory.getIonSystem()` accessor
