@@ -69,6 +69,9 @@ Following micro-patches have been or will be released:
     * [#2698](../../jackson-databind/issues/2698): Block one more gadget type (weblogic/oracle-aqjms, CVE-2020-14061)
     * [#2704](../../jackson-databind/issues/2704): Block one more gadget type (jaxp-ri, CVE-2020-14062)
     * [#2765](../../jackson-databind/issues/2765): Block one more gadget type (org.jsecurity, CVE-2020-14195)
+* `jackson-databind` `2.9.10.6` (not yet released):
+    * [#2798](../../jackson-databind/issues/2798): Block one more gadget type
+
 -----
 
 ## Changes, compatibility
