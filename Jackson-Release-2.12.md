@@ -64,13 +64,29 @@ This feature allows defining coercion rules like:
 * Let empty String value become `null` for specified type(s)
 * Prevent coercion from JSON Numbers into Java `boolean`s (by default non-zero JSON Integers map to Boolean values as `true`)
 
+### `@JsonIncludeProperties`
+
+See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) for now.
+
+[TO BE EXPLAINED IN DETAIL]
+
+### XML handling improvements
+
+* Support for "Arrays" with Tree Model, `JsonNode`, "untyped"/`List`/`Map` (nominal `java.lang.Object`)
+    * [dataformat-xml#205](https://github.com/FasterXML/jackson-dataformat-xml/issues/205):  `XmlMapper`/`UntypedObjectDeserializer` swallows duplicated elements in
+    * [dataformat-xml#403](https://github.com/FasterXML/jackson-dataformat-xml/issues/403): Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements (aka "Make JsonNode work with XML")
+* Basic support for "Mixed Content" (element(s) AND text for given XML element)
+    * [dataformat-xml#405](https://github.com/FasterXML/jackson-dataformat-xml/issues/405): Mixed content not exposed through `FromXmlParser`, lost by `JsonNode`
+    * As with array support, usable via `JsonNode` and "untyped" (`Map`/`List`/`Object`)
+    * Does not retain full ordering so further work needed for 100% high fidelity mapping
+* Fully support root values, including scalar types
+    * [dataformat-xml#121](https://github.com/FasterXML/jackson-dataformat-xml/issues/121): `XmlMapper` not deserializing root-level Enums
+    * [dataformat-xml#254](https://github.com/FasterXML/jackson-dataformat-xml/issues/254): No String-argument constructor/factory method to deserialize from String value when it is a Integer
+    * [dataformat-xml#412](https://github.com/FasterXML/jackson-dataformat-xml/issues/412): Coercion from element-with-attribute-and-text only works for `String`, not other scalar types
+* Support deserialization of scalars even for elements that contain additional attributes
+
 ## Significant other features of 2.12
 
-### XML handling
-
-* [dataformat-xml#403](https://github.com/FasterXML/jackson-dataformat-xml/issues/403): Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements (aka "Make JsonNode work with XML")
-* Fully support root values, including scalar types
-* Support deserialization of scalars even for elements that contain additional attributes
 
 ### Ion 
 
@@ -82,7 +98,6 @@ This feature allows defining coercion rules like:
 
 ### Planned features: Most Wanted by Users
 
-* `@JsonIncludedProperties` ( https://github.com/FasterXML/jackson-databind/issues/1296) (to match `@JsonIgnoreProperties`, opt-in vs opt-out)
 * Annotation-less Constructor Auto-Detection (https://github.com/FasterXML/jackson-databind/issues/1498), Single-arg creator; properties/delegating
 * Java 14 Record type support (https://github.com/FasterXML/jackson-databind/issues/2709)
 
@@ -90,7 +105,6 @@ This feature allows defining coercion rules like:
 
 * `JsonNodeFeature`/`-Config` [JSTEP-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3): configuring reading/writing of `JsonNode`
 * `@PreSerialize` / `@PostDeserialize` method annotations (https://github.com/FasterXML/jackson-databind/issues/2045)
-* XML module bug fixes in general (was planning for 2.11 revamp but ran out of time)
 * Other format module fixes:
     * Protobuf: proto3, use of [Wire/schema](https://github.com/square/wire/tree/master/wire-library/wire-schema) for protoc parsing
     * CSV, structured?
