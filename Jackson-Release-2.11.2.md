@@ -13,6 +13,12 @@ Following fixes will be included.
 * [#2789](../../jackson-databind/issues/2789): Failure to read `AnnotatedField` value in Jackson 2.11
 * [#2796](../../jackson-databind/issues/2796): `TypeFactory.constructType()` does not take `TypeBindings` correctly
 
+### Changes, data formats
+
+#### [Avro](../../jackson-dataformats-binary/)
+
+* [#216](../../jackson-dataformats-binary/issues/216): Avro null deserialization
+
 ### Changes, datatypes
 
 #### [Hibernate](../../jackson-datatype-hibernate)
