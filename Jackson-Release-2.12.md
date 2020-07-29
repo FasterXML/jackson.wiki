@@ -144,6 +144,7 @@ handling improvements
 * [#2719](../../jackson-databind/issues/2719): `FAIL_ON_IGNORED_PROPERTIES` does not throw on `READONLY` properties with an explicit name
 * [#2732](../../jackson-databind/issues/2732): Allow `JsonNode` auto-convert into `ArrayNode` if duplicates found (for XML)
 * [#2733](../../jackson-databind/issues/2733): Allow values of "untyped" auto-convert into `List` if duplicates found (for XML)
+* [#2805](../../jackson-databind/issues/2805): Remove `JsonProcessingException` from `ObjectMapper.treeToValue()`
 
 ### Changes, data formats
 
