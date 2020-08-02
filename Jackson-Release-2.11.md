@@ -11,7 +11,8 @@ Branch is open for new minor versions
 Beyond initial 2.11.0 (described here), following patch releases have been made or are planned:
 
 * [2.11.1](Jackson-Release-2.11.1) (25-Jun-2020)
-* [2.11.2](Jackson-Release-2.11.2) (not yet released)
+* [2.11.2](Jackson-Release-2.11.2) (being released on 02-Aug-2020)
+* [2.11.3](Jackson-Release-2.11.2) (not yet released)
 
 ## Documentation
 
