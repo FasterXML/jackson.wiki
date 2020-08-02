@@ -1,6 +1,6 @@
-Patch version of [2.11](Jackson-Release-2.11), not yet released (June 2020).
+Patch version of [2.11](Jackson-Release-2.11), being released on 02-Aug-2020.
 
-Following fixes will be included.
+Following fixes are be included.
 
 ### Changes, core
 
