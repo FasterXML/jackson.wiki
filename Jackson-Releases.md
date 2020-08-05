@@ -12,6 +12,7 @@ These are branches for which new releases are planned.
 * [2.11](Jackson-Release-2.11): open branch: supported with full patch sets
 * [2.10](Jackson-Release-2.10): open branch, but likely will move to maintenance mode after `2.10.5`
 * [2.9](Jackson-Release-2.9): maintenance branch: only micro-patches for urgent security issues
+    * To be closed by September 2020 (most components) / December 2020 (`jackson-core`, `jackson-databind`)
 
 ### Closed branches
 
