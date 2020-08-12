@@ -7,3 +7,5 @@ Following fixes will be included.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+* [#2815](../../jackson-databind/issues/2815): Add `JsonFormat.Shape` awareness for UUID serialization (`UUIDSerializer`)
