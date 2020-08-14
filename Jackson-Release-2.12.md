@@ -118,6 +118,11 @@ See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) f
 
 #### [Annotations](../../jackson-annotations)
 
+* [#175](../../jackson-annotations/pull/171): `JsonSubType.Type` should accept array of names
+* [#175](../../jackson-annotations/pull/173): Jackson version alignment with Gradle 6
+* [#175](../../jackson-annotations/pull/174): Add `@JsonIncludeProperties`
+* [#175](../../jackson-annotations/pull/175): Add `@JsonTypeInfo(use=DEDUCTION)`
+
 #### [Streaming](../../jackson-core)
 
 * [#618](../../jackson-core/issues/618): Publish Gradle Module Metadata
