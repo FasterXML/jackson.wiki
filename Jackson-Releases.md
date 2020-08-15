@@ -20,6 +20,7 @@ These are branches for which new releases are no longer planned: it is possible 
 
 * [2.8](Jackson-Release-2.8)
 * [2.7](Jackson-Release-2.7)
+* [2.6](Jackson-Release-2.6)
 * [2.5](Jackson-Release-2.5)
 * [2.4](Jackson-Release-2.4)
 * [2.3](Jackson-Release-2.3)
