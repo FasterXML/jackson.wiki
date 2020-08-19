@@ -30,7 +30,6 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Databind
 
-* [#2215](https://github.com/FasterXML/jackson-databind/issues/2215): Support BigDecimal in StdValueInstantiator
 
 and possibly
 
@@ -69,4 +68,19 @@ and possibly
 ### Woodstox
 
 * [#95](https://github.com/FasterXML/woodstox/issues/95): BaseStreamWriter.writeSpace(String) should not close open element
+
+-----
+
+## Recently Completed Issues
+
+Note: these issues were solved recently by contributors outside of main development teams (new or otherwise)
+
+### 2020
+
+* (databind) [#2215](https://github.com/FasterXML/jackson-databind/issues/2215): Support BigDecimal in StdValueInstantiator -- by @upsidedownsmile
+
+
+
+
+
 
