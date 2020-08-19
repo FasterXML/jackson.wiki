@@ -32,7 +32,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Databind
 
-- None as of now -
+* [#2797](https://github.com/FasterXML/jackson-databind/issues/2797) -- Support use of `FormatSchema` with `ObjectMapper.convertValue()`
 
 ## Jackson Datatype modules
 
