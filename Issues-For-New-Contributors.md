@@ -38,7 +38,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Java 8 Date/Time
 
-* [#108](https://github.com/FasterXML/jackson-modules-java8/issues/108): Default string formats that will deserialise successfully to an Instant?
+* [#108](https://github.com/FasterXML/jackson-modules-java8/issues/108): Default string formats that will deserialise successfully to an Instant? (DOCUMENTATION)
 
 ### Joda
 
@@ -48,6 +48,10 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ## Jackson Dataformat Modules
 
+### CSV
+
+### Properties
+
 ### XML
 
 * [#302](https://github.com/FasterXML/jackson-dataformat-xml/issues/302): Unable to serialize top-level Java8 Stream
@@ -55,7 +59,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### YAML
 
-* [#146](https://github.com/FasterXML/jackson-dataformats-text/issues/146): Jackson can't handle underscores in numbers
+- none currently -
 
 ## JVM Languages
 
