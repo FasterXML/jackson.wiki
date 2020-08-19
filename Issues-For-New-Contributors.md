@@ -30,13 +30,9 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Databind
 
+- None as of now -
 
-and possibly
-
-* (needs specification / test(s)): [#1864](https://github.com/FasterXML/jackson-databind/issues/1864): Snake case strategy should consider numerics as capital letters
-
-
-## Datatype modules
+## Jackson Datatype modules
 
 ### Java 8 Date/Time
 
@@ -48,7 +44,7 @@ and possibly
 
 ### JSR-353 (JSON-P)
 
-## Dataformat Modules
+## Jackson Dataformat Modules
 
 ### XML
 
