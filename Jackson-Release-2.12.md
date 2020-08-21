@@ -17,11 +17,16 @@ Branch is under development.
 JDK baseline for use since [2.11](Jackson-Release-2.11) is retained with following exceptions:
 
 1. `Ion` dataformat module (part of `jackson-dataformats-binary`) now requires Java 8 due to new optional `IonJavaTimeModule`
+2. `Eclise-collections` datatype module (part of `jackson-datatypes-collections`) requires Java 8 (was the case before but not documented)
 
-JDK 8 is required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8), but minimum runtime version is JDK/JVM 7 with following exceptions:
+JDK 8 is required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8), but the minimum runtime version is JDK/JVM 7, with following exceptions:
 
 * `jackson-annotations`, `jackson-core`, `jackson-jr` only require JDK/JVM 6
-* Kotlin, Scala, Java 8 and Ion dataformat modules require JDK/JVM 8 or higher
+* JDK/JVM 8 higher needed for:
+    * Kotlin and Scala language modules
+    * Java 8 modules (datatypes, parameter-names, jsr310 date/time)
+    * Ion dataformat module
+    * Eclipse-collections datatype module
 
 ## Changes, behavior
 
