@@ -85,8 +85,13 @@ See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) f
     * [dataformat-xml#412](https://github.com/FasterXML/jackson-dataformat-xml/issues/412): Coercion from element-with-attribute-and-text only works for `String`, not other scalar types
 * Support deserialization of scalars even for elements that contain additional attributes
 
-## Significant other features of 2.12
+### Java 14 Record type support
 
+Pretty much as expected, see [https://github.com/FasterXML/jackson-databind/issues/2709](databind#2709) for details:
+reading and writing of `java.lang.Record` should work when running on Java 14 or later, using expected accessors,
+constructors, and annotation overrides (if any).
+
+## Significant other features of 2.12
 
 ### Ion 
 
@@ -99,7 +104,6 @@ See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) f
 ### Planned features: Most Wanted by Users
 
 * Annotation-less Constructor Auto-Detection (https://github.com/FasterXML/jackson-databind/issues/1498), Single-arg creator; properties/delegating
-* Java 14 Record type support (https://github.com/FasterXML/jackson-databind/issues/2709)
 
 ### Planned features: Considered important
 
@@ -146,6 +150,7 @@ handling improvements
 * [#2675](../../jackson-databind/issues/2675): Support use of `Void` valued properties (`MapperFeature.ALLOW_VOID_VALUED_PROPERTIES`)
 * [#2683](../../jackson-databind/issues/2683): Explicitly fail (de)serialization of `java.time.*` types in absence of registered custom (de)serializers
 * [#2707](../../jackson-databind/issues/2707): Improve description included in by `DeserializationContext.handleUnexpectedToken()`
+* [#2709](../../jackson-databind/issues/2709): Support for JDK 14 record types
 * [#2719](../../jackson-databind/issues/2719): `FAIL_ON_IGNORED_PROPERTIES` does not throw on `READONLY` properties with an explicit name
 * [#2732](../../jackson-databind/issues/2732): Allow `JsonNode` auto-convert into `ArrayNode` if duplicates found (for XML)
 * [#2733](../../jackson-databind/issues/2733): Allow values of "untyped" auto-convert into `List` if duplicates found (for XML)
