@@ -96,6 +96,12 @@ Pretty much as expected, see [https://github.com/FasterXML/jackson-databind/issu
 reading and writing of `java.lang.Record` should work when running on Java 14 or later, using expected accessors,
 constructors, and annotation overrides (if any).
 
+### Polymorphic type by deduction (field existence)
+
+One of most-wanted issues, [databind#43](../../jackson-databind/issues/43) is now implemented.
+It basically allows omitting of actual Type Id field or value, as long as the subtype can be deduced
+(`@JsonTypeInfo(use=DEDUCTION)`) from existence of fields. That is, every subtype has a distinct set of fields they included, and so during deserialization type can be uniquely and reliably detected.
+
 ## Significant other features of 2.12
 
 ### Ion 
@@ -143,6 +149,7 @@ handling improvements
 
 #### [Databind](../../jackson-databind)
 
+* [#43](../../jackson-databind/issues/43): Add option to resolve type from multiple existing properties, `@JsonTypeInfo(use=DEDUCTION)`
 * [#921](../../jackson-databind/issues/921): Deserialization Not Working Right with Generic Types and Builders
 * [#1852](../../jackson-databind/issues/1852): Allow case insensitive deserialization of String value into `boolean`/`Boolean` (esp for Excel)
 * [#1886](../../jackson-databind/issues/1886): Allow use of `@JsonFormat(with=JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES)` on Class
