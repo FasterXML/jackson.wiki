@@ -72,6 +72,8 @@ Following micro-patches have been or will be released:
 * `jackson-databind` `2.9.10.6` (not yet released):
     * [#2798](../../jackson-databind/issues/2798): Block one more gadget type
     * [#2814](../../jackson-databind/issues/2814): Block one more gadget type
+    * [#2826](../../jackson-databind/issues/2826): Block one more gadget type
+    * [#2827](../../jackson-databind/issues/2827): Block one more gadget type
 
 -----
 
