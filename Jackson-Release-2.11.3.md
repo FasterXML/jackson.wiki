@@ -9,3 +9,9 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#2815](../../jackson-databind/issues/2815): Add `JsonFormat.Shape` awareness for UUID serialization (`UUIDSerializer`)
+
+### Changes, datatypes
+
+#### [Collections](../../jackson-datatypes-collections)
+
+* [#71](../../jackson-datatypes-collections/issues/71): (eclipse-collections) can not deserialize concrete class instance inside nested immutable eclipse-collection
