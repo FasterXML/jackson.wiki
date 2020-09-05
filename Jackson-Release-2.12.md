@@ -146,6 +146,7 @@ It basically allows omitting of actual Type Id field or value, as long as the su
 * [#630](../../jackson-core/issues/630): Add `StreamWriteCapability` for further format-based/format-agnostic
 handling improvements
 * [#631](../../jackson-core/issues/631): Add `JsonParser.getNumberValueExact()` to allow precision-retaining buffering
+* [#639](../../jackson-core/issues/639): Limit initial allocated block size by `ByteArrayBuilder` to max block size
 
 #### [Databind](../../jackson-databind)
 
