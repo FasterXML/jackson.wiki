@@ -9,6 +9,8 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#2815](../../jackson-databind/issues/2815): Add `JsonFormat.Shape` awareness for UUID serialization (`UUIDSerializer`)
+* [#2821](../../jackson-databind/issues/2821): Json serialization fails or a specific case that contains generics and static methods with generic parameters (2.11.1 -> 2.11.2 regression)
+* [#2840](../../jackson-databind/issues/2840): `ObjectMapper.activateDefaultTypingAsProperty()` is not using parameter `PolymorphicTypeValidator`
 
 ### Changes, datatypes
 
