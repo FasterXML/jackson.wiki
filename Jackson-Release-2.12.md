@@ -179,6 +179,7 @@ handling improvements
 #### [CSV](../../jackson-dataformats-text/csv)
 
 * [#199](../../jackson-dataformats-text/issues/199): Empty Lists can only be String-typed in CSV
+* [#222](../../jackson-dataformats-text/issues/222): `JsonParser.Feature.EMPTY_STRING_AS_NULL` does not work when text is parsed as `String[]`
 
 #### [Ion](../../jackson-dataformats-binary)
 
