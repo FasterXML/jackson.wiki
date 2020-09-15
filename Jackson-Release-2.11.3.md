@@ -18,3 +18,9 @@ Following fixes will be included.
 #### [Collections](../../jackson-datatypes-collections)
 
 * [#71](../../jackson-datatypes-collections/issues/71): (eclipse-collections) can not deserialize concrete class instance inside nested immutable eclipse-collection
+
+### Changes, JVM Languages
+
+#### [Scala](../../jackson-module-scala)
+
+* [#472](../../jackson-module-scala/472): `Either` deserializers `Option[T]` with value None as `null`.
