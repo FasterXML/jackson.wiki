@@ -27,6 +27,12 @@ No changes
 
 * [#97](../../jackson-datatype-hibernate/issues/97): `@JsonUnwrapped` fails for HibernateProxy instances
 
+### Changes, JVM Languages
+
+#### [Scala](../../jackson-module-scala)
+
+* [#454](../../jackson-module-scala/454): Jackson module scala potentially breaks serialization for swagger Model
+
 ### Changes, other
 
 #### [jackson-jr](../../jackson-jr)
