@@ -23,4 +23,4 @@ Following fixes will be included.
 
 #### [Scala](../../jackson-module-scala)
 
-* [#472](../../jackson-module-scala/472): `Either` deserializers `Option[T]` with value None as `null`.
+* [#472](../../jackson-module-scala/issues/472): `Either` deserializers `Option[T]` with value None as `null`.
