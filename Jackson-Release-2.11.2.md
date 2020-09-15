@@ -31,7 +31,7 @@ No changes
 
 #### [Scala](../../jackson-module-scala)
 
-* [#454](../../jackson-module-scala/454): Jackson module scala potentially breaks serialization for swagger Model
+* [#454](../../jackson-module-scala/issues/454): Jackson module scala potentially breaks serialization for swagger Model
 
 ### Changes, other
 
