@@ -239,6 +239,10 @@ String value when it is a Integer
 #### [Scala](../../jackson-module-scala)
 
 * [#449](../../jackson-module-scala/issues/449): Remove `jackson-module-paranamer` dependency. Scala 2.10 and 2.11 releases use Paranamer directly still. Scala 2.12 and 2.13 releases no longer use Paranamer.
+* [#455](../../jackson-module-scala/issues/455): get ScalaAnnotationIntrospector to ignore non-Scala classes
+* [#462](../../jackson-module-scala/issues/462): Unable to deserialize Seq or Map with AS_EMPTY null handling
+* [#466](../../jackson-module-scala/issues/466): Add support for WRITE_SINGLE_ELEM_ARRAYS_UNWRAPPED
+* [#467](../../jackson-module-scala/issues/467): Serializer for Scala Iterable/Iterator converts to Java Collection - avoid this conversion
 
 ### Changes, other
 
