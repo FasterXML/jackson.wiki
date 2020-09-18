@@ -102,6 +102,11 @@ One of most-wanted issues, [databind#43](../../jackson-databind/issues/43) is no
 It basically allows omitting of actual Type Id field or value, as long as the subtype can be deduced
 (`@JsonTypeInfo(use=DEDUCTION)`) from existence of fields. That is, every subtype has a distinct set of fields they included, and so during deserialization type can be uniquely and reliably detected.
 
+### Annotation-less Constructor Auto-Detection
+
+Issue [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498) addresses one remaining case where Creator (constructor) auto-detection was not possible: that of single-argument Constructors (due to ambiguity between Properties-based and Delegating choices).
+2.12 allows configuration of `ContructorDetector` to resolve this aspect and may also be a future extension point for possible handling constructor conflicts (although no resolver system added in 2.12).
+
 ## Significant other features of 2.12
 
 ### Ion 
@@ -113,8 +118,6 @@ It basically allows omitting of actual Type Id field or value, as long as the su
 ## Planned features for 2.12
 
 ### Planned features: Most Wanted by Users
-
-* Annotation-less Constructor Auto-Detection (https://github.com/FasterXML/jackson-databind/issues/1498), Single-arg creator; properties/delegating
 
 ### Planned features: Considered important
 
@@ -152,6 +155,7 @@ handling improvements
 
 * [#43](../../jackson-databind/issues/43): Add option to resolve type from multiple existing properties, `@JsonTypeInfo(use=DEDUCTION)`
 * [#921](../../jackson-databind/issues/921): Deserialization Not Working Right with Generic Types and Builders
+* [#1498](../../jackson-databind/issues/1498): Allow handling of single-arg constructor as property based by default
 * [#1852](../../jackson-databind/issues/1852): Allow case insensitive deserialization of String value into `boolean`/`Boolean` (esp for Excel)
 * [#1886](../../jackson-databind/issues/1886): Allow use of `@JsonFormat(with=JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES)` on Class
 * [#1919](../../jackson-databind/issues/1919): Abstract class included as part of known type ids for error message
