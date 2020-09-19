@@ -13,6 +13,12 @@ Following fixes will be included.
 * [#2840](../../jackson-databind/issues/2840): `ObjectMapper.activateDefaultTypingAsProperty()` is not using parameter `PolymorphicTypeValidator`
 * [#2846](../../jackson-databind/issues/2846): Problem deserialization "raw generic" fields (like `Map`) in 2.11.2
 
+### Changes, data formats
+
+#### [Avro](../../jackson-dataformats-binary/)
+
+* [#219](../../jackson-dataformats-binary/issues/219): Cache record names to avoid hitting class loader
+
 ### Changes, datatypes
 
 #### [Collections](../../jackson-datatypes-collections)
