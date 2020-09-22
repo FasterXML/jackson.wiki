@@ -25,6 +25,12 @@ Following fixes will be included.
 
 * [#71](../../jackson-datatypes-collections/issues/71): (eclipse-collections) can not deserialize concrete class instance inside nested immutable eclipse-collection
 
+### Changes, other modules
+
+#### Mr Bean
+
+* [#](../../jackson-modules-base/issues/): ...
+
 ### Changes, JVM Languages
 
 #### [Scala](../../jackson-module-scala)
