@@ -29,7 +29,7 @@ Following fixes will be included.
 
 #### Mr Bean
 
-* [#](../../jackson-modules-base/issues/): ...
+* [#109](../../jackson-modules-base/issues/109): Fix detection of inherited default method in Java 8+ interface
 
 ### Changes, JVM Languages
 
