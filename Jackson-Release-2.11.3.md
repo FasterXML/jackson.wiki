@@ -19,6 +19,10 @@ Following fixes will be included.
 
 * [#219](../../jackson-dataformats-binary/issues/219): Cache record names to avoid hitting class loader
 
+#### [CSV](../../jackson-dataformats-text/)
+
+* [#217](../../jackson-dataformats-text/issues/217): Should quote strings with line separator under STRICT_CHECK_FOR_QUOTING mode
+
 ### Changes, datatypes
 
 #### [Collections](../../jackson-datatypes-collections)
