@@ -2,7 +2,6 @@
 
 ## General
 
-
 ### What is the License?
 
 [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0) for Jackson 2.0 and later.
