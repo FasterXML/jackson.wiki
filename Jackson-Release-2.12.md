@@ -230,6 +230,7 @@ String value when it is a Integer
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#166](../../jackson-modules-java8/issues/166): Cannot deserialize `OffsetDateTime.MIN` or `OffsetDateTime.MAX` with `ADJUST_DATES_TO_CONTEXT_TIME_ZONE` enabled
+* [#175](../../jackson-modules-java8/issues/175): ObjectMapper#setTimeZone ignored by jsr-310/datetime types during serialization when using `@JsonFormat` annotation
 
 #### [Joda)](../../jackson-datatype-joda)
 
