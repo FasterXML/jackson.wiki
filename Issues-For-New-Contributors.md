@@ -32,19 +32,18 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Databind
 
+* [#2302](https://github.com/FasterXML/jackson-databind/issues/2302) -- Better exception type (and message) for missing required properties (via `@JsonCreator`)
 * [#2797](https://github.com/FasterXML/jackson-databind/issues/2797) -- Support use of `FormatSchema` with `ObjectMapper.convertValue()`
 
 ## Jackson Datatype modules
 
 ### Java 8 Date/Time
 
-* [#108](https://github.com/FasterXML/jackson-modules-java8/issues/108): Default string formats that will deserialise successfully to an Instant? (DOCUMENTATION)
+* [#108](https://github.com/FasterXML/jackson-modules-java8/issues/108): Default string formats that will deserialize successfully to an Instant? (DOCUMENTATION)
 
 ### Joda
 
 * [#98](https://github.com/FasterXML/jackson-datatype-joda/issues/98): `JsonFormat` timezone attribute effect overwritten if pattern attribute present
-
-### JSR-353 (JSON-P)
 
 ## Jackson Dataformat Modules
 
