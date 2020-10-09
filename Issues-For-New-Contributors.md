@@ -32,6 +32,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Databind
 
+* [#2291](https://github.com/FasterXML/jackson-databind/issues/2291) -- Create tutorial on how to use Builders and Jackson
 * [#2302](https://github.com/FasterXML/jackson-databind/issues/2302) -- Better exception type (and message) for missing required properties (via `@JsonCreator`)
 * [#2797](https://github.com/FasterXML/jackson-databind/issues/2797) -- Support use of `FormatSchema` with `ObjectMapper.convertValue()`
 
