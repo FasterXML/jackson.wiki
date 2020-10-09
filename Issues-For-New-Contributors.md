@@ -45,7 +45,6 @@ But we trust our community so if you would like to help add/update/delete entrie
 ### Java 8 Date/Time
 
 * [#108](https://github.com/FasterXML/jackson-modules-java8/issues/108): Default string formats that will deserialize successfully to an Instant? (DOCUMENTATION)
-* [#186](https://github.com/FasterXML/jackson-modules-java8/issues/186): Deserialization of `LocalDateTime` with `JavaTimeModule` throws exception `MismatchedInput`
 
 ### Joda
 
