@@ -38,7 +38,6 @@ But we trust our community so if you would like to help add/update/delete entrie
 * [#2775](https://github.com/FasterXML/jackson-databind/issues/2775) -- Disabling FAIL_ON_INVALID_SUBTYPE breaks enum deserialization with interfaces
 * [#2797](https://github.com/FasterXML/jackson-databind/issues/2797) -- Support use of `FormatSchema` with `ObjectMapper.convertValue()`
 * [#2824](https://github.com/FasterXML/jackson-databind/issues/2824) -- JsonNode.toString() throws with msgpack value
-* [#2873](https://github.com/FasterXML/jackson-databind/issues/2873) -- `MapperFeature.ACCEPT_CASE_INSENSITIVE_ENUMS` should work for enum as keys
 
 ## Jackson Datatype modules
 
@@ -83,8 +82,13 @@ Note: these issues were solved recently by contributors outside of main developm
 
 ### 2020
 
-* (databind) [#2215](https://github.com/FasterXML/jackson-databind/issues/2215): Support BigDecimal in StdValueInstantiator -- by @upsidedownsmile
+#### October / Hacktoberfest
 
+* [#2873](https://github.com/FasterXML/jackson-databind/issues/2873) -- `MapperFeature.ACCEPT_CASE_INSENSITIVE_ENUMS` should work for enum as keys -- by @ILGO0413
+
+#### July
+
+* (databind) [#2215](https://github.com/FasterXML/jackson-databind/issues/2215): Support BigDecimal in StdValueInstantiator -- by @upsidedownsmile
 
 
 
