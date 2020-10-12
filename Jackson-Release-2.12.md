@@ -115,9 +115,7 @@ Issue [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498)
 
 -----
 
-## Planned features for 2.12
-
-### Planned features: Most Wanted by Users
+## Planned features for 2.12 -- but postponed till 2.13+
 
 ### Planned features: Considered important
 
@@ -127,6 +125,10 @@ Issue [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498)
     * Protobuf: proto3, use of [Wire/schema](https://github.com/square/wire/tree/master/wire-library/wire-schema) for protoc parsing
     * CSV, structured?
     * Avro, logical types?
+
+### Possible
+
+* Cache configurability: https://github.com/FasterXML/jackson-databind/issues/2502
 
 -----
 
