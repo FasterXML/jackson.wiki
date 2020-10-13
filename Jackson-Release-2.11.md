@@ -119,7 +119,7 @@ No changes since 2.10.
 * [#2555](../../jackson-databind/issues/2555): Use `@JsonProperty(index)` for sorting properties on serialization
 * [#2565](../../jackson-databind/issues/2565): Java 8 `Optional` not working with `@JsonUnwrapped` on unwrappable type
 * [#2587](../../jackson-databind/issues/2587): Add `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` to allow blocking use of unsafe base type for polymorphic deserialization
-* [#2589](../../jackson-databind/issues/2589): `DOMDeserializer`: setExpandEntityReferences(false) may not prevent external entity expansion in all cases
+* [#2589](../../jackson-databind/issues/2589): `DOMDeserializer`: setExpandEntityReferences(false) may not prevent external entity expansion in all cases [CVE-2020-25649]
 * [#2592](../../jackson-databind/issues/2592): `ObjectMapper.setSerializationInclusion()` is ignored for `JsonAnyGetter`
 * [#2608](../../jackson-databind/issues/2608): `ValueInstantiationException` when deserializing using a builder and `UNWRAP_SINGLE_VALUE_ARRAYS`
 * [#2627](../../jackson-databind/issues/2627): JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level
