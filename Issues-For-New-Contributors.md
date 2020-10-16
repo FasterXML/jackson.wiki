@@ -29,6 +29,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 ### Streaming
 
 * [#500](https://github.com/FasterXML/jackson-core/issues/500): Allow `optional-padding` for `Base64Variant`
+* [#577](https://github.com/FasterXML/jackson-core/issues/577): Consider number-decoding improvements from jsoniter (esp. for `double`/`float`, `BigInteger`, `BigDecimal`)
 
 ### Databind
 
