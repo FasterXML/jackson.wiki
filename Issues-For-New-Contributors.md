@@ -33,7 +33,6 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Databind
 
-* [#2291](https://github.com/FasterXML/jackson-databind/issues/2291) -- Create tutorial on how to use Builders and Jackson
 * [#2302](https://github.com/FasterXML/jackson-databind/issues/2302) -- Improve exception used, message, when indicating a `required` property is not set (only need to add test case first!)
 * [#2797](https://github.com/FasterXML/jackson-databind/issues/2797) -- Support use of `FormatSchema` with `ObjectMapper.convertValue()`
 
@@ -96,6 +95,7 @@ Note: these issues were solved recently by contributors outside of main developm
 
 * [#2873](https://github.com/FasterXML/jackson-databind/issues/2873) -- `MapperFeature.ACCEPT_CASE_INSENSITIVE_ENUMS` should work for enum as keys -- by @ILGO0413
 * [#1458](https://github.com/FasterXML/jackson-databind/issues/1458) -- `@JsonAnyGetter` should be allowed on a field -- by @dominikrebhan
+* [#2291](https://github.com/FasterXML/jackson-databind/issues/2291) -- Create tutorial on how to use Builders and Jackson -- by @Hassan-Elseoudy
 
 #### July
 
