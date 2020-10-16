@@ -52,6 +52,8 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Guava
 
+* [#7](https://github.com/FasterXML/jackson-datatypes-collections/issues/7): Add support for `WRITE_SORTED_MAP_ENTRIES`
+* [#25](https://github.com/FasterXML/jackson-datatypes-collections/issues/25): SetMultimap should be deserialized to a LinkedHashMultimap by default
 * [#78](https://github.com/FasterXML/jackson-datatypes-collections/issues/78): Add README for "eclipse-collections" (DOCUMENTATION)
 
 ## Jackson Dataformat Modules
