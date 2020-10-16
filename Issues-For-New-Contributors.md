@@ -33,12 +33,9 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Databind
 
-* [#1458](https://github.com/FasterXML/jackson-databind/issues/1458) -- `@JsonAnyGetter` should be allowed on a field
 * [#2291](https://github.com/FasterXML/jackson-databind/issues/2291) -- Create tutorial on how to use Builders and Jackson
 * [#2302](https://github.com/FasterXML/jackson-databind/issues/2302) -- Improve exception used, message, when indicating a `required` property is not set (only need to add test case first!)
-* [#2775](https://github.com/FasterXML/jackson-databind/issues/2775) -- Disabling FAIL_ON_INVALID_SUBTYPE breaks enum deserialization with interfaces
 * [#2797](https://github.com/FasterXML/jackson-databind/issues/2797) -- Support use of `FormatSchema` with `ObjectMapper.convertValue()`
-* [#2824](https://github.com/FasterXML/jackson-databind/issues/2824) -- JsonNode.toString() throws with msgpack value
 
 ## Jackson Datatype modules
 
@@ -90,6 +87,7 @@ Note: these issues were solved recently by contributors outside of main developm
 #### October / Hacktoberfest
 
 * [#2873](https://github.com/FasterXML/jackson-databind/issues/2873) -- `MapperFeature.ACCEPT_CASE_INSENSITIVE_ENUMS` should work for enum as keys -- by @ILGO0413
+* [#1458](https://github.com/FasterXML/jackson-databind/issues/1458) -- `@JsonAnyGetter` should be allowed on a field -- by @dominikrebhan
 
 #### July
 
