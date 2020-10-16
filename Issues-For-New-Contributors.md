@@ -49,6 +49,10 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 * [#98](https://github.com/FasterXML/jackson-datatype-joda/issues/98): `JsonFormat` timezone attribute effect overwritten if pattern attribute present
 
+### Guava
+
+* [#78](https://github.com/FasterXML/jackson-datatypes-collections/issues/78): Add README for "eclipse-collections" (DOCUMENTATION)
+
 ## Jackson Dataformat Modules
 
 ### CSV
