@@ -61,6 +61,8 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### CSV
 
+* [#198](https://github.com/FasterXML/jackson-dataformats-text/issues/198): Support writing numbers as strings for CSV
+
 ### Properties
 
 ### XML
