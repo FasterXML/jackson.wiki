@@ -138,10 +138,11 @@ Issue [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498)
 
 #### [Annotations](../../jackson-annotations)
 
-* [#175](../../jackson-annotations/pull/171): `JsonSubType.Type` should accept array of names
-* [#175](../../jackson-annotations/pull/173): Jackson version alignment with Gradle 6
-* [#175](../../jackson-annotations/pull/174): Add `@JsonIncludeProperties`
+* [#171](../../jackson-annotations/pull/171): `JsonSubType.Type` should accept array of names
+* [#173](../../jackson-annotations/pull/173): Jackson version alignment with Gradle 6
+* [#174](../../jackson-annotations/pull/174): Add `@JsonIncludeProperties`
 * [#175](../../jackson-annotations/pull/175): Add `@JsonTypeInfo(use=DEDUCTION)`
+* [#177](../../jackson-annotations/pull/177): Ability to use `@JsonAnyGetter` on fields
 
 #### [Streaming](../../jackson-core)
 
@@ -157,6 +158,7 @@ handling improvements
 
 * [#43](../../jackson-databind/issues/43): Add option to resolve type from multiple existing properties, `@JsonTypeInfo(use=DEDUCTION)`
 * [#921](../../jackson-databind/issues/921): Deserialization Not Working Right with Generic Types and Builders
+* [#1458](../../jackson-databind/issues/1458): `@JsonAnyGetter` should be allowed on a field
 * [#1498](../../jackson-databind/issues/1498): Allow handling of single-arg constructor as property based by default
 * [#1852](../../jackson-databind/issues/1852): Allow case insensitive deserialization of String value into `boolean`/`Boolean` (esp for Excel)
 * [#1886](../../jackson-databind/issues/1886): Allow use of `@JsonFormat(with=JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES)` on Class
@@ -175,7 +177,9 @@ handling improvements
 * [#2732](../../jackson-databind/issues/2732): Allow `JsonNode` auto-convert into `ArrayNode` if duplicates found (for XML)
 * [#2733](../../jackson-databind/issues/2733): Allow values of "untyped" auto-convert into `List` if duplicates found (for XML)
 * [#2775](../../jackson-databind/issues/2775): Disabling `FAIL_ON_INVALID_SUBTYPE` breaks polymorphic deserialization of Enums
+* [#2804](../../jackson-databind/issues/2804): Throw `InvalidFormatException` instead of `MismatchedInputException` for ACCEPT_FLOAT_AS_INT coercion failures
 * [#2805](../../jackson-databind/issues/2805): Remove `JsonProcessingException` from `ObjectMapper.treeToValue()`
+* [#2855](../../jackson-databind/issues/2855): Add `JsonNode.canConvertToExactIntegral()` to indicate whether floating-point/BigDecimal values could be converted to integers losslessly
 * [#2873](../../jackson-databind/issues/2873): `MapperFeature.ACCEPT_CASE_INSENSITIVE_ENUMS` should work for enum as keys
 
 ### Changes, data formats
