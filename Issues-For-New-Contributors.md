@@ -35,7 +35,6 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 * [#2302](https://github.com/FasterXML/jackson-databind/issues/2302) -- Improve exception used, message, when indicating a `required` property is not set (only need to add test case first!)
 * [#2797](https://github.com/FasterXML/jackson-databind/issues/2797) -- Support use of `FormatSchema` with `ObjectMapper.convertValue()`
-* [#2885](https://github.com/FasterXML/jackson-databind/issues/2885): https://github.com/FasterXML/jackson-databind/issues/2885
 
 ## Jackson Datatype modules
 
