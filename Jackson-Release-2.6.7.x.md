@@ -38,7 +38,7 @@ Backported all CVE fixes up to 2.9.10
 * [#2478](../../jackson-databind/issues/2478): Block two more gadget types (commons-dbcp, p6spy, CVE-2019-16942 / CVE-2019-16943)
 * [#2498](../../jackson-databind/issues/2498): Block one more gadget type (apache-log4j-extras/1.2, CVE-2019-17531)
 
-## Databind, 2.6.7.4 (24-Oct-2020)
+## Databind, 2.6.7.4 (25-Oct-2020)
 
 Backported all CVE fixes up to 2.9.10.6
 
