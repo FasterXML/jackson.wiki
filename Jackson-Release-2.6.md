@@ -3,7 +3,7 @@ It is a "minor" release following 2.5, meaning that it adds new functionality bu
 
 ## Status
 
-Branch is closed for all new releases (including micro-patches)
+Branch is closed for all new releases: the last micro-patches will be released by end of 2020, after which no releases will be made.
 
 ## New Modules
 
