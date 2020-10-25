@@ -42,6 +42,11 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 ## New Modules, status changes
 
+* New base module -- [jackson-datatype-blackbird](https://github.com/FasterXML/jackson-modules-base/tree/master/blackbird)
+    * (Future) Replacement for Afterburner module: solves same use case, speeding ud of POJO databind
+    * Works better than Afterbuern with newer JVMs (Java 9 and later)
+    * Contributed by Steven Schlansker (@stevenschlansker)
+
 ## Major features of 2.12 (implemented)
 
 ### `CoercionConfig` system
