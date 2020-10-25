@@ -2,7 +2,7 @@ Version 2.7 development started in August 2015; and the first official release h
 
 ## Status
 
-Branch is closed and no new releases are planned: it is possible that micro-patch releases could be made but no full release.
+Branch is closed and no new releases are planned, including micro-patches: the firm end-of-life for all kinds of releases is end of 2020.
 
 ## New Modules, status changes
 
