@@ -6,5 +6,7 @@ Following fixes will be included.
 
 #### [Streaming](../../jackson-core)
 
+* [#647](../../jackson-core/issues/647): Fix NPE in `writeNumber(String)` method of `UTF8JsonGenerator`, `WriterBasedJsonGenerator`
+
 #### [Databind](../../jackson-databind)
 
