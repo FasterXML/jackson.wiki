@@ -233,6 +233,7 @@ String value when it is a Integer
 
 #### [YAML](../../jackson-dataformats-text/yaml)
 
+* [#175](../../jackson-dataformats-text/issues/175): Add `YAMLGenerator.Feature.INDENT_ARRAYS_WITH_INDICATOR` to indent by 2 spaces
 * [#226](../../jackson-dataformats-text/issues/226): Quote 'y'/'Y'/'n'/'N' as names too (to avoid problems with Boolean keys)
 * [#229](../../jackson-dataformats-text/issues/229): Allow configuring the way "must quote" is determined for property names, String values
 
