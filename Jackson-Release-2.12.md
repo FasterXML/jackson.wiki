@@ -237,6 +237,12 @@ String value when it is a Integer
 
 ### Changes, datatypes
 
+#### [Collections](../../jackson-datatypes-collections)
+
+* [#25](../../jackson-datatypes-collections/issues/25 (guava) SetMultimap should be deserialized to a LinkedHashMultimap by default
+* (guava) Update "preferred" Guava version to 21.0
+* (guava) Require Java 8 due to Guava 21 baseline (JRE variant)
+
 #### [Hibernate](../../jackson-datatype-hibernate)
 
 * [#136](../../jackson-datatype-hibernate/issues/136): Add feature `WRAP_IDENTIFIER_IN_OBJECT` to allow disabling of wrapping
