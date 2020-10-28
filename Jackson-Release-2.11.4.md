@@ -10,3 +10,4 @@ Following fixes will be included.
 
 #### [Databind](../../jackson-databind)
 
+* [#2894](../../jackson-databind/issues/2894): Fix type resolution for static methods (regression in 2.11.3)
