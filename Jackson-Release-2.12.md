@@ -196,6 +196,8 @@ handling improvements
 
 #### [CBOR](../../jackson-dataformats-binary/cbor)
 
+* [#222](../../jackson-dataformats-binary/issues/222): Add `CBORGenerator.Feature.LENIENT_UTF_ENCODING` for lenient handling of Unicode surrogate pairs on writing
+
 #### [CSV](../../jackson-dataformats-text/csv)
 
 * [#199](../../jackson-dataformats-text/issues/199): Empty Lists can only be String-typed in CSV
