@@ -34,7 +34,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 * [#2302](https://github.com/FasterXML/jackson-databind/issues/2302) -- Improve exception used, message, when indicating a `required` property is not set (only need to add test case first!)
 * [#2797](https://github.com/FasterXML/jackson-databind/issues/2797) -- Support use of `FormatSchema` with `ObjectMapper.convertValue()`
-* [#2871](https://github.com/FasterXML/jackson-databind/issues/2871) -- Serialization of map keys does not use `@JsonValue` similar to values (no chaining?) -- maybe add `@JsonKey` annotation
+* [#2909](https://github.com/FasterXML/jackson-databind/issues/2909) -- `@JsonValue` not considered when evaluating inclusion
 
 ## Jackson Datatype modules
 
@@ -99,6 +99,8 @@ Note: these issues were solved recently by contributors outside of main developm
 * [#500](https://github.com/FasterXML/jackson-core/issues/500): Allow `optional-padding` for `Base64Variant` -- PR by @pavan-kalyan 
 * [#94](https://github.com/FasterXML/jackson-modules-java8/issues/94): Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time -- PR by @angelyan
 * [#25](https://github.com/FasterXML/jackson-datatypes-collections/issues/25): SetMultimap should be deserialized to a LinkedHashMultimap by default -- PR by @Migwel 
+* [#2871](https://github.com/FasterXML/jackson-databind/issues/2871) -- Serialization of map keys does not use `@JsonValue` similar to values (no chaining?) -- maybe add `@JsonKey` annotation -- PR by @Anusien
+
 
 #### July
 
