@@ -189,6 +189,7 @@ handling improvements
 * [#2873](../../jackson-databind/issues/2873): `MapperFeature.ACCEPT_CASE_INSENSITIVE_ENUMS` should work for enum as keys
 * [#2879](../../jackson-databind/issues/2879): Add support for disabling special handling of "Creator properties" wrt alphabetic property ordering
 * [#2885](../../jackson-databind/issues/2885): Add `JsonNode.canConvertToExactIntegral()` to indicate whether floating-point/BigDecimal values could be converted to integers losslessly
+* [#2909](../../jackson-databind/issues/2909): `@JsonValue` not considered when evaluating inclusion
 
 ### Changes, data formats
 
