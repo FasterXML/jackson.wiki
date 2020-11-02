@@ -149,6 +149,7 @@ Issue [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498)
 * [#174](../../jackson-annotations/pull/174): Add `@JsonIncludeProperties`
 * [#175](../../jackson-annotations/pull/175): Add `@JsonTypeInfo(use=DEDUCTION)`
 * [#177](../../jackson-annotations/pull/177): Ability to use `@JsonAnyGetter` on fields
+* [#179](../../jackson-annotations/pull/179): Add `@JsonKey` annotation
 
 #### [Streaming](../../jackson-core)
 
