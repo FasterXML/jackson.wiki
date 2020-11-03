@@ -73,7 +73,7 @@ Following micro-patches have been or will be released:
     * [#2798](../../jackson-databind/issues/2798): Block one more gadget type (com.pastdev.httpcomponents, CVE-2020-24750
     * [#2814](../../jackson-databind/issues/2814): Block one more gadget type (Anteros-DBCP, CVE-2020-24616)
     * [#2826](../../jackson-databind/issues/2826): Block one more gadget type (com.nqadmin.rowset)
-    * [#2827](../../jackson-databind/issues/2827): Block one more gadget type
+    * [#2827](../../jackson-databind/issues/2827): Block one more gadget type (org.arrahtec:profiler-core)
 
 -----
 
