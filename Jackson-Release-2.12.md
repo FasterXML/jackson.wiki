@@ -154,6 +154,7 @@ Issue [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498)
 #### [Streaming](../../jackson-core)
 
 * [#500](../../jackson-core/issues/500): Allow "optional-padding" for `Base64Variant`
+* [#573](../../jackson-core/issues/573): More customizable TokenFilter inclusion (using `Tokenfilter.Inclusion`)
 * [#618](../../jackson-core/issues/618): Publish Gradle Module Metadata
 * [#619](../../jackson-core/issues/619): Add `StreamReadCapability` for further format-based/format-agnostic handling improvements
 * [#627](../../jackson-core/issues/627): Add `JsonParser.isExpectedNumberIntToken()` convenience method
