@@ -195,7 +195,9 @@ serialization of Map keys
 * [#2885](../../jackson-databind/issues/2885): Add `JsonNode.canConvertToExactIntegral()` to indicate whether floating-point/BigDecimal values could be converted to integers losslessly
 * [#2895](../../jackson-databind/issues/2895): Improve static factory method generic type resolution logic
 * [#2909](../../jackson-databind/issues/2909): `@JsonValue` not considered when evaluating inclusion
-* [#2913](../../jackson-databind/issues/2913): Make some java platform modules optional
+* [#2910](../../jackson-databind/issues/2910): Make some java platform modules optional
+* [#2925](../../jackson-databind/issues/2925): Add support for serializing `java.sql.Blob`
+* [#2928](../../jackson-databind/issues/2928): `AnnotatedCreatorCollector` should avoid processing synthetic static (factory) methods
 
 ### Changes, data formats
 
