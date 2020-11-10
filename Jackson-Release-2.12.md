@@ -253,6 +253,7 @@ String value when it is a Integer
 #### [Collections](../../jackson-datatypes-collections)
 
 * [#25](../../jackson-datatypes-collections/issues/25): (guava) SetMultimap should be deserialized to a LinkedHashMultimap by default
+* [#79](../../jackson-datatypes-collections/issues/79): (guava)  Guava's RangeHelper causing NPE in PropertyNamingStrategy
 * (guava) Update "preferred" Guava version to 21.0
 * (guava) Require Java 8 due to Guava 21 baseline (JRE variant)
 
