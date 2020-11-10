@@ -292,5 +292,10 @@ String value when it is a Integer
 
 ### Changes, other
 
+#### [JAX-RS](../../jackson-jaxrs-providers)
+
+* [#127](../../jackson-jaxrs-provider/issues/127): Allow multiple implementations of JAX-RS for all providers
+* [#128](../../jackson-jaxrs-provider/issues/128): Module-Info Enhancements - JAX-RS updates for Jakarta Release version
+
 #### [jackson-jr](../../jackson-jr)
 
