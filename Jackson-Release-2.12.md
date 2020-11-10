@@ -1,4 +1,4 @@
-Version 2.12 is under development, as of April 2020.
+Version 2.12 is about to be released, as of November 2020.
 
 This wiki page gives a list of links to all changes (with brief descriptions) included so far.
 
