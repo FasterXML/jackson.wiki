@@ -246,6 +246,7 @@ with multiple namespaces
 * [#405](../../jackson-dataformat-xml/issues/405): Mixed content not exposed through `FromXmlParser`, lost by `JsonNode`
 * [#411](../../jackson-dataformat-xml/issues/411): Change default setting of `FromXmlParser.Feature.EMPTY_ELEMENT_AS_NULL` from `true` to `false`
 * [#412](../../jackson-dataformat-xml/issues/412): Coercion from element-with-attribute-and-text only works for `String` not other scalar types
+* [#422](../../jackson-dataformat-xml/issues/422): Elements containing <CDATA/> parsed incorrectly when at the end of another element
 * [#434](../../jackson-dataformat-xml/issues/434): Add missing `ElementType.ANNOTATION_TYPE` for Jackson xml annotations to allow bundling 
 * Add Gradle Module Metadata (https://blog.gradle.org/alignment-with-gradle-module-metadata)
 * Upgrade Woodstox dependency to 6.2.3 (<- 6.2.1)
