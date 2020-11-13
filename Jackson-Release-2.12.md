@@ -231,18 +231,23 @@ String value when it is a Integer
 * [#257](../../jackson-dataformat-xml/issues/257): Deserialization fails of lists containing elements with `xml:space` attribute
 * [#262](../../jackson-dataformat-xml/issues/262): Make `ToXmlGenerator` non-final
 * [#273](../../jackson-dataformat-xml/issues/273): Input mismatch with case-insensitive properties
+* [#307](../../jackson-dataformat-xml/issues/307): Missing collection item when they are not wrapped during unmarshal
+with multiple namespaces
 * [#314](../../jackson-dataformat-xml/issues/314): Jackson gets confused by parent list element
 * [#318](../../jackson-dataformat-xml/issues/318): `XMLMapper` fails to deserialize null (POJO reference) from blank tag
 * [#319](../../jackson-dataformat-xml/issues/319): Empty root tag into `List` deserialization bug
 * [#360](../../jackson-dataformat-xml/issues/360): Add a feature to support writing `xsi:nil` attribute for `null` values
 * [#374](../../jackson-dataformat-xml/issues/374): Deserialization fails with `XmlMapper` and `DeserializationFeature.UNWRAP_ROOT_VALUE`
 * [#377](../../jackson-dataformat-xml/issues/377): `ToXmlGenerator` ignores `Base64Variant` while serializing `byte[]`
+* [#380](../../jackson-dataformat-xml/issues/380): Unable to deserialize root-level `Instant` value from XML
 * [#390](../../jackson-dataformat-xml/issues/390): Unexpected attribute at string fields causes extra objects to be created in parent list
 * [#397](../../jackson-dataformat-xml/issues/397): `XmlReadContext` does not keep track of array index
 * [#403](../../jackson-dataformat-xml/issues/403): Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements
 * [#405](../../jackson-dataformat-xml/issues/405): Mixed content not exposed through `FromXmlParser`, lost by `JsonNode`
 * [#411](../../jackson-dataformat-xml/issues/411): Change default setting of `FromXmlParser.Feature.EMPTY_ELEMENT_AS_NULL` from `true` to `false`
 * [#412](../../jackson-dataformat-xml/issues/412): Coercion from element-with-attribute-and-text only works for `String` not other scalar types
+* Add Gradle Module Metadata (https://blog.gradle.org/alignment-with-gradle-module-metadata)
+* Upgrade Woodstox dependency to 6.2.3 (<- 6.2.1)
 
 #### [YAML](../../jackson-dataformats-text/yaml)
 
