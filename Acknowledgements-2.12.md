@@ -26,11 +26,16 @@ Jackson 2.12 significantly improves metadata included with modules, to support m
 
 ### "Big" New Features
 
+Jackson 2.12 contains support for many highly-requested features (now tagged with `most-wanted` label); things that users have waited for years in some cases (and less in others :) ). Here are notable ones.
+
 #### Java 14 Record support
 
 * [Gunnar Morling](https://github.com/gunnarmorling) (@gunnarmorling) and [Youri Bonnaffé](https://github.com/youribonnaffe) (@youribonnaffe)
     * Provided initial PR for support, tests, and guidance on improvements.
     * See [databind#2709](https://github.com/FasterXML/jackson-databind/issues/2709) for details
 
+#### `@JsonIgnoreProperties`
 
+* [Baptiste Pernet](https://github.com/sp4ce) (@sp4ce) provided the PR for this long-time favorite feature request by users
+    * See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) for details
 
