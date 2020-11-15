@@ -6,7 +6,7 @@ This page outlines some of contributors that contributed to [Jackson 2.12](Jacks
 
 Special thank you notes to following module maintainers (existing and new) for their contributions (in alphabetic module order):
 
-* Blackbirk (NEW in 2.12!): [Steven Schlansker](https://github.com/stevenschlansker) (@stevenschlansker) contributed a replacement module for Afterburner called [Blackbird](https://github.com/FasterXML/jackson-modules-base/blob/master/blackbird/README.md) (clever name, even!)
+* Blackbird (NEW in 2.12!): [Steven Schlansker](https://github.com/stevenschlansker) (@stevenschlansker) contributed a replacement module for Afterburner called [Blackbird](https://github.com/FasterXML/jackson-modules-base/blob/master/blackbird/README.md) (clever name, even!)
     * specifically designed to work better with newer (past-Java 8) JVMs, like JVM 11 and JVM 14
 * Java 8 date/time: [Michael O'Keeffe](https://github.com/kupci) (kupci@github)
     * Helped unify Date/Time handling significantly for 2.12 by fixing issues, reviewing PRs.
@@ -44,3 +44,10 @@ Jackson 2.12 contains support for many highly-requested features (now tagged wit
 * [Marc Carter](https://github.com/drekbour) (@drekbour) provided the PR for the VERY OLDEST open feature request
     * Impressively simple solution to complicated problem, solution for which had evaded us for a... while. :)
     * See [databind#43](https://github.com/FasterXML/jackson-databind/issues/43) for details
+
+#### Annotation-less 1-arg Creator method (finally)
+
+* [Lovro Pandžić](https://github.com/lpandzic) (@lpandzic) helped get this perennial favorite feature request to finally be implemented in 2.12 (after many close misses)
+    * See [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498) for details
+
+
