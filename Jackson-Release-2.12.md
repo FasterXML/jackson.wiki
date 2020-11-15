@@ -231,7 +231,7 @@ serialization of Map keys
 #### [Ion](../../jackson-dataformats-binary)
 
 * [#212](../../jackson-dataformats-binary/212): Optimize `IonParser.getNumberType()` using `IonReader.getIntegerSize()`
-* [#213]: Add support to (de)serialize Ion timestamps to/from `java.time` classes
+* [#213](../../jackson-dataformats-binary/213): Add support to (de)serialize Ion timestamps to/from `java.time` classes
 
 #### [XML](../../jackson-dataformat-xml)
 
