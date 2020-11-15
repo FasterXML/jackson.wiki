@@ -24,5 +24,13 @@ Jackson 2.12 significantly improves metadata included with modules, to support m
     * Can significantly improve dependency version handling with Gradle 6, see [this blog post](https://blog.gradle.org/alignment-with-gradle-module-metadata)
 * [Marc Magon](https://github.com/GedMarc) (@GedMarc): contributed further improvements to Java Module System (JPMS) metadata (`module-info.class`) regarding dependencies to JavaEE dependencies (JAXB, JAX-WS)
 
+### "Big" New Features
+
+#### Java 14 Record support
+
+* [Gunnar Morling](https://github.com/gunnarmorling) (@gunnarmorling) and [Youri Bonnaffé](https://github.com/youribonnaffe) (@youribonnaffe)
+    * Provided initial PR for support, tests, and guidance on improvements.
+    * See [databind#2709](https://github.com/FasterXML/jackson-databind/issues/2709) for details
+
 
 
