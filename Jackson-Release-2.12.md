@@ -58,11 +58,11 @@ Support for Scala 2.10 is dropped (so that Jackson 2.11 is the last version of w
 ## New Modules, status changes
 
 * New base module -- [jackson-datatype-blackbird](https://github.com/FasterXML/jackson-modules-base/tree/master/blackbird)
-    * (Future) Replacement for Afterburner module: solves same use case, speeding ud of POJO databind
+    * (Future) Replacement for Afterburner module: solves same use case, speeding up of POJO databind
     * Works better than Afterbuern with newer JVMs (Java 9 and later)
     * Contributed by Steven Schlansker (@stevenschlansker)
 
-## Major features of 2.12 (implemented)
+## Major features of 2.12
 
 ### `CoercionConfig` system
 
@@ -145,10 +145,6 @@ Issue [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498)
     * Protobuf: proto3, use of [Wire/schema](https://github.com/square/wire/tree/master/wire-library/wire-schema) for protoc parsing
     * CSV, structured?
     * Avro, logical types?
-
-### Possible
-
-* Cache configurability: https://github.com/FasterXML/jackson-databind/issues/2502
 
 -----
 
