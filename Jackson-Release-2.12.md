@@ -151,6 +151,7 @@ Issue [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498)
 * [#177](../../jackson-annotations/pull/177): Ability to use `@JsonAnyGetter` on fields
 * [#179](../../jackson-annotations/pull/179): Add `@JsonKey` annotation
 * [#180](../../jackson-annotations/pull/180): Allow repeated calls to `SimpleObjectIdResolver.bindItem()` for same mapping
+* [#181](../../jackson-annotations/pull/181): Add `namespace` property for `@JsonProperty` (for XML module)
 
 #### [Streaming](../../jackson-core)
 
