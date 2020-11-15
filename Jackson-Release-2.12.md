@@ -2,6 +2,8 @@ Version 2.12 is about to be released, as of November 2020: two release candidate
 
 This wiki page gives a list of links to all changes (with brief descriptions) included.
 
+Aside from detailed change notes below, there is a separate [2.12 Acknowledgements](Acknowledgements-2.12) page for special thanks.
+
 ## Status
 
 Branch is under development.
