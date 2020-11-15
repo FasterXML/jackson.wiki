@@ -114,7 +114,7 @@ See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) f
 
 ### Java 14 Record type support
 
-Pretty much as expected, see [https://github.com/FasterXML/jackson-databind/issues/2709](databind#2709) for details:
+Pretty much as expected, see [https://github.com/FasterXML/jackson-databind/issues/2709](https://github.com/FasterXML/jackson-databind/issues/2709) for details:
 reading and writing of `java.lang.Record` should work when running on Java 14 or later, using expected accessors,
 constructors, and annotation overrides (if any).
 
