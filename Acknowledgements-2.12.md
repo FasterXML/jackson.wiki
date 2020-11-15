@@ -1,0 +1,1 @@
+## Acknowledgments for Jackson 2.12 release
