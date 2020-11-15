@@ -39,3 +39,8 @@ Jackson 2.12 contains support for many highly-requested features (now tagged wit
 * [Baptiste Pernet](https://github.com/sp4ce) (@sp4ce) provided the PR for this long-time favorite feature request by users
     * See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) for details
 
+#### `@JsonTypeInfo(use=DEDUCTION)` (type inference for polymorphic deserialization)
+
+* [Marc Carter](https://github.com/drekbour) (@drekbour) provided the PR for the VERY OLDEST open feature request
+    * Impressively simple solution to complicated problem, solution for which had evaded us for a... while. :)
+    * See [databind#43](https://github.com/FasterXML/jackson-databind/issues/43) for details
