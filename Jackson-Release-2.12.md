@@ -296,7 +296,7 @@ with multiple namespaces
 * [#184](../../jackson-modules-java8/issues/184): `DurationDeserializer` should use `@JsonFormat.pattern` (and config override) to support configurable `ChronoUnit`
 * [#189](../../jackson-modules-java8/issues/189): Support use of "pattern" (`ChronoUnit`) for `DurationSerializer` too
 
-#### [Joda)](../../jackson-datatype-joda)
+#### [Joda](../../jackson-datatype-joda)
 
 * [#116](../../jackson-datatype-joda/issues/116): Improve schema support for DateTimeZone type
 * [#117](../../jackson-datatype-joda/issues/117): Timestamp deserialization not working for CSV, Properties or XML
