@@ -12,7 +12,11 @@ Branch is under development.
 
 ## Documentation
 
-## Changes, JDK requirements
+(to be added)
+
+## Changes, compatibility
+
+### Compatibility: JDK requirements
 
 JDK baseline for use since [2.11](Jackson-Release-2.11) is retained with following exceptions:
 
@@ -28,6 +32,16 @@ JDK 8 is required to build all components, however, as module info inclusion plu
     * Java 8 modules (datatypes, parameter-names, jsr310 date/time)
     * Ion dataformat module
     * Eclipse-collections datatype module
+
+### Compatibility: other
+
+#### Scala support (`jackson-module-scala_VERSION`)
+
+Support for Scala 2.10 is dropped (so that Jackson 2.11 is the last version of with Scala 2.10 support): Jackson 2.12 will support following Scala versions:
+
+* 2.11
+* 2.12
+* 2.13
 
 ## Changes, behavior
 
