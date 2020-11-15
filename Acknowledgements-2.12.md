@@ -4,11 +4,11 @@ This page outlines some of contributors that contributed to [Jackson 2.12](Jacks
 
 ###  Module maintainers
 
-Special thank you note to following module maintainers (existing and new) for their contributions (in alphabetic module order):
+Special thank you notes to following module maintainers (existing and new) for their contributions (in alphabetic module order):
 
-* Java 8 date/time
-* Kotlin
-* Scala
+* Java 8 date/time: [Michael O'Keeffe](https://github.com/kupci) (kupci@github) has helped unify Date/Time handling significantly for 2.12
+* Kotlin: [Drew Stephens](https://github.com/dinomite) (@dinomite) and [Vyacheslav Artemyev](https://github.com/viartemev) (@viartemev) have further improved Kotlin module to use new extension points introduced by core databind module
+* Scala: [PJ Fanning](https://github.com/pjfanning) (@pjfanning) has fixed many long-standing issues with Scala module and handled release responsibilities for the module
 
 ### Module metadata improvements
 
