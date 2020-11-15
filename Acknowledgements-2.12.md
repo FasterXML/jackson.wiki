@@ -26,18 +26,7 @@ Jackson 2.12 significantly improves metadata included with modules, to support m
 
 ### "Big" New Features
 
-Jackson 2.12 contains support for many highly-requested features (now tagged with `most-wanted` label); things that users have waited for years in some cases (and less in others :) ). Here are notable ones.
-
-#### Java 14 Record support
-
-* [Gunnar Morling](https://github.com/gunnarmorling) (@gunnarmorling) and [Youri Bonnaffé](https://github.com/youribonnaffe) (@youribonnaffe)
-    * Provided initial PR for support, tests, and guidance on improvements.
-    * See [databind#2709](https://github.com/FasterXML/jackson-databind/issues/2709) for details
-
-#### `@JsonIgnoreProperties`
-
-* [Baptiste Pernet](https://github.com/sp4ce) (@sp4ce) provided the PR for this long-time favorite feature request by users
-    * See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) for details
+Jackson 2.12 contains support for many highly-requested features (now tagged with `most-wanted` label); things that users have waited for years in some cases (and less in others :) ). Here are the Most Wanted features, from oldest to newest:
 
 #### `@JsonTypeInfo(use=DEDUCTION)` (type inference for polymorphic deserialization)
 
@@ -45,9 +34,19 @@ Jackson 2.12 contains support for many highly-requested features (now tagged wit
     * Impressively simple solution to complicated problem, solution for which had evaded us for a... while. :)
     * See [databind#43](https://github.com/FasterXML/jackson-databind/issues/43) for details
 
+#### `@JsonIgnoreProperties`
+
+* [Baptiste Pernet](https://github.com/sp4ce) (@sp4ce) provided the PR for this long-time favorite feature request by users
+    * See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) for details
+
 #### Annotation-less 1-arg Creator method (finally)
 
 * [Lovro Pandžić](https://github.com/lpandzic) (@lpandzic) helped get this perennial favorite feature request to finally be implemented in 2.12 (after many close misses)
     * See [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498) for details
 
+#### Java 14 Record support
+
+* [Gunnar Morling](https://github.com/gunnarmorling) (@gunnarmorling) and [Youri Bonnaffé](https://github.com/youribonnaffe) (@youribonnaffe)
+    * Provided initial PR for support, tests, and guidance on improvements.
+    * See [databind#2709](https://github.com/FasterXML/jackson-databind/issues/2709) for details
 
