@@ -181,6 +181,7 @@ handling improvements
 
 * [#43](../../jackson-databind/issues/43): Add option to resolve type from multiple existing properties, `@JsonTypeInfo(use=DEDUCTION)`
 * [#921](../../jackson-databind/issues/921): Deserialization Not Working Right with Generic Types and Builders
+* [#1296](../../jackson-databind/issues/1296): Add `@JsonIncludeProperties(propertyNames)` (reverse of `@JsonIgnoreProperties`)
 * [#1458](../../jackson-databind/issues/1458): `@JsonAnyGetter` should be allowed on a field
 * [#1498](../../jackson-databind/issues/1498): Allow handling of single-arg constructor as property based by default
 * [#1852](../../jackson-databind/issues/1852): Allow case insensitive deserialization of String value into `boolean`/`Boolean` (esp for Excel)
