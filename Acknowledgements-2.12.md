@@ -6,9 +6,15 @@ This page outlines some of contributors that contributed to [Jackson 2.12](Jacks
 
 Special thank you notes to following module maintainers (existing and new) for their contributions (in alphabetic module order):
 
-* Java 8 date/time: [Michael O'Keeffe](https://github.com/kupci) (kupci@github) has helped unify Date/Time handling significantly for 2.12
-* Kotlin: [Drew Stephens](https://github.com/dinomite) (@dinomite) and [Vyacheslav Artemyev](https://github.com/viartemev) (@viartemev) have further improved Kotlin module to use new extension points introduced by core databind module
-* Scala: [PJ Fanning](https://github.com/pjfanning) (@pjfanning) has fixed many long-standing issues with Scala module and handled release responsibilities for the module
+* Blackbirk (NEW in 2.12!): [Steven Schlansker](https://github.com/stevenschlansker) (@stevenschlansker) contributed a replacement module for Afterburner called [Blackbird](https://github.com/FasterXML/jackson-modules-base/blob/master/blackbird/README.md) (clever name, even!)
+    * specifically designed to work better with newer (past-Java 8) JVMs, like JVM 11 and JVM 14
+* Java 8 date/time: [Michael O'Keeffe](https://github.com/kupci) (kupci@github)
+    * Helped unify Date/Time handling significantly for 2.12 by fixing issues, reviewing PRs.
+* Kotlin: [Drew Stephens](https://github.com/dinomite) (@dinomite) and [Vyacheslav Artemyev](https://github.com/viartemev) (@viartemev)
+    * Further improved Kotlin module to use new extension points introduced by core databind module
+* Scala: [PJ Fanning](https://github.com/pjfanning) (@pjfanning)
+    * Has fixed many long-standing issues with Scala module to "catch up" with core databind
+    * Has handled release responsibilities for the module
 
 ### Module metadata improvements
 
