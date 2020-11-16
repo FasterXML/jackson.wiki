@@ -93,9 +93,29 @@ This feature allows defining coercion rules like:
 
 ### `@JsonIncludeProperties`
 
-See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) for now.
+See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) for full details.
 
-[TO BE EXPLAINED IN DETAIL]
+The basic idea is simple: instead of "removing" unwanted properties from the set auto-detected (or explicit annotated
+using `@JsonProperty` and alternatives), using `@JsonIgnoreProperties`, it is now possible to use a strict subset
+of possible properties (note however that you still do need to make properties discoverable by visibility settings!).
+For example:
+
+```java
+@JsonIncludeProperties({ "x", "y" })
+public interfact Point {
+  public int getX();
+  public int getY();
+  public String getPassword();
+}
+```
+
+would only serialize Object with properties `x` and `y`, but neither serialize nor accept property `password`.
+
+Note: `@JsonIncludeProperties` work in many ways similar to `@JsonIgnoreProperties` in that set of properties on
+which it operates is based on detection of possible properties -- both implicit (auto-detected if visible) and
+explicit (annotated). It will not, on its own, work to indicate explicit properties to find: you can usually configure
+visibility (using `@JsonAutoDetect` or `ObjectMapper` configuration settings) in such a way as to find everything you
+need, and then apply this annotation.
 
 ### XML handling improvements
 
