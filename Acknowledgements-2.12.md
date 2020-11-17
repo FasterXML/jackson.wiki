@@ -50,3 +50,7 @@ Jackson 2.12 contains support for many highly-requested features (now tagged wit
     * Provided initial PR for support, tests, and guidance on improvements.
     * See [databind#2709](https://github.com/FasterXML/jackson-databind/issues/2709) for details
 
+### Notable Fixes
+
+* [Carter Kozak](https://github.com/carterkozak) (@carterkozak) for important fixes to Static Factory generic type coercion (for example, [databind#2895](https://github.com/FasterXML/jackson-databind/issues/2895)), related areas
+    * Particularly helpful was testing during Release Candidates, including integration tests
