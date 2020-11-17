@@ -234,6 +234,7 @@ serialization of Map keys
 * [#2910](../../jackson-databind/issues/2910): Make some java platform modules optional
 * [#2925](../../jackson-databind/issues/2925): Add support for serializing `java.sql.Blob`
 * [#2928](../../jackson-databind/issues/2928): `AnnotatedCreatorCollector` should avoid processing synthetic static (factory) methods
+* [#2932](../../jackson-databind/issues/2932): Problem with implicit creator name detection for constructor detection
 
 ### Changes, data formats
 
