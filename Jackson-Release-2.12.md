@@ -324,6 +324,21 @@ with multiple namespaces
 
 #### [JSR-353 (JSON-P)](../../jackson-datatype-jsr353)
 
+### Changes, Other modules
+
+#### Afterburner
+
+* [#117](../../jackson-modules-base/issues/117): Use of `ToStringSerializer` via `@JsonSerialize` on `int`/`long` property does not work
+
+#### JAXB Annotations
+
+* [#115](../../jackson-modules-base/issues/115): Remove ` java.beans.Introspector` dependency from JAXB module (to
+   get rid of `java.desktop` module dep)
+
+#### Mr Bean
+
+* [#100](../../jackson-modules-base/issues/100): Prevent "double-prefixing" Mr Bean generated classes
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
