@@ -335,6 +335,7 @@ with multiple namespaces
 * [#462](../../jackson-module-scala/issues/462): Unable to deserialize Seq or Map with AS_EMPTY null handling
 * [#466](../../jackson-module-scala/issues/466): Add support for WRITE_SINGLE_ELEM_ARRAYS_UNWRAPPED
 * [#467](../../jackson-module-scala/issues/467): Serializer for Scala Iterable/Iterator converts to Java Collection - avoid this conversion
+* [#480](../../jackson-module-scala/issues/480): Drop Scala 2.10 support
 
 ### Changes, other
 
