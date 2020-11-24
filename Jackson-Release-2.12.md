@@ -333,6 +333,7 @@ with multiple namespaces
 #### Afterburner
 
 * [#117](../../jackson-modules-base/issues/117): Use of `ToStringSerializer` via `@JsonSerialize` on `int`/`long` property does not work
+* [#118](../../jackson-modules-base/issues/118): Using `@JsonFormat(shape = JsonFormat.Shape.STRING)` on `int`, `long` properties not working
 
 #### JAXB Annotations
 
