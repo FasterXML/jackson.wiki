@@ -294,6 +294,7 @@ with multiple namespaces
 * [#226](../../jackson-dataformats-text/issues/226): Quote 'y'/'Y'/'n'/'N' as names too (to avoid problems with Boolean keys)
 * [#229](../../jackson-dataformats-text/issues/229): Allow configuring the way "must quote" is determined for property names, String values
 * [#231](../../jackson-dataformats-text/issues/231): Typed object with anchor throws Already had POJO for id (note: actual fix in `jackson-annotations`)
+* [#232](../../jackson-dataformats-text/issues/232): Typed object throws "Missing type id" when annotated with @JsonIdentityInf
 * [#233](../../jackson-dataformats-text/issues/233): Support decoding Binary, Octal and Hex numbers as integers
 
 ### Changes, datatypes
