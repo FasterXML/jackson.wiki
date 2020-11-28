@@ -243,6 +243,7 @@ serialization of Map keys
 #### [CBOR](../../jackson-dataformats-binary/cbor)
 
 * [#222](../../jackson-dataformats-binary/issues/222): Add `CBORGenerator.Feature.LENIENT_UTF_ENCODING` for lenient handling of Unicode surrogate pairs on writing
+* [#228](../../jackson-dataformats-binary/issues/228): Add support for decoding unassigned "simple values" (type 7)
 
 #### [CSV](../../jackson-dataformats-text/csv)
 
