@@ -1,4 +1,4 @@
-Version 2.12 is being released on November 28, 2020: two release candidates (`2.12.0-rc1`, `2.12.0-rc2`) were released prior to 2.12.0.
+Version 2.12 was released on November 28, 2020: two release candidates (`2.12.0-rc1`, `2.12.0-rc2`) were released prior to the final 2.12.0.
 
 This wiki page gives a list of links to all changes (with brief descriptions) included.
 
