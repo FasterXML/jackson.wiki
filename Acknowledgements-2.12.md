@@ -44,7 +44,7 @@ Jackson 2.12 contains support for many highly-requested features (now tagged wit
 * [Lovro Pandžić](https://github.com/lpandzic) (@lpandzic) helped get this perennial favorite feature request to finally be implemented in 2.12 (after many close misses)
     * See [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498) for details
 
-#### Java 14 Record support
+#### Java 14 Record (`java.lang.Record`) support
 
 * [Gunnar Morling](https://github.com/gunnarmorling) (@gunnarmorling) and [Youri Bonnaffé](https://github.com/youribonnaffe) (@youribonnaffe)
     * Provided initial PR for support, tests, and guidance on improvements.
