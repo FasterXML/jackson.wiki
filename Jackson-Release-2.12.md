@@ -166,7 +166,7 @@ Issue [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498)
 * Other format module fixes:
     * Protobuf: proto3, use of [Wire/schema](https://github.com/square/wire/tree/master/wire-library/wire-schema) for protoc parsing
     * CSV, structured?
-    * Avro, logical types?
+    * Logical types: Avro, CBOR
 
 -----
 
