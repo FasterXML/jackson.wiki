@@ -34,9 +34,9 @@ Jackson 2.12 contains support for many highly-requested features (now tagged wit
     * Impressively simple solution to complicated problem, solution for which had evaded us for a... while. :)
     * See [databind#43](https://github.com/FasterXML/jackson-databind/issues/43) for details
 
-#### `@JsonIgnoreProperties`
+#### `@JsonIncludeProperties`
 
-* [Baptiste Pernet](https://github.com/sp4ce) (@sp4ce) provided the PR for this long-time favorite feature request by users
+* [Baptiste Pernet](https://github.com/sp4ce) (@sp4ce) provided the PR for this long-time favorite feature request by users -- basically reverse of `@JsonIgnoreProperties` (opt-in vs opt-out)
     * See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) for details
 
 #### Annotation-less 1-arg Creator method (finally)
