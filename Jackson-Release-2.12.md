@@ -349,6 +349,11 @@ with multiple namespaces
 
 #### [Kotlin](../../jackson-module-kotlin)
 
+* [#322](../../jackson-module-kotlin/issues/322): Added extension methods to SimpleModule addSerializer and addDeserializer to support KClass arguments that register the serializer/deserializer for both the java type and java class.
+* [#385](../../jackson-module-kotlin/issues/385): Add Moditect, source module info, to allow Kotlin module usage with Java Module system
+- Add Gradle Module Metadata (https://blog.gradle.org/alignment-with-gradle-module-metadata)
+
+
 #### [Scala](../../jackson-module-scala)
 
 * [#449](../../jackson-module-scala/issues/449): Remove `jackson-module-paranamer` dependency. Scala 2.10 and 2.11 releases use Paranamer directly still. Scala 2.12 and 2.13 releases no longer use Paranamer.
