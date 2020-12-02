@@ -20,6 +20,13 @@ Beyond initial 2.10.0 (described here), following patch releases have been made.
 
 After 2.10.5 release, it is likely that this branch will be close for full patch releases and only releases would be per-component micro-patches (2.10.5.x).
 
+### Micro-patches
+
+Following micro-patches have been or will be released:
+
+* `jackson-databind` `2.10.5.1` (02-Dec-2020)
+    * [#2589](../../jackson-databind/issues/2589):  `DOMDeserializer`: setExpandEntityReferences(false) may not prevent external entity expansion in all cases (CVE-2020-25649)
+
 ## Documentation
 
 * [Jackson 2.10 Features](https://medium.com/@cowtowncoder/jackson-2-10-features-cd880674d8a2)
