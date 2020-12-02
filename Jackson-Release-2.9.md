@@ -4,8 +4,8 @@ There is a longer [blog entry](https://medium.com/@cowtowncoder/jackson-2-9-feat
 
 ## Status
 
-Branch is not open for general releases and `2.9.10` was be the last full patch release.
-Some micro-patch releases have been released and will likely continue to be sporadically released.
+Branch is not open for general releases and `2.9.10` was the last full patch release.
+Some micro-patch versions have been released (see below).
 
 Branch is planned to be closed for good on December 31, 2020, after which no patches of any kind are expected.
 
@@ -23,9 +23,6 @@ Beyond initial 2.9.0 (described here), following patch releases have been made o
 * [2.9.3](Jackson-Release-2.9.3) (09-Dec-2017)
 * [2.9.2](Jackson-Release-2.9.2) (14-Oct-2017)
 * [2.9.1](Jackson-Release-2.9.1) (07-Sep-2017)
-
-At this point branch is still open and  one more full patch (2.9.10) will be released, but expectation is that it will be the last full patch release.
-As usual, micro-patches possible after this point for individual components: these may be made for critical security or stability issues.
 
 ### Micro-patches
 
