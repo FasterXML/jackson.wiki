@@ -74,6 +74,9 @@ Following micro-patches have been or will be released:
     * [#2814](../../jackson-databind/issues/2814): Block one more gadget type (Anteros-DBCP, CVE-2020-24616)
     * [#2826](../../jackson-databind/issues/2826): Block one more gadget type (com.nqadmin.rowset)
     * [#2827](../../jackson-databind/issues/2827): Block one more gadget type (org.arrahtec:profiler-core)
+* `jackson-databind` `2.9.10.7` (02-Dec-2020) -- with `jackson-bom` version `2.9.10.20201202`
+    * [#2589](../../jackson-databind/issues/2589):  `DOMDeserializer`: setExpandEntityReferences(false) may not prevent external entity expansion in all cases (CVE-2020-25649)
+    * [#2854](../../jackson-databind/issues/2854): Block one more gadget type (javax.swing, CVE-2020-xxx)
 
 -----
 
