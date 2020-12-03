@@ -14,7 +14,8 @@ Branch is under development.
 
 ## Documentation
 
-(to be added)
+* [Jackson 2.12 features](https://cowtowncoder.medium.com/jackson-2-12-features-eee9456fec75)
+    * [Jackson 2.12: Deduction-based Polymorphism](https://cowtowncoder.medium.com/jackson-2-12-most-wanted-1-5-deduction-based-polymorphism-c7fb51db7818)
 
 ## Changes, compatibility
 
