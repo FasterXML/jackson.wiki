@@ -96,29 +96,7 @@ This feature allows defining coercion rules like:
 
 ### `@JsonIncludeProperties`
 
-See [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296) for full details.
-
-The basic idea is simple: instead of "removing" unwanted properties from the set auto-detected (or explicit annotated
-using `@JsonProperty` and alternatives), using `@JsonIgnoreProperties`, it is now possible to use a strict subset
-of possible properties (note however that you still do need to make properties discoverable by visibility settings!).
-For example:
-
-```java
-@JsonIncludeProperties({ "x", "y" })
-public interfact Point {
-  public int getX();
-  public int getY();
-  public String getPassword();
-}
-```
-
-would only serialize Object with properties `x` and `y`, but neither serialize nor accept property `password`.
-
-Note: `@JsonIncludeProperties` work in many ways similar to `@JsonIgnoreProperties` in that set of properties on
-which it operates is based on detection of possible properties -- both implicit (auto-detected if visible) and
-explicit (annotated). It will not, on its own, work to indicate explicit properties to find: you can usually configure
-visibility (using `@JsonAutoDetect` or `ObjectMapper` configuration settings) in such a way as to find everything you
-need, and then apply this annotation.
+This is issue [databind#1296](https://github.com/FasterXML/jackson-databind/issues/1296): explained in bit more detail on [Jackson 2.12: @JsonIncludeProperties](https://cowtowncoder.medium.com/jackson-2-12-most-wanted-2-5-bc45ef53ede7) blog post
 
 ### XML handling improvements
 
@@ -143,14 +121,18 @@ constructors, and annotation overrides (if any).
 
 ### Polymorphic type by deduction (field existence)
 
-One of most-wanted issues, [databind#43](../../jackson-databind/issues/43) is now implemented.
+The oldest open issue, [databind#43](../../jackson-databind/issues/43) is now implemented.
 It basically allows omitting of actual Type Id field or value, as long as the subtype can be deduced
 (`@JsonTypeInfo(use=DEDUCTION)`) from existence of fields. That is, every subtype has a distinct set of fields they included, and so during deserialization type can be uniquely and reliably detected.
+
+See [Jackson 2.12: Deduction-based Polymorphism](https://cowtowncoder.medium.com/jackson-2-12-most-wanted-1-5-deduction-based-polymorphism-c7fb51db7818) for longer explanation.
 
 ### Annotation-less Constructor Auto-Detection
 
 Issue [databind#1498](https://github.com/FasterXML/jackson-databind/issues/1498) addresses one remaining case where Creator (constructor) auto-detection was not possible: that of single-argument Constructors (due to ambiguity between Properties-based and Delegating choices).
-2.12 allows configuration of `ContructorDetector` to resolve this aspect and may also be a future extension point for possible handling constructor conflicts (although no resolver system added in 2.12).
+2.12 allows configuration of `ContructorDetector` to resolve this aspect.
+
+See [Jackson 2.12: `ConstructorDetector`](https://cowtowncoder.medium.com/jackson-2-12-most-wanted-3-5-246624e2d3d0) for longer explanation.
 
 ## Significant other features of 2.12
 
