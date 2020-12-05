@@ -130,10 +130,13 @@ From original "big items" list, a few were left out:
 1. Ability to force "inject-only" variant of `@JacksonInject` [#1381](https://github.com/FasterXML/jackson-databind/issues/1381) -- also solves a few related issues wrt un-deserializable injectable values (which are common)
 2. Allow pre-defining Object Ids; pluggable Object Id converters? [#693](https://github.com/FasterXML/jackson-databind/issues/693)
 3. Rewrite of property/creator introspection code, to resolve most open issues wrt Creator auto-detection and name-detection
+    * NOTE: partial rewrite occurred for 2.12
 4. A way to force a supertype as type id to use during serialization: this is needed to avoid deserialization problems for things like concrete Hibernate collection type. [#789](https://github.com/FasterXML/jackson-databind/issues/789)
 5. Protobuf: Schema building by hand
 6. "Safe" `ObjectReader`, `ObjectWriter`; that is, ones that does NOT throw checked exceptions (wrap `IOException`s), to work better with Java 8 Streams [#779](https://github.com/FasterXML/jackson-databind/issues/779)
+    * NOTE: decided against this approach -- instead, Jackson 3.0 will change `JsonProcessingException` to be unchecked, to prevent need for "safe" alternative
 7. Support for `@JsonIncludeProperties` (opposite of `@JsonIgnoreProperties`) [#1296](https://github.com/FasterXML/jackson-databind/issues/1296)
+    * NOTE: finally implement in [Jackson 2.1](Jackson-Release-2.12)
 
 In addition, during development of 2.9, couple of new great ideas surfaced, but could not yet be implemented due to time constraints:
 
