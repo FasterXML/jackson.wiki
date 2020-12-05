@@ -17,4 +17,4 @@ Following fixes will be included.
 
 #### CBOR
 
-* [#](../../jackson-dataformats-binary/issues/)
+* [#186](../../jackson-dataformats-binary/issues/186): Eager allocation of byte buffer can cause `java.lang.OutOfMemoryError` exception
