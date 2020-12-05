@@ -24,7 +24,7 @@ After 2.10.5 release, it is likely that this branch will be close for full patch
 
 Following micro-patches have been or will be released:
 
-* `jackson-databind` `2.10.5.1` (02-Dec-2020)
+* `jackson-databind` `2.10.5.1` (02-Dec-2020) -- with `jackson-bom` version `2.10.5.20201202`
     * [#2589](../../jackson-databind/issues/2589):  `DOMDeserializer`: setExpandEntityReferences(false) may not prevent external entity expansion in all cases (CVE-2020-25649)
 
 ## Documentation
