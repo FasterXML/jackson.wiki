@@ -9,6 +9,7 @@ Following fixes will be included.
 #### [Databind](../../jackson-databind)
 
 * [#2962](../../jackson-databind/issues/2962): Auto-detection of constructor-based creator method skipped if there is an annotated factory-based creator method (regression from 2.11)
+* [#2972](../../jackson-databind/issues/2972): `ObjectMapper.treeToValue()` no longer invokes `JsonDeserializer.getNullValue()`
 * [#2973](../../jackson-databind/issues/2973): DeserializationProblemHandler is not invoked when trying to deserializing String
 
 ### Changes, data formats
