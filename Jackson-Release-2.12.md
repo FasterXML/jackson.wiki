@@ -19,6 +19,7 @@ Branch is under development.
     * [Jackson 2.12: @JsonIncludeProperties](https://cowtowncoder.medium.com/jackson-2-12-most-wanted-2-5-bc45ef53ede7)
     * [Jackson 2.12: `ConstructorDetector`](https://cowtowncoder.medium.com/jackson-2-12-most-wanted-3-5-246624e2d3d0)
     * [Jackson 2.12: `CoercionConfig` system](https://cowtowncoder.medium.com/jackson-2-12-most-wanted-4-5-cbc91c00bcd2)
+    * [Jackson 2.12: Support ‘java.lang.Record’](https://cowtowncoder.medium.com/jackson-2-12-most-wanted-5-5-a32c28c345b5)
 
 ## Changes, compatibility
 
