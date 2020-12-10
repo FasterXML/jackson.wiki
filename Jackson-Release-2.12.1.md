@@ -14,6 +14,10 @@ Following fixes will be included.
 
 ### Changes, data formats
 
+#### [Ion](../../jackson-dataformats-binary)
+
+* [#282](../../jackson-dataformats-binary/issues/282): Allow disabling native type ids in IonMapper 
+
 #### [XML](../../jackson-dataformat-xml/)
 
 * [#435](../../jackson-dataformat-xml/issues/435): After upgrade to 2.12.0, NPE when deserializing an empty element to `ArrayList`
