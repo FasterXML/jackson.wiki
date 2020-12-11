@@ -245,7 +245,7 @@ serialization of Map keys
 
 * [#97](../../jackson-dataformat-xml/issues/97): Weird Exception during read with Type info
 * [#121](../../jackson-dataformat-xml/issues/121): `XmlMapper` not deserializing root-level Enums
-* [#124](../../jackson-dataformat-xml/issues/124): Deserialization if an empty list (with empty XML tag) results in `null`
+* [#124](../../jackson-dataformat-xml/issues/124): Deserialization of an empty list (with empty XML tag) results in `null`
 * [#205](../../jackson-dataformat-xml/issues/205): `XmlMapper`/`UntypedObjectDeserializer` swallows duplicated elements in XML documents
 * [#226](../../jackson-dataformat-xml/issues/226): XML to JSON - IOException when parsing XML with XMLMapper
 * [#252](../../jackson-dataformat-xml/issues/252): Empty (or self-closing) Element representing `List` is incorrectly deserialized as null, not Empty List
