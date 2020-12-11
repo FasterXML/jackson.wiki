@@ -22,3 +22,6 @@ Following fixes will be included.
 
 * [#435](../../jackson-dataformat-xml/issues/435): After upgrade to 2.12.0, NPE when deserializing an empty element to `ArrayList`
 
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
