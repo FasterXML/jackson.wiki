@@ -1,6 +1,8 @@
-Patch version of [2.11](Jackson-Release-2.11), being developed as of December 2020.
+Patch version of [2.11](Jackson-Release-2.11), released December 12, 2020.
 
-Following fixes will be included.
+It may be the last full minor version for 2.11.x since 2.12.0 has been released.
+
+Following fixes are included.
 
 ### Changes, core
 
