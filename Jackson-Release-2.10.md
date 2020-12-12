@@ -6,7 +6,7 @@ features in more detail.
 
 ## Status
 
-Branch is open for new minor versions
+Branch is closed for new patch versions after 2.10.5 release: new per-component micro-patches may still be released.
 
 ## Patches
 
@@ -17,8 +17,6 @@ Beyond initial 2.10.0 (described here), following patch releases have been made.
 * [2.10.3](Jackson-Release-2.10.3) (03-Mar-2020)
 * [2.10.4](Jackson-Release-2.10.4) (03-May-2020)
 * [2.10.5](Jackson-Release-2.10.5) (21-Jul-2020)
-
-After 2.10.5 release, it is likely that this branch will be close for full patch releases and only releases would be per-component micro-patches (2.10.5.x).
 
 ### Micro-patches
 
