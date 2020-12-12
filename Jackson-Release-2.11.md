@@ -4,16 +4,20 @@ This wiki page gives a list of links to all changes (with brief descriptions); t
 
 ## Status
 
-Branch is open for new minor versions
+Branch is still nominally open for new minor versions as of December 2020, but it is likely that 2.11.4 will be the last full patch set released.
 
 ## Patches
 
-Beyond initial 2.11.0 (described here), following patch releases have been made or are planned:
+Beyond initial 2.11.0 (described here), following patch releases have been made:
 
 * [2.11.1](Jackson-Release-2.11.1) (25-Jun-2020)
 * [2.11.2](Jackson-Release-2.11.2) (02-Aug-2020)
 * [2.11.3](Jackson-Release-2.11.3) (02-Oct-2020)
-* [2.11.4](Jackson-Release-2.11.4) (under development)
+* [2.11.4](Jackson-Release-2.11.4) (12-Dec-2020)
+
+## Micro-patches
+
+None released yet.
 
 ## Documentation
 
