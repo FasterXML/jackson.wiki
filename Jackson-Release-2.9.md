@@ -11,18 +11,18 @@ Branch is planned to be closed for good on December 31, 2020, after which no pat
 
 ## Patches
 
-Beyond initial 2.9.0 (described here), following patch releases have been made or are planned:
+Beyond initial 2.9.0 (described here), following patch versions were released:
 
-* [2.9.10](Jackson-Release-2.9.10) (21-Sep-2019) -- see notes below on micro-patches
-* [2.9.9](Jackson-Release-2.9.9) (16-May-2019)
-* [2.9.8](Jackson-Release-2.9.8) (15-Dec-2018)
-* [2.9.7](Jackson-Release-2.9.7) (19-Sep-2018)
-* [2.9.6](Jackson-Release-2.9.6) (12-Jun-2018)
-* [2.9.5](Jackson-Release-2.9.5) (26-Mar-2018)
-* [2.9.4](Jackson-Release-2.9.4) (24-Jan-2018)
-* [2.9.3](Jackson-Release-2.9.3) (09-Dec-2017)
-* [2.9.2](Jackson-Release-2.9.2) (14-Oct-2017)
 * [2.9.1](Jackson-Release-2.9.1) (07-Sep-2017)
+* [2.9.2](Jackson-Release-2.9.2) (14-Oct-2017)
+* [2.9.3](Jackson-Release-2.9.3) (09-Dec-2017)
+* [2.9.4](Jackson-Release-2.9.4) (24-Jan-2018)
+* [2.9.5](Jackson-Release-2.9.5) (26-Mar-2018)
+* [2.9.6](Jackson-Release-2.9.6) (12-Jun-2018)
+* [2.9.7](Jackson-Release-2.9.7) (19-Sep-2018)
+* [2.9.8](Jackson-Release-2.9.8) (15-Dec-2018)
+* [2.9.9](Jackson-Release-2.9.9) (16-May-2019)
+* [2.9.10](Jackson-Release-2.9.10) (21-Sep-2019) -- see notes below on micro-patches
 
 ### Micro-patches
 
