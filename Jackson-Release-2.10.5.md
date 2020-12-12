@@ -1,5 +1,7 @@
 Patch version of [2.10](Jackson-Release-2.10), released on 21-Jul-2020.
 
+It is likely the last full patch set for 2.10.x series.
+
 Following fixes were included.
 
 ### Changes, core
