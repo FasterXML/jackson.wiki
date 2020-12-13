@@ -343,6 +343,7 @@ with multiple namespaces
 
 #### [Scala](../../jackson-module-scala)
 
+* [#370](../../jackson-module-scala/issues/370): Support jackson feature @JsonMerge
 * [#449](../../jackson-module-scala/issues/449): Remove `jackson-module-paranamer` dependency. Scala 2.11 variant uses Paranamer directly still but Scala 2.12 and 2.13 releases no longer use Paranamer.
 * [#455](../../jackson-module-scala/issues/455): get `ScalaAnnotationIntrospector` to ignore non-Scala classes
 * [#462](../../jackson-module-scala/issues/462): Unable to deserialize Seq or Map with AS_EMPTY null handling
