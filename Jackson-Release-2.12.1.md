@@ -26,3 +26,9 @@ Following fixes will be included.
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
+
+### Changes, other
+
+#### [jackson-jr](../../jackson-jr)
+
+* [#76](../../jackson-jr/issues/76): Annotation-based introspector does not include super-class fields
