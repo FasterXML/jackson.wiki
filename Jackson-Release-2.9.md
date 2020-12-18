@@ -74,6 +74,8 @@ Following micro-patches have been or will be released:
 * `jackson-databind` `2.9.10.7` (02-Dec-2020) -- with `jackson-bom` version `2.9.10.20201202`
     * [#2589](../../jackson-databind/issues/2589):  `DOMDeserializer`: setExpandEntityReferences(false) may not prevent external entity expansion in all cases (CVE-2020-25649)
     * [#2854](../../jackson-databind/issues/2854): Block one more gadget type (javax.swing, CVE-2020-xxx)
+* `jackson-databind` `2.9.10.7` (end of 2020?)
+    *  [#2986](../../jackson-databind/issues/2986): Block 2 more gadget types (commons-dbcp2, CVE-2020-35490/CVE-2020-35491)
 
 -----
 
