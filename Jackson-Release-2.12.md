@@ -53,6 +53,30 @@ Support for Scala 2.10 is dropped (so that Jackson 2.11 is the last version of w
 
 ## Changes, behavior
 
+### Databind
+
+#### 1-field Record types
+
+Addition of explicit support for `java.lang.Record` changes handling slightly for one specific case: if you have a `Record` type with 1 property, like:
+
+```java
+public record MyValueRecord(String value) {}
+```
+
+it would be assumed to use "Delegating" style of parameter passing, and would (only) accept JSON String to bind. With 2.12 all `Records` default to "Properties" style binding so a single-property JSON Object is expected instead. Note that it is possible to annotate constructor explicitly:
+
+```java
+public record MyValueRecord(String value) {
+    @JsonCreator(mode = JsonCreator.Mode.DELEGATING)
+    public MyValueRecord(String value) {
+        this.value = value;
+    }
+}
+```
+
+to produce pre-2.12 behavior, as necessary.
+See [jackson-databind#2980](https://github.com/FasterXML/jackson-databind/issues/2980) for details.
+
 ### XML module
 
 * Default for `FromXmlParser.Feature.EMPTY_ELEMENT_AS_NULL` changed from `true` (2.9 - 2.11) to `false`, so that no automatic coercion done from empty elements like `<empty/>` into `null`
