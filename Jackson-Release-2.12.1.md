@@ -24,6 +24,12 @@ Following fixes will be included.
 
 * [#435](../../jackson-dataformat-xml/issues/435): After upgrade to 2.12.0, NPE when deserializing an empty element to `ArrayList`
 
+### Changes, datatypes
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#120](../../jackson-datatype-joda/issues/120): Cache formatter with offset parsed (performance improvement)
+
 ### Changes, other modules
 
 #### Afterburner
