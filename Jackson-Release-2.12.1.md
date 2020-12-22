@@ -12,6 +12,7 @@ Following fixes will be included.
 * [#2972](../../jackson-databind/issues/2972): `ObjectMapper.treeToValue()` no longer invokes `JsonDeserializer.getNullValue()`
 * [#2973](../../jackson-databind/issues/2973): DeserializationProblemHandler is not invoked when trying to deserializing String
 * [#2978](../../jackson-databind/issues/2978): Fix failing `double` JsonCreators in jackson 2.12.0
+* [#2979](../../jackson-databind/issues/2979): Conflicting in POJOPropertiesCollector when having namingStrategy
 * [#2990](../../jackson-databind/issues/2990): Breaking API change in `BasicClassIntrospector` (2.12.0)
 
 ### Changes, data formats
