@@ -21,7 +21,26 @@ Benefits include:
 
 ### (Finally) Rewrite Creator Detection wrt Property Discovery
 
-A class of impossible-to-fix problems related to Creator methods (constructors, factory methods)
+A class of impossible-to-fix problems related to Creator methods (constructors, factory methods) is due to "duality" of Creator discovery and General property discovery. Problem is that the process goes like this:
+
+1. General property discovery is performance by `POJOPropertiesCollector`: this is based on finding regular accessors (Fields, Getter/Setter methods) using both name-based auto-discovery and annotations, but also includes (annotated) Creator property parameters -- but notably not parameters of possible implicit (auto-discovered) Constructors. Accessors are combined into logical properties, expressed as (and accessed through) `BasicBeanDescription` container.
+2. `BeanDeserializerFactory` takes `BasicBeanDescription` and introspect possible Creators: this starts from scratch and finds potential Creators both by explicit annotations and possible auto-discovery. It will also try to combine already known Properties (from step 1) with now-located Creator parameters.
+
+... and the problem is that "implicit" Creators -- ones with no explicitly annotated parameters (note: Not related to annotation of Creators method itself, but to parameter annotations!) -- will not be known during step (1) and as such will:
+
+* Not be renamed by `PropertyNamingStrategy`
+* Not get annotations from related accessors (normally annotation in one of accessors is essentially applied to all), nor contribute annotations to be used for others
+
+Fixing this general problem by either:
+
+1. Moving Creator discovery as part of `POJOPropertiesCollector` (preferred), or
+2. Trying to combine pieces in step 2 more throughly (could resolve some of the issues)
+
+would fix some of existing failing tests, and in particular help with newly found problems with `Record` handling (added in 2.12).
+
+
+
+
 
 
 
