@@ -93,10 +93,15 @@ See [jackson-databind#2980](https://github.com/FasterXML/jackson-databind/issues
 
 ## New Modules, status changes
 
-* New base module -- [jackson-datatype-blackbird](https://github.com/FasterXML/jackson-modules-base/tree/master/blackbird)
+* New Base module -- [jackson-datatype-blackbird](https://github.com/FasterXML/jackson-modules-base/tree/master/blackbird)
     * (Future) Replacement for Afterburner module: solves same use case, speeding up of POJO databind
     * Works better than Afterbuern with newer JVMs (Java 9 and later)
     * Contributed by Steven Schlansker (@stevenschlansker)
+* Alternate jars with `jakarta` classifier for modules that rely on JAX-xxx APIs, to support new "Jakarta" namespaced apis:
+    * JAX-RS modules (`jackson-jaxrs-XXX-provider`) and JAXB annotations module (`jackson-module-jaxb-annotations`) have both "regular" jar  and variant with classifier of `jakarta`
+    * Existing ("old") jars rely on 2.x version of JAX-WS, JAX-RS APIs, in existing `javax.` namespace
+    * New "jakarta" variants (with classifier of `jakarta`) will refer to repackaged "Jakarta" variants of APIs
+    * Users will need to specify classifier, for now, if they want/need to use newer dependencies 
 
 ## Major features of 2.12
 
@@ -355,6 +360,7 @@ with multiple namespaces
 
 * [#115](../../jackson-modules-base/issues/115): Remove ` java.beans.Introspector` dependency from JAXB module (to
    get rid of `java.desktop` module dep)
+* [#116](../../jackson-modules-base/issues/116): Jakarta Namespace Support
 
 #### Mr Bean
 
