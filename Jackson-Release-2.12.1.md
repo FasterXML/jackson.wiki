@@ -41,8 +41,8 @@ Following fixes will be included.
 
 #### [Kotlin](../../jackson-module-kotlin)
 
-[#356](../../jackson-module-kotlin/issues/356): Serialization of inline classes under Kotlin 1.4+
-[#402](../../jackson-module-kotlin/issues/402): Remove implicitly-included `java.base` dep in `module-info.java`
+* [#356](../../jackson-module-kotlin/issues/356): Serialization of inline classes under Kotlin 1.4+
+* [#402](../../jackson-module-kotlin/issues/402): Remove implicitly-included `java.base` dep in `module-info.java`
 
 ### Changes, other
 
