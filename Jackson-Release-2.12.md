@@ -361,6 +361,7 @@ with multiple namespaces
 * [#115](../../jackson-modules-base/issues/115): Remove ` java.beans.Introspector` dependency from JAXB module (to
    get rid of `java.desktop` module dep)
 * [#116](../../jackson-modules-base/issues/116): Jakarta Namespace Support
+    * See notes earlier on "Jakarta" variants of module jars: users will need to opt-in by using Maven classifier `jakarta` for version with "new" JAX-WS/JAXB dependencies
 
 #### Mr Bean
 
