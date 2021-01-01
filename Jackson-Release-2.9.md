@@ -74,8 +74,13 @@ Following micro-patches have been or will be released:
 * `jackson-databind` `2.9.10.7` (02-Dec-2020) -- with `jackson-bom` version `2.9.10.20201202`
     * [#2589](../../jackson-databind/issues/2589):  `DOMDeserializer`: setExpandEntityReferences(false) may not prevent external entity expansion in all cases (CVE-2020-25649)
     * [#2854](../../jackson-databind/issues/2854): Block one more gadget type (javax.swing, CVE-2020-xxx)
-* `jackson-databind` `2.9.10.7` (end of 2020?)
-    *  [#2986](../../jackson-databind/issues/2986): Block 2 more gadget types (commons-dbcp2, CVE-2020-35490/CVE-2020-35491)
+* `jackson-databind` `2.9.10.8` (end of 2020?)
+    * [#2986](../../jackson-databind/issues/2986): Block 2 more gadget types (commons-dbcp2, CVE-2020-35490/CVE-2020-35491)
+    * [#2996](../../jackson-databind/issues/2996): Block 2 more gadget types (newrelic-agent)
+    * [#2997](../../jackson-databind/issues/2997): Block 2 more gadget types (tomcat/naming-factory-dbcp)
+    * [#2998](../../jackson-databind/issues/2998): Block 2 more gadget types (org.apache.tomcat/tomcat-dbcp)
+    * [#2999](../../jackson-databind/issues/2999): Block 1 more gadget type (org.glassfish.web/javax.servlet.jsp.jstl, CVE-2020-35728)
+    * [#3003](../../jackson-databind/issues/3003): Block one more gadget type (xxx, CVE to be allocated)
 
 -----
 
