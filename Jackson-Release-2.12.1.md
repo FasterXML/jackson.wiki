@@ -14,6 +14,7 @@ Following fixes will be included.
 * [#2978](../../jackson-databind/issues/2978): Fix failing `double` JsonCreators in jackson 2.12.0
 * [#2979](../../jackson-databind/issues/2979): Conflicting in POJOPropertiesCollector when having namingStrategy
 * [#2990](../../jackson-databind/issues/2990): Breaking API change in `BasicClassIntrospector` (2.12.0)
+* [#3005](../../jackson-databind/issues/3005): `JsonNode.requiredAt()` does NOT fail on some path expressions
 
 ### Changes, data formats
 
