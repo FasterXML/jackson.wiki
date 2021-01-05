@@ -38,6 +38,10 @@ Following fixes will be included.
 
 * [#120](../../jackson-modules-base/issues/120): Afterburner does not support the new CoercionConfig (and same with Blackbird)
 
+#### Blackbird
+
+* [#123](../../jackson-modules-base/issues/123): BlackBird not support fluent setter
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
