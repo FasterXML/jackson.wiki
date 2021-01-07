@@ -74,9 +74,9 @@ Following micro-patches have been or will be released:
     * [#2854](../../jackson-databind/issues/2854): Block one more gadget type (javax.swing, CVE-2020-xxx)
 * `jackson-databind` `2.9.10.8` (06-Jan-2021) -- with `jackson-bom` version `2.9.10.20210106`
     * [#2986](../../jackson-databind/issues/2986): Block 2 more gadget types (commons-dbcp2, CVE-2020-35490/CVE-2020-35491)
-    * [#2996](../../jackson-databind/issues/2996): Block 2 more gadget types (newrelic-agent)
-    * [#2997](../../jackson-databind/issues/2997): Block 2 more gadget types (tomcat/naming-factory-dbcp)
-    * [#2998](../../jackson-databind/issues/2998): Block 2 more gadget types (org.apache.tomcat/tomcat-dbcp)
+    * [#2996](../../jackson-databind/issues/2996): Block 2 more gadget types (newrelic-agent, CVE-2020-36188/CVE-2020-36189)
+    * [#2997](../../jackson-databind/issues/2997): Block 2 more gadget types (tomcat/naming-factory-dbcp, CVE-2020-36186/CVE-2020-36187)
+    * [#2998](../../jackson-databind/issues/2998): Block 2 more gadget types (org.apache.tomcat/tomcat-dbcp, CVE-2020-36184/CVE-2020-36185)
     * [#2999](../../jackson-databind/issues/2999): Block 1 more gadget type (org.glassfish.web/javax.servlet.jsp.jstl, CVE-2020-35728)
     * [#3003](../../jackson-databind/issues/3003): Block one more gadget type (xxx, CVE to be allocated)
     * [#3004](../../jackson-databind/issues/3004): Block one more DBCP-related potential gadget class
