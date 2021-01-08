@@ -29,6 +29,11 @@ Following fixes will be included.
 
 ### Changes, datatypes
 
+#### [Java 8 date/time](../../jackson-modules-java8)
+
+* [#196](../../jackson-modules-java8/issues/196): `@JsonFormat` overriden features don't apply when there are no other
+options while deserializing ZonedDateTime
+
 #### [Joda](../../jackson-datatype-joda)
 
 * [#120](../../jackson-datatype-joda/issues/120): Cache formatter with offset parsed (performance improvement)
