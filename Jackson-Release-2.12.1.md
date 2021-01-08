@@ -33,6 +33,10 @@ Following fixes will be included.
 
 * [#120](../../jackson-datatype-joda/issues/120): Cache formatter with offset parsed (performance improvement)
 
+#### [JSR-353](../../jackson-datatypes-misc)
+
+* [#7](../../jackson-datatypes-misc/issues/7): Jackson JSR353 library is using wrong module name for javax json api
+
 ### Changes, other modules
 
 #### Afterburner
