@@ -1,6 +1,6 @@
-Patch version of [2.12](Jackson-Release-2.12), being developed as of December 2020.
+Patch version of [2.12](Jackson-Release-2.12), released on January 8th, 2021.
 
-Following fixes will be included.
+Following fixes are be included.
 
 ### Changes, core
 
