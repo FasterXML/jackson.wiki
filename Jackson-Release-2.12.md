@@ -10,7 +10,8 @@ Branch is under development.
 
 ## Patches
 
-* [2.12.1](Jackson-Release-2.12.1) (under development)
+* [2.12.1](Jackson-Release-2.12.1) (08-Jan-2021)
+* [2.12.2](Jackson-Release-2.12.2) (under development)
 
 ## Documentation
 
