@@ -7,6 +7,8 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 Being planned; development not yet started (no separate branch for all components yet)
 
+-----
+
 ## Patches
 ## Documentation
 
@@ -25,10 +27,22 @@ Benefits include:
 2. Convergence with 3.0 plans: can add configuration methods that take closures (modifications of "Config Overrides" and "Coercion Configs" in particular)
 3. Ability to use Java 8 functional aspects in API in general for both 2.x and 3.0
 
+## Changes, behavior
+
+None yet
+
+## New Modules, Deleted modules status changes
+
+### Hibernate 3 module: drop
+
+Due to low-to-no usage of Hibernate 3 module (as compared to Hibernate 4 and 5), it is proposed that Hibernate 3 module
+will be dropped from 2.13. If anyone objects to this, please file an issue on Github issue tracker and/or bring it up `jackson-user` or `jackson-dev` Google group.
+
+(NOTE: whether Hibernate module will be released for Jackson 3.x is an open question too, due to the lack of maintainers)
+
+-----
 
 ## Major focus areas planned
-
-### Java 8 baseline
 
 ### (Finally) Rewrite Creator Detection wrt Property Discovery
 
@@ -48,6 +62,32 @@ Fixing this general problem by either:
 2. Trying to combine pieces in step 2 more throughly (could resolve some of the issues)
 
 would fix some of existing failing tests, and in particular help with newly found problems with `Record` handling (added in 2.12).
+
+-----
+
+Changes implemented so far
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+#### [Streaming](../../jackson-core)
+
+#### [Databind](../../jackson-databind)
+
+### Changes, data formats
+
+### Changes, datatypes
+
+### Changes, Other modules
+
+### Changes, JVM Languages
+
+### Changes, other
+
+
 
 
 
