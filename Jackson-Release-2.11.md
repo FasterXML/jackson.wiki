@@ -4,7 +4,8 @@ This wiki page gives a list of links to all changes (with brief descriptions); t
 
 ## Status
 
-Branch is still nominally open for new minor versions as of December 2020, but it is likely that 2.11.4 will be the last full patch set released.
+Branch is still open for new minor versions as of January 2020, but it is possible that 2.11.4 will be the last full patch set released.
+The other likely alternative is that there will be just one more full patch release (2.11.5) for accumulated changes.
 
 ## Patches
 
