@@ -83,6 +83,10 @@ Changes implemented so far
 
 ### Changes, Other modules
 
+### Changes, [JAX-RS providers](../../jackson-jaxrs-providers)
+
+* [#134](../../jackson-jaxrs-providers/issues/134): Remove work-around for JAX-RS 1.x wrt JAX-RS 2 type `NoContentException`
+
 ### Changes, JVM Languages
 
 ### Changes, other
