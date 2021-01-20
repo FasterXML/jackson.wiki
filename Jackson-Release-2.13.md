@@ -27,6 +27,11 @@ Benefits include:
 2. Convergence with 3.0 plans: can add configuration methods that take closures (modifications of "Config Overrides" and "Coercion Configs" in particular)
 3. Ability to use Java 8 functional aspects in API in general for both 2.x and 3.0
 
+## Changes, compatibility (implemented)
+
+`jackson-jaxrs-providers` no longer has a work-around to (try to) allow use with JAX-RS 1.x implementations (see issue #134 below).
+It is doubtful usage would work regardless, but complex hack was is removed from 2.13.0.
+
 ## Changes, behavior
 
 None yet
