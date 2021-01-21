@@ -80,6 +80,8 @@ Changes implemented so far
 
 #### [Streaming](../../jackson-core)
 
+* [#664](../../jackson-core/issues/664): Add `StreamWriteException` type to eventually replace `JsonGenerationException`
+
 #### [Databind](../../jackson-databind)
 
 ### Changes, data formats
