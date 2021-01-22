@@ -84,6 +84,8 @@ Changes implemented so far
 
 #### [Databind](../../jackson-databind)
 
+* [#2828](../../jackson-databind/issues/2828): Add `DatabindException` as intermediate subtype of `JsonMappingException`
+
 ### Changes, data formats
 
 ### Changes, datatypes
