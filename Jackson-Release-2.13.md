@@ -88,6 +88,10 @@ Changes implemented so far
 
 ### Changes, data formats
 
+#### CSV
+
+* [#240](../../jackson-dataformats-text/issues/240): (csv) Split `CsvMappingException` into `CsvReadException`/`CsvWriteException`
+
 ### Changes, datatypes
 
 ### Changes, Other modules
