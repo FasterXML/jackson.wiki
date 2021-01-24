@@ -1,7 +1,9 @@
-Version 3.0 is under development, as of June 2020 (and since 2018).
+Version 3.0 is under development, as of January 2021 (and since late 2017).
 
 It is a major version update and thereby not 100% API compatible with 2.x; however, since 2.10
 new methods have been added in 2.x line to reduce incompatibilities.
+
+Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1)
 
 ## Changes, compatibility
 
@@ -15,6 +17,11 @@ Java 8 is now required for all components.
     * `TokenStreamFactory` (old `JsonFactory`)
     * `ObjectMapper`
     * Note Jackson 2.10 and later will also support most of Builder-style construction but without strict guarantees of immutability of underlying entities (due to backwards-compatibility reasons)
+2. Unchecked exceptions (see [JSTEP-4](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-4)
+    * Base 2.x exceptions will be replaced with new counterparts as follows (counterparts will be added in 2.x but mostly used in 3.0)
+    * `JsonProcessingException` (root exception) becomes `JacksonException`
+    * `JsonParseException`/`JsonGenerationException` (streaming) will become `StreamReadException`/`StreamWriteException`
+    * `JsonMappingException` (root for databind exceptions) becomes `DatabindException`
 
 ## Changes, core
 
