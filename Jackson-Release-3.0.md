@@ -11,13 +11,15 @@ Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-fut
 
 Java 8 is now required for all components.
 
-## Major features of 3.0
+## Major changes/features in 3.0
 
-1. Full immutability of core entities, via Builder-style construction
+1. Removal of all deprecated methods, functionality, as of 2.x
+    * Remove format-auto-detection (interesting idea but not widely used and few formats beyond JSON, XML, Smile, Avro support detection)
+2. Full immutability of core entities, via Builder-style construction
     * `TokenStreamFactory` (old `JsonFactory`)
     * `ObjectMapper`
     * Note Jackson 2.10 and later will also support most of Builder-style construction but without strict guarantees of immutability of underlying entities (due to backwards-compatibility reasons)
-2. Unchecked exceptions (see [JSTEP-4](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-4)
+3. Unchecked exceptions (see [JSTEP-4](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-4)
     * Base 2.x exceptions will be replaced with new counterparts as follows (counterparts will be added in 2.x but mostly used in 3.0)
     * `JsonProcessingException` (root exception) becomes `JacksonException`
     * `JsonParseException`/`JsonGenerationException` (streaming) will become `StreamReadException`/`StreamWriteException`
