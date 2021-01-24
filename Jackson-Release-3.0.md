@@ -24,6 +24,10 @@ Java 8 is now required for all components.
     * `JsonProcessingException` (root exception) becomes `JacksonException`
     * `JsonParseException`/`JsonGenerationException` (streaming) will become `StreamReadException`/`StreamWriteException`
     * `JsonMappingException` (root for databind exceptions) becomes `DatabindException`
+4. Tighter integration between Streaming and Databinding to allow improved support of non-JSON formats
+    * `ObjectMapper` remains shared API, but every format will have its own mapper subtype, including `JsonMapper` for JSON
+        * Partly implemented in 2.x since 2.10, to support Builder-style construction (albeit without immutability)
+    * Format-specific mapper will (have to) use format-specific `TokenStreamFactory`
 
 ## Changes, core
 
