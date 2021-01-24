@@ -1,5 +1,5 @@
-Version 2.13 of Jackson will be the next 2.x minor version being developed.
-Development has not yet started as of December 2020.
+[Jackson Version](Jackson-Releases) 2.13 is the next 2.x minor version being developed.
+Development has not yet started as of January 2021, although development branch `2.13` now exists.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
 
