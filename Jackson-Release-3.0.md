@@ -39,7 +39,12 @@ Java 8 is now required for all components.
 * [#402](../../jackson-core/issues/402): Remove dataformat-auto-detection functionality
 * [#411](../../jackson-core/issues/411): Rename `JsonStreamContext` as `TokenStreamContext` 
 * [#413](../../jackson-core/issues/413): Remove `ObjectCodec`: replace with `ObjectWriteContext` / `ObjectReadContext`
-* [#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories 
+* [#432](../../jackson-core/issues/432): Add new `TreeNode` subtypes: `ArrayTreeNode`, `ObjectTreeNode`
+* [#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories
+* [#456](../../jackson-core/issues/456): Add `JsonParser.readAsValue(ResolvedType)`
+* [#492](../../jackson-core/issues/492): Ensure primitive type names in error message enclosed in backticks
+* [#551](../../jackson-core/issues/551): Remove `JsonGenerator.setPrettyPrinter()` from 3.0
+* [#670](../../jackson-core/issues/670): Replace references to "field" in `JsonGenerator`, `JsonParser` method names with "property"
 
 ### [Databind](../../jackson-databind)
 
