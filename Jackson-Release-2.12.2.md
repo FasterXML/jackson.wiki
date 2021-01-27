@@ -10,3 +10,9 @@ Following fixes will be included.
 
 * [#3022](../../jackson-databind/issues/3022): Property ignorals cause `BeanDeserializer `to forget how to read from arrays (not copying `_arrayDelegateDeserializer`)
 * [#3025](../../jackson-databind/issues/3025): UntypedObjectDeserializer` mixes multiple unwrapped collections
+
+### Changes, data formats
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#445](../../jackson-dataformat-xml/issues/445): `XmlMapper`/`UntypedObjectDeserializer` mixes multiple unwrapped collections
