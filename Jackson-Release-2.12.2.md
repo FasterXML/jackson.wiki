@@ -16,3 +16,11 @@ Following fixes will be included.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#445](../../jackson-dataformat-xml/issues/445): `XmlMapper`/`UntypedObjectDeserializer` mixes multiple unwrapped collections
+
+### Changes, datatypes
+
+#### [Java 8 date/time](../../jackson-modules-java8)
+
+* [#202](../../jackson-modules-java8/issues/202): Unable to deserialize `YearMonth` when running as java9 module,
+  added with `@JsonDeserialize` annotation
+
