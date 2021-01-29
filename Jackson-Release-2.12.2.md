@@ -24,3 +24,8 @@ Following fixes will be included.
 * [#202](../../jackson-modules-java8/issues/202): Unable to deserialize `YearMonth` when running as java9 module,
   added with `@JsonDeserialize` annotation
 
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#409](../../jackson-module-kotlin/issues/409): `module-info.java` missing "exports"
