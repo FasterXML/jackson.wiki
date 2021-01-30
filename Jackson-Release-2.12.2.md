@@ -13,6 +13,10 @@ Following fixes will be included.
 
 ### Changes, data formats
 
+#### [CBOR]
+
+* [#236](../../jackson-dataformats-binary/issues/236): `ArrayIndexOutOfBoundsException` in `CBORParser` for invalid UTF-8 String
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#445](../../jackson-dataformat-xml/issues/445): `XmlMapper`/`UntypedObjectDeserializer` mixes multiple unwrapped collections
