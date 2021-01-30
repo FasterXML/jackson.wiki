@@ -13,7 +13,7 @@ Following fixes will be included.
 
 ### Changes, data formats
 
-#### [CBOR]
+#### CBOR
 
 * [#236](../../jackson-dataformats-binary/issues/236): `ArrayIndexOutOfBoundsException` in `CBORParser` for invalid UTF-8 String
 
