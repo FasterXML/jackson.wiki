@@ -19,6 +19,7 @@ Java 8 is now required for all components.
     * `TokenStreamFactory` (old `JsonFactory`)
     * `ObjectMapper` (addition of format-specific sub-classes, from `JsonMapper` to `XmlMapper`)
     * Note Jackson 2.10 and later will also support most of Builder-style construction but without strict guarantees of immutability of underlying entities (due to backwards-compatibility reasons)
+    * See [Jackson 3 immutability with builders](https://cowtowncoder.medium.com/jackson-3-0-immutability-w-builders-d9c532860d88)
 3. Tighter integration between Streaming and Databinding to allow improved support of non-JSON formats
     * `ObjectMapper` remains shared API, but every format will have its own mapper subtype, including `JsonMapper` for JSON
         * Partly implemented in 2.x since 2.10, to support Builder-style construction (albeit without immutability)
