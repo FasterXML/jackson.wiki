@@ -91,6 +91,10 @@ Changes implemented so far
 
 ### Changes, data formats
 
+#### CBOR
+
+* [#239](../../jackson-dataformats-binary/issues/239): Should validate UTF-8 multi-byte validity for short decode path too
+
 #### CSV
 
 * [#240](../../jackson-dataformats-text/issues/240): (csv) Split `CsvMappingException` into `CsvReadException`/`CsvWriteException`
