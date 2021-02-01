@@ -88,6 +88,7 @@ Changes implemented so far
 #### [Databind](../../jackson-databind)
 
 * [#2828](../../jackson-databind/issues/2828): Add `DatabindException` as intermediate subtype of `JsonMappingException`
+* [#3035](../../jackson-databind/issues/3035): Add `removeMixIn()` method in `MapperBuilder`
 
 ### Changes, data formats
 
