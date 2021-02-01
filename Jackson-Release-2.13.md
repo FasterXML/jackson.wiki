@@ -103,6 +103,10 @@ Changes implemented so far
 
 ### Changes, datatypes
 
+#### [Joda Money](../../jackson-datatypes-misc)
+
+* [#8](../../jackson-datatypes-misc/issues/8): Improve error handling of "joda-money" `MoneyDeserializer`, `CurrencyUnitDeserializer`
+
 ### Changes, Other modules
 
 ### Changes, [JAX-RS providers](../../jackson-jaxrs-providers)
