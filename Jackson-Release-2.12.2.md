@@ -17,7 +17,7 @@ Following fixes will be included.
 #### CBOR
 
 * [#236](../../jackson-dataformats-binary/issues/236): `ArrayIndexOutOfBoundsException` in `CBORParser` for invalid UTF-8 String
-* [#240](../../jackson-dataformats-binary/issues/240): Handle invalid CBOR content like `[ 0x84 ]` (incomplete array)
+* [#240](../../jackson-dataformats-binary/issues/240): 
 
 #### [XML](../../jackson-dataformat-xml)
 
