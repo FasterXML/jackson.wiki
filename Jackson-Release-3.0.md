@@ -78,6 +78,10 @@ Java 8 is now required for all components.
 * [#3028](../../jackson-databind/issues/3028): Change `UUIDSerializer` to use `StreamWriteCapability` check instead of
   `JsonGenerator.canWriteBinaryNatively()`
 
+#### Naming changes
+
+* [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
+
 #### New features
 
 * [#1789](../../jackson-databind/issues/1781): Add `createGenerator` methods in `ObjectMapper`, `ObjectWriter`
