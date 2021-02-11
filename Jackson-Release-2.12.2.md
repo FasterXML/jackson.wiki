@@ -22,6 +22,8 @@ Following fixes will be included.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#445](../../jackson-dataformat-xml/issues/445): `XmlMapper`/`UntypedObjectDeserializer` mixes multiple unwrapped collections
+* [#451](../../jackson-dataformat-xml/issues/451): Xml type resolver fails with NPE when property name is not specified in
+polymorphic (de)serialization
 
 ### Changes, datatypes
 
