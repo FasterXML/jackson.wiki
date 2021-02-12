@@ -19,6 +19,10 @@ Following fixes will be included.
 * [#236](../../jackson-dataformats-binary/issues/236): `ArrayIndexOutOfBoundsException` in `CBORParser` for invalid UTF-8 String
 * [#240](../../jackson-dataformats-binary/issues/240): Handle invalid CBOR content like `[ 0x84 ]` (incomplete array)
 
+#### Ion
+
+* [#241](../../jackson-dataformats-binary/issues/241): Respect `WRITE_ENUMS_USING_TO_STRING` in `EnumAsIonSymbolSerializer`
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#445](../../jackson-dataformat-xml/issues/445): `XmlMapper`/`UntypedObjectDeserializer` mixes multiple unwrapped collections
