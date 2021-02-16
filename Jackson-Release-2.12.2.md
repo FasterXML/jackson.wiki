@@ -24,6 +24,7 @@ Following fixes will be included.
 #### Ion
 
 * [#241](../../jackson-dataformats-binary/issues/241): Respect `WRITE_ENUMS_USING_TO_STRING` in `EnumAsIonSymbolSerializer`
+* [#244](../../jackson-dataformats-binary/issues/244): Add support for deserializing IonTimestamps and IonBlobs
 
 #### [XML](../../jackson-dataformat-xml)
 
