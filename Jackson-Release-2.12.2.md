@@ -11,6 +11,7 @@ Following fixes will be included.
 * [#3022](../../jackson-databind/issues/3022): Property ignorals cause `BeanDeserializer `to forget how to read from arrays (not copying `_arrayDelegateDeserializer`)
 * [#3025](../../jackson-databind/issues/3025): `UntypedObjectDeserializer` mixes multiple unwrapped collections
 * [#3038](../../jackson-databind/issues/3038): Two cases of incorrect error reporting about `DeserializationFeature`
+* [#3055](../../jackson-databind/issues/3055): Polymorphic subtype deduction ignores `defaultImpl` attribute
 * [#3056](../../jackson-databind/issues/3056): MismatchedInputException: Cannot deserialize instance of
 `com.fasterxml.jackson.databind.node.ObjectNode` out of VALUE_NULL token
 
