@@ -27,7 +27,7 @@ Following fixes will be included.
 * [#241](../../jackson-dataformats-binary/issues/241): Respect `WRITE_ENUMS_USING_TO_STRING` in `EnumAsIonSymbolSerializer`
 * [#242](../../jackson-dataformats-binary/issues/242): Add support for generating IonSexps
 * [#244](../../jackson-dataformats-binary/issues/244): Add support for deserializing IonTimestamps and IonBlobs
-* [#246](../../jackson-dataformats-binary/issues/246): Enabling pretty-printing fails Ion serialization
+* [#247](../../jackson-dataformats-binary/issues/247): Enabling pretty-printing fails Ion serialization
 
 #### [XML](../../jackson-dataformat-xml)
 
