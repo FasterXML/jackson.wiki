@@ -43,8 +43,15 @@ polymorphic (de)serialization
 * [#202](../../jackson-modules-java8/issues/202): Unable to deserialize `YearMonth` when running as java9 module,
   added with `@JsonDeserialize` annotation
 
+### Changes, other modules
+
+#### Java 8 / parameter names
+
+* [#206](../../jackson-modules-java8/issues/206): `@JsonKey`is ignored with parameter-names module registered
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
 
 * [#409](../../jackson-module-kotlin/issues/409): `module-info.java` missing "exports"
+
