@@ -14,6 +14,7 @@ Following fixes will be included.
 * [#3055](../../jackson-databind/issues/3055): Polymorphic subtype deduction ignores `defaultImpl` attribute
 * [#3056](../../jackson-databind/issues/3056): MismatchedInputException: Cannot deserialize instance of
 `com.fasterxml.jackson.databind.node.ObjectNode` out of VALUE_NULL token
+* [#3060](../../jackson-databind/issues/3060): Missing override for `hasAsKey()` in `AnnotationIntrospectorPair`
 
 ### Changes, data formats
 
