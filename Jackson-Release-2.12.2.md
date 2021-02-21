@@ -52,6 +52,10 @@ polymorphic (de)serialization
 
 * [#206](../../jackson-modules-java8/issues/206): `@JsonKey`is ignored with parameter-names module registered
 
+#### Jax-rs Providers
+
+* [#132](../../jackson-jaxrs-providers/issues/132): jaxrs jakarta versions have javax.ws references in OSGi manifest
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
