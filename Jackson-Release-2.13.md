@@ -29,8 +29,9 @@ Benefits include:
 
 ## Changes, compatibility (implemented)
 
-`jackson-jaxrs-providers` no longer has a work-around to (try to) allow use with JAX-RS 1.x implementations (see issue #134 below).
-It is doubtful usage would work regardless, but complex hack was is removed from 2.13.0.
+* `jackson-jaxrs-providers` no longer has a work-around to (try to) allow use with JAX-RS 1.x implementations (see issue #134 below). It is doubtful usage would work regardless, but complex hack was is removed from 2.13.0.
+* `module-info.class` is now included under `META-INF/versions/11/` in jars, instead of at root level (see [jackson-bom#39](https://github.com/FasterXML/jackson-bom/issues/39))
+
 
 ## Changes, behavior
 
