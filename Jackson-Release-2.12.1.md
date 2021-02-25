@@ -58,6 +58,10 @@ options while deserializing ZonedDateTime
 
 * [#402](../../jackson-module-kotlin/issues/402): Remove implicitly-included `java.base` dep in `module-info.java`
 
+#### [Scala](../../jackson-module-scala)
+
+* No functionality changes but `ScalaObjectMapper` has been deprecated because it relies on `Manifest`s and these are not supported in Scala3.
+
 ### Changes, other
 
 #### [jackson-jr](../../jackson-jr)
