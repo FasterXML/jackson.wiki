@@ -63,3 +63,10 @@ polymorphic (de)serialization
 
 * [#409](../../jackson-module-kotlin/issues/409): `module-info.java` missing "exports"
 
+#### [Scala](../../jackson-module-scala)
+
+* [#330](../../jackson-module-scala/issues/330): try to fix issue where wrong constructor can be chosen
+* [#438](../../jackson-module-scala/issues/438): fix issues with handling field names that have dashes
+* [#495](../../jackson-module-scala/issues/495): Fix regression since v2.12.0 where Scala objects (as opposed to case objects) were not serializing correctly.
+* [#497](../../jackson-module-scala/issues/497): allow DescriptorCache to be replaced with custom implementation
+* [#505](../../jackson-module-scala/issues/505): Fix regression since v2.12.0 where `@JsonCreator` annotations on companion classes were not always been handled. Had to reintroduce the dependency on paranamer jar to fix this
