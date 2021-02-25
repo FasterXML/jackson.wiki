@@ -18,6 +18,7 @@ Following fixes will be included.
 * [#3056](../../jackson-databind/issues/3056): MismatchedInputException: Cannot deserialize instance of
 `com.fasterxml.jackson.databind.node.ObjectNode` out of VALUE_NULL token
 * [#3060](../../jackson-databind/issues/3060): Missing override for `hasAsKey()` in `AnnotationIntrospectorPair`
+* [#3062](../../jackson-databind/issues/3062): Creator lookup fails with `InvalidDefinitionException` for conflict between single-double/single-Double arg constructo
 
 ### Changes, data formats
 
