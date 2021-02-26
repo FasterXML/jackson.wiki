@@ -41,8 +41,9 @@ None yet
 
 ### Hibernate 3 module: drop
 
-Due to low-to-no usage of Hibernate 3 module (as compared to Hibernate 4 and 5), it is proposed that Hibernate 3 module
-will be dropped from 2.13. If anyone objects to this, please file an issue on Github issue tracker and/or bring it up `jackson-user` or `jackson-dev` Google group.
+Due to low-to-no usage of Hibernate 3 module (as compared to Hibernate 4 and 5), Hibernate 3 module
+(`jackson-datatype-hibernate3`)
+will be dropped from 2.13.
 
 (NOTE: whether Hibernate module will be released for Jackson 3.x is an open question too, due to the lack of maintainers)
 
