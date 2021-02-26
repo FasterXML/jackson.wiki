@@ -19,6 +19,7 @@ Following fixes will be included.
 `com.fasterxml.jackson.databind.node.ObjectNode` out of VALUE_NULL token
 * [#3060](../../jackson-databind/issues/3060): Missing override for `hasAsKey()` in `AnnotationIntrospectorPair`
 * [#3062](../../jackson-databind/issues/3062): Creator lookup fails with `InvalidDefinitionException` for conflict between single-double/single-Double arg constructo
+* [#3068](../../jackson-databind/issues/3068): `MapDeserializer` forcing `JsonMappingException` wrapping even if WRAP_EXCEPTIONS set to false
 
 ### Changes, data formats
 
