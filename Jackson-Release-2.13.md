@@ -43,7 +43,7 @@ None yet
 
 Due to low-to-no usage of Hibernate 3 module (as compared to Hibernate 4 and 5), Hibernate 3 module
 (`jackson-datatype-hibernate3`)
-will be dropped from 2.13.
+will be dropped from 2.13, as per [datatype-hibernate#139](https://github.com/FasterXML/jackson-datatype-hibernate/issues/139).
 
 (NOTE: whether Hibernate module will be released for Jackson 3.x is an open question too, due to the lack of maintainers)
 
@@ -136,6 +136,10 @@ Changes implemented so far
 * [#240](../../jackson-dataformats-text/issues/240): (csv) Split `CsvMappingException` into `CsvReadException`/`CsvWriteException`
 
 ### Changes, datatypes
+
+#### [Hibernate](../../jackson-datatypes-hibernate)
+
+* [#139](../jackson-datatype-hibernate/issues/139): Drop support for Hibernate 3.x from Jackson 2.13
 
 #### [Joda Money](../../jackson-datatypes-misc)
 
