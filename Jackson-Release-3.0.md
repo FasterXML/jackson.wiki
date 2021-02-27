@@ -93,6 +93,7 @@ Java 8 is now required for all components.
 * [#1883](../../jackson-databind/issues/1883): Add "abstract type mapping" for deserialization from `Map<ENUMTYPE,V>` into `EnumMap` (and `Set<ENUMTYPE>` to `EnumSet<EnumType>`)
 * [#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
 * [#1955](../../jackson-databind/issues/1955): Change the way `Module`s configure, interact with `ObjectMapper`
+* [#2013](../../jackson-databind/issues/2013): Allow use of `java.nio.file.Path` for `readValue()`, `writeValue()`
 * [#2828](../../jackson-databind/issues/2828): Add `DatabindException` as intermediate subtype of `JsonMappingException`
 
 ## Changes, dataformats
