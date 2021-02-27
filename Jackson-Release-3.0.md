@@ -1,6 +1,6 @@
 Version 3.0 is under development, as of January 2021 (and since late 2017).
 
-It is a major version update and thereby not 100% API compatible with 2.x; however, since 2.10
+It is a major version update and thereby not API compatible with 2.x; however, since 2.10
 new methods have been added in 2.x line to reduce incompatibilities.
 
 Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1)
