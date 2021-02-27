@@ -46,7 +46,11 @@ Java 8 is now required for all components.
 * [#456](../../jackson-core/issues/456): Add `JsonParser.readAsValue(ResolvedType)`
 * [#492](../../jackson-core/issues/492): Ensure primitive type names in error message enclosed in backticks
 * [#551](../../jackson-core/issues/551): Remove `JsonGenerator.setPrettyPrinter()` from 3.0
+* [#663](../../jackson-core/issues/663): Rename `JsonEOFException` as `UnexpectedEndOfInputException`
 * [#670](../../jackson-core/issues/670): Replace references to "field" in `JsonGenerator`, `JsonParser` method names with "property"
+* [#671](../../jackson-core/issues/671): Replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()`
+* [#676](../../jackson-core/issues/676): Remove `JsonGenerator.canWriteBinaryNatively()`, `canWriteFormattedNumbers()` (replaced by `StreamWriteCapability` equivalents)
+* [#680](../../jackson-core/issues/680): Allow use of `java.nio.file.Path` as parser source, generator target
 
 ### [Databind](../../jackson-databind)
 
