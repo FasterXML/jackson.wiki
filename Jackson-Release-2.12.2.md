@@ -62,6 +62,7 @@ polymorphic (de)serialization
 
 #### [Kotlin](../../jackson-module-kotlin)
 
+* [#182](../../jackson-module-kotlin/issues/182): Nullable unsigned numbers do not serialize correctly
 * [#409](../../jackson-module-kotlin/issues/409): `module-info.java` missing "exports"
 
 #### [Scala](../../jackson-module-scala)
