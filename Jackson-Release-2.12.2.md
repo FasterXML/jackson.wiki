@@ -48,6 +48,10 @@ polymorphic (de)serialization
 * [#202](../../jackson-modules-java8/issues/202): Unable to deserialize `YearMonth` when running as java9 module,
   added with `@JsonDeserialize` annotation
 
+#### [JSR-353/JSON-P](../../jackson-datatypes-misc)
+
+* [#6](../../jackson-datatypes-misc/issues/6): Add `jakarta` classifier version of `jackson-datatype-jsr353` to work with new Jakarta-based JSON-P
+
 ### Changes, other modules
 
 #### Java 8 / parameter names
