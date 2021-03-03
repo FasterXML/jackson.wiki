@@ -6,6 +6,8 @@ Following fixes will be included.
 
 #### [Streaming](../../jackson-core)
 
+No changes since 2.12.1
+
 #### [Databind](../../jackson-databind)
 
 * [#3008](../../jackson-databind/issues/3008): String property deserializes null as "null" for `JsonTypeInfo.As.EXTERNAL_PROPERTY`
