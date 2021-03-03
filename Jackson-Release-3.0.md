@@ -1,4 +1,4 @@
-Version 3.0 is under development, as of January 2021 (and since late 2017).
+Version 3.0 is under development, as of March 2021 (and since late 2017).
 
 It is a major version update and thereby not API compatible with 2.x; however, since 2.10
 new methods have been added in 2.x line to reduce incompatibilities.
@@ -94,6 +94,7 @@ Java 8 is now required for all components.
 * [#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
 * [#1955](../../jackson-databind/issues/1955): Change the way `Module`s configure, interact with `ObjectMapper`
 * [#2013](../../jackson-databind/issues/2013): Allow use of `java.nio.file.Path` for `readValue()`, `writeValue()`
+* [#2411](../../jackson-databind/issues/2411): `valueToTree()` during serialization (via `SerializerProvider()`)
 * [#2828](../../jackson-databind/issues/2828): Add `DatabindException` as intermediate subtype of `JsonMappingException`
 
 ## Changes, dataformats
