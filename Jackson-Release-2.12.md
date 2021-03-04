@@ -11,7 +11,8 @@ Branch is under development.
 ## Patches
 
 * [2.12.1](Jackson-Release-2.12.1) (08-Jan-2021)
-* [2.12.2](Jackson-Release-2.12.2) (under development)
+* [2.12.2](Jackson-Release-2.12.2) (03-Mar-2021)
+* [2.12.3](Jackson-Release-2.12.3) (under development)
 
 ## Documentation
 
