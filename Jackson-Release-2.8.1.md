@@ -1,4 +1,4 @@
-The first patch version of [2.8](Jackson Release 2.8), released July 20th, 2016.
+The first patch version of [2.8](Jackson-Release-2.8), released July 20th, 2016.
 
 Following fixes are included.
 
