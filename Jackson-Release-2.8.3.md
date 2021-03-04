@@ -1,4 +1,4 @@
-Patch version of [2.8](Jackson Release 2.8), released Sep 18, 2016.
+Patch version of [2.8](Jackson-Release-2.8), released Sep 18, 2016.
 
 Following fixes are included; as well as all fixes from 2.7 branch up to 2.7.7 (and any added for 2.7.8 by release date).
 
