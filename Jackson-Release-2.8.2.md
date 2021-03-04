@@ -1,6 +1,6 @@
-A patch version of [2.8](Jackson Release 2.8), released on August 30th, 2016.
+A patch version of [2.8](Jackson-Release-2.8), released on August 30th, 2016.
 
-This release includes all fixes up to [2.7.7](Jackson Release 2.7.7) from earlier branches,
+This release includes all fixes up to [2.7.7](Jackson-Release-2.7.7) from earlier branches,
 as well as following:
 
 ### Changes, core
