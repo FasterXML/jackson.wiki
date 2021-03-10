@@ -50,9 +50,9 @@ Another functional change is with Java 8 `Duration` type, which formerly ignored
 
 ### Reported problems
 
-With `2.10.0.pr1` we have released following problem reports
+We have released following problem reports regarding backwards-compatibility, aside from planned changes
 
-#### 2.10.0.pr1: `TypeReference` assignment compatibility for `readValue()`
+#### Databind: `TypeReference` assignment compatibility for `readValue()`
 
 Due to changes:
 
@@ -84,7 +84,12 @@ which used to be allowed and actually does work. This is unfortunate, and we are
 
 One thing to note is that this change IS binary-compatible (so anything compiled against 2.9 will still link fine against 2.10), but NOT source-compatible. This means that change should not cause any issues with transitive dependencies; but will cause compilation failure.
 
-#### 2.10.0.pr1 on JDK 8: Module info
+#### CBOR: fix for `BigDecimal` encoding
+
+A fix to CBOR encoding of `BigDecimal` values in [dataformats-binary#139](https://github.com/FasterXML/jackson-dataformats-binary/issues/139) is, technically speaking, a compatibility-breaking change.
+Since former encoding was incorrect, no option was added to allow producing (or accepting) old format.
+
+#### JDK 8: Module info
 
 ```
 I just tried to run my tests. When my application server tried to start, I got errors:
@@ -276,7 +281,7 @@ deserialize as "null value"
 
 #### CBOR
 
-* [#139](../../jackson-dataformats-binary/issues/139): Incorrect decimal fraction representation
+* [#139](../../jackson-dataformats-binary/issues/139): Incorrect `BigDecimal` fraction representation
 * [#155](../../jackson-dataformats-binary/issues/155): Inconsistent support for FLUSH_PASSED_TO_STREAM
 
 #### CSV
