@@ -101,6 +101,10 @@ Java 8 is now required for all components.
 
 ## Changes, datatypes
 
+### Guava
+
+* [#69](../../jackson-datatypes-collections/issues/69): Add support for Guava primitives during deserialization
+
 ## Changes, JAX-RS
 
 ## Changes, JVM Languages
