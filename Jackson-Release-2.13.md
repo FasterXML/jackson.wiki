@@ -131,10 +131,15 @@ Changes implemented so far
 #### CBOR
 
 * [#239](../../jackson-dataformats-binary/issues/239): Should validate UTF-8 multi-byte validity for short decode path too
+* [#253](../../jackson-dataformats-binary/issues/253): Make `CBORFactory` support `JsonFactory.Feature.CANONICALIZE_FIELD_NAMES`
 
 #### CSV
 
 * [#240](../../jackson-dataformats-text/issues/240): (csv) Split `CsvMappingException` into `CsvReadException`/`CsvWriteException`
+
+#### Smile
+
+* [#252](../../jackson-dataformats-binary/issues/252): Make `SmileFactory` support `JsonFactory.Feature.CANONICALIZE_FIELD_NAMES`
 
 ### Changes, datatypes
 
