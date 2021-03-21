@@ -51,6 +51,7 @@ Java 8 is now required for all components.
 * [#671](../../jackson-core/issues/671): Replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()`
 * [#676](../../jackson-core/issues/676): Remove `JsonGenerator.canWriteBinaryNatively()`, `canWriteFormattedNumbers()` (replaced by `StreamWriteCapability` equivalents)
 * [#680](../../jackson-core/issues/680): Allow use of `java.nio.file.Path` as parser source, generator target
+* [#689](../../jackson-core/issues/689): Remove existing "request payload" functionality
 
 ### [Databind](../../jackson-databind)
 
