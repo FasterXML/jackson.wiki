@@ -16,6 +16,12 @@ No changes since 2.12.2
 
 #### CBOR
 
+* [#259](../../jackson-dataformats-binary/issues/259): Failed to handle case of alleged String with length of Integer.MAX_VALUE
+* [#261](../../jackson-dataformats-binary/issues/261): CBORParser need to validate zero-length byte[] for BigInteger 
+
 #### Smile
 
 * [#257](../../jackson-dataformats-binary/issues/257): Uncaught validation problem wrt Smile "BigDecimal" type
+* [#258](../../jackson-dataformats-binary/issues/258): ArrayIndexOutOfBoundsException for malformed Smile header
+* [#260](../../jackson-dataformats-binary/issues/260): Allocate byte[] lazily for longer Smile binary data payloads
+* [#263](../../jackson-dataformats-binary/issues/263): Handle invalid chunked-binary-format length gracefully
