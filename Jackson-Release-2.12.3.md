@@ -25,3 +25,9 @@ No changes since 2.12.2
 * [#258](../../jackson-dataformats-binary/issues/258): ArrayIndexOutOfBoundsException for malformed Smile header
 * [#260](../../jackson-dataformats-binary/issues/260): Allocate byte[] lazily for longer Smile binary data payloads
 * [#263](../../jackson-dataformats-binary/issues/263): Handle invalid chunked-binary-format length gracefully
+
+### Changes, other modules
+
+#### Java 8 date/time
+
+* [#207](../../jackson-modules-java8/issues/207): Fail to serialize `TemporalAdjuster` type with 2.12
