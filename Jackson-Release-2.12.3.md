@@ -26,6 +26,10 @@ No changes since 2.12.2
 * [#260](../../jackson-dataformats-binary/issues/260): Allocate byte[] lazily for longer Smile binary data payloads
 * [#263](../../jackson-dataformats-binary/issues/263): Handle invalid chunked-binary-format length gracefully
 
+##### XML
+
+* [#456](../../jackson-dataformat-xml/issues/456): Fix JsonAlias with unwrapped lists
+
 ### Changes, other modules
 
 #### Java 8 date/time
