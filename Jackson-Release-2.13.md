@@ -147,6 +147,11 @@ Changes implemented so far
 
 * [#139](../jackson-datatype-hibernate/issues/139): Drop support for Hibernate 3.x from Jackson 2.13
 
+#### [Java 8 date/time](../../jackson-modules-java8/datetime)
+
+* [#212](../../jackson-modules-java8/issues/212): Make LocalDateDeserializer consider strict/lenient on accepting (or not)
+of "time" part
+
 #### [Joda Money](../../jackson-datatypes-misc)
 
 * [#8](../../jackson-datatypes-misc/issues/8): Improve error handling of "joda-money" `MoneyDeserializer`, `CurrencyUnitDeserializer`
