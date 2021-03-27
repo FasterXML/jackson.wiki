@@ -31,6 +31,7 @@ No changes since 2.12.2
 ##### XML
 
 * [#456](../../jackson-dataformat-xml/issues/456): Fix JsonAlias with unwrapped lists
+* [#460](../../jackson-dataformat-xml/issues/460): Deserialization from blank (not empty) String fails for Collections
 
 ### Changes, other modules
 
