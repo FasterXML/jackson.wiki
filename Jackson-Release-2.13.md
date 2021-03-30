@@ -141,6 +141,10 @@ Changes implemented so far
 
 * [#252](../../jackson-dataformats-binary/issues/252): Make `SmileFactory` support `JsonFactory.Feature.CANONICALIZE_FIELD_NAMES`
 
+#### XML
+
+* [#442](../../jackson-dataformat-xml/issues/442): Missing START_OBJECT token in complex element starting with text
+
 ### Changes, datatypes
 
 #### [Hibernate](../../jackson-datatypes-hibernate)
