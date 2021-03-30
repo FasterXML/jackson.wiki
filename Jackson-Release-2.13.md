@@ -125,6 +125,9 @@ Changes implemented so far
 * [#3033](../../jackson-databind/issues/3033): `MapperFeature` to use `long` internally
 * [#3035](../../jackson-databind/issues/3035): Add `removeMixIn()` method in `MapperBuilder`
 * [#3036](../../jackson-databind/issues/3036): Backport `MapperBuilder` lambda-taking methods: `withConfigOverride()`, `withCoercionConfig()`, `withCoercionConfigDefaults()`
+* [#3080](../../jackson-databind/issues/3080): configOverrides(boolean.class) silently ignored, whereas .configOverride(Boolean.class)
+works for both primitives and boxed boolean values
+* [#3082](../../jackson-databind/issues/3082): Dont track unknown props in buffer if `ignoreAllUnknown` is true
 
 ### Changes, data formats
 
