@@ -27,6 +27,7 @@ No changes since 2.12.2
 * [#263](../../jackson-dataformats-binary/issues/263): Handle invalid chunked-binary-format length gracefully
 * [#265](../../jackson-dataformats-binary/issues/265): Allocate `byte[]` lazily for longer Smile binary data payloads
 * [#266](../../jackson-dataformats-binary/issues/266): `ArrayIndexOutOfBoundsException` in `SmileParser._decodeShortUnicodeValue()`
+* [#268](../../jackson-dataformats-binary/issues/268): Handle sequence of Smile header markers without recursion
 
 ##### XML
 
