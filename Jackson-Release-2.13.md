@@ -156,6 +156,7 @@ works for both primitives and boxed boolean values
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
+* [#131](../../jackson-modules-java8/issues/131): Deserializing ZonedDateTime with basic TZ offset notation (0000)
 * [#212](../../jackson-modules-java8/issues/212): Make LocalDateDeserializer consider strict/lenient on accepting (or not)
 of "time" part
 
