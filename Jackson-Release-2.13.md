@@ -120,6 +120,8 @@ with start offset
 * [#687](../../jackson-core/issues/687): ByteQuadsCanonicalizer.addName(String, int, int) has incorrect handling
 for case of q2 == null
 * [#692](../../jackson-core/issues/692): UTF32Reader ArrayIndexOutOfBoundsException
+* [#694](../../jackson-core/issues/694): Improve exception/JsonLocation handling for binary content: don't
+show content, include byte offset
 
 #### [Databind](../../jackson-databind)
 
