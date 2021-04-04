@@ -110,10 +110,16 @@ Changes implemented so far
 
 #### [Streaming](../../jackson-core)
 
+* [#652](../../jackson-core/issues/652): Misleading exception for input source when processing byte buffer
+with start offset
 * [#664](../../jackson-core/issues/664): Add `StreamWriteException` type to eventually replace `JsonGenerationException`
 * [#671](../../jackson-core/issues/671): Replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()` in `JsonParser`
 * [#673](../../jackson-core/issues/673): Replace `JsonGenerator.writeObject()` (and related) with `writePOJO()`
 * [#674](../../jackson-core/issues/674): Replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` in `JsonParser`/`JsonGenerator`
+* [#677](../../jackson-core/issues/677): Introduce O(n^1.5) BigDecimal parser implementation
+* [#687](../../jackson-core/issues/687): ByteQuadsCanonicalizer.addName(String, int, int) has incorrect handling
+for case of q2 == null
+* [#692](../../jackson-core/issues/692): UTF32Reader ArrayIndexOutOfBoundsException
 
 #### [Databind](../../jackson-databind)
 
