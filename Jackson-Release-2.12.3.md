@@ -18,6 +18,12 @@ No changes since 2.12.2
 
 * [#259](../../jackson-dataformats-binary/issues/259): Failed to handle case of alleged String with length of Integer.MAX_VALUE
 * [#261](../../jackson-dataformats-binary/issues/261): `CBORParser` need to validate zero-length byte[] for `BigInteger`
+* [#269](../../jackson-dataformats-binary/issues/269): CBOR loses `Map` entries with specific `long` Map key values (32-bit boundary)
+
+#### Ion
+
+* [#270](../../jackson-dataformats-binary/issues/270): Ion Polymorphic deserialization in 2.12 breaks wrt use of Native Type Ids
+when upgrading from 2.8
 
 #### Smile
 
