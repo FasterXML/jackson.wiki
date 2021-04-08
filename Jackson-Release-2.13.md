@@ -10,6 +10,7 @@ Being planned; development not yet started (no separate branch for all component
 -----
 
 ## Patches
+
 ## Documentation
 
 (not yet released)
@@ -38,6 +39,10 @@ Benefits include:
 None yet
 
 ## New Modules, Deleted modules status changes
+
+#### TOML Dataformat Module
+
+New module -- `jackson-dataformat-toml` -- now included in [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text), supports [TOML](https://en.wikipedia.org/wiki/TOML).
 
 ### Hibernate 3 module: drop
 
@@ -152,6 +157,10 @@ works for both primitives and boxed boolean values
 #### Smile
 
 * [#252](../../jackson-dataformats-binary/issues/252): Make `SmileFactory` support `JsonFactory.Feature.CANONICALIZE_FIELD_NAMES`
+
+#### TOML
+
+* [#219](../../jackson-dataformats-text/issues/219): Add TOML (https://en.wikipedia.org/wiki/TOML) support!
 
 #### XML
 
