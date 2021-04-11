@@ -10,7 +10,8 @@ No changes since 2.12.2
 
 #### [Databind](../../jackson-databind)
 
-No changes since 2.12.2
+* [#3108](../../jackson-databind/issues/3108): `TypeFactory` cannot convert `Collection` sub-type without type parameters
+to canonical form and back
 
 ### Changes, data formats
 
