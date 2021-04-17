@@ -46,6 +46,16 @@ JDK 8 is required to build all components, however, as module info inclusion plu
 
 ### Compatibility: other
 
+#### Android 4.4 (API Level 19)
+
+Due to use of `java.util.Objects`, part of JDK 7, minimum Android version supported appears to be 4.4 / API Level 19:
+
+    https://developer.android.com/reference/kotlin/java/util/Objects
+
+#### Kotlin (`jackson-module-kotlin`)
+
+Jackson Kotlin module is now compiled against (and is designed to work with) Kotlin 1.4.
+
 #### Scala support (`jackson-module-scala_VERSION`)
 
 Support for Scala 2.10 is dropped (so that Jackson 2.11 is the last version of with Scala 2.10 support): Jackson 2.12 will support following Scala versions:
@@ -53,10 +63,6 @@ Support for Scala 2.10 is dropped (so that Jackson 2.11 is the last version of w
 * 2.11
 * 2.12
 * 2.13
-
-### Kotlin (`jackson-module-kotlin`)
-
-Jackson Kotlin module is now compiled against (and is designed to work with) Kotlin 1.4.
 
 ## Changes, behavior
 
