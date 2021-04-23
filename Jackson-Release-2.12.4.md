@@ -11,3 +11,9 @@ No changes since 2.12.3
 #### [Databind](../../jackson-databind)
 
 No changes since 2.12.3
+
+### Changes, other modules
+
+#### Afterburner
+
+* [#131](../../jackson-modules-base/issues/131): Failing to serialize `Thread` returned by `Thread.currentThread()` when Afterburner or Blackbird registered
