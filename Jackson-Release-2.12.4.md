@@ -17,3 +17,7 @@ No changes since 2.12.3
 #### Afterburner
 
 * [#131](../../jackson-modules-base/issues/131): Failing to serialize `Thread` returned by `Thread.currentThread()` when Afterburner or Blackbird registered
+
+#### Mr Bean
+
+* [#132](../../jackson-modules-base/issues/132): (partial fix) Prevent materialization of `java.util.TimeZone`
