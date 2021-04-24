@@ -37,7 +37,9 @@ Benefits include:
 
 ## Changes, behavior
 
-None yet
+### Databind
+
+* To fix [databind#3130](../../jackson-databind/issues/3130) (StackOverflow on JDK 11+ when serializing `java.lang.Thread`), serialization of `java.lang.ClassLoader` is now empty Object (`{ }`) -- if users want different serialization, need to add custom serializer
 
 ## New Modules, Deleted modules status changes
 
@@ -144,6 +146,7 @@ show content, include byte offset
 * [#3080](../../jackson-databind/issues/3080): configOverrides(boolean.class) silently ignored, whereas .configOverride(Boolean.class)
 works for both primitives and boxed boolean values
 * [#3082](../../jackson-databind/issues/3082): Dont track unknown props in buffer if `ignoreAllUnknown` is true
+* [#3130](../../jackson-databind/issues/3130): Serializing `java.lang.Thread` fails on JDK 11+
 
 ### Changes, data formats
 
