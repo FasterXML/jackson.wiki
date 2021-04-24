@@ -12,6 +12,11 @@ No changes since 2.12.3
 
 No changes since 2.12.3
 
+### Changes, Java 8
+
+* [#214](../../jackson-modules-java8/issues/214): readerForUpdating(objectToUpdate).readValue(json) behaves unexpectedly
+on Optional<List>
+
 ### Changes, other modules
 
 #### Afterburner
