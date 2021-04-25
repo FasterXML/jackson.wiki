@@ -47,6 +47,12 @@ Benefits include:
 
 New module -- `jackson-dataformat-toml` -- now included in [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text), supports [TOML](https://en.wikipedia.org/wiki/TOML).
 
+#### Jakarta XML Bind (`jakarta.xml.bind`) annotations
+
+New module -- `jackson-module-jakarta-xmlbind-annotations` -- added in "jackson-modules-base", as alternative to existing
+"old" JAXB Annotations module. This is intended to replace short-term classifier-based variant that was added in 2.12 but
+has proven to be problematic.
+
 ### Hibernate 3 module: drop
 
 Due to low-to-no usage of Hibernate 3 module (as compared to Hibernate 4 and 5), Hibernate 3 module
@@ -188,6 +194,11 @@ of "time" part
 * [#8](../../jackson-datatypes-misc/issues/8): Improve error handling of "joda-money" `MoneyDeserializer`, `CurrencyUnitDeserializer`
 
 ### Changes, Other modules
+
+#### JAXB
+
+* [#130](../../jackson-modules-base/issues/130): Addition of new `jackson-module-jakarta-xmlbind-annotations` module
+    * Supports `jakarta.xml.bind` flavor of "new" JAXB annotations, instead of old `javax.xml.bind` annotations (which are still covered by existing "old" `jackson-module-jaxb-annotations` module)
 
 ### Changes, [JAX-RS providers](../../jackson-jaxrs-providers)
 
