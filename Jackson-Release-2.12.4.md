@@ -10,7 +10,7 @@ No changes since 2.12.3
 
 #### [Databind](../../jackson-databind)
 
-No changes since 2.12.3
+* [#3139](../../jackson-databind/issues/3139): Deserialization of "empty" subtype with `DEDUCTION` failed
 
 ### Changes, data formats
 
