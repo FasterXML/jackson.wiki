@@ -92,8 +92,19 @@ See [jackson-databind#2980](https://github.com/FasterXML/jackson-databind/issues
 
 ### XML module
 
-* Default for `FromXmlParser.Feature.EMPTY_ELEMENT_AS_NULL` changed from `true` (2.9 - 2.11) to `false`, so that no automatic coercion done from empty elements like `<empty/>` into `null`
-   * see [jackson-dataformat-xml#411](https://github.com/FasterXML/jackson-dataformat-xml/issues/411)
+Default for `FromXmlParser.Feature.EMPTY_ELEMENT_AS_NULL` changed from `true` (2.9 - 2.11) to `false`, so that no automatic coercion done from empty elements like `<empty/>` into `null`
+
+* see [jackson-dataformat-xml#411](https://github.com/FasterXML/jackson-dataformat-xml/issues/411)
+
+It also looks like handling of "empty values" (zero-length String) for scalar values like numbers changed, as per [jackson-dataformat-xml#473](https://github.com/FasterXML/jackson-dataformat-xml/issues/473), so that something like:
+
+```xml
+<pojo>
+  <intValue></intValue>
+</pojo>
+```
+
+would result in `0` deserializer for "intValue" property, instead of failure.
 
 ### JSR-353
 
