@@ -12,7 +12,13 @@ No changes since 2.12.3
 
 No changes since 2.12.3
 
-### Changes, Java 8
+### Changes, data formats
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#469](../../jackson-dataformat-xml/issues/469): Empty tags cause incorrect deserialization of unwrapped lists
+
+### Changes, Java 8 modules
 
 * [#214](../../jackson-modules-java8/issues/214): readerForUpdating(objectToUpdate).readValue(json) behaves unexpectedly
 on Optional<List>
