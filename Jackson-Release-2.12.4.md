@@ -17,6 +17,7 @@ No changes since 2.12.3
 #### [XML](../../jackson-dataformat-xml)
 
 * [#469](../../jackson-dataformat-xml/issues/469): Empty tags cause incorrect deserialization of unwrapped lists
+* [#473](../../jackson-dataformat-xml/issues/473): Parsing of null Integer fields changed behavior between version 2.11 and 2.12
 
 ### Changes, Java 8 modules
 
