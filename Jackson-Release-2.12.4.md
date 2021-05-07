@@ -11,6 +11,7 @@ No changes since 2.12.3
 #### [Databind](../../jackson-databind)
 
 * [#3139](../../jackson-databind/issues/3139): Deserialization of "empty" subtype with `DEDUCTION` failed
+* [#3146](../../jackson-databind/issues/3146): Merge findInjectableValues() results in AnnotationIntrospectorPair
 
 ### Changes, data formats
 
