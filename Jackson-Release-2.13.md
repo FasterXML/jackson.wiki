@@ -206,6 +206,11 @@ of "time" part
 
 ### Changes, JVM Languages
 
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#438](../../jackson-module-kotlin/issues/438): Fixed mapping failure when `private` `companion object` is named
+
+
 ### Changes, other
 
 
