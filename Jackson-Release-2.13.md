@@ -1,11 +1,10 @@
 [Jackson Version](Jackson-Releases) 2.13 is the next 2.x minor version being developed.
-Development has not yet started as of January 2021, although development branch `2.13` now exists.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
 
 ## Status
 
-Being planned; development not yet started (no separate branch for all components yet)
+Under active development (May 2021): hope is to get something ready for Release Candidate phase by late June / early July.
 
 -----
 
