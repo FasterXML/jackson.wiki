@@ -212,9 +212,11 @@ of "time" part
 
 * [#438](../../jackson-module-kotlin/issues/438): Fixed mapping failure when `private` `companion object` is named
 
-
 ### Changes, other
 
+#### [Jackson-jr](../../jackson-jr)
+
+* [#85](../../jackson-jr/issues/85): Implement equals for Jrs types
 
 
 
