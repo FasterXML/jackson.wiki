@@ -216,6 +216,7 @@ of "time" part
 #### [Jackson-jr](../../jackson-jr)
 
 * [#79](../../jackson-jr/issues/79): Reuse of ClassKey in ValueWriterLocator not working
+* [#80](../../jackson-jr/issues/80): Case-insensitive property, enum deserialization should be supported
 * [#81](../../jackson-jr/issues/81): `JsrValue` should implement `equals()`
 * [#83](../../jackson-jr/issues/83): Support `@JsonProperty` annotation on enum values
 * [#84](../../jackson-jr/issues/84): Public static fields are included in serialized output
