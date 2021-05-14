@@ -217,7 +217,7 @@ of "time" part
 #### [Jackson-jr](../../jackson-jr)
 
 * [#79](../../jackson-jr/issues/79): Reuse of ClassKey in ValueWriterLocator not working
-* [#85](../../jackson-jr/issues/85): Implement equals for Jrs types
+* [#81](../../jackson-jr/issues/81): `JsrValue` should implement `equals()`
 
 
 
