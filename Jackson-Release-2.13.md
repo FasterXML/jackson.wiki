@@ -154,6 +154,7 @@ works for both primitives and boxed boolean values
 * [#3125](../../jackson-databind/issues/3125): IllegalArgumentException: Conflicting setter definitions for property
 with more than 2 setters
 * [#3130](../../jackson-databind/issues/3130): Serializing `java.lang.Thread` fails on JDK 11+
+* [#3154](../../jackson-databind/issues/3154): Add ArrayNode#set(int index, primitive_type value)
 
 ### Changes, data formats
 
