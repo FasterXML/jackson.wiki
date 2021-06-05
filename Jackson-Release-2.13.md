@@ -6,6 +6,10 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 Under active development (May 2021): hope is to get something ready for Release Candidate phase by late June / early July.
 
+There is a separate issue tracking the release process, including release candidate phasing:
+
+https://github.com/FasterXML/jackson/issues/83
+
 -----
 
 ## Patches
