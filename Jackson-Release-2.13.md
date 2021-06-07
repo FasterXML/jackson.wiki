@@ -155,6 +155,7 @@ show content, include byte offset
 * [#3080](../../jackson-databind/issues/3080): configOverrides(boolean.class) silently ignored, whereas .configOverride(Boolean.class)
 works for both primitives and boxed boolean values
 * [#3082](../../jackson-databind/issues/3082): Dont track unknown props in buffer if `ignoreAllUnknown` is true
+* [#3110](../../jackson-databind/issues/3110): Custom SimpleModule not included in list returned by ObjectMapper.getRegisteredModuleIds() after registration
 * [#3125](../../jackson-databind/issues/3125): IllegalArgumentException: Conflicting setter definitions for property
 with more than 2 setters
 * [#3130](../../jackson-databind/issues/3130): Serializing `java.lang.Thread` fails on JDK 11+
