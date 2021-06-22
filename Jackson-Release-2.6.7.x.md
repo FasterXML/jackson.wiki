@@ -59,14 +59,21 @@ Backported all CVE fixes up to 2.9.10.6
 * [#2664](../../jackson-databind/issues/2664): Block one more gadget type (activemq-pool[-jms], CVE-2020-11111)
 * [#2666](../../jackson-databind/issues/2666): Block one more gadget type (apache/commons-proxy, CVE-2020-11112)
 * [#2670](../../jackson-databind/issues/2670): Block one more gadget type (openjpa, CVE-2020-11113)
-* [#2680](../../jackson-databind/issues/): Block one more gadget type (SSRF, spring-jpa, CVE-2020-11619)
-* [#2682](../../jackson-databind/issues/): Block one more gadget type (commons-jelly, CVE-2020-11620)
-* [#2688](../../jackson-databind/issues/): Block one more gadget type (apache-drill, CVE-2020-14060)
-* [#2698](../../jackson-databind/issues/): Block one more gadget type (weblogic/oracle-aqjms, CVE-2020-14061)
-* [#2704](../../jackson-databind/issues/): Block one more gadget type (jaxp-ri, CVE-2020-14062)
-* [#2765](../../jackson-databind/issues/): Block one more gadget type (org.jsecurity, CVE-2020-14195)
-* [#2798](../../jackson-databind/issues/): Block one more gadget type (com.pastdev.httpcomponents, CVE-2020-24750)
-* [#2814](../../jackson-databind/issues/): Block one more gadget type (Anteros-DBCP, CVE-2020-24616)
-* [#2826](../../jackson-databind/issues/): Block one more gadget type (com.nqadmin.rowset)
-* [#2827](../../jackson-databind/issues/): Block one more gadget type (org.arrahtec:profiler-core)
+* [#2680](../../jackson-databind/issues/2680): Block one more gadget type (SSRF, spring-jpa, CVE-2020-11619)
+* [#2682](../../jackson-databind/issues/2682): Block one more gadget type (commons-jelly, CVE-2020-11620)
+* [#2688](../../jackson-databind/issues/2688): Block one more gadget type (apache-drill, CVE-2020-14060)
+* [#2698](../../jackson-databind/issues/2698): Block one more gadget type (weblogic/oracle-aqjms, CVE-2020-14061)
+* [#2704](../../jackson-databind/issues/2704): Block one more gadget type (jaxp-ri, CVE-2020-14062)
+* [#2765](../../jackson-databind/issues/2765): Block one more gadget type (org.jsecurity, CVE-2020-14195)
+* [#2798](../../jackson-databind/issues/2798): Block one more gadget type (com.pastdev.httpcomponents, CVE-2020-24750)
+* [#2814](../../jackson-databind/issues/2814): Block one more gadget type (Anteros-DBCP, CVE-2020-24616)
+* [#2826](../../jackson-databind/issues/2826): Block one more gadget type (com.nqadmin.rowset)
+* [#2827](../../jackson-databind/issues/2827): Block one more gadget type (org.arrahtec:profiler-core)
+
+## Databind, 2.6.7.4 (21-Jun-2021)
+
+The Very Last 2.6 Micro-Patch ever.
+
+* [#](../../jackson-databind/issues/): 
+
 
