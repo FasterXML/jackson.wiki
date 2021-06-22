@@ -73,7 +73,7 @@ Backported all CVE fixes up to 2.9.10.6
 * [#2826](../../jackson-databind/issues/2826): Block one more gadget type (com.nqadmin.rowset)
 * [#2827](../../jackson-databind/issues/2827): Block one more gadget type (org.arrahtec:profiler-core)
 
-## Databind, 2.6.7.4 (21-Jun-2021)
+## Databind, 2.6.7.5 (21-Jun-2021)
 
 The Very Last 2.6 Micro-Patch ever.
 
