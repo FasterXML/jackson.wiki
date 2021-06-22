@@ -2,7 +2,7 @@ After last full version of [2.6](Jackson-Release-2.6), [2.6.7](Jackson-Release-2
 
 Following micro-patches have been released since.
 
-As of June, 2021, no more micro-patches will be released beyond 2.6.7.5.
+As of June, 2021, the branch is fully closed for micro-patches as well: 2.6.7.5 is the very last release.
 
 ## Databind, 2.6.7.1 (11-Jul-2017)
 
