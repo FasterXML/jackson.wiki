@@ -1,5 +1,8 @@
 After last full version of [2.6](Jackson-Release-2.6), [2.6.7](Jackson-Release-2.6.7), was released branch was closed.
-However, following micro-patches have been released since.
+
+Following micro-patches have been released since.
+
+As of June, 2021, no more micro-patches will be released beyond 2.6.7.5.
 
 ## Databind, 2.6.7.1 (11-Jul-2017)
 
@@ -74,6 +77,15 @@ Backported all CVE fixes up to 2.9.10.6
 
 The Very Last 2.6 Micro-Patch ever.
 
-* [#](../../jackson-databind/issues/): 
+* [#1931](../../jackson-databind/issues/1931): Block two more gadgets to exploit default typing issue (c3p0, CVE-2018-7489)
+* [#2798](../../jackson-databind/issues/2798): Block one more gadget type (com.pastdev.httpcomponents, CVE-2020-24750)
+* [#2854](../../jackson-databind/issues/2854): Block one more gadget type (javax.swing, CVE-2021-20190)
+* [#2986](../../jackson-databind/issues/2986): Block 2 more gadget types (commons-dbcp2, CVE-2020-35490 / CVE-2020-35491)
+* [#2996](../../jackson-databind/issues/2996): Block 2 more gadget types (newrelic-agent, CVE-2020-36188 / CVE-2020-36189)
+* [#2997](../../jackson-databind/issues/2997): Block 2 more gadget types (tomcat/naming-factory-dbcp, CVE-2020-36186 / CVE-2020-36187)
+* [#2998](../../jackson-databind/issues/2998): Block 2 more gadget types (org.apache.tomcat/tomcat-dbcp, CVE-2020-36184 / CVE-2020-36185)
+* [#2999](../../jackson-databind/issues/2999): Block one more gadget type (org.glassfish.web/javax.servlet.jsp.jstl, CVE-2020-35728)
+* [#3003](../../jackson-databind/issues/3003): Block one more gadget type (org.docx4j.org.apache:xalan-interpretive, CVE-2020-36183)
+* [#3004](../../jackson-databind/issues/3004): Block some more DBCP-related potential gadget classes (CVE-2020-36179 / CVE-2020-36182)
 
 
