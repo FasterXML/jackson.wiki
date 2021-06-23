@@ -44,17 +44,35 @@ Benefits include:
 
 * To fix [databind#3130](../../jackson-databind/issues/3130) (StackOverflow on JDK 11+ when serializing `java.lang.Thread`), serialization of `java.lang.ClassLoader` is now empty Object (`{ }`) -- if users want different serialization, need to add custom serializer
 
-## New Modules, Deleted modules status changes
+## New Modules
 
-#### TOML Dataformat Module
+### TOML Dataformat Module
 
 New module -- `jackson-dataformat-toml` -- now included in [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text), supports [TOML](https://en.wikipedia.org/wiki/TOML).
+
+### Jakarta variants to replace Javax modules
+
+To allow working around the Oracle-created "Javax vs Jakarta" problem, Jackson 2.13 introduces hard forks of 3 kinds of existing
+modules (see below). You (or your platform/framework) will need to change dependencies appropriately, to get the module
+needed for your Jakarta-or-Javax APIs (hooray for interoperability).
+
+Note that these modules will obsolete Jackson 2.12 use of "-jakarta" classifier for JAXB and JAX-RS provider modules.
 
 #### Jakarta XML Bind (`jakarta.xml.bind`) annotations
 
 New module -- `jackson-module-jakarta-xmlbind-annotations` -- added in "jackson-modules-base", as alternative to existing
-"old" JAXB Annotations module. This is intended to replace short-term classifier-based variant that was added in 2.12 but
-has proven to be problematic.
+"old" JAXB Annotations module.
+
+#### Jakarta-RS providers
+
+New modules with names like `jackson-jakarta-rs-json-provider` (for `cbor`, `smile`, `xml` and `yaml`) as alternatives to
+existing "jackson-jaxrs-[FORMAT]-provider" providers.
+
+#### Jakarta JSONP datatype
+
+New module, `jackson-datatype-jakarta-jsonp` added as the replacement for Javax/JSON-P supporting `jackson-datatype-jsr353`.
+
+## Module deprecation, removal
 
 ### Hibernate 3 module: drop
 
