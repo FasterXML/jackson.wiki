@@ -72,6 +72,16 @@ existing "jackson-jaxrs-[FORMAT]-provider" providers.
 
 New module, `jackson-datatype-jakarta-jsonp` added as the replacement for Javax/JSON-P supporting `jackson-datatype-jsr353`.
 
+### No Constructor Deserializer module
+
+New module -- `jackson-module-no-ctor-deser` -- now included in [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base) -- added to support a very specific use case of POJOs that do not have either:
+
+1. No-arguments ("default") constructor, nor
+2. `@JsonCreator` annotated constructor or factory method
+
+in which case module can force instantiation of values without using any constructor, using JDK-internal implementation (included to support JDK serialization itself).
+Note that this module may stop functioning in future, but appears to work at least until JDK 14.
+
 ## Module deprecation, removal
 
 ### Hibernate 3 module: drop
