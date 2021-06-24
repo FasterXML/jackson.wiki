@@ -239,7 +239,7 @@ of "time" part
 ### Changes, [JAX-RS providers](../../jackson-jaxrs-providers)
 
 * [#134](../../jackson-jaxrs-providers/issues/134): Remove work-around for JAX-RS 1.x wrt JAX-RS 2 type `NoContentException`
-* [#141](../../jackson-jaxrs-providers/issues/141): Add separate "Jakarta [format] provider"s for 2.13
+* [#146](../../jackson-jaxrs-providers/issues/146): Add separate "Jakarta [format] provider"s for 2.13
     * Provides new `jakarta.ws.rs` ("Jakarta-RS") provider implementations; replacements for "javax"/JAX-RS providers
 
 ### Changes, JVM Languages
