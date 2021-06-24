@@ -18,7 +18,7 @@ https://github.com/FasterXML/jackson/issues/83
 
 (not yet released)
 
-## Changes, compatibility (planned)
+## Changes, compatibility
 
 ### Compatibility: JDK requirements
 
@@ -31,7 +31,11 @@ Benefits include:
 2. Convergence with 3.0 plans: can add configuration methods that take closures (modifications of "Config Overrides" and "Coercion Configs" in particular)
 3. Ability to use Java 8 functional aspects in API in general for both 2.x and 3.0
 
-## Changes, compatibility (implemented)
+### Compatibility: Build changes
+
+The new `jackson-jakarta-rs-providers` requires JDK 11 to build (due to Jetty test dependency); other modules still only need JDK 8.
+
+### Compatibility: Module changes
 
 * `jackson-jaxrs-providers` no longer has a work-around to (try to) allow use with JAX-RS 1.x implementations (see issue #134 below). It is doubtful usage would work regardless, but complex hack was is removed from 2.13.0.
 * `module-info.class` is now included under `META-INF/versions/11/` in jars, instead of at root level (see [jackson-bom#39](https://github.com/FasterXML/jackson-bom/issues/39))
