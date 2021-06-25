@@ -22,6 +22,10 @@ Following fixes will be included in this patch release.
 * [#469](../../jackson-dataformat-xml/issues/469): Empty tags cause incorrect deserialization of unwrapped lists
 * [#473](../../jackson-dataformat-xml/issues/473): Parsing of null Integer fields changed behavior between version 2.11 and 2.12
 
+#### [YAML](../../jackson-dataformats-text)
+
+* [#274](../../jackson-dataformats-text/issues/274): YAMLGenerator does not quote tilde (~) characters when MINIMIZE_QUOTES is enabled
+
 ### Changes, Java 8 modules
 
 * [#214](../../jackson-modules-java8/issues/214): readerForUpdating(objectToUpdate).readValue(json) behaves unexpectedly
