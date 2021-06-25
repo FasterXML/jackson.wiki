@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-No changes since 2.12.3
+* [#702](../../jackson-core/issues/702): `ArrayOutOfBoundException` at `WriterBasedJsonGenerator.writeString(Reader, int)`
 
 #### [Databind](../../jackson-databind)
 
