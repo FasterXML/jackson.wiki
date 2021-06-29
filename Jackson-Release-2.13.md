@@ -195,6 +195,10 @@ with more than 2 setters
 
 ### Changes, data formats
 
+#### Avro
+
+* [#283](../../jackson-dataformats-binary/issues/283): Add `logicalType` support for some `java.time` types; add `AvroJavaTimeModule` for native ser/deser
+
 #### CBOR
 
 * [#239](../../jackson-dataformats-binary/issues/239): Should validate UTF-8 multi-byte validity for short decode path too
