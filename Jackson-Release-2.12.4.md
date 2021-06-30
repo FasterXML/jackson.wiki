@@ -17,6 +17,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
+#### [CBOR](../../jackson-dataformats-binary)
+
+* [287](../../jackson-dataformats-binary/issues/287): Uncaught exception in CBORParser._nextChunkedByte2 (by ossfuzzer)
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#469](../../jackson-dataformat-xml/issues/469): Empty tags cause incorrect deserialization of unwrapped lists
