@@ -19,7 +19,8 @@ Following fixes will be included in this patch release.
 
 #### [CBOR](../../jackson-dataformats-binary)
 
-* [287](../../jackson-dataformats-binary/issues/287): Uncaught exception in CBORParser._nextChunkedByte2 (by ossfuzzer)
+* [287](../../jackson-dataformats-binary/issues/287): Uncaught exception in CBORParser._nextChunkedByte2() (by ossfuzzer)
+* [288](../../jackson-dataformats-binary/issues/288): Uncaught exception in CBORParser._findDecodedFromSymbols() (by ossfuzzer)
 
 #### [XML](../../jackson-dataformat-xml)
 
