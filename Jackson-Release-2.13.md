@@ -230,6 +230,12 @@ with more than 2 setters
 #### XML
 
 * [#442](../../jackson-dataformat-xml/issues/442): Missing START_OBJECT token in complex element starting with text
+* [#462](../../jackson-dataformat-xml/issues/462): Remove `jackson-module-jaxb-annotations` runtime dependency (leave as a test dep). Also upgrade to use new "Jakarta" variety of annotations
+* [#463](../../jackson-dataformat-xml/issues/463): NPE via boundary condition, document with only XML declaration
+* [#465](../../jackson-dataformat-xml/issues/465): ArrayIndexOutOfBoundsException in UTF8Reader (ossfuzz)
+* [#474](../../jackson-dataformat-xml/issues/474): Empty String ("") parsed as 0 for int even if DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES enabled (note: actual fix in `jackson-databind)
+* [#483](../../jackson-dataformat-xml/issues/483): Explicitly pass ClassLoader of XmlFactory when creating Stax input/output factory,
+   instead of context ClassLoader
 
 ### Changes, datatypes
 
