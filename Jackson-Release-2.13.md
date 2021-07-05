@@ -4,7 +4,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Under active development (May 2021): hope is to get something ready for Release Candidate phase by early July.
+Under active development (Juky 2021): hope is to get something ready for Release Candidate phase by mid-July.
 
 There is a separate issue tracking the release process, including release candidate phasing:
 
