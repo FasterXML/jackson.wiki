@@ -229,6 +229,7 @@ with more than 2 setters
 
 #### XML
 
+* [#441](../../jackson-dataformat-xml/issues/441): Add `ToXmlGenerator.Feature.UNWRAP_ROOT_OBJECT_NODE` (to avoid root `ObjectNode` wrapper element)
 * [#442](../../jackson-dataformat-xml/issues/442): Missing START_OBJECT token in complex element starting with text
 * [#462](../../jackson-dataformat-xml/issues/462): Remove `jackson-module-jaxb-annotations` runtime dependency (leave as a test dep). Also upgrade to use new "Jakarta" variety of annotations
 * [#463](../../jackson-dataformat-xml/issues/463): NPE via boundary condition, document with only XML declaration
