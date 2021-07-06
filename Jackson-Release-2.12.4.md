@@ -1,5 +1,5 @@
-Patch version of [2.12](Jackson-Release-2.12) is under development as of June 2021.
-It may be the last full patch release for 2.11 minor version.
+Patch version of [2.12](Jackson-Release-2.12), released 06-Jul-2021.
+It may be the last full patch release for 2.12 minor version.
 
 Following fixes will be included in this patch release.
 
