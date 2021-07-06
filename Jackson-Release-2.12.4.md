@@ -26,6 +26,7 @@ Following fixes will be included in this patch release.
 
 * [#469](../../jackson-dataformat-xml/issues/469): Empty tags cause incorrect deserialization of unwrapped lists
 * [#473](../../jackson-dataformat-xml/issues/473): Parsing of null Integer fields changed behavior between version 2.11 and 2.12
+* [#482](../../jackson-dataformat-xml/issues/482): Use of non-Stax2-compatible Stax2 implementation fails when reading from byte[]
 
 #### [YAML](../../jackson-dataformats-text)
 
