@@ -1,4 +1,4 @@
-Patch version of [2.12](Jackson-Release-2.12), under development
+Patch version of [2.12](Jackson-Release-2.12), released 12-Apr-2021.
 
 Following fixes will be included in this patch release.
 
