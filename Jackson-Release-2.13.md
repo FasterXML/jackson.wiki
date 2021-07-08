@@ -256,6 +256,10 @@ of "time" part
 
 ### Changes, Other modules
 
+#### Blackbird
+
+* [#141](../../jackson-modules-base/issues/141): Blackbird fails to deserialize varargs array
+
 #### JAXB
 
 * [#130](../../jackson-modules-base/issues/130): Addition of new `jackson-module-jakarta-xmlbind-annotations` module
