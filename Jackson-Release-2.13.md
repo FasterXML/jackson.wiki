@@ -192,6 +192,7 @@ works for both primitives and boxed boolean values
 with more than 2 setters
 * [#3130](../../jackson-databind/issues/3130): Serializing `java.lang.Thread` fails on JDK 11+
 * [#3154](../../jackson-databind/issues/3154): Add ArrayNode#set(int index, primitive_type value)
+* [#3160](../../jackson-databind/issues/3160): JsonStreamContext "currentValue" wrongly references to @JsonTypeInfo annotated object
 * [#3177](../../jackson-databind/issues/3177): Support `suppressed` property when deserializing `Throwable`
 * [#3187](../../jackson-databind/issues/3187): `AnnotatedMember.equals()` does not work reliably
 * [#3193](../../jackson-databind/pulls/3193):Add MapperFeature.APPLY_DEFAULT_VALUES, initially for Scala module
