@@ -4,11 +4,13 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Under active development (Juky 2021): hope is to get something ready for Release Candidate phase by mid-July.
-
 There is a separate issue tracking the release process, including release candidate phasing:
 
 https://github.com/FasterXML/jackson/issues/83
+
+The first release candidate (2.13.0-rc1) released on July 14th, 2021.
+
+Now waiting for feedback, fixes; due to timing, mid-August likely brings either 2.13.0-rc2 or 2.13.0 final release!
 
 -----
 
