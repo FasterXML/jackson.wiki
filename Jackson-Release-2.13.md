@@ -174,6 +174,7 @@ for case of q2 == null
 * [#692](../../jackson-core/issues/692): UTF32Reader ArrayIndexOutOfBoundsException
 * [#694](../../jackson-core/issues/694): Improve exception/JsonLocation handling for binary content: don't
 show content, include byte offset
+* [#700](../../jackson-core/issues/700): Unable to ignore properties when deserializing. TokenFilter seems broken
 
 #### [Databind](../../jackson-databind)
 
