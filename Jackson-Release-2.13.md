@@ -293,7 +293,7 @@ of "time" part
 * [#81](../../jackson-jr/issues/81): `JsrValue` should implement `equals()`
 * [#83](../../jackson-jr/issues/83): Support `@JsonProperty` annotation on enum values
 * [#84](../../jackson-jr/issues/84): Public static fields are included in serialized output
-
+* [#88](../../jackson-jr/issues/88): Make `jr-stree` dependency to `jr-objects` optional
 
 
 
