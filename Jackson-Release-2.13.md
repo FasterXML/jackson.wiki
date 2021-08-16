@@ -44,6 +44,10 @@ The new `jackson-jakarta-rs-providers` requires JDK 11 to build (due to Jetty te
 * `jackson-dataformat-xml` no longer has direct dependency on `jackson-module-jaxb-annotations`!
     * Helps resolve issues wrt "JAXB vs Jakarta" problems
 
+### Compatibility: Dependency changes:
+
+* Jackson jr `jr-stree` dependency to `jr-objects` now optional, as per [jackson-jr#88](../../jackson-jr/issues/88) (since there is only one reference, and that from a class use for which means caller already uses `jr-objects` directly anyway)
+
 ## Changes, behavior
 
 ### Databind
