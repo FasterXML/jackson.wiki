@@ -202,7 +202,8 @@ with more than 2 setters
 * [#3160](../../jackson-databind/issues/3160): JsonStreamContext "currentValue" wrongly references to @JsonTypeInfo annotated object
 * [#3177](../../jackson-databind/issues/3177): Support `suppressed` property when deserializing `Throwable`
 * [#3187](../../jackson-databind/issues/3187): `AnnotatedMember.equals()` does not work reliably
-* [#3193](../../jackson-databind/pulls/3193):Add MapperFeature.APPLY_DEFAULT_VALUES, initially for Scala module
+* [#3193](../../jackson-databind/pulls/3193): Add MapperFeature.APPLY_DEFAULT_VALUES, initially for Scala module
+* [#3238](../../jackson-databind/pulls/3238): Add PropertyNamingStrategies.UpperSnakeCaseStrategy (and UPPER_SNAKE_CASE constant)
 
 ### Changes, data formats
 
