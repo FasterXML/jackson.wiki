@@ -104,7 +104,7 @@ will be dropped from 2.13, as per [datatype-hibernate#139](https://github.com/Fa
 
 -----
 
-## Major focus areas planned
+## Major focus areas planned -- but postponed due to lack of time
 
 ### (Finally) Rewrite Creator Detection wrt Property Discovery
 
@@ -125,7 +125,7 @@ Fixing this general problem by either:
 
 would fix some of existing failing tests, and in particular help with newly found problems with `Record` handling (added in 2.12).
 
-### Configurability (if time allows)
+### Configurability ideas similarly deferred
 
 Separate configuration settings for:
 
