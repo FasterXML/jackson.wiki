@@ -13,7 +13,7 @@ Branch is under development. There will very likely be at least one more patch r
 * [2.12.1](Jackson-Release-2.12.1) (08-Jan-2021)
 * [2.12.2](Jackson-Release-2.12.2) (03-Mar-2021)
 * [2.12.3](Jackson-Release-2.12.3) (12-Apr-2021)
-* [2.12.4](Jackson-Release-2.12.4) (planned)
+* [2.12.4](Jackson-Release-2.12.4) (06-Jul-2021)
 
 ## Documentation
 
