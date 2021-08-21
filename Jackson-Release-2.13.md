@@ -82,7 +82,11 @@ existing "jackson-jaxrs-[FORMAT]-provider" providers.
 
 New module, `jackson-datatype-jakarta-jsonp` added as the replacement for Javax/JSON-P supporting `jackson-datatype-jsr353`.
 
-### No Constructor Deserializer module
+#### Jakarta Mail datatype
+
+New module, `jackson-datatype-jakarta-mail` added to support a small subset (one class, `jakarta.mail.internet.InternetAddress`) of Jakarta Mail (ex "Java Mail") library.
+
+### "No Constructor" Deserializer module
 
 New module -- `jackson-module-no-ctor-deser` -- now included in [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base) -- added to support a very specific use case of POJOs that do not have either:
 
