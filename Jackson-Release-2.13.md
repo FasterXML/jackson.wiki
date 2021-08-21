@@ -215,6 +215,7 @@ with more than 2 setters
 #### Avro
 
 * [#283](../../jackson-dataformats-binary/issues/283): Add `logicalType` support for some `java.time` types; add `AvroJavaTimeModule` for native ser/deser
+* [#290](../../jackson-dataformats-binary/issues/290): Generate logicalType switch
 
 #### CBOR
 
