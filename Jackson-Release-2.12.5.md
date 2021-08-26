@@ -8,6 +8,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#712](../../jackson-core/issues/712): (partial) Optimize array allocation by JsonStringEncoder
+* [#713](../../jackson-core/issues/713): Add back accidentally removed `JsonStringEncoder` related methods in `BufferRecyclers` (like `getJsonStringEncoder()`)
 
 #### [Databind](../../jackson-databind)
 
