@@ -8,9 +8,10 @@ There is a separate issue tracking the release process, including release candid
 
 https://github.com/FasterXML/jackson/issues/83
 
-The first release candidate (2.13.0-rc1) released on July 14th, 2021.
+* The first release candidate (2.13.0-rc1) released on July 14th, 2021.
+* The second release candidate (2.13.0-rc2) released on August 27th, 2021
 
-Now waiting for feedback, fixes; due to timing, mid-August likely brings either 2.13.0-rc2 or 2.13.0 final release!
+Now planning for the 2.13.0 final release in early to mid September 2021/
 
 -----
 
