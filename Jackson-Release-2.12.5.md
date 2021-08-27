@@ -13,3 +13,10 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#3220](../../jackson-databind/issues/3220): (regression) Factory method generic type resolution does not use Class-bound type parameter
+
+### Changes, other modules
+
+#### [Blackbird](../../jackson-modules-base)
+
+* [#141](../../jackson-modules-base/issues/141): Blackbird fails to deserialize varargs array
+
