@@ -30,7 +30,7 @@ Plan (as of 2020-01-20) is to increase JDK baseline to Java 8 for `jackson-datab
 
 Benefits include:
 
-1. Ability to embed one or both of "Java 8 datatypes" (`Optional` and related) and "Java 8 parameter names" (auto-discovery of constructor parameters)
+1. Ability to embed one or both of "Java 8 datatypes" (`Optional` and related) and "Java 8 parameter names" (auto-discovery of constructor parameters) -- eventually, but not in 2.13
 2. Convergence with 3.0 plans: can add configuration methods that take closures (modifications of "Config Overrides" and "Coercion Configs" in particular)
 3. Ability to use Java 8 functional aspects in API in general for both 2.x and 3.0
 
