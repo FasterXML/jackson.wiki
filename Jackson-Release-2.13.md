@@ -213,6 +213,7 @@ with more than 2 setters
 * [#3238](../../jackson-databind/pulls/3238): Add PropertyNamingStrategies.UpperSnakeCaseStrategy (and UPPER_SNAKE_CASE constant)
 * [#3244](../../jackson-databind/pulls/3244): StackOverflowError when serializing JsonProcessingException
 * [#3259](../../jackson-databind/pulls/3259): Support for BCP 47 `java.util.Locale` serialization/deserialization
+* [#3271](../../jackson-databind/pulls/3271): String property deserializes null as "null" for JsonTypeInfo.As.EXISTING_PROPERTY
 
 ### Changes, data formats
 
