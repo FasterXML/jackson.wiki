@@ -210,6 +210,7 @@ with more than 2 setters
 * [#3193](../../jackson-databind/pulls/3193): Add MapperFeature.APPLY_DEFAULT_VALUES, initially for Scala module
 * [#3217](../../jackson-databind/pulls/3217): `XMLGregorianCalendar` doesn't work with default typing
 * [#3227](../../jackson-databind/pulls/3227): Content `null` handling not working for root values
+* [#3234](../../jackson-databind/pulls/3234): StdDeserializer rejects blank (all-whitespace) strings for ints
 * [#3235](../../jackson-databind/pulls/3235): `USE_BASE_TYPE_AS_DEFAULT_IMPL` not working with `DefaultTypeResolverBuilder`
 * [#3238](../../jackson-databind/pulls/3238): Add PropertyNamingStrategies.UpperSnakeCaseStrategy (and UPPER_SNAKE_CASE constant)
 * [#3244](../../jackson-databind/pulls/3244): StackOverflowError when serializing JsonProcessingException
