@@ -274,6 +274,7 @@ with more than 2 setters
 #### [Hibernate](../../jackson-datatypes-hibernate)
 
 * [#139](../jackson-datatype-hibernate/issues/139): Drop support for Hibernate 3.x from Jackson 2.13
+* [#144](../jackson-datatype-hibernate/issues/144): Add new module (`jackson-datatype-hibernate5-jakarta`) to support Jakarta EE for Hibernate 5.5
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
