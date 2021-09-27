@@ -157,7 +157,6 @@ So we should like have `EnumFeature`s too, changeable on per-call basis; partly 
 
 Mentioned as one future JSTEP on https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP, there really should be limits to maximum size and/or complexity of input to process, mostly to prevent potential DoS attacks (as well as accidental "intern brought down our system by broken script" cases). There is some prior art in Woodstox, for example (see [Woodstox-specific settings ("limits")](https://cowtowncoder.medium.com/configuring-woodstox-xml-parser-woodstox-specific-properties-1ce5030a5173)).
 
-
 -----
 
 Changes implemented so far
@@ -187,9 +186,11 @@ show content, include byte offset
 
 #### [Databind](../../jackson-databind)
 
+* [#1850](../../jackson-databind/issues/1850): `@JsonValue` with integer for enum does not deserialize correctly
 * [#2509](../../jackson-databind/issues/2509): `AnnotatedMethod.getValue()/setValue()` doesn't have useful exception message
 * [#2828](../../jackson-databind/issues/2828): Add `DatabindException` as intermediate subtype of `JsonMappingException`
 * [#2900](../../jackson-databind/issues/2900): Jackson does not support deserializing new Java 9 unmodifiable collections
+* [#2989](../../jackson-databind/issues/2989): Allocate TokenBuffer instance via context objects (to allow format-specific buffer types)
 * [#3001](../../jackson-databind/issues/3001): Add mechanism for setting default `ContextAttributes` for `ObjectMapper`
 * [#3002](../../jackson-databind/issues/3002): Add `DeserializationContext.readTreeAsValue()` methods for more convenient conversions for deserializers to use
 * [#3011](../../jackson-databind/issues/3011): Clean up support of typed "unmodifiable", "singleton" Maps/Sets/Collections
@@ -199,15 +200,23 @@ show content, include byte offset
 * [#3080](../../jackson-databind/issues/3080): configOverrides(boolean.class) silently ignored, whereas .configOverride(Boolean.class)
 works for both primitives and boxed boolean values
 * [#3082](../../jackson-databind/issues/3082): Dont track unknown props in buffer if `ignoreAllUnknown` is true
+* [#3091](../../jackson-databind/issues/3091): Should allow deserialization of java.time types via opaque
+`JsonToken.VALUE_EMBEDDED_OBJECT`
+* [#3101](../../jackson-databind/issues/3101): Add AnnotationIntrospector.XmlExtensions interface for decoupling javax dependencies
 * [#3110](../../jackson-databind/issues/3110): Custom SimpleModule not included in list returned by ObjectMapper.getRegisteredModuleIds() after registration
+* [#3117](../../jackson-databind/issues/3117): Use more limiting default visibility settings for JDK types (java.*, javax.*)
+* [#3122](../../jackson-databind/issues/3122): Deep merge for `JsonNode` using `ObjectReader.readTree()`
 * [#3125](../../jackson-databind/issues/3125): IllegalArgumentException: Conflicting setter definitions for property
 with more than 2 setters
 * [#3130](../../jackson-databind/issues/3130): Serializing `java.lang.Thread` fails on JDK 11+
+* [#3143](../../jackson-databind/issues/3143): String-based `Map` key deserializer is not deterministic when there is no single arg constructor
 * [#3154](../../jackson-databind/issues/3154): Add ArrayNode#set(int index, primitive_type value)
 * [#3160](../../jackson-databind/issues/3160): JsonStreamContext "currentValue" wrongly references to @JsonTypeInfo annotated object
+* [#3174](../../jackson-databind/issues/3174): DOM `Node` serialization omits the default namespace declaration
 * [#3177](../../jackson-databind/issues/3177): Support `suppressed` property when deserializing `Throwable`
 * [#3187](../../jackson-databind/issues/3187): `AnnotatedMember.equals()` does not work reliably
 * [#3193](../../jackson-databind/pulls/3193): Add MapperFeature.APPLY_DEFAULT_VALUES, initially for Scala module
+* [#3214](../../jackson-databind/pulls/3214): For an absent property Jackson injects `NullNode` instead of `null` to a JsonNode-typed constructor argument of a `@ConstructorProperties`-annotated constructor
 * [#3217](../../jackson-databind/pulls/3217): `XMLGregorianCalendar` doesn't work with default typing
 * [#3227](../../jackson-databind/pulls/3227): Content `null` handling not working for root values
 * [#3234](../../jackson-databind/pulls/3234): StdDeserializer rejects blank (all-whitespace) strings for ints
