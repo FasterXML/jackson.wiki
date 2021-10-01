@@ -1,17 +1,6 @@
-[Jackson Version](Jackson-Releases) 2.13 is the next 2.x minor version being developed.
+[Jackson Version](Jackson-Releases) 2.13 was released on September 30, 2021. Two release candidates (2.13.0-rc1, 2.13.0-rc2) were released prior to the final 2.12.0.
 
-This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
-
-## Status
-
-There is a separate issue tracking the release process, including release candidate phasing:
-
-https://github.com/FasterXML/jackson/issues/83
-
-* The first release candidate (2.13.0-rc1) released on July 14th, 2021.
-* The second release candidate (2.13.0-rc2) released on August 27th, 2021
-
-Now planning for the 2.13.0 final release in early to mid September 2021/
+This wiki page gives a list of links to all changes (with brief descriptions) that were included.
 
 -----
 
