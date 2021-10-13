@@ -6,6 +6,8 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#721](../../issues/jackson-core/issues/721): Incorrect parsing of single-quoted surrounded String values containing double quotes
+
 #### [Databind](../../jackson-databind)
 
 * [#3006](../../jackson-databind/issues/3006): Argument type mismatch for `enum` with `@JsonCreator` that takes String,
