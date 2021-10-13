@@ -10,7 +10,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Documentation
 
-(not yet released)
+* [Sneak Peek at Jackson 2.13](https://cowtowncoder.medium.com/sneak-peek-at-jackson-2-13-6f3009ce2d79)
 
 ## Changes, compatibility
 
