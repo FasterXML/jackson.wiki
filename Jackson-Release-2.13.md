@@ -45,6 +45,8 @@ The new `jackson-jakarta-rs-providers` requires JDK 11 to build (due to Jetty te
 ### Databind
 
 * To fix [databind#3130](../../jackson-databind/issues/3130) (StackOverflow on JDK 11+ when serializing `java.lang.Thread`), serialization of `java.lang.ClassLoader` is now empty Object (`{ }`) -- if users want different serialization, need to add custom serializer
+* To fix [databind#3244](../../jackson-databind/issues/3244) a set of formerly unserializable Jackson types like `ObjectMapper` are now serialized as Empty Object value (see [databind#3302](../../jackson-databind/issues/3302) for details)
+
 
 ## New Modules
 
@@ -216,6 +218,7 @@ with more than 2 setters
 * [#3244](../../jackson-databind/pulls/3244): StackOverflowError when serializing JsonProcessingException
 * [#3259](../../jackson-databind/pulls/3259): Support for BCP 47 `java.util.Locale` serialization/deserialization
 * [#3271](../../jackson-databind/pulls/3271): String property deserializes null as "null" for JsonTypeInfo.As.EXISTING_PROPERTY
+* [#3302](../../jackson-databind/pulls/3302): Serialize formerly unserializable Jackson types like ObjectMapper as Empty Object value
 
 ### Changes, data formats
 
