@@ -15,7 +15,7 @@ Branch is nominally under development but it is not likely that there will be fu
 * [2.12.3](Jackson-Release-2.12.3) (12-Apr-2021)
 * [2.12.4](Jackson-Release-2.12.4) (06-Jul-2021)
 * [2.12.5](Jackson-Release-2.12.5) (27-Aug-2021)
-* [2.12.6](Jackson-Release-2.12.5) (not yet released)
+* [2.12.6](Jackson-Release-2.12.6) (not yet released)
 
 ## Documentation
 
