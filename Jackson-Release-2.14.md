@@ -84,5 +84,7 @@ None
 
 #### [Streaming](../../jackson-core)
 
+* [#684](../../jackson-core/issues/684): Add "JsonPointer#appendProperty" and "JsonPointer#appendIndex"
+
 #### [Databind](../../jackson-databind)
 
