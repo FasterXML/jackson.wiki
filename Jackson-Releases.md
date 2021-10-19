@@ -3,21 +3,22 @@
 ### Under development
 
 * [3.0](Jackson-Release-3.0): under development; not expected to be released before Q2 of 2020
-* [2.13](Jackson-Release-2.13): planning, development to start in January 2021
+* [2.14](Jackson-Release-2.14): planning, development started in mid-October 2021
 
 ### Open branches
 
 These are branches for which new releases are planned.
 
-* [2.12](Jackson-Release-2.12): open branch: regular full patch sets (2.12.0 was released end of November, 2020)
-* [2.11](Jackson-Release-2.11): open branch: full patch sets possible (but less frequent after 2.11.4)
-* [2.10](Jackson-Release-2.10): nominally open branch but unlikely to get new full patches beyond `2.10.5`
-    * Micro-patches possible for critical fixes like security patches
+* [2.13](Jackson-Release-2.13): open branch (2.13 was released in September 2021)
+* [2.12](Jackson-Release-2.12): open branch, although 2.12.5 may remain the last full patch set.
+* [2.11](Jackson-Release-2.11): nominally open branch: full patch sets unlikely after 2.11.4; micro-patches possible
 
 ### Closed branches
 
 These are branches for which new releases are no longer planned: it is possible that in some rare cases micro-patches of components might get released.
 
+* [2.10](Jackson-Release-2.10)
+    * Closed on 2021-09-30 when `2.13.0` was released
 * [2.9](Jackson-Release-2.9)
     * Closed on 2021-01-06 after release of `jackson-databind` micro-patch `2.9.10.8`
 * [2.8](Jackson-Release-2.8)
