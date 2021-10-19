@@ -43,7 +43,7 @@ Fixing this general problem by either:
 
 would fix some of existing failing tests, and in particular help with newly found problems with `Record` handling (added in 2.12).
 
-### Configurability ideas similarly deferred
+### Configurability ideas
 
 Separate configuration settings for:
 
