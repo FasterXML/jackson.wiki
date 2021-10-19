@@ -12,3 +12,9 @@ Following fixes will be included in this patch release.
 
 * [#3006](../../jackson-databind/issues/3006): Argument type mismatch for `enum` with `@JsonCreator` that takes String,
   gets JSON Number
+
+### Changes, data formats
+
+#### XML
+
+* [#493](../../jackson-dataformat-xml/issues/493): SequenceWriter returns NPE when trying XML serialization
