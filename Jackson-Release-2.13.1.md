@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 
 * [#3006](../../jackson-databind/issues/3006): Argument type mismatch for `enum` with `@JsonCreator` that takes String,
   gets JSON Number
+* [#3308](../../jackson-databind/issues/3308): `ObjectMapper.valueToTree()` fails when `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` is enabled
 
 ### Changes, data formats
 
