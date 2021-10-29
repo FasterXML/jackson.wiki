@@ -146,13 +146,13 @@ This is covered to some degree in [JSTEP-6](https://github.com/FasterXML/jackson
 
 So we should like have `EnumFeature`s too, changeable on per-call basis; partly to replace existing `[De]SerializationFeature`s (for 3.0), and partly to expose new ones.
 
-### Processing Limits (if time allows)
+### Processing Limits (deferred as well)
 
 Mentioned as one future JSTEP on https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP, there really should be limits to maximum size and/or complexity of input to process, mostly to prevent potential DoS attacks (as well as accidental "intern brought down our system by broken script" cases). There is some prior art in Woodstox, for example (see [Woodstox-specific settings ("limits")](https://cowtowncoder.medium.com/configuring-woodstox-xml-parser-woodstox-specific-properties-1ce5030a5173)).
 
 -----
 
-Changes implemented so far
+Full set of changes included in 2.13.0 release.
 
 ## Full Change list
 
