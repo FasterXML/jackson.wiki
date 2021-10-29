@@ -18,3 +18,10 @@ Following fixes will be included in this patch release.
 #### XML
 
 * [#493](../../jackson-dataformat-xml/issues/493): SequenceWriter returns NPE when trying XML serialization
+
+### Changes, Other modules
+
+#### No-Ctor Deser
+
+* [#155](../../jackson-modules-base/issues/155): Fix SPI metadata for `jackson-module-no-ctor-deser`
+
