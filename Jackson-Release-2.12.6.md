@@ -7,5 +7,3 @@ If so, following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
-
-* [#3308](../../jackson-databind/issues/3308): `ObjectMapper.valueToTree()` fails When `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` is enabled
