@@ -160,6 +160,8 @@ Full set of changes included in 2.13.0 release.
 
 #### [Annotations](../../jackson-annotations)
 
+No changes since 2.12
+
 #### [Streaming](../../jackson-core)
 
 * [#652](../../jackson-core/issues/652): Misleading exception for input source when processing byte buffer
