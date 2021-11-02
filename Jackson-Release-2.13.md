@@ -318,7 +318,7 @@ of "time" part
 
 * [#211](../../jackson-module-scala/issues/211): Deserialization of case object creates a new instance of case object
 * [#296](../../jackson-module-scala/issues/296): JsonSerializable gets ignored on classes implementing Map
-* [#382(../../jackson-module-scala/issues/382): Option field deserialization failure
+* [#382](../../jackson-module-scala/issues/382): Option field deserialization failure
 * [#443](../../jackson-module-scala/issues/443): Objects in tuples are not serialized as ids
 * [#479](../../jackson-module-scala/issues/479): Scala3 support
 * [#503](../../jackson-module-scala/issues/503): big improvement to ClassTagExtensions, the Scala3 friendly replacement for ScalaObjectMapper. Big thanks to Gaël Jourdan-Weil.
