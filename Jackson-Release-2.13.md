@@ -314,6 +314,18 @@ of "time" part
 
 * [#438](../../jackson-module-kotlin/issues/438): Fixed mapping failure when `private` `companion object` is named
 
+#### [Scala](../../jackson-module-scala)
+
+* [#211](../../jackson-module-scala/issues/211): Deserialization of case object creates a new instance of case object
+* [#296](../../jackson-module-scala/issues/296): JsonSerializable gets ignored on classes implementing Map
+* [#382(../../jackson-module-scala/issues/382): Option field deserialization failure
+* [#443](../../jackson-module-scala/issues/443): Objects in tuples are not serialized as ids
+* [#479](../../jackson-module-scala/issues/479): Scala3 support
+* [#503](../../jackson-module-scala/issues/503): big improvement to ClassTagExtensions, the Scala3 friendly replacement for ScalaObjectMapper. Big thanks to Gaël Jourdan-Weil.
+* [#512](../../jackson-module-scala/issues/512): add support for recognising Scala3 classes (TastyUtil)
+* [#514(../../jackson-module-scala/issues/514): support MapperFeature.APPLY_DEFAULT_VALUES (defaults to true)
+* [#545](../../jackson-module-scala/issues/545): (Experimental) support for registering reference types (when they can't be inferred)
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
