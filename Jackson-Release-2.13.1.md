@@ -16,6 +16,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
+#### [Ion](../../jackson-dataformats-binary)
+
+* [#302](../../jackson-dataformats-binary/issues/302): `IllegalArgumentException` in `IonParser.getEmbeddedObject()`
+
 #### XML
 
 * [#493](../../jackson-dataformat-xml/issues/493): SequenceWriter returns NPE when trying XML serialization
