@@ -323,7 +323,7 @@ of "time" part
 * [#479](../../jackson-module-scala/issues/479): Scala3 support
 * [#503](../../jackson-module-scala/issues/503): big improvement to ClassTagExtensions, the Scala3 friendly replacement for ScalaObjectMapper. Big thanks to Gaël Jourdan-Weil.
 * [#512](../../jackson-module-scala/issues/512): add support for recognising Scala3 classes (TastyUtil)
-* [#514(../../jackson-module-scala/issues/514): support MapperFeature.APPLY_DEFAULT_VALUES (defaults to true)
+* [#514](../../jackson-module-scala/issues/514): support MapperFeature.APPLY_DEFAULT_VALUES (defaults to true)
 * [#545](../../jackson-module-scala/issues/545): (Experimental) support for registering reference types (when they can't be inferred)
 
 ### Changes, other
