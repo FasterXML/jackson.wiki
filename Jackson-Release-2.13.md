@@ -313,6 +313,15 @@ of "time" part
 #### [Kotlin](../../jackson-module-kotlin)
 
 * [#438](../../jackson-module-kotlin/issues/438): Fixed mapping failure when `private` `companion object` is named
+* [#490](../../jackson-module-kotlin/issues/490): Fix deserialization of missing value (was `NullNode`, now literal `null`)
+* [#496](../../jackson-module-kotlin/issues/496): Fix type erasure in treeToValue() extension function
+* [#489](../../jackson-module-kotlin/issues/489): Extension functions for JsonNode, ArrayNode and ObjectNode
+* [#468](../../jackson-module-kotlin/issues/468): Improved support for value classes
+* [#447](../../jackson-module-kotlin/issues/447): Fix edge case when dealing with sealed classes
+* [#494](../../jackson-module-kotlin/issues/494): Improved documentation for ProGuard users
+* [#477](../../jackson-module-kotlin/issues/477): Improved documentation for KotlinFeature
+* [#438](../../jackson-module-kotlin/issues/438): Fixed mapping failure when `private` `companion object` is named
+* [#490](../../jackson-module-kotlin/issues/490): Fix deserialization of missing value (was `NullNode`, now literal `null`)
 
 #### [Scala](../../jackson-module-scala)
 
