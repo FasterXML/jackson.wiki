@@ -7,3 +7,9 @@ If so, following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+### Changes, data formats
+
+#### [Ion](../../jackson-dataformats-binary)
+
+* [#302](../../jackson-dataformats-binary/issues/302): `IllegalArgumentException` in `IonParser.getEmbeddedObject()`
