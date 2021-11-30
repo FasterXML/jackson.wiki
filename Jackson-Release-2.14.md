@@ -88,3 +88,9 @@ None
 
 #### [Databind](../../jackson-databind)
 
+### Changes, datatypes
+
+#### [Joda Money](../../jackson-datatypes-misc)
+
+* [#17](https://github.com/FasterXML/jackson-datatypes-misc/pull/17): Add configurable amount representations for Joda Money module
+
