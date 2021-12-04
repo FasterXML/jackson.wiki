@@ -5,7 +5,12 @@ If so, following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#713](../../jackson-core/issues/713): Incorrect parsing of single-quoted surrounded String values containing double quotes
+
 #### [Databind](../../jackson-databind)
+
+* [#3280](../../jackson-databind/issues/3280): Can not deserialize json to enum value with Object-/Array-valued input,
+  `@JsonCreator`
 
 ### Changes, data formats
 
