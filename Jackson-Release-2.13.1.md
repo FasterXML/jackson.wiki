@@ -29,4 +29,4 @@ Following fixes will be included in this patch release.
 #### No-Ctor Deser
 
 * [#155](../../jackson-modules-base/issues/155): Fix SPI metadata for `jackson-module-no-ctor-deser`
-
+* [#159](../../jackson-modules-base/issues/159): NoCtorDeserModule missing - Do you mean NoCtorModule
