@@ -12,7 +12,10 @@ Following fixes will be included in this patch release.
 
 * [#3006](../../jackson-databind/issues/3006): Argument type mismatch for `enum` with `@JsonCreator` that takes String,
   gets JSON Number
+* [#3299](../../jackson-databind/issues/3299): Do not automatically trim trailing whitespace from `java.util.regex.Pattern` values
+* [#3305](../../jackson-databind/issues/3305): ObjectMapper serializes `CharSequence` subtypes as POJO instead of as String (JDK 15+)
 * [#3308](../../jackson-databind/issues/3308): `ObjectMapper.valueToTree()` fails when `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` is enabled
+* [#3328](../../jackson-databind/issues/3328): Possible DoS issue
 
 ### Changes, data formats
 
