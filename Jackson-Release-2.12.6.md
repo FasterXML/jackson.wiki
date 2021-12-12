@@ -11,6 +11,8 @@ If so, following fixes will be included in this patch release.
 
 * [#3280](../../jackson-databind/issues/3280): Can not deserialize json to enum value with Object-/Array-valued input,
   `@JsonCreator`
+* [#3305](../../jackson-databind/issues/3305): ObjectMapper serializes `CharSequence` subtypes as POJO instead of
+  as String (JDK 15+)
 * [#3328](../../jackson-databind/issues/3328): Possible DoS issue
 
 ### Changes, data formats
