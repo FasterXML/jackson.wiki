@@ -20,3 +20,7 @@ If so, following fixes will be included in this patch release.
 #### [Ion](../../jackson-dataformats-binary)
 
 * [#302](../../jackson-dataformats-binary/issues/302): `IllegalArgumentException` in `IonParser.getEmbeddedObject()`
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#490](../../jackson-dataformat-xml/issues/490): Problem when using defaultUseWrapper(false) in combination with polymorphic types
