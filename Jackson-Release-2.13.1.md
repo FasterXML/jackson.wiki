@@ -19,6 +19,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
+#### [CSV](../../jackson-dataformats-text)
+
+* [#288](../../jackson-dataformats-text): Caching conflict when creating CSV schemas with different views for the same POJO
+
 #### [Ion](../../jackson-dataformats-binary)
 
 * [#302](../../jackson-dataformats-binary/issues/302): `IllegalArgumentException` in `IonParser.getEmbeddedObject()`
