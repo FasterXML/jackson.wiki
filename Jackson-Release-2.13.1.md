@@ -1,6 +1,6 @@
-Patch version of [2.13](Jackson-Release-2.13), not yet released as of 12-Oct-2021.
+Patch version of [2.13](Jackson-Release-2.13), released 19-Dec-2021.
 
-Following fixes will be included in this patch release.
+Following fixes are be included in this patch release.
 
 ### Changes, core
 
