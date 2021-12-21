@@ -88,6 +88,12 @@ None
 
 #### [Databind](../../jackson-databind)
 
+### Changes, data formats
+
+#### CSV
+
+* [#297](../../jackson-dataformats-text/issues/297): CSV schema caching POJOs with different views
+
 ### Changes, datatypes
 
 #### [Joda Money](../../jackson-datatypes-misc)
