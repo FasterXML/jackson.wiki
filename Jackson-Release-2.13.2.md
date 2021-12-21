@@ -6,8 +6,13 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+### Changes, [JAX-RS providers](../../jackson-jakarta-providers)
+
+* [#161](../../jackson-jakarta-providers/issues/161): Module name in `jakarta-xmlbind/src/moditect/module-info.java` is invalid
+
 ### Changes, Other modules
 
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
 * [#146](../../jackson-module-jsonSchema/issues/146): `JsonSchema.equals()` implementation wrong
+
