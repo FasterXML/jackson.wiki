@@ -31,6 +31,14 @@ Following fixes are included in this patch release.
 
 * [#493](../../jackson-dataformat-xml/issues/493): SequenceWriter returns NPE when trying XML serialization
 
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#449](../../jackson-module-kotlin/issues/449): Refactor AnnotatedMethod.hasRequiredMarker()
+* [#456](../../jackson-module-kotlin/issues/456): Refactor KNAI.findImplicitPropertyName()
+* [#521](../../jackson-module-kotlin/issues/521): Fixed lookup of instantiators
+
 ### Changes, Other modules
 
 #### No-Ctor Deser
