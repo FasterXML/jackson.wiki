@@ -7,6 +7,7 @@ Following fixes are included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#721](../../issues/jackson-core/issues/721): Incorrect parsing of single-quoted surrounded String values containing double quotes
+* [#733](../../issues/jackson-core/issues/733): Add `StreamReadCapability.EXACT_FLOATS` to indicate whether parser reports exact floating-point values or not
 
 #### [Databind](../../jackson-databind)
 
