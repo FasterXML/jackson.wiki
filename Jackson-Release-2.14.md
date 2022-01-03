@@ -85,6 +85,7 @@ None
 #### [Streaming](../../jackson-core)
 
 * [#684](../../jackson-core/issues/684): Add "JsonPointer#appendProperty" and "JsonPointer#appendIndex"
+* [#715](../../issues/jackson-core/issues/715): Allow `TokenFilter`s to keep empty arrays and objects
 
 #### [Databind](../../jackson-databind)
 
