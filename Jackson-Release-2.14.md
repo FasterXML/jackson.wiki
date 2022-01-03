@@ -86,7 +86,7 @@ None
 
 * [#684](../../jackson-core/issues/684): Add "JsonPointer#appendProperty" and "JsonPointer#appendIndex"
 * [#715](../../issues/jackson-core/issues/715): Allow `TokenFilter`s to keep empty arrays and objects
-* [#733](../../issues/jackson-core/issues/733): Add `StreamReadCapability.EXACT_FLOATS` to indicate whether parser reports exact floating-point values
+* [#733](../../issues/jackson-core/pull/733): Add `StreamReadCapability.EXACT_FLOATS` to indicate whether parser reports exact floating-point values
 
 #### [Databind](../../jackson-databind)
 
