@@ -102,3 +102,12 @@ None
 
 * [#17](https://github.com/FasterXML/jackson-datatypes-misc/pull/17): Add configurable amount representations for Joda Money module
 
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+### Changes, Other modules
+
+#### Blackbird
+
+* [#138](../../jackson-modules-base/issues/138): Blackbird doesn't work on Java 15+
