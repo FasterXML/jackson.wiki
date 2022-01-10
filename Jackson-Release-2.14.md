@@ -111,3 +111,10 @@ None
 #### Blackbird
 
 * [#138](../../jackson-modules-base/issues/138): Blackbird doesn't work on Java 15+
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#91](../../jackson-jr/issues/91): Annotation support should allow `@JsonValue`/`JsonCreator` on `enum`
+
