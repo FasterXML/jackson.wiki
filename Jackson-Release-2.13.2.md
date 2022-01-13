@@ -13,13 +13,11 @@ Following fixes will be included in this patch release.
 
 * [#161](../../jackson-jakarta-providers/issues/161): Module name in `jakarta-xmlbind/src/moditect/module-info.java` is invalid
 
-
 ### Changes, data formats
 
 #### YAML
 
 * [#303](../../jackson-dataformats-text/issues/303): Update to SnakeYAML 1.30
-
 
 ### Changes, Other modules
 
