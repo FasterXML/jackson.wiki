@@ -21,6 +21,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, Other modules
 
+#### Blackbird
+
+* [#138](../../jackson-modules-base/issues/138): Blackbird doesn't work on Java 15+
+
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
 * [#146](../../jackson-module-jsonSchema/issues/146): `JsonSchema.equals()` implementation wrong
