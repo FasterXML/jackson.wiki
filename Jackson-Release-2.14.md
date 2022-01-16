@@ -77,6 +77,8 @@ None
 
 #### [Databind](../../jackson-databind)
 
+* [#3373](../../jackson-databind/pull/3373): Change `TypeSerializerBase` to skip `generator.writeTypePrefix()` for `null` typeId
+
 ### Changes, data formats
 
 #### CSV
