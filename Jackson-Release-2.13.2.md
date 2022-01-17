@@ -5,6 +5,11 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#732](../../jackson-core/issues/732): Update Maven wrapper
+* [#739](../../jackson-core/issues/739): `JsonLocation` in 2.13 only uses identity comparison for "content reference"
+
 #### [Databind](../../jackson-databind)
 
 * [#3344](../../jackson-databin/issues/3344): `Set.of()` (Java 9) cannot be deserialized with polymorphic handling
