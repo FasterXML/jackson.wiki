@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#3293](../../jackson-databin/issues/3293): Use Method.getParameterCount() where possible
 * [#3344](../../jackson-databin/issues/3344): `Set.of()` (Java 9) cannot be deserialized with polymorphic handling
 * [#3368](../../jackson-databin/issues/3368): `SnakeCaseStrategy` causes unexpected `MismatchedInputException` during deserialization
 * [#3369](../../jackson-databin/issues/3369): Deserialization ignores other Object fields when Object or Array value used for enum
