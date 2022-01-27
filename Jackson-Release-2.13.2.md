@@ -33,6 +33,10 @@ Following fixes will be included in this patch release.
 
 * [#138](../../jackson-modules-base/issues/138): Blackbird doesn't work on Java 15+
 
+#### Jakarta XMLBind Annotations
+
+* [#152](../../jackson-modules-base/issues/152): jakarta.activation version conflict in 2.13
+
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
 * [#146](../../jackson-module-jsonSchema/issues/146): `JsonSchema.equals()` implementation wrong
