@@ -5,6 +5,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
+#### [BOM/Base](../../jackson-bom)
+
+* [#46](../../jackson-bom/issues/46): `module-info.java` is in `META-INF/versions/11` instead of `META-INF/versions/9`
+
 #### [Streaming](../../jackson-core)
 
 * [#732](../../jackson-core/issues/732): Update Maven wrapper
