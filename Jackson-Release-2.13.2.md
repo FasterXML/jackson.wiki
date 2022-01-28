@@ -20,6 +20,7 @@ Following fixes will be included in this patch release.
 * [#3344](../../jackson-databin/issues/3344): `Set.of()` (Java 9) cannot be deserialized with polymorphic handling
 * [#3368](../../jackson-databin/issues/3368): `SnakeCaseStrategy` causes unexpected `MismatchedInputException` during deserialization
 * [#3369](../../jackson-databin/issues/3369): Deserialization ignores other Object fields when Object or Array value used for enum
+* [#3380](../../jackson-databin/issues/3380): `module-info.java` is in `META-INF/versions/11` instead of `META-INF/versions/9`
 
 ### Changes, [JAX-RS providers](../../jackson-jakarta-providers)
 
