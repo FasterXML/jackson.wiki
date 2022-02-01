@@ -31,6 +31,7 @@ Following fixes will be included in this patch release.
 #### YAML
 
 * [#303](../../jackson-dataformats-text/issues/303): Update to SnakeYAML 1.30
+* [#306](../../jackson-dataformats-text/issues/306): Error when generating/serializing keys with multilines and colon
 
 ### Changes, Other modules
 
