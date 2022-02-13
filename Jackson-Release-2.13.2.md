@@ -28,6 +28,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
+#### CSV
+
+* [#303](../../jackson-dataformats-text/issues/308): `CsvMapper.typedSchemaForWithView()` with `DEFAULT_VIEW_INCLUSION`
+
 #### YAML
 
 * [#303](../../jackson-dataformats-text/issues/303): Update to SnakeYAML 1.30
