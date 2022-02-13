@@ -223,6 +223,7 @@ with more than 2 setters
 * [#3259](../../jackson-databind/pulls/3259): Support for BCP 47 `java.util.Locale` serialization/deserialization
 * [#3271](../../jackson-databind/pulls/3271): String property deserializes null as "null" for JsonTypeInfo.As.EXISTING_PROPERTY
 * [#3302](../../jackson-databind/pulls/3302): Serialize formerly unserializable Jackson types like ObjectMapper as Empty Object value
+* [#3397](../../jackson-databind/pulls/3397): Optimize `JsonNodeDeserialization` wrt recursion
 
 ### Changes, data formats
 
