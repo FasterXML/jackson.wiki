@@ -81,9 +81,19 @@ None
 
 ### Changes, data formats
 
+#### CBOR
+
+* [#301](../../jackson-dataformats-binary/issues/301): Missing configuration methods for format-specific parser/generator features
+* [#312](../../jackson-dataformats-binary/issues/312): Short NUL-only keys incorrectly detected as duplicates
+
 #### CSV
 
 * [#297](../../jackson-dataformats-text/issues/297): CSV schema caching POJOs with different views
+
+#### Smile
+
+* [#301](../../jackson-dataformats-binary/issues/301): Missing configuration methods for format-specific parser/generator features
+* [#312](../../jackson-dataformats-binary/issues/312): Short NUL-only keys incorrectly detected as duplicates
 
 ### Changes, datatypes
 
