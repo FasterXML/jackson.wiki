@@ -90,6 +90,10 @@ None
 
 * [#297](../../jackson-dataformats-text/issues/297): CSV schema caching POJOs with different views
 
+#### Ion
+
+* [#311](../../jackson-dataformats-binary/issues/311): `IonObjectMapper` does not throw JacksonException for some invalid Ion
+
 #### Smile
 
 * [#301](../../jackson-dataformats-binary/issues/301): Missing configuration methods for format-specific parser/generator features
