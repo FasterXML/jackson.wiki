@@ -37,6 +37,12 @@ Following fixes are included in this patch release.
 * [#303](../../jackson-dataformats-text/issues/303): Update to SnakeYAML 1.30
 * [#306](../../jackson-dataformats-text/issues/306): Error when generating/serializing keys with multilines and colon
 
+### Changes, JVM Languages
+
+#### [Scala](../../jackson-module-scala)
+
+* [#566](../../jackson-module-scala/issues/566): when paranamer fails, fail over to using java reflection
+
 ### Changes, Other modules
 
 #### Blackbird
@@ -50,4 +56,3 @@ Following fixes are included in this patch release.
 #### [JSON Schema](../../jackson-module-jsonSchema)
 
 * [#146](../../jackson-module-jsonSchema/issues/146): `JsonSchema.equals()` implementation wrong
-
