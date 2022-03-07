@@ -40,6 +40,10 @@ Following fixes are included in this patch release.
 * [#456](../../jackson-module-kotlin/issues/456): Refactor KNAI.findImplicitPropertyName()
 * [#521](../../jackson-module-kotlin/issues/521): Fixed lookup of instantiators
 
+#### [Scala](../../jackson-module-scala)
+
+* [#561](../../jackson-module-scala/561): Move ScalaAnnotationIntrospector state to ScalaAnnotationIntrospectorModule
+
 ### Changes, Other modules
 
 #### No-Ctor Deser
