@@ -11,4 +11,5 @@ None yet
 
 #### [Databind](../../jackson-databind)
 
-None yet
+* [#3412](../../jackson-databind/issues/3412): Version 2.13.2 uses `Method.getParameterCount()` which is not supported on Android before API 26
+
