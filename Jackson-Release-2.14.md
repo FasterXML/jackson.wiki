@@ -105,6 +105,10 @@ None
 
 * [#17](https://github.com/FasterXML/jackson-datatypes-misc/pull/17): Add configurable amount representations for Joda Money module
 
+#### [JSR-353/JSONP](../../jackson-datatypes-misc)
+
+* [#19](../../jackson-datatypes-misc/issues/19): `JsonValue.NULL` deserialization has different behaviours with constructor properties vs public properties
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
