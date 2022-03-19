@@ -78,6 +78,7 @@ None
 #### [Databind](../../jackson-databind)
 
 * [#3373](../../jackson-databind/pull/3373): Change `TypeSerializerBase` to skip `generator.writeTypePrefix()` for `null` typeId
+* [#3405](../../jackson-databind/pull/3405): Create DataTypeFeature abstraction (for JSTEP-7) with placeholder features
 
 ### Changes, data formats
 
