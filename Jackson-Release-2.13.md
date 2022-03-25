@@ -3,12 +3,22 @@
 This wiki page gives a list of links to all changes (with brief descriptions) that were included.
 
 -----
+## Status
+
+Branch is open and new full releases are expected.
 
 ## Patches
 
 * [2.13.1](Jackson-Release-2.13.1) (19-Dec-2021)
 * [2.13.2](Jackson-Release-2.13.2) (being released on 06-Mar-2022)
 * [2.13.3](Jackson-Release-2.13.3) not released yet
+
+### Micro-patches
+
+Following micro-patches have been released:
+
+* `jackson-databind` `2.13.2.1` (24-Mar-2022) -- with `jackson-bom` version `2.13.2.20220324`
+    * [#2816](../../jackson-databind/issues/2816):  Optimize UntypedObjectDeserializer wrt recursion (CVE-2020-36518)
 
 ## Documentation
 
