@@ -11,5 +11,6 @@ None yet
 
 #### [Databind](../../jackson-databind)
 
+* [#2816](../../jackson-databind/issues/2816): Optimize UntypedObjectDeserializer wrt recursion [CVE-2020-36518]
 * [#3412](../../jackson-databind/issues/3412): Version 2.13.2 uses `Method.getParameterCount()` which is not supported on Android before API 26
 
