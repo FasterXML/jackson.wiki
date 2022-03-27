@@ -6,7 +6,7 @@ Aside from detailed change notes below, there is a separate [2.12 Acknowledgemen
 
 ## Status
 
-Branch is nominally under development but it is not likely that there will be full patch releases beyond (2.12.5).
+Branch is nominally under development but it is not likely that there will be full patch releases beyond (2.12.6).
 
 ## Patches
 
