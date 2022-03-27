@@ -7,6 +7,7 @@ Aside from detailed change notes below, there is a separate [2.12 Acknowledgemen
 ## Status
 
 Branch is nominally under development but it is not likely that there will be full patch releases beyond (2.12.6).
+Micro-patches are possible.
 
 ## Patches
 
@@ -16,6 +17,15 @@ Branch is nominally under development but it is not likely that there will be fu
 * [2.12.4](Jackson-Release-2.12.4) (06-Jul-2021)
 * [2.12.5](Jackson-Release-2.12.5) (27-Aug-2021)
 * [2.12.6](Jackson-Release-2.12.6) (15-Dec-2021)
+
+### Micro-patches
+
+Following micro-patches have been released:
+
+* `jackson-databind` `2.12.6.1` (26-Mar-2022) -- with `jackson-bom` version `2.12.6.20220326`
+    * [#2816](../../jackson-databind/issues/2816):  Optimize UntypedObjectDeserializer wrt recursion (CVE-2020-36518)
+
+-----
 
 ## Documentation
 
