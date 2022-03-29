@@ -104,6 +104,10 @@ None
 
 ### Changes, datatypes
 
+#### [Joda Date/time](../../jackson-datatype-joda)
+
+* [#124](../../jackson-datatype-joda/issues/124): Add no-arg constructor for DateTimeDeserializer
+
 #### [Joda Money](../../jackson-datatypes-misc)
 
 * [#17](https://github.com/FasterXML/jackson-datatypes-misc/pull/17): Add configurable amount representations for Joda Money module
