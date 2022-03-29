@@ -19,6 +19,8 @@ Following micro-patches have been released:
 
 * `jackson-databind` `2.13.2.1` (24-Mar-2022) -- with `jackson-bom` version `2.13.2.20220324`
     * [#2816](../../jackson-databind/issues/2816):  Optimize UntypedObjectDeserializer wrt recursion (CVE-2020-36518)
+* `jackson-databind` `2.13.2.2` (28-Mar-2022) -- with `jackson-bom` version `2.13.2.20220328`
+    * Same as `2.13.2.1` above, but correct Gradle Module Metadata (2.13.2.1 had invalid reference to parent, `jackson-bom`)
 
 ## Documentation
 
