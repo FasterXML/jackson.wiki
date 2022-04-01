@@ -7,6 +7,8 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#744](../../jackson-core/issues/744): Limit size of exception message in BigDecimalParser
+
 None yet
 
 #### [Databind](../../jackson-databind)
