@@ -10,7 +10,7 @@ Branch is open and new full releases are expected.
 ## Patches
 
 * [2.13.1](Jackson-Release-2.13.1) (19-Dec-2021)
-* [2.13.2](Jackson-Release-2.13.2) (being released on 06-Mar-2022)
+* [2.13.2](Jackson-Release-2.13.2) (06-Mar-2022)
 * [2.13.3](Jackson-Release-2.13.3) not released yet
 
 ### Micro-patches
