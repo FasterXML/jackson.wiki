@@ -30,8 +30,8 @@ Following micro-patches have been released:
 
 ### Compatibility: JDK requirements
 
-Plan (as of 2020-01-20) is to increase JDK baseline to Java 8 for `jackson-databind` and other components that so far
-(up until 2.12) have only required Java 7 (but not including ones that only require Java 6 -- `jackson-annotations`, `jackson-core` and `jackson-jr` -- which will retain Java 6 minimum).
+JDK baseline for most components has been raised to Java 8 for `jackson-databind` and other components that so far
+(up until 2.12) had only required Java 7 (but not including ones that only require Java 6 -- `jackson-annotations`, `jackson-core` and `jackson-jr` -- which will retain Java 6 minimum).
 
 Benefits include:
 
