@@ -27,7 +27,7 @@ None released yet.
 
 No changes to minimum JDK baselines for use since [2.10](Jackson-Release-2.10)
 
-JDK 8 is required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8), but runtime environment of JDK/JVM jacis needed with exception of:
+JDK 8 is required to build all components, however, as module info inclusion plug-in requires it (note: publishing to Maven Central also requires JDK 8), but runtime environment of JDK/JVM 7 is needed with exception of:
 
 * `jackson-annotations`, `jackson-core`, `jackson-jr` only require JDK/JVM 6
 * Kotlin, Scala and Java 8 modules require JDK/JVM 8 or higher
