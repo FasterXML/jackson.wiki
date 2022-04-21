@@ -109,6 +109,7 @@ None
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#230](../../jackson-modules-java8/issues/230): Change `LocalDateTimeSerializer` constructor protected from private
+* [#240](../../jackson-modules-java8/issues/240): `LocalDateDeserializer` should consider coercionConfig settings
 
 #### [Joda Date/time](../../jackson-datatype-joda)
 
