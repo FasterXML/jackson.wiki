@@ -106,6 +106,10 @@ None
 
 ### Changes, datatypes
 
+#### [Java 8 date/time](../../jackson-modules-java8/datetime)
+
+* [#230](../../jackson-modules-java8/issues/230): Change `LocalDateTimeSerializer` constructor protected from private
+
 #### [Joda Date/time](../../jackson-datatype-joda)
 
 * [#124](../../jackson-datatype-joda/issues/124): Add no-arg constructor for DateTimeDeserializer
