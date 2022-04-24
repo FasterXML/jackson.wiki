@@ -17,3 +17,9 @@ None yet
 * [#3412](../../jackson-databind/issues/3412): Version 2.13.2 uses `Method.getParameterCount()` which is not supported on Android before API 26
 * [#3446](../../jackson-databind/issues/3446): `java.lang.StringBuffer` cannot be deserialized
 * [#3450](../../jackson-databind/pull/3450): DeserializationProblemHandler is not working with wrapper type when returning null
+
+### Changes, data formats
+
+#### Ion
+
+* [#](../../jackson-dataformats-binary/issues/): 
