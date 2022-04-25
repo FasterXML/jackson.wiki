@@ -22,4 +22,4 @@ None yet
 
 #### Ion
 
-* [#](../../jackson-dataformats-binary/issues/): 
+* [#317](../../jackson-dataformats-binary/issues/317): IonValueDeserializer does not handle getNullValue correctly for a missing property
