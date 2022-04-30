@@ -110,6 +110,7 @@ None
 
 * [#230](../../jackson-modules-java8/issues/230): Change `LocalDateTimeSerializer` constructor protected from private
 * [#240](../../jackson-modules-java8/issues/240): `LocalDateDeserializer` should consider coercionConfig settings
+* [#242](../../jackson-modules-java8/issues/242): Fix InstantSerializer ignoring the JsonFormat shape
 
 #### [Joda Date/time](../../jackson-datatype-joda)
 
