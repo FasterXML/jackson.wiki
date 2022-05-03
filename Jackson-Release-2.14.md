@@ -83,6 +83,7 @@ None
 * [#3419](../../jackson-databind/pull/3419): Improve performance of `UnresolvedForwardReference` for forward reference resolution
 * [#3421](../../jackson-databind/pull/3421): Implement `JsonNodeFeature.READ_NULL_PROPERTIES` to allow skipping of JSON `null` values on reading
 * [#3445](../../jackson-databind/pull/3445): Do not strip generic type from `Class<C>` when resolving `JavaType`
+* [#3476](../../jackson-databind/pull/3476): Implement `JsonNodeFeature.WRITE_NULL_PROPERTIES` to allow skipping JSON `null` values on writing
 
 ### Changes, data formats
 
