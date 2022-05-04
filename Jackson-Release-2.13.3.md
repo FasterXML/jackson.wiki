@@ -23,3 +23,9 @@ None yet
 #### Ion
 
 * [#317](../../jackson-dataformats-binary/issues/317): IonValueDeserializer does not handle getNullValue correctly for a missing property
+
+### Changes, Other modules
+
+#### Blackbird
+
+* [#169](../../jackson-modules-base/issues/169): Blackbird fails with LinkageError when the same class is used across two separate classloaders
