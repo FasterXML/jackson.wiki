@@ -1,13 +1,12 @@
-Patch version of [2.13](Jackson-Release-2.13), being under development as of March 6, 2022.
-(2.13.2 was released on 06-March-2022).
+Patch version of [2.13](Jackson-Release-2.13), released on May 14, 2022.
 
-Following fixes will be included in this patch release.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
 #### [Streaming](../../jackson-core)
 
-* [#744](../../jackson-core/issues/744): Limit size of exception message in BigDecimalParser
+* [#744](../../jackson-core/issues/744): Limit size of exception message in `BigDecimalParser`
 
 None yet
 
