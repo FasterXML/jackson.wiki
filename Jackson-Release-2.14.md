@@ -87,6 +87,10 @@ None
 
 ### Changes, data formats
 
+#### Avro
+
+* [#310](../../jackson-dataformats-binary/issues/310): Avro schema generation: allow override namespace with new `@AvroNamespace` annotation
+
 #### CBOR
 
 * [#301](../../jackson-dataformats-binary/issues/301): Missing configuration methods for format-specific parser/generator features
