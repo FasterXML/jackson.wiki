@@ -11,3 +11,9 @@ None yet
 #### [Databind](../../jackson-databind)
 
 None yet
+
+### Changes, datatypes
+
+#### [Collections](../../jackson-datatypes-collections)
+
+* [#94](../../jackson-datatypes-collection/issues/94): Eclipse Collection serialization for Pairs does not work when upgrading to EC version 11.0.0
