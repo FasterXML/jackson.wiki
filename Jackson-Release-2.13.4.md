@@ -17,3 +17,9 @@ None yet
 #### [Collections](../../jackson-datatypes-collections)
 
 * [#94](../../jackson-datatypes-collection/issues/94): Eclipse Collection serialization for Pairs does not work when upgrading to EC version 11.0.0
+
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#556](../../jackson-module-kotlin/issues/556): Broken Kotlin 1.4 support in 2.13.2
