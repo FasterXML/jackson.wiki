@@ -18,6 +18,12 @@ None yet
 
 * [#94](../../jackson-datatypes-collection/issues/94): Eclipse Collection serialization for Pairs does not work when upgrading to EC version 11.0.0
 
+### Changes, Other modules
+
+#### Jakarta XmlBind
+
+* [#175](../../jackson-modules-base/issues/175): `jackson-module-jakarta-xmlbind-annotations` should use a Jakarta namespaced Activation API
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
