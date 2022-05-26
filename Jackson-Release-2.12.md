@@ -17,6 +17,7 @@ Micro-patches are possible.
 * [2.12.4](Jackson-Release-2.12.4) (06-Jul-2021)
 * [2.12.5](Jackson-Release-2.12.5) (27-Aug-2021)
 * [2.12.6](Jackson-Release-2.12.6) (15-Dec-2021)
+* [2.12.7](Jackson-Release-2.12.7) (26-May-2022)
 
 ### Micro-patches
 
