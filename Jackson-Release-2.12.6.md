@@ -1,5 +1,4 @@
 Patch version of [2.12](Jackson-Release-2.12), released on December 15, 2021.
-It is likely the last full patch release for 2.12 series.
 Following fixes are included.
 
 ### Changes, core
