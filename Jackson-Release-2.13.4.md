@@ -10,7 +10,7 @@ None yet
 
 #### [Databind](../../jackson-databind)
 
-None yet
+* [#3275](../../jackson-databind/issues/3275): JDK 16 Illegal reflective access for `Throwable.setCause()` with `PropertyNamingStrategy.UPPER_CAMEL_CASE`
 
 ### Changes, datatypes
 
