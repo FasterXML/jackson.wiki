@@ -76,6 +76,7 @@ None
 * [#733](../../jackson-core/pull/733): Add `StreamReadCapability.EXACT_FLOATS` to indicate whether parser reports exact floating-point values
 * [#750](../../jackson-core/pull/750): Remove workaround for old issue with a particular double
 * [#763](../../jackson-core/pull/763): `JsonFactory.createParser()` with `File` may leak `InputStream`s
+* [#764](../../jackson-core/pull/764): `JsonFactory.createGenerator()` with `File` may leak `OutputStream`s
 
 #### [Databind](../../jackson-databind)
 
