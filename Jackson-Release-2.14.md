@@ -73,10 +73,11 @@ None
 
 * [#684](../../jackson-core/issues/684): Add "JsonPointer#appendProperty" and "JsonPointer#appendIndex"
 * [#715](../../jackson-core/issues/715): Allow `TokenFilter`s to keep empty arrays and objects
-* [#733](../../jackson-core/pull/733): Add `StreamReadCapability.EXACT_FLOATS` to indicate whether parser reports exact floating-point values
-* [#750](../../jackson-core/pull/750): Remove workaround for old issue with a particular double
-* [#763](../../jackson-core/pull/763): `JsonFactory.createParser()` with `File` may leak `InputStream`s
-* [#764](../../jackson-core/pull/764): `JsonFactory.createGenerator()` with `File` may leak `OutputStream`s
+* [#733](../../jackson-core/issues/733): Add `StreamReadCapability.EXACT_FLOATS` to indicate whether parser reports exact floating-point values
+* [#750](../../jackson-core/issues/750): Remove workaround for old issue with a particular double
+* [#762](../../jackson-core/pull/762): Make `JsonPointer` `java.io.Serializable`
+* [#763](../../jackson-core/issues/763): `JsonFactory.createParser()` with `File` may leak `InputStream`s
+* [#764](../../jackson-core/issues/764): `JsonFactory.createGenerator()` with `File` may leak `OutputStream`s
 
 #### [Databind](../../jackson-databind)
 
