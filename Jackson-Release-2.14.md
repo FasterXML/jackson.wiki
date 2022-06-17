@@ -81,15 +81,16 @@ None
 
 #### [Databind](../../jackson-databind)
 
-* [#3357](../../jackson-databind/pull/3357): `@JsonIgnore` does not if together with `@JsonProperty` or `@JsonFormat`
-* [#3373](../../jackson-databind/pull/3373): Change `TypeSerializerBase` to skip `generator.writeTypePrefix()` for `null` typeId
-* [#3405](../../jackson-databind/pull/3405): Create DataTypeFeature abstraction (for JSTEP-7) with placeholder features
-* [#3419](../../jackson-databind/pull/3419): Improve performance of `UnresolvedForwardReference` for forward reference resolution
-* [#3421](../../jackson-databind/pull/3421): Implement `JsonNodeFeature.READ_NULL_PROPERTIES` to allow skipping of JSON `null` values on reading
-* [#3443](../../jackson-databind/pull/3443): Do not strip generic type from `Class<C>` when resolving `JavaType`
-* [#3447](../../jackson-databind/pull/3447): Deeply nested JsonNode throws StackOverflowError for toString()
-* [#3476](../../jackson-databind/pull/3476): Implement `JsonNodeFeature.WRITE_NULL_PROPERTIES` to allow skipping JSON `null` values on writing
-* [#3497](../../jackson-databind/pull/3497): Deserialization of Throwables with PropertyNamingStrategy does not work
+* [#3338](../../jackson-databind/issues/3338): `configOverride.setMergeable(false)` not supported by `ArrayNode`
+* [#3357](../../jackson-databind/issues/3357): `@JsonIgnore` does not if together with `@JsonProperty` or `@JsonFormat`
+* [#3373](../../jackson-databind/issues/3373): Change `TypeSerializerBase` to skip `generator.writeTypePrefix()` for `null` typeId
+* [#3405](../../jackson-databind/issues/3405): Create DataTypeFeature abstraction (for JSTEP-7) with placeholder features
+* [#3419](../../jackson-databind/issues/3419): Improve performance of `UnresolvedForwardReference` for forward reference resolution
+* [#3421](../../jackson-databind/issues/3421): Implement `JsonNodeFeature.READ_NULL_PROPERTIES` to allow skipping of JSON `null` values on reading
+* [#3443](../../jackson-databind/issues/3443): Do not strip generic type from `Class<C>` when resolving `JavaType`
+* [#3447](../../jackson-databind/issues/3447): Deeply nested JsonNode throws StackOverflowError for toString()
+* [#3476](../../jackson-databind/issues/3476): Implement `JsonNodeFeature.WRITE_NULL_PROPERTIES` to allow skipping JSON `null` values on writing
+* [#3497](../../jackson-databind/issues/3497): Deserialization of Throwables with PropertyNamingStrategy does not work
 
 ### Changes, data formats
 
