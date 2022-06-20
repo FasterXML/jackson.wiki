@@ -90,6 +90,7 @@ None
 * [#3443](../../jackson-databind/issues/3443): Do not strip generic type from `Class<C>` when resolving `JavaType`
 * [#3447](../../jackson-databind/issues/3447): Deeply nested JsonNode throws StackOverflowError for toString()
 * [#3476](../../jackson-databind/issues/3476): Implement `JsonNodeFeature.WRITE_NULL_PROPERTIES` to allow skipping JSON `null` values on writing
+* [#3481](../../jackson-databind/issues/3481): Filter method only got called once if the field is null when using `@JsonInclude(value = JsonInclude.Include.CUSTOM, valueFilter = SomeFieldFilter.class)`
 * [#3497](../../jackson-databind/issues/3497): Deserialization of Throwables with PropertyNamingStrategy does not work
 
 ### Changes, data formats
