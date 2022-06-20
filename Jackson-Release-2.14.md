@@ -14,7 +14,9 @@ None written yet.
 
 ## Changes, compatibility
 
-No planned changes
+### Compatibility: JDK requirements
+
+JDK baseline for most components has been raised to Java 8 for `jackson-core` and `jackson-jr` components, leaving `jackson-annotations` the only component that only requires Java 6: all other components already required Java 8.
 
 ## Changes, behavior
 
