@@ -80,6 +80,7 @@ None
 * [#762](../../jackson-core/pull/762): Make `JsonPointer` `java.io.Serializable`
 * [#763](../../jackson-core/issues/763): `JsonFactory.createParser()` with `File` may leak `InputStream`s
 * [#764](../../jackson-core/issues/764): `JsonFactory.createGenerator()` with `File` may leak `OutputStream`s
+* [#773](../../jackson-core/pull/773): Add option to accept non-standard trailing decimal point
 
 #### [Databind](../../jackson-databind)
 
