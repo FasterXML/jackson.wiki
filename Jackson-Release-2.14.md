@@ -86,6 +86,8 @@ None
 
 #### [Databind](../../jackson-databind)
 
+* [#2541](../../jackson-databind/issues/2541): Cannot merge polymorphic objects
+* [#3311](../../jackson-databind/issues/3311): Add serializer-cache size limit to avoid Metaspace issues from caching Serializers
 * [#3338](../../jackson-databind/issues/3338): `configOverride.setMergeable(false)` not supported by `ArrayNode`
 * [#3357](../../jackson-databind/issues/3357): `@JsonIgnore` does not if together with `@JsonProperty` or `@JsonFormat`
 * [#3373](../../jackson-databind/issues/3373): Change `TypeSerializerBase` to skip `generator.writeTypePrefix()` for `null` typeId
