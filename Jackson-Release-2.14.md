@@ -98,6 +98,7 @@ None
 * [#3476](../../jackson-databind/issues/3476): Implement `JsonNodeFeature.WRITE_NULL_PROPERTIES` to allow skipping JSON `null` values on writing
 * [#3481](../../jackson-databind/issues/3481): Filter method only got called once if the field is null when using `@JsonInclude(value = JsonInclude.Include.CUSTOM, valueFilter = SomeFieldFilter.class)`
 * [#3497](../../jackson-databind/issues/3497): Deserialization of Throwables with PropertyNamingStrategy does not work
+* [#3530](../../jackson-databind/issues/3530): Change LRUMap to just evict one entry when maxEntries reached
 
 ### Changes, data formats
 
