@@ -122,6 +122,7 @@ None
 #### Ion
 
 * [#311](../../jackson-dataformats-binary/issues/311): `IonObjectMapper` does not throw JacksonException for some invalid Ion
+* [#325](../../jackson-dataformats-binary/pull/325): Ensure `IonReader` instances created within `IonFactory` are always resource-managed
 
 #### Smile
 
