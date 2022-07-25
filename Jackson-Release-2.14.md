@@ -84,6 +84,7 @@ None
 * [#764](../../jackson-core/issues/764): `JsonFactory.createGenerator()` with `File` may leak `OutputStream`s
 * [#773](../../jackson-core/pull/773): Add option to accept non-standard trailing decimal point
 * [#788](../../jackson-core/pull/788): `JsonPointer.empty()` should NOT indicate match of a property with key of ""
+* [#798](../../jackson-core/pull/798): Avoid copy when parsing `BigDecimal`
 
 #### [Databind](../../jackson-databind)
 
