@@ -73,6 +73,7 @@ None
 
 #### [Streaming](../../jackson-core)
 
+* [#478](../../jackson-core/issues/478): Provide implementation of async JSON parser fed by `ByteBufferFeeder`
 * [#577](../../jackson-core/issues/577): Improve performance of floating-point number parsing
 * [#684](../../jackson-core/issues/684): Add "JsonPointer#appendProperty" and "JsonPointer#appendIndex"
 * [#715](../../jackson-core/issues/715): Allow `TokenFilter`s to keep empty arrays and objects
