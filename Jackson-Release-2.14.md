@@ -92,6 +92,7 @@ None
 
 #### [Databind](../../jackson-databind)
 
+* [#1980](../../jackson-databind/issues/1980): Add method(s) in `JsonNode` that works like combination of `at()` and `with()`: `withObject(...)` and `withArray(...)`
 * [#2541](../../jackson-databind/issues/2541): Cannot merge polymorphic objects
 * [#3311](../../jackson-databind/issues/3311): Add serializer-cache size limit to avoid Metaspace issues from caching Serializers
 * [#3338](../../jackson-databind/issues/3338): `configOverride.setMergeable(false)` not supported by `ArrayNode`
