@@ -95,9 +95,10 @@ None
 * [#2541](../../jackson-databind/issues/2541): Cannot merge polymorphic objects
 * [#3311](../../jackson-databind/issues/3311): Add serializer-cache size limit to avoid Metaspace issues from caching Serializers
 * [#3338](../../jackson-databind/issues/3338): `configOverride.setMergeable(false)` not supported by `ArrayNode`
-* [#3357](../../jackson-databind/issues/3357): `@JsonIgnore` does not if together with `@JsonProperty` or `@JsonFormat`
+* [#3357](../../jackson-databind/issues/3357): `@JsonIgnore` does not work if together with `@JsonProperty` or `@JsonFormat`
 * [#3373](../../jackson-databind/issues/3373): Change `TypeSerializerBase` to skip `generator.writeTypePrefix()` for `null` typeId
-* [#3405](../../jackson-databind/issues/3405): Create DataTypeFeature abstraction (for JSTEP-7) with placeholder features
+* [#3405](../../jackson-databind/issues/3405): Create `DataTypeFeature` abstraction (for JSTEP-7) with placeholder features
+* [#3417](../../jackson-databind/issues/3417): Allow (de)serializing records using Bean(De)SerializerModifier even when reflection is unavailable
 * [#3419](../../jackson-databind/issues/3419): Improve performance of `UnresolvedForwardReference` for forward reference resolution
 * [#3421](../../jackson-databind/issues/3421): Implement `JsonNodeFeature.READ_NULL_PROPERTIES` to allow skipping of JSON `null` values on reading
 * [#3443](../../jackson-databind/issues/3443): Do not strip generic type from `Class<C>` when resolving `JavaType`
@@ -107,7 +108,9 @@ None
 * [#3481](../../jackson-databind/issues/3481): Filter method only got called once if the field is null when using `@JsonInclude(value = JsonInclude.Include.CUSTOM, valueFilter = SomeFieldFilter.class)`
 * [#3497](../../jackson-databind/issues/3497): Deserialization of Throwables with PropertyNamingStrategy does not work
 * [#3503](../../jackson-databind/issues/3503): `StdDeserializer` coerces ints to floats even if configured to fail
+* [#3528](../../jackson-databind/issues/3528): `TokenBuffer` defaults for parser/stream-read features neither passed from parser nor use real defaults
 * [#3530](../../jackson-databind/issues/3530): Change LRUMap to just evict one entry when maxEntries reached
+* [#3535](../../jackson-databind/issues/3535): Replace `JsonNode.with()` with `JsonNode.withObject()`
 
 ### Changes, data formats
 
