@@ -86,6 +86,7 @@ None
 * [#763](../../jackson-core/issues/763): `JsonFactory.createParser()` with `File` may leak `InputStream`s
 * [#764](../../jackson-core/issues/764): `JsonFactory.createGenerator()` with `File` may leak `OutputStream`s
 * [#773](../../jackson-core/pull/773): Add option to accept non-standard trailing decimal point (`JsonReadFeature.ALLOW_TRAILING_DECIMAL_POINT_FOR_NUMBERS`)
+* [#774](../../jackson-core/pull/774): Add a feature to allow leading plus sign (`JsonReadFeature.ALLOW_LEADING_PLUS_SIGN_FOR_NUMBERS`)
 * [#788](../../jackson-core/pull/788): `JsonPointer.empty()` should NOT indicate match of a property with key of ""
 * [#798](../../jackson-core/pull/798): Avoid copy when parsing `BigDecimal`
 
