@@ -97,6 +97,7 @@ Java 8 is now required for all components.
 * [#2013](../../jackson-databind/issues/2013): Allow use of `java.nio.file.Path` for `readValue()`, `writeValue()`
 * [#2411](../../jackson-databind/issues/2411): `valueToTree()` during serialization (via `SerializerProvider()`)
 * [#2828](../../jackson-databind/issues/2828): Add `DatabindException` as intermediate subtype of `JsonMappingException`
+* [#3536](../../jackson-databind/issues/3536): Create new exception type `JsonNodeException` for use by `JsonNode`-related problems
 
 ## Changes, dataformats
 
