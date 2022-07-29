@@ -52,6 +52,11 @@ Java 8 is now required for all components.
 * [#676](../../jackson-core/issues/676): Remove `JsonGenerator.canWriteBinaryNatively()`, `canWriteFormattedNumbers()` (replaced by `StreamWriteCapability` equivalents)
 * [#680](../../jackson-core/issues/680): Allow use of `java.nio.file.Path` as parser source, generator target
 * [#689](../../jackson-core/issues/689): Remove existing "request payload" functionality
+* [#785](../../jackson-core/issues/785): Make `JsonGenerator.writeXxx()` methods chainable
+* [#793](../../jackson-core/issues/793): Rename "com.fasterxml.jackson" -> "tools.jackson"
+* Rename `JsonGenerator.Feature.AUTO_CLOSE_JSON_CONTENT` as `AUTO_CLOSE_CONTENT`
+* Add `TreeCodec.nullNode()`, `TreeNode.isNull()` methods
+* Change the way `JsonLocation.NA` is included in exception messages
 
 ### [Databind](../../jackson-databind)
 
