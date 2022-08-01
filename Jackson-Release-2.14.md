@@ -112,6 +112,7 @@ None
 * [#3528](../../jackson-databind/issues/3528): `TokenBuffer` defaults for parser/stream-read features neither passed from parser nor use real defaults
 * [#3530](../../jackson-databind/issues/3530): Change LRUMap to just evict one entry when maxEntries reached
 * [#3535](../../jackson-databind/issues/3535): Replace `JsonNode.with()` with `JsonNode.withObject()`
+* [#3559](../../jackson-databind/issues/3559): Support `null`-valued `Map` fields with "any setter"
 
 ### Changes, data formats
 
