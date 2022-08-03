@@ -146,6 +146,7 @@ Changes implemented so far
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
+* [#224](../../jackson-modules-java8/issues/224): `DurationSerializer` ignores format pattern if nano-second serialization enabled
 * [#230](../../jackson-modules-java8/issues/230): Change `LocalDateTimeSerializer` constructor protected from private
 * [#240](../../jackson-modules-java8/issues/240): `LocalDateDeserializer` should consider coercionConfig settings
 * [#242](../../jackson-modules-java8/issues/242): Fix InstantSerializer ignoring the JsonFormat shape
