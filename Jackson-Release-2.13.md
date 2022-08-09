@@ -53,7 +53,7 @@ The new `jackson-jakarta-rs-providers` requires JDK 11 to build (due to Jetty te
 * `jackson-dataformat-xml` no longer has direct dependency on `jackson-module-jaxb-annotations`!
     * Helps resolve issues wrt "JAXB vs Jakarta" problems
 
-### Compatibility: Dependency changes:
+### Compatibility: Dependency changes
 
 * Jackson jr `jr-stree` dependency to `jr-objects` now optional, as per [jackson-jr#88](../../jackson-jr/issues/88) (since there is only one reference, and that from a class use for which means caller already uses `jr-objects` directly anyway)
 
@@ -68,6 +68,9 @@ The new `jackson-jakarta-rs-providers` requires JDK 11 to build (due to Jetty te
 * To fix [databind#3244](../../jackson-databind/issues/3244) a set of formerly unserializable Jackson types like `ObjectMapper` are now serialized as Empty Object value (see [databind#3302](../../jackson-databind/issues/3302) for details)
 * Fix for [databind#3271](../../jackson-databind/issues/3271) to remove unintended coercion of JSON `null` into Java String "null" (in context of reading Type Id) had the downstream effect of breakage for DropWizard (reported as [databind#3313](../../jackson-databind/issues/3313)).
     * New behavior is considered correct and will remain in 2.13 and later versions.
+* As reported in [databind#3510](../../jackson-databind/issues/3510) earlier "accidental" support for deserializing `javax.mail.internet.InternetAddress` no longer exists (likely removed from 2.12.0 already) due to security improvements. Since this type is nore part of Core JDK, support would need to be added as a Module (cannot add new library dependencies in `jackson-databind`)
+    * No module currently exists: users will need to, for now, provide a custom deserializer to deserialize this type.
+
 
 ## New Modules
 
