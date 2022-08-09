@@ -34,7 +34,13 @@ NOTE: Covered in-detail here:
 
 * https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-7
 
-### (Finally) Rewrite Creator Detection wrt Property Discovery (postponed from 2.13)
+-----
+
+## Major focus areas planned -- but postponed due to lack of time
+
+Unfortunately 2 major features were again postponed from 2.14 due to other work.
+
+### Rewrite Creator Detection wrt Property Discovery (postponed already from 2.13)
 
 A class of impossible-to-fix problems related to Creator methods (constructors, factory methods) is due to "duality" of Creator discovery and General property discovery. Problem is that the process goes like this:
 
