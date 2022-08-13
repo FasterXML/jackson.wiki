@@ -96,6 +96,7 @@ Changes implemented so far
 * [#774](../../jackson-core/pull/774): Add a feature to allow leading plus sign (`JsonReadFeature.ALLOW_LEADING_PLUS_SIGN_FOR_NUMBERS`)
 * [#788](../../jackson-core/pull/788): `JsonPointer.empty()` should NOT indicate match of a property with key of ""
 * [#798](../../jackson-core/pull/798): Avoid copy when parsing `BigDecimal`
+* [#811](../../jackson-core/pull/811): Add explicit bounds checks for `JsonGenerator` methods that take `byte[]`/`char[]`/String-with-offsets input
 
 #### [Databind](../../jackson-databind)
 
