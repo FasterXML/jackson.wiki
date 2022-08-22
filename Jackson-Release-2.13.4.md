@@ -11,6 +11,7 @@ None yet
 #### [Databind](../../jackson-databind)
 
 * [#3275](../../jackson-databind/issues/3275): JDK 16 Illegal reflective access for `Throwable.setCause()` with `PropertyNamingStrategy.UPPER_CAMEL_CASE`
+* [#3565](../../jackson-databind/issues/3565): `Arrays.asList()` value deserialization has changed from mutable to immutable in 2.13
 
 ### Changes, datatypes
 
