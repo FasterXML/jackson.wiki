@@ -14,6 +14,12 @@ None yet
 * [#3565](../../jackson-databind/issues/3565): `Arrays.asList()` value deserialization has changed from mutable to immutable in 2.13
 * [#3582](../../jackson-databind/issues/3582): Add check in `BeanDeserializer._deserializeFromArray()` to prevent use of deeply nested arrays
 
+### Changes, data formats
+
+#### YAML
+
+* [#329](../../jackson-dataformats-text/issues/329): Update to SnakeYAML 1.31
+
 ### Changes, datatypes
 
 #### [Collections](../../jackson-datatypes-collections)
