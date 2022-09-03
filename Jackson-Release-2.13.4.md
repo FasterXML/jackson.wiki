@@ -12,6 +12,10 @@ Following fixes are included in this patch release.
 
 ### Changes, data formats
 
+#### XML
+
+* [#536](../../jackson-dataformat-xml/issues/536): Upgrade Woodstox to 6.3.1 to get OSGi metadata
+
 #### YAML
 
 * [#329](../../jackson-dataformats-text/issues/329): Update to SnakeYAML 1.31
