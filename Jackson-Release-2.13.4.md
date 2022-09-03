@@ -4,10 +4,6 @@ Following fixes are included in this patch release.
 
 ### Changes, core
 
-#### [Streaming](../../jackson-core)
-
-None yet
-
 #### [Databind](../../jackson-databind)
 
 * [#3275](../../jackson-databind/issues/3275): JDK 16 Illegal reflective access for `Throwable.setCause()` with `PropertyNamingStrategy.UPPER_CAMEL_CASE`
