@@ -37,3 +37,8 @@ Following fixes are included in this patch release.
 #### [Kotlin](../../jackson-module-kotlin)
 
 * [#556](../../jackson-module-kotlin/issues/556): Broken Kotlin 1.4 support in 2.13.2
+
+#### [Scala](../../jackson-module-scala)
+
+* [#588](../../jackson-module-scala/issues/588): support immutable ArraySeq deserialization
+* [#599](../../jackson-module-scala/issues/599): ScalaAnnotationIntrospectorModule.registerReferencedValueType didn't work properly when fields have default value
