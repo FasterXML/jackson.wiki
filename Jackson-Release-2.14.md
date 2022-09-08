@@ -137,6 +137,7 @@ Changes implemented so far
 
 * [#301](../../jackson-dataformats-binary/issues/301): Missing configuration methods for format-specific parser/generator features
 * [#312](../../jackson-dataformats-binary/issues/312): Short NUL-only keys incorrectly detected as duplicates
+* [#338](../../jackson-dataformats-binary/issues/338): Use passed "current value" in `writeStartObject()` overload
 
 #### CSV
 
@@ -152,6 +153,12 @@ Changes implemented so far
 
 * [#301](../../jackson-dataformats-binary/issues/301): Missing configuration methods for format-specific parser/generator features
 * [#312](../../jackson-dataformats-binary/issues/312): Short NUL-only keys incorrectly detected as duplicates
+
+#### XML
+
+* [#491](../../jackson-dataformat-xml/issues/491): `XmlMapper` 2.12 regression: no default no-arg ctor found
+* [#538](../../jackson-dataformat-xml/issues/538): Required attribute of `@JsonProperty` is ignored when deserializing from XML
+* [#545](../../jackson-dataformat-xml/issues/545): `@JacksonXmlText` does not work when paired with `@JsonRawValue`
 
 ### Changes, datatypes
 
