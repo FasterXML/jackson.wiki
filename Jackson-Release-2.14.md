@@ -149,6 +149,10 @@ Changes implemented so far
 * [#311](../../jackson-dataformats-binary/issues/311): `IonObjectMapper` does not throw JacksonException for some invalid Ion
 * [#325](../../jackson-dataformats-binary/pull/325): Ensure `IonReader` instances created within `IonFactory` are always resource-managed
 
+#### Properties
+
+* [#169](../../jackson-dataformats-text/issues/169): Need a way to escape dots in property keys (add path separator configuration)
+
 #### Smile
 
 * [#301](../../jackson-dataformats-binary/issues/301): Missing configuration methods for format-specific parser/generator features
