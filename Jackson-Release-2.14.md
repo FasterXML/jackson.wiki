@@ -165,6 +165,11 @@ Changes implemented so far
 * [#538](../../jackson-dataformat-xml/issues/538): Required attribute of `@JsonProperty` is ignored when deserializing from XML
 * [#545](../../jackson-dataformat-xml/issues/545): `@JacksonXmlText` does not work when paired with `@JsonRawValue`
 
+#### YAML
+
+* [#244](../../jackson-dataformats-text/issues/244): Add `YAMLGenerator.Feature.ALLOW_LONG_KEYS` to allow writing keys longer than 128 characters (default)
+* [#335](../../jackson-dataformats-text/issues/335): Update to SnakeYAML 1.32
+
 ### Changes, datatypes
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
