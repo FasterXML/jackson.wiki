@@ -199,6 +199,10 @@ Changes implemented so far
 
 #### Blackbird
 
+#### JDK 8
+
+* [#251](../../jackson-modules-base/issues/251): Allow `Optional` deserialization for "absent" value as Java `null` (like other Reference types), not "empty"
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
