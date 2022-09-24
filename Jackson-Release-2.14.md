@@ -169,6 +169,7 @@ Changes implemented so far
 
 * [#244](../../jackson-dataformats-text/issues/244): Add `YAMLGenerator.Feature.ALLOW_LONG_KEYS` to allow writing keys longer than 128 characters (default)
 * [#335](../../jackson-dataformats-text/issues/335): Update to SnakeYAML 1.32
+* [#337](../../jackson-dataformats-text/issues/337): Allow overriding of file size limit for YAMLParser by exposing SnakeYAML `LoaderOptions`
 
 ### Changes, datatypes
 
