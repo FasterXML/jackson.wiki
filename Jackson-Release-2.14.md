@@ -143,6 +143,7 @@ Changes implemented so far
 
 * [#285](../../jackson-dataformats-text/issues/285): Missing columns from header line (compare to `CsvSchema`) not detected when reordering columns (add `CsvParser.Feature.FAIL_ON_MISSING_HEADER_COLUMNS`)
 * [#297](../../jackson-dataformats-text/issues/297): CSV schema caching POJOs with different views
+* [#314](../../jackson-dataformats-text/issues/314): Add fast floating-point parsing, generation support
 
 #### Ion
 
@@ -170,6 +171,7 @@ Changes implemented so far
 * [#244](../../jackson-dataformats-text/issues/244): Add `YAMLGenerator.Feature.ALLOW_LONG_KEYS` to allow writing keys longer than 128 characters (default)
 * [#335](../../jackson-dataformats-text/issues/335): Update to SnakeYAML 1.32
 * [#337](../../jackson-dataformats-text/issues/337): Allow overriding of file size limit for YAMLParser by exposing SnakeYAML `LoaderOptions`
+* [#345](../../jackson-dataformats-text/issues/345): Support configuring SnakeYAML DumperOptions directly
 
 ### Changes, datatypes
 
