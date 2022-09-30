@@ -199,6 +199,16 @@ Changes implemented so far
 
 #### [Kotlin](../../jackson-module-kotlin)
 
+#### [Scala](../../jackson-module-scala)
+
+* [#572](../../jackson-module-scala/issues/572): reuse Java code to parse Scala BigDecimal and BigInt
+* [#576](../../jackson-module-scala/issues/576): add flag in type cache to track which c
+lasses are not Scala (to avoid having to check them again)
+* [#590](../../jackson-module-scala/issues/590): support BitSet deserialization (disabled by default) - enabling this is strongly discouraged as BitSets can use a lot of memory
+* [#593](../../jackson-module-scala/issues/593): support IntMap/LongMap deserialization
+* [#594](../../jackson-module-scala/issues/594): make scala 3.2 the minimum supported scala 3 version
+* [#603](../../jackson-module-scala/issues/603): ignore generated methods for defaulted parameters
+
 ### Changes, Other modules
 
 #### Blackbird
