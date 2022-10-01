@@ -119,6 +119,7 @@ Changes implemented so far
 * [#3497](../../jackson-databind/issues/3497): Deserialization of Throwables with PropertyNamingStrategy does not work
 * [#3500](../../jackson-databind/issues/3500): Add optional explicit `JsonSubTypes` repeated names check
 * [#3503](../../jackson-databind/issues/3503): `StdDeserializer` coerces ints to floats even if configured to fail
+* [#3503](../../jackson-databind/pull/3505): Fix deduction deserializer with `DefaultTypeResolverBuilder`
 * [#3528](../../jackson-databind/issues/3528): `TokenBuffer` defaults for parser/stream-read features neither passed from parser nor use real defaults
 * [#3530](../../jackson-databind/issues/3530): Change LRUMap to just evict one entry when maxEntries reached
 * [#3530](../../jackson-databind/issues/3533): Deserialize missing value of `EXTERNAL_PROPERTY` type using custom `NullValueProvider`
