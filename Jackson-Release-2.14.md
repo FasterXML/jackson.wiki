@@ -128,6 +128,7 @@ Changes implemented so far
 * [#3559](../../jackson-databind/issues/3559): Support `null`-valued `Map` fields with "any setter"
 * [#3568](../../jackson-databind/issues/3568): Change `JsonNode.with(String)` and `withArray(String)` to consider argument as `JsonPointer` if valid expression
 * [#3590](../../jackson-databind/issues/3590): Add check in primitive value deserializers to avoid deep wrapper array nesting wrt `UNWRAP_SINGLE_VALUE_ARRAYS`
+* [#3609](../../jackson-databind/issues/3609): Allow non-boolean return type for "is-getters" with `MapperFeature.ALLOW_IS_GETTERS_FOR_NON_BOOLEAN`
 
 ### Changes, data formats
 
