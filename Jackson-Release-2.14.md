@@ -83,6 +83,7 @@ Changes implemented so far
 * [#577](../../jackson-core/issues/577): Allow use of faster floating-point number parsing (Schubfach) with `StreamReadFeature.USE_FAST_DOUBLE_PARSER`
 * [#684](../../jackson-core/issues/684): Add "JsonPointer#appendProperty" and "JsonPointer#appendIndex"
 * [#715](../../jackson-core/issues/715): Allow `TokenFilter`s to keep empty arrays and objects
+* [#717](../../jackson-core/issues/717): Hex capitalization for JsonWriter should be configurable
 * [#733](../../jackson-core/issues/733): Add `StreamReadCapability.EXACT_FLOATS` to indicate whether parser reports exact floating-point values
 * [#745](../../jackson-core/pull/745): Change minimum Java version to 8
 * [#749](../../jackson-core/pull/749): Allow use of faster floating-point number serialization (`StreamWriteFeature.USE_FAST_DOUBLE_WRITER`)
