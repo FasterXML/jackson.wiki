@@ -118,6 +118,7 @@ Changes implemented so far
 * [#3475](../../jackson-databind/issues/3475): Support use of fast double parser
 * [#3476](../../jackson-databind/issues/3476): Implement `JsonNodeFeature.WRITE_NULL_PROPERTIES` to allow skipping JSON `null` values on writing
 * [#3481](../../jackson-databind/issues/3481): Filter method only got called once if the field is null when using `@JsonInclude(value = JsonInclude.Include.CUSTOM, valueFilter = SomeFieldFilter.class)`
+* [#3484](../../jackson-databind/issues/3484): Update `MapDeserializer` to support `StreamReadCapability.DUPLICATE_PROPERTIES`
 * [#3497](../../jackson-databind/issues/3497): Deserialization of Throwables with PropertyNamingStrategy does not work
 * [#3500](../../jackson-databind/issues/3500): Add optional explicit `JsonSubTypes` repeated names check
 * [#3503](../../jackson-databind/issues/3503): `StdDeserializer` coerces ints to floats even if configured to fail
