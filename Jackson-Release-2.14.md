@@ -85,6 +85,7 @@ Changes implemented so far
 * [#715](../../jackson-core/issues/715): Allow `TokenFilter`s to keep empty arrays and objects
 * [#717](../../jackson-core/issues/717): Hex capitalization for JsonWriter should be configurable (add `JsonWriteFeature.WRITE_HEX_UPPER_CASE`)
 * [#733](../../jackson-core/issues/733): Add `StreamReadCapability.EXACT_FLOATS` to indicate whether parser reports exact floating-point values
+* [#736](../../jackson-core/pull/736): `JsonPointer` quadratic memory use: OOME on deep inputs
 * [#745](../../jackson-core/pull/745): Change minimum Java version to 8
 * [#749](../../jackson-core/pull/749): Allow use of faster floating-point number serialization (`StreamWriteFeature.USE_FAST_DOUBLE_WRITER`)
 * [#751](../../jackson-core/issues/751): Remove workaround for old issue with a particular double
