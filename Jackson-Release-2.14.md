@@ -105,6 +105,7 @@ Changes implemented so far
 
 * [#1980](../../jackson-databind/issues/1980): Add method(s) in `JsonNode` that works like combination of `at()` and `with()`: `withObject(...)` and `withArray(...)`
 * [#2541](../../jackson-databind/issues/2541): Cannot merge polymorphic objects
+* [#3013](../../jackson-databind/issues/3013): Allow disabling Integer to String coercion via `CoercionConfig`
 * [#3311](../../jackson-databind/issues/3311): Add serializer-cache size limit to avoid Metaspace issues from caching Serializers
 * [#3338](../../jackson-databind/issues/3338): `configOverride.setMergeable(false)` not supported by `ArrayNode`
 * [#3357](../../jackson-databind/issues/3357): `@JsonIgnore` does not work if together with `@JsonProperty` or `@JsonFormat`
@@ -133,6 +134,7 @@ Changes implemented so far
 * [#3590](../../jackson-databind/issues/3590): Add check in primitive value deserializers to avoid deep wrapper array nesting wrt `UNWRAP_SINGLE_VALUE_ARRAYS` [CVE-2022-42003]
 * [#3609](../../jackson-databind/issues/3609): Allow non-boolean return type for "is-getters" with `MapperFeature.ALLOW_IS_GETTERS_FOR_NON_BOOLEAN`
 * [#3613](../../jackson-databind/issues/3613): Implement `float` and `boolean` to `String` coercion config
+* [#3624](../../jackson-databind/issues/3624): : Legacy `ALLOW_COERCION_OF_SCALARS` interacts poorly with Integer to Float coercion
 
 ### Changes, data formats
 
