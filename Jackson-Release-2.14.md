@@ -100,12 +100,14 @@ Changes implemented so far
 * [#798](../../jackson-core/pull/798): Avoid copy when parsing `BigDecimal`
 * [#811](../../jackson-core/pull/811): Add explicit bounds checks for `JsonGenerator` methods that take `byte[]`/`char[]`/String-with-offsets input
 * [#818](../../jackson-core/pull/818): Calling `JsonPointer.compile(...)` on very deeply nested expression throws `StackOverflowErrror`
+* [#822](../../jackson-core/pull/822): Declare osgi.serviceloader.registrar requirement as optional
 
 #### [Databind](../../jackson-databind)
 
 * [#1980](../../jackson-databind/issues/1980): Add method(s) in `JsonNode` that works like combination of `at()` and `with()`: `withObject(...)` and `withArray(...)`
 * [#2541](../../jackson-databind/issues/2541): Cannot merge polymorphic objects
 * [#3013](../../jackson-databind/issues/3013): Allow disabling Integer to String coercion via `CoercionConfig`
+* [#3212](../../jackson-databind/issues/3212): Add method `ObjectMapper.copyWith(JsonFactory)`
 * [#3311](../../jackson-databind/issues/3311): Add serializer-cache size limit to avoid Metaspace issues from caching Serializers
 * [#3338](../../jackson-databind/issues/3338): `configOverride.setMergeable(false)` not supported by `ArrayNode`
 * [#3357](../../jackson-databind/issues/3357): `@JsonIgnore` does not work if together with `@JsonProperty` or `@JsonFormat`
