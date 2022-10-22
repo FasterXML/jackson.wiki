@@ -99,6 +99,7 @@ Changes implemented so far
 * [#788](../../jackson-core/pull/788): `JsonPointer.empty()` should NOT indicate match of a property with key of ""
 * [#798](../../jackson-core/pull/798): Avoid copy when parsing `BigDecimal`
 * [#811](../../jackson-core/pull/811): Add explicit bounds checks for `JsonGenerator` methods that take `byte[]`/`char[]`/String-with-offsets input
+* [#814](../../jackson-core/pull/814): Use `BigDecimalParser` for BigInteger parsing very long numbers
 * [#818](../../jackson-core/pull/818): Calling `JsonPointer.compile(...)` on very deeply nested expression throws `StackOverflowErrror`
 * [#822](../../jackson-core/pull/822): Declare osgi.serviceloader.registrar requirement as optional
 
