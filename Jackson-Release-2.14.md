@@ -137,7 +137,8 @@ Changes implemented so far
 * [#3590](../../jackson-databind/issues/3590): Add check in primitive value deserializers to avoid deep wrapper array nesting wrt `UNWRAP_SINGLE_VALUE_ARRAYS` [CVE-2022-42003]
 * [#3609](../../jackson-databind/issues/3609): Allow non-boolean return type for "is-getters" with `MapperFeature.ALLOW_IS_GETTERS_FOR_NON_BOOLEAN`
 * [#3613](../../jackson-databind/issues/3613): Implement `float` and `boolean` to `String` coercion config
-* [#3624](../../jackson-databind/issues/3624): : Legacy `ALLOW_COERCION_OF_SCALARS` interacts poorly with Integer to Float coercion
+* [#3624](../../jackson-databind/issues/3624): Legacy `ALLOW_COERCION_OF_SCALARS` interacts poorly with Integer to Float coercion
+* [#3633](../../jackson-databind/issues/3633): Expose `translate()` method of standard `PropertyNamingStrategy` implementations
 
 ### Changes, data formats
 
