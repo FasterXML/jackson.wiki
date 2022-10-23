@@ -93,7 +93,6 @@ Changes implemented so far
 * [#762](../../jackson-core/pull/762): Make `JsonPointer` `java.io.Serializable`
 * [#763](../../jackson-core/issues/763): `JsonFactory.createParser()` with `File` may leak `InputStream`s
 * [#764](../../jackson-core/issues/764): `JsonFactory.createGenerator()` with `File` may leak `OutputStream`s
-* [#768](../../jackson-core/issues/768): Jackson bundles are missing OSGi's osgi.serviceloader metadata
 * [#773](../../jackson-core/pull/773): Add option to accept non-standard trailing decimal point (`JsonReadFeature.ALLOW_TRAILING_DECIMAL_POINT_FOR_NUMBERS`)
 * [#774](../../jackson-core/pull/774): Add a feature to allow leading plus sign (`JsonReadFeature.ALLOW_LEADING_PLUS_SIGN_FOR_NUMBERS`)
 * [#788](../../jackson-core/pull/788): `JsonPointer.empty()` should NOT indicate match of a property with key of ""
@@ -101,7 +100,7 @@ Changes implemented so far
 * [#811](../../jackson-core/pull/811): Add explicit bounds checks for `JsonGenerator` methods that take `byte[]`/`char[]`/String-with-offsets input
 * [#814](../../jackson-core/pull/814): Use `BigDecimalParser` for BigInteger parsing very long numbers
 * [#818](../../jackson-core/pull/818): Calling `JsonPointer.compile(...)` on very deeply nested expression throws `StackOverflowErrror`
-* [#822](../../jackson-core/pull/822): Declare osgi.serviceloader.registrar requirement as optional
+* [#828](../../jackson-core/pull/828): Make `BigInteger` parsing lazy
 
 #### [Databind](../../jackson-databind)
 
