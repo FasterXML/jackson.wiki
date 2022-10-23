@@ -212,6 +212,8 @@ Changes implemented so far
 
 #### [Kotlin](../../jackson-module-kotlin)
 
+* [#582](../../jackson-module-kotlin/issues/582): Ignore open-ended ranges in `KotlinMixins.kt` (to help with Kotlin 1.7.20+)
+
 #### [Scala](../../jackson-module-scala)
 
 * [#572](../../jackson-module-scala/issues/572): reuse Java code to parse Scala BigDecimal and BigInt
