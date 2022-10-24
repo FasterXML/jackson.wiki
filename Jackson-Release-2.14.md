@@ -157,6 +157,7 @@ Changes implemented so far
 * [#285](../../jackson-dataformats-text/issues/285): Missing columns from header line (compare to `CsvSchema`) not detected when reordering columns (add `CsvParser.Feature.FAIL_ON_MISSING_HEADER_COLUMNS`)
 * [#297](../../jackson-dataformats-text/issues/297): CSV schema caching POJOs with different views
 * [#314](../../jackson-dataformats-text/issues/314): Add fast floating-point parsing, generation support
+* [#351](../../jackson-dataformats-text/issues/351): Make CSVDecoder use lazy parsing of BigInteger/BigDecimal
 
 #### Ion
 
