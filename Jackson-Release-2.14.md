@@ -101,6 +101,7 @@ Changes implemented so far
 * [#814](../../jackson-core/pull/814): Use `BigDecimalParser` for BigInteger parsing very long numbers
 * [#818](../../jackson-core/pull/818): Calling `JsonPointer.compile(...)` on very deeply nested expression throws `StackOverflowErrror`
 * [#828](../../jackson-core/pull/828): Make `BigInteger` parsing lazy
+* [#830](../../jackson-core/pull/830): Make `BigDecimal` parsing lazy
 
 #### [Databind](../../jackson-databind)
 
