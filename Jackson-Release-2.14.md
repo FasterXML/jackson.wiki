@@ -230,6 +230,9 @@ lasses are not Scala (to avoid having to check them again)
 
 #### Blackbird
 
+* [#138](../../jackson-modules-base/issues/138): Blackbird doesn't work on Java 15+
+* [#187](../../jackson-modules-base/issues/187): Remove stack trace from Blackbirds warnings wrt missing `MethodHandles.lookup()` (on Java 8)
+
 #### [JDK 8](../../jackson-modules-java8/datetime) (`Optional` etc)
 
 * [#251](../../jackson-modules-java8/issues/251): Allow `Optional` deserialization for "absent" value as Java `null` (like other Reference types), not "empty"
