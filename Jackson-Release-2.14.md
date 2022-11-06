@@ -10,7 +10,9 @@ No release yet
 
 ## Documentation
 
-None written yet.
+### Blog posts, artcles
+
+* [Jackson 2.14 sneak peek](https://cowtowncoder.medium.com/jackson-2-14-sneak-peek-79859babaa4) -- preview of 2.14 features before release
 
 ## Changes, compatibility
 
