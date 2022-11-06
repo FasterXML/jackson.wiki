@@ -1,0 +1,42 @@
+[Jackson Version](Jackson-Releases) 2.15 is being planned as of November 2022.
+
+This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about some of the active plans for changes and fixes to include.
+
+-----
+
+## Patches
+
+No release yet
+
+## Documentation
+
+None written yet.
+
+## Changes, compatibility
+
+None yet
+
+### Compatibility: JDK requirements
+
+None yet
+
+-----
+
+Changes to be included in the release.
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+No changes yet
+
+#### [Streaming](../../jackson-core)
+
+No changes yet
+
+#### [Databind](../../jackson-databind)
+
+No changes yet
+
