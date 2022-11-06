@@ -67,7 +67,7 @@ NOTE: these limits are becoming more and more important over time -- a few DoS s
 
 -----
 
-Changes implemented so far
+Changes included in the release
 
 ## Full Change list
 
