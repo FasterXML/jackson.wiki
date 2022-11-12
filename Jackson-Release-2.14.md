@@ -20,6 +20,11 @@ No release yet
 
 JDK baseline for most components has been raised to Java 8 for `jackson-core` and `jackson-jr` components, leaving `jackson-annotations` the only component that only requires Java 6: all other components already required Java 8.
 
+### Compatibility: min Android SDK
+
+Due to changes after 2.13 (see [databind#3412](../../jackson-databind/pull/3412)) the minimum Android SDK version required is now 26
+(released in 2017; see https://en.wikipedia.org/wiki/Android_version_history for details).
+
 ## Changes, behavior
 
 No planned changes
