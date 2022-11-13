@@ -3,21 +3,25 @@
 ### Under development
 
 * [3.0](Jackson-Release-3.0): under development; not expected to be released before Q2 of 2022
-* [2.14](Jackson-Release-2.14): planning, development started in mid-October 2021
+* [2.15](Jackson-Release-2.15): planning, development started in mid-November 2022
 
 ### Open branches
 
 These are branches for which new releases are planned.
 
+* [2.14](Jackson-Release-2.14): open branch (2.14 was released in November 2022)
 * [2.13](Jackson-Release-2.13): open branch (2.13 was released in September 2021)
+    * Last branch where JDK 6 is baseline for streaming `jackson-core`
+    * Last branch for Android SDK 21+ (SDK 26 minimum for 2.14)
 * [2.12](Jackson-Release-2.12): nominally open branch: 2.12.7 likely the last full patch set; micro-patches possible
+    * To be closed no earlier than end of 2022
 
 ### Closed branches
 
 These are branches for which new releases are no longer planned: it is possible that in some rare cases micro-patches of components might get released.
 
 * [2.11](Jackson-Release-2.11):
-    * Closed on 2021-11 when 2.14.0 released
+    * Closed on 2022-11 when 2.14.0 released
 * [2.10](Jackson-Release-2.10)
     * Closed on 2021-09-30 when `2.13.0` was released
 * [2.9](Jackson-Release-2.9)
