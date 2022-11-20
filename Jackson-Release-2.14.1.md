@@ -13,3 +13,10 @@ Following fixes will be included in this patch release.
 #### CSV
 
 * [#352](../../jackson-dataformats-text/issues/352): Disabling `CsvParser.Feature.FAIL_ON_MISSING_HEADER_COLUMNS` has no effect
+
+### Changes, datatypes
+
+#### [Jakarta-JSONP / JSR-353](../../jackson-datatypes-misc)
+
+* [#27](../../jackson-datatypes-misc/issues/27): Deserializing a JSON Merge Patch fails when the input is not a JSON object
+
