@@ -6,7 +6,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Patches
 
-No release yet
+* [2.14.1](Jackson-Release-2.14.1) (not yet released)
 
 ## Documentation
 
