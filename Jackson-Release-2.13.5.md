@@ -16,6 +16,12 @@ Following fixes would be included in this patch release.
 
 * Upgrade Woodstox to 6.4.0 for a fix to [CVE-2022-40152]
 
+### Changes, datatypes
+
+#### [Jakarta-JSONP / JSR-353](../../jackson-datatypes-misc)
+
+* [#27](../../jackson-datatypes-misc/issues/27): Deserializing a JSON Merge Patch fails when the input is not a JSON object
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
