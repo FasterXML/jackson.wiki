@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#3655](../../jackson-databind/issues/3655): `Enum` values can not be read from single-element array even with `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS`
+* [#3665](../../jackson-databind/issues/3665): `ObjectMapper` default heap consumption increased significantly from 2.13.x to 2.14.0
 
 ### Changes, data formats
 
