@@ -38,5 +38,4 @@ No changes yet
 
 #### [Databind](../../jackson-databind)
 
-No changes yet
-
+* [#3676](../../jackson-databind/issues/3676): Allow use of `@JsonCreator(mode = Mode.PROPERTIES)` creator for POJOs with "empty String" coercion
