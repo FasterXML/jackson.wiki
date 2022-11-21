@@ -15,6 +15,10 @@ Following fixes will be included in this patch release.
 
 * [#352](../../jackson-dataformats-text/issues/352): Disabling `CsvParser.Feature.FAIL_ON_MISSING_HEADER_COLUMNS` has no effect
 
+#### Smile
+
+* [#342](../../jackson-dataformats-binary/issues/342): Possible performance improvement on jdk9+ for Smile decoding
+
 ### Changes, datatypes
 
 #### [Jakarta-JSONP / JSR-353](../../jackson-datatypes-misc)
