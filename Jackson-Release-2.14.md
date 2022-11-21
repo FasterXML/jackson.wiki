@@ -6,7 +6,8 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Patches
 
-* [2.14.1](Jackson-Release-2.14.1) (not yet released)
+* [2.14.1](Jackson-Release-2.14.1) (2022-11-21)
+* [2.14.2](Jackson-Release-2.14.2) (not yet released)
 
 ## Documentation
 
