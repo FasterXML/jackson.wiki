@@ -10,4 +10,4 @@ Following fixes will be included in this patch release.
 
 #### TOML
 
-* [#356](../../jackson-dataformats-text/issues/356): Fix TOML parse failure when number token hits buffer edge
+* [#356](../../jackson-dataformats-text/pull/356): Fix TOML parse failure when number token hits buffer edge
