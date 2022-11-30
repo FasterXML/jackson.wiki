@@ -13,3 +13,9 @@ Following fixes will be included in this patch release.
 #### TOML
 
 * [#356](../../jackson-dataformats-text/pull/356): Fix TOML parse failure when number token hits buffer edge
+
+### Changes, datatypes
+
+#### JSONP/JSR-353
+
+* [#28](../../jackson-datatypes-misc/issues/28): Add delegating serializers for `JsonPatch` and `JsonMergePatch`
