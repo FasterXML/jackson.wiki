@@ -38,5 +38,7 @@ No changes yet
 
 #### [Databind](../../jackson-databind)
 
+* [#3654](../../jackson-databind/issues/3654): Infer `@JsonCreator(mode = Mode.DELEGATING)` from use of `@JsonValue`)
 * [#3676](../../jackson-databind/issues/3676): Allow use of `@JsonCreator(mode = Mode.PROPERTIES)` creator for POJOs with "empty String" coercion
+* [#3680](../../jackson-databind/issues/3680): Timestamp in classes inside jar showing 02/01/1980
 * [#3682](../../jackson-databind/issues/3682): Transient `Field`s are not ignored as Mutators if there is visible Getter
