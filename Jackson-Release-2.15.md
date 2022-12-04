@@ -34,7 +34,7 @@ No changes yet
 
 #### [Streaming](../../jackson-core)
 
-* [#851](../../jackson-core/pull/851): Add `StreamReadFeature.USE_FAST_BIG_DECIMAL_PARSER` to enable faster `BigDecimal`, `BigInteger` parsing
+* [#851](../../jackson-core/pull/851): Add `StreamReadFeature.USE_FAST_BIG_NUMBER_PARSER` to enable faster `BigDecimal`, `BigInteger` parsing
 
 #### [Databind](../../jackson-databind)
 
