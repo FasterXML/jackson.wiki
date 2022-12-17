@@ -42,3 +42,9 @@ No changes yet
 * [#3676](../../jackson-databind/issues/3676): Allow use of `@JsonCreator(mode = Mode.PROPERTIES)` creator for POJOs with "empty String" coercion
 * [#3680](../../jackson-databind/issues/3680): Timestamp in classes inside jar showing 02/01/1980
 * [#3682](../../jackson-databind/issues/3682): Transient `Field`s are not ignored as Mutators if there is visible Getter
+
+### Changes, datatypes
+
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#158](../../jackson-datatype-hibernate/issues/158): Add `jackson-datatype-hibernate6` for Hibernate 6
