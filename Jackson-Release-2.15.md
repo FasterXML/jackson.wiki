@@ -18,7 +18,12 @@ None yet
 
 ### Compatibility: JDK requirements
 
-None yet
+Same as [Jackson 2.14](Jackson-Release-2.14) except:
+
+#### Build JDK changes
+
+* Hibernate module build now requires JDK 11 (due to Hibernate 6 module)
+
 
 -----
 
