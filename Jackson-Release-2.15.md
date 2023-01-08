@@ -53,3 +53,7 @@ No changes yet
 #### [Hibernate](../../jackson-datatype-hibernate)
 
 * [#158](../../jackson-datatype-hibernate/issues/158): Add `jackson-datatype-hibernate6` for Hibernate 6
+
+#### [Java 8 date/time](../../jackson-modules-java8/datetime)
+
+* [#259](../../jackson-modules-java8/issues/259): Wrong module auto-registered when using JPMS
