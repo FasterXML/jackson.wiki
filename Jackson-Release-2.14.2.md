@@ -4,6 +4,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#882](../../jackson-core/issues/882): Allow TokenFIlter to skip last elements in arrays
+
 #### [Databind](../../jackson-databind)
 
 * [#1751](../../jackson-databind/issues/1751): `@JsonTypeInfo` does not work if the Type Id is an Integer value
