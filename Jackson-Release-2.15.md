@@ -45,10 +45,17 @@ No changes yet
 
 #### [Databind](../../jackson-databind)
 
+* [#2974](../../jackson-databind/issues/2974): Null coercion with `@JsonSetter` does not work with `java.lang.Record`
+* [#2992](../../jackson-databind/issues/2992): Properties naming strategy do not work with Record
+* [#3180](../../jackson-databind/issues/3180): Support `@JsonCreator` annotation on record classes
+* [#3297](../../jackson-databind/issues/3297): `@JsonDeserialize(converter = ...)` does not work with Records
+* [#3342](../../jackson-databind/issues/3342): `JsonTypeInfo.As.EXTERNAL_PROPERTY` does not work with record wrappers
 * [#3654](../../jackson-databind/issues/3654): Infer `@JsonCreator(mode = Mode.DELEGATING)` from use of `@JsonValue`)
 * [#3676](../../jackson-databind/issues/3676): Allow use of `@JsonCreator(mode = Mode.PROPERTIES)` creator for POJOs with "empty String" coercion
 * [#3680](../../jackson-databind/issues/3680): Timestamp in classes inside jar showing 02/01/1980
 * [#3682](../../jackson-databind/issues/3682): Transient `Field`s are not ignored as Mutators if there is visible Getter
+* [#3690](../../jackson-databind/issues/3690): Incorrect target type for arrays when disabling coercion
+* [#3708](../../jackson-databind/issues/3708): Seems like `java.nio.file.Path` is safe for Android API level 26
 
 ### Changes, datatypes
 
