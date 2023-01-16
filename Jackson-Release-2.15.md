@@ -56,6 +56,7 @@ No changes yet
 * [#3682](../../jackson-databind/issues/3682): Transient `Field`s are not ignored as Mutators if there is visible Getter
 * [#3690](../../jackson-databind/issues/3690): Incorrect target type for arrays when disabling coercion
 * [#3708](../../jackson-databind/issues/3708): Seems like `java.nio.file.Path` is safe for Android API level 26
+* [#3736](../../jackson-databind/issues/3736): Try to avoid auto-detecting Fields for Record types
 
 ### Changes, datatypes
 
