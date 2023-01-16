@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#1751](../../jackson-databind/issues/1751): `@JsonTypeInfo` does not work if the Type Id is an Integer value
+* [#3063](../../jackson-databind/issues/3063): `@JsonValue` fails for Java Record
 * [#3699](../../jackson-databind/issues/3699): Allow custom `JsonNode` implementations
 * [#3711](../../jackson-databind/issues/3711): Enum polymorphism not working correctly with DEDUCTION
 
