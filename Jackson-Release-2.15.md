@@ -67,3 +67,10 @@ Changes to be included in the release.
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#259](../../jackson-modules-java8/issues/259): Wrong module auto-registered when using JPMS
+
+### Changes, Other modules
+
+#### Afterburner
+
+* [#190](../../jackson-modules-base/issues/190): Filter annotated by JsonInclude.Include.CUSTOM does not get called if the field is null with Afterburner/Blackbird module registered 
+
