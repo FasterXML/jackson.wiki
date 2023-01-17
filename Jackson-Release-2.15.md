@@ -37,7 +37,7 @@ Changes to be included in the release.
 
 #### [Annotations](../../jackson-annotations)
 
-No changes yet
+* [#211](../../jackson-annotations/issues/211): Add `JsonFormat.Feature`s: READ_UNKNOWN_ENUM_VALUES_AS_NULL, READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE
 
 #### [Streaming](../../jackson-core)
 
