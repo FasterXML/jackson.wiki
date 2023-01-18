@@ -29,3 +29,13 @@ Following fixes will be included in this patch release.
 #### JSONP/JSR-353
 
 * [#28](../../jackson-datatypes-misc/issues/28): Add delegating serializers for `JsonPatch` and `JsonMergePatch`
+
+### Changes, other modules
+
+#### JAX-RS Providers
+
+* [#167](../../jackson-jaxrs-providers/pulls/167): Remove unnecessary synchronization from endpoint reader/writer caches
+
+#### Jakarta RS Providers
+
+* [#](../../jackson-jakarta-rs-providers/pulls/12): Remove unnecessary synchronization from endpoint reader/writer caches
