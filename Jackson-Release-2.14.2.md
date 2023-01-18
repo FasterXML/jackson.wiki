@@ -34,8 +34,8 @@ Following fixes will be included in this patch release.
 
 #### JAX-RS Providers
 
-* [#167](../../jackson-jaxrs-providers/pulls/167): Remove unnecessary synchronization from endpoint reader/writer caches
+* [#167](../../jackson-jaxrs-providers/issues/166): `ProviderBase` class shows contention on synchronized block using `LRUMap` _writers instance
 
 #### Jakarta RS Providers
 
-* [#](../../jackson-jakarta-rs-providers/pulls/12): Remove unnecessary synchronization from endpoint reader/writer caches
+* [#12](../../jackson-jakarta-rs-providers/pulls/12): Remove unnecessary synchronization from endpoint reader/writer caches
