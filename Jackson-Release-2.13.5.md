@@ -1,6 +1,7 @@
-Possible patch version of [2.13](Jackson-Release-2.13), not yet released.
+Possible patch version of [2.13](Jackson-Release-2.13), released on January 23, 2023.
+This will likely be the last full patch release from 2.13.x branch.
 
-Following fixes would be included in this patch release.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
