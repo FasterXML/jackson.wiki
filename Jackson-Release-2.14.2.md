@@ -17,6 +17,7 @@ Following fixes will be included in this patch release.
 * [#3063](../../jackson-databind/issues/3063): `@JsonValue` fails for Java Record
 * [#3699](../../jackson-databind/issues/3699): Allow custom `JsonNode` implementations
 * [#3711](../../jackson-databind/issues/3711): Enum polymorphism not working correctly with DEDUCTION
+* [#3741](../../jackson-databind/issues/3741): `StdDelegatingDeserializer` ignores `nullValue` of `_delegateDeserializer`.
 
 ### Changes, data formats
 
