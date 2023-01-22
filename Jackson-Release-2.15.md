@@ -61,6 +61,13 @@ Changes to be included in the release.
 * [#3742](../../jackson-databind/issues/3742): schemaType of `LongSerializer` is wrong
 * [#3748](../../jackson-databind/issues/3748): `DelegatingDeserializer` missing override of `getAbsentValue()` (and couple of other methods)
 
+### Changes, data formats
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#542](../../jackson-dataformat-xml/issues/542): `XmlMapper` does not find no-argument record constructor for deserialization of empty XML
+* [#547](../../jackson-dataformat-xml/issues/547): Parsing empty tags without default no-arguments constructor fails in 2.14
+
 ### Changes, datatypes
 
 #### [Hibernate](../../jackson-datatype-hibernate)
