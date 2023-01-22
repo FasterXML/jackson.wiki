@@ -59,6 +59,7 @@ Changes to be included in the release.
 * [#3708](../../jackson-databind/issues/3708): Seems like `java.nio.file.Path` is safe for Android API level 26
 * [#3736](../../jackson-databind/issues/3736): Try to avoid auto-detecting Fields for Record types
 * [#3742](../../jackson-databind/issues/3742): schemaType of `LongSerializer` is wrong
+* [#3748](../../jackson-databind/issues/3748): `DelegatingDeserializer` missing override of `getAbsentValue()` (and couple of other methods)
 
 ### Changes, datatypes
 
