@@ -6,6 +6,10 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 -----
 
+## Status
+
+Branch is under active development as of January 2023; the first release is expected around March 2023.
+
 ## Patches
 
 No release yet
