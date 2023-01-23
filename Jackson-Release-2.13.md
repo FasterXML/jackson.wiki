@@ -5,7 +5,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 -----
 ## Status
 
-Branch is open and new full releases are expected.
+Branch is closed as of January 2023: only micro-patches are expected after `2.13.5` release.
 
 ## Patches
 
@@ -13,7 +13,7 @@ Branch is open and new full releases are expected.
 * [2.13.2](Jackson-Release-2.13.2) (06-Mar-2022)
 * [2.13.3](Jackson-Release-2.13.3) (14-May-2022)
 * [2.13.4](Jackson-Release-2.13.4) (03-Sep-2022)
-* [2.13.5](Jackson-Release-2.13.5) not released yet
+* [2.13.5](Jackson-Release-2.13.5) (23-Jan-2023)
 
 ### Micro-patches
 
