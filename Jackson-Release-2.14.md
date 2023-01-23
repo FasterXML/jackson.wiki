@@ -37,7 +37,7 @@ None
 ### Observed/Reported changes
 
 * Handling of conflicting/ambiguous `@JsonIgnore`/`@JsonProperty` annotations for a single property (but possible across inheritance hierarchy, different accessors) changed with [databind#3357](../../jackson-databind/issues/3357)
-    * Reported as [#3722](](../../jackson-databind/issues/3722)
+    * Reported as [#3722](../../jackson-databind/issues/3722)
     * Formerly (2.13.x and before) `@JsonIgnore` would have been often ignored giving `@JsonProperty` priority; with 2.14 active `@JsonIgnore` will have predence ("ignoral wins")
 
 -----
