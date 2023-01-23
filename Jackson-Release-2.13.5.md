@@ -13,6 +13,10 @@ Following fixes are included in this patch release.
 
 ### Changes, data formats
 
+#### CSV
+
+* [#343](../../jackson-dataformats-text/issues-343): Incorrect output buffer boundary check in `CsvEncoder`
+
 #### XML
 
 * Upgrade Woodstox to 6.4.0 for a fix to [CVE-2022-40152]
