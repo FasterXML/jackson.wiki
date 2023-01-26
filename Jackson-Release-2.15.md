@@ -28,7 +28,7 @@ Same as [Jackson 2.14](Jackson-Release-2.14) except:
 
 #### Jar changes
 
-* jackson-core is now a [Multi-Release jar](https://openjdk.org/jeps/238)
+* jackson-core is now a [Multi-Release jar](https://openjdk.org/jeps/238) to support more optimal handling for newer JDKs wrt number parsing.
 
 #### Build JDK changes
 
