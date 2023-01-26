@@ -26,6 +26,10 @@ None yet
 
 Same as [Jackson 2.14](Jackson-Release-2.14) except:
 
+#### Jar changes
+
+* jackson-core is now a [Multi-Release jar](https://openjdk.org/jeps/238)
+
 #### Build JDK changes
 
 * Hibernate module build now requires JDK 11 (due to Hibernate 6 module)
