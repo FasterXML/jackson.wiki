@@ -89,3 +89,8 @@ Changes to be included in the release.
 
 * [#190](../../jackson-modules-base/issues/190): Filter annotated by JsonInclude.Include.CUSTOM does not get called if the field is null with Afterburner/Blackbird module registered 
 
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#560](../../jackson-module-kotlin/issues/560): Lazy load UNIT_TYPE
