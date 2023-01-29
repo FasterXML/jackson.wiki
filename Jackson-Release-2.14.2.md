@@ -6,7 +6,7 @@ Following fixes are included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-* [#854](../../jackson-core/issues/854): Backport schubfach changes from v2.15#8
+* [#854](../../jackson-core/issues/854): Backport schubfach changes from v2.15
 * [#882](../../jackson-core/issues/882): Allow TokenFIlter to skip last elements in arrays
 * [#886](../../jackson-core/issues/886): Avoid instance creations in fast parser code
 * [#890](../../jackson-core/issues/890): `FilteringGeneratorDelegate` does not create new `filterContext` if `tokenFilter` is null
