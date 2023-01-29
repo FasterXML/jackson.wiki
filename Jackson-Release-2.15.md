@@ -53,7 +53,6 @@ Changes to be included in the release.
 * [#851](../../jackson-core/pull/851): Add `StreamReadFeature.USE_FAST_BIG_NUMBER_PARSER` to enable faster `BigDecimal`, `BigInteger` parsing
 * [#865](../../jackson-core/isses/865): Optimize parsing 19 digit longs
 * [#898](../../jackson-core/isses/898): Possible flaw in `TokenFilterContext#skipParentChecks()`
-* [#](../../jackson-core/isses/): 
 * [#902](../../jackson-core/issues/902): Add `Object JsonParser.getNumberValueDeferred()` method to allow for deferred decoding in some cases
 * Build uses package type "jar" but still produces valid OSGi bundle (changed needed to keep class timestamps with Reproducible Build)
 
