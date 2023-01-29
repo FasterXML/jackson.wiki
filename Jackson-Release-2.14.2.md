@@ -1,6 +1,6 @@
-Patch version of [2.14](Jackson-Release-2.14), under development as of December 2022.
+Patch version of [2.14](Jackson-Release-2.14), released January 28, 2023.
 
-Following fixes will be included in this patch release.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
