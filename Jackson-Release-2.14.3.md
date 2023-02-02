@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-None yet
+* [#909](../../jackson-core/issues/909): Revert schubfach changes in #854
 
 #### [Databind](../../jackson-databind)
 
