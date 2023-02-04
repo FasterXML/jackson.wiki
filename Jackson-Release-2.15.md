@@ -78,6 +78,10 @@ Changes to be included in the release.
 
 ### Changes, data formats
 
+#### [CBOR]
+
+* [#347](../../jackson-dataformats-binary/issues/347): Add support for CBOR stringref extension (`CBORGenerator.Feature.STRINGREF`)
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#542](../../jackson-dataformat-xml/issues/542): `XmlMapper` does not find no-argument record constructor for deserialization of empty XML
