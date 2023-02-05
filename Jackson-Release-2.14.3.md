@@ -18,3 +18,9 @@ None yet
 
 * [#199](../../jackson-modules-base/issues/199): jaxb and jakarta-xmlbind put module-info in versions/11
 * Fix Gradle Module Metadata for Afterburner, Blackbird
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#102](../../jackson-jr/issues/102): Missing module-info dependency from `jackson-jr-annotation-support`
