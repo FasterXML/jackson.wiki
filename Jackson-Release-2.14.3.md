@@ -14,7 +14,11 @@ None yet
 
 ### Changes, data formats
 
-#### CSV
+#### Binary Formats (Avro, CBOR, Ion, Protobuf, Smile)
+
+* [#354](../../jackson-dataformats-binary/issues/354): Some artifacts missing `NOTICE`, `LICENSE` files
+
+#### Textual Formats (CSV, Properties, TOML, YAML)
 
 * [#378](../../jackson-dataformats-text/issues/378): Some artifacts missing `NOTICE`, `LICENSE` files
 
