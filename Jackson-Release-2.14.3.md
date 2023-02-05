@@ -11,3 +11,10 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 None yet
+
+### Changes, Other modules
+
+#### JAXB
+
+* [#199](../../jackson-modules-base/issues/199): jaxb and jakarta-xmlbind put module-info in versions/11
+* Fix Gradle Module Metadata for Afterburner, Blackbird
