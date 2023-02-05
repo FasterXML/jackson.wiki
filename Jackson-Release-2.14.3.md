@@ -12,6 +12,12 @@ Following fixes will be included in this patch release.
 
 None yet
 
+### Changes, data formats
+
+#### CSV
+
+* [#378](../../jackson-dataformats-text/issues/378): Some artifacts missing `NOTICE`, `LICENSE` files
+
 ### Changes, Other modules
 
 #### JAXB
