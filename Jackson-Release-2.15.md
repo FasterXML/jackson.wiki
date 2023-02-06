@@ -58,6 +58,7 @@ Changes to be included in the release.
 
 #### [Databind](../../jackson-databind)
 
+* [#2536](../../jackson-databind/issues/2536): Add `EnumFeature.READ_ENUM_KEYS_USING_INDEX` to work with existing "WRITE_ENUM_KEYS_USING_INDEX"
 * [#2974](../../jackson-databind/issues/2974): Null coercion with `@JsonSetter` does not work with `java.lang.Record`
 * [#2992](../../jackson-databind/issues/2992): Properties naming strategy do not work with Record
 * [#3180](../../jackson-databind/issues/3180): Support `@JsonCreator` annotation on record classes
