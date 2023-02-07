@@ -34,6 +34,25 @@ Same as [Jackson 2.14](Jackson-Release-2.14) except:
 
 * Hibernate module build now requires JDK 11 (due to Hibernate 6 module)
 
+## Changes, behavior
+
+### Processing Limits
+
+#### Maximum number token lengths
+
+Implementation of [jackson-core#827](../../jackson-core/isses/827) sets up upper limit on maximum length of numeric tokens read form input (measured in characters for textual formats; bytes for binary). Limits are configured via new `StreamReadConstraints` class and default to:
+
+* Maximum 1000 for both integral and floating-point numbers.
+
+Note that dataformat modules need to add support for enforcing the limits so coverage may vary: as usual, JSON parser will have the widest coverage initially.
+
+-----
+
+## Major focus areas planned
+
+### Processing limits
+
+### Further number decoding performance optimizations
 
 -----
 
