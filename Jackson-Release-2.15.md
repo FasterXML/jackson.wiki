@@ -81,6 +81,7 @@ Changes to be included in the release.
 * [#2974](../../jackson-databind/issues/2974): Null coercion with `@JsonSetter` does not work with `java.lang.Record`
 * [#2992](../../jackson-databind/issues/2992): Properties naming strategy do not work with Record
 * [#3180](../../jackson-databind/issues/3180): Support `@JsonCreator` annotation on record classes
+* [#3262](../../jackson-databind/issues/3262): `InvalidDefinitionException` when calling `mapper.createObjectNode().putPOJO`
 * [#3297](../../jackson-databind/issues/3297): `@JsonDeserialize(converter = ...)` does not work with Records
 * [#3342](../../jackson-databind/issues/3342): `JsonTypeInfo.As.EXTERNAL_PROPERTY` does not work with record wrappers
 * [#3637](../../jackson-databind/issues/3637): Add enum features into `@JsonFormat.Feature`
