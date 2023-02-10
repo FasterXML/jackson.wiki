@@ -110,6 +110,10 @@ Changes to be included in the release.
 * [#542](../../jackson-dataformat-xml/issues/542): `XmlMapper` does not find no-argument record constructor for deserialization of empty XML
 * [#547](../../jackson-dataformat-xml/issues/547): Parsing empty tags without default no-arguments constructor fails in 2.14
 
+#### [YAML]
+
+* [#373](../../jackson-dataformats-text/issues/373): Positive numbers with plus sign not quoted correctly with `ALWAYS_QUOTE_NUMBERS_AS_STRINGS`
+
 ### Changes, datatypes
 
 #### [Hibernate](../../jackson-datatype-hibernate)
