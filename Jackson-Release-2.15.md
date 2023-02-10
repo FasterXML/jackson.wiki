@@ -102,6 +102,7 @@ Changes to be included in the release.
 #### [CBOR]
 
 * [#347](../../jackson-dataformats-binary/issues/347): Add support for CBOR stringref extension (`CBORGenerator.Feature.STRINGREF`)
+* [#356](../../jackson-dataformats-binary/issues/356): Add `CBORGenerat.Feature.WRITE_MINIMAL_DOUBLES` for writing `double`s as `float`s if safe to do so
 
 #### [XML](../../jackson-dataformat-xml)
 
