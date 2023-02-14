@@ -38,13 +38,28 @@ Same as [Jackson 2.14](Jackson-Release-2.14) except:
 
 ### Processing Limits
 
+#### General
+
+2.15 adds maximum token limits for different tokens as described below. All limits are:
+
+* Expressed in input units -- `byte`s or `char`s -- depending on input source
+* Defined as longest allowed length, but not necessarily imposed at 100% accuracy: that is, if maximum allowed length is specified as 1000 units, something with length of, say 1003 may not cause exception (but 1500 would)
+* Defined in new `StreamReadConstraints` class, configurable on per-`JsonFactory` basis
+
 #### Maximum number token lengths
 
-Implementation of [jackson-core#827](../../jackson-core/isses/827) sets up upper limit on maximum length of numeric tokens read form input (measured in characters for textual formats; bytes for binary). Limits are configured via new `StreamReadConstraints` class and default to:
+Implementation of [jackson-core#827](../../jackson-core/isses/827) sets up upper limit on maximum length of numeric tokens read from input.
+Default limit is:
 
 * Maximum 1000 for both integral and floating-point numbers.
 
 Note that dataformat modules need to add support for enforcing the limits so coverage may vary: as usual, JSON parser will have the widest coverage initially.
+
+#### Maximum String value length
+
+Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper limit on maximum length of String values read from input. Default limit is:
+
+* Maximum of 1_000_000 (1 million) input units (bytes/chars depending on input source)
 
 -----
 
