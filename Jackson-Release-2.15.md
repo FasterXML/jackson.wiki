@@ -139,6 +139,7 @@ Changes to be included in the release.
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#259](../../jackson-modules-java8/issues/259): Wrong module auto-registered when using JPMS
+* [#266](../../jackson-modules-java8/pulls/266): Optimize `InstantDeserializer` method `replaceZeroOffsetAsZIfNecessary()`
 
 ### Changes, Other modules
 
