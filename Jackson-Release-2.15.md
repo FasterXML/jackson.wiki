@@ -116,7 +116,7 @@ Changes to be included in the release.
 
 ### Changes, data formats
 
-#### [CBOR]
+#### CBOR
 
 * [#347](../../jackson-dataformats-binary/issues/347): Add support for CBOR stringref extension (`CBORGenerator.Feature.STRINGREF`)
 * [#356](../../jackson-dataformats-binary/issues/356): Add `CBORGenerat.Feature.WRITE_MINIMAL_DOUBLES` for writing `double`s as `float`s if safe to do so
@@ -127,7 +127,7 @@ Changes to be included in the release.
 * [#547](../../jackson-dataformat-xml/issues/547): Parsing empty tags without default no-arguments constructor fails in 2.14
 * [#560](../../jackson-dataformat-xml/issues/560): Add `DefaultXmlPrettyPrinter.withCustomNewLine()` to configure linefeed for XML pretty-printing
 
-#### [YAML]
+#### YAML
 
 * [#373](../../jackson-dataformats-text/issues/373): Positive numbers with plus sign not quoted correctly with `ALWAYS_QUOTE_NUMBERS_AS_STRINGS`
 
