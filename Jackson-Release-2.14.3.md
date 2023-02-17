@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#909](../../jackson-core/issues/909): Revert schubfach changes in #854
+* [#912](../../jackson-core/issues/912): Optional padding Base64Variant still throws exception on missing padding character
 
 #### [Databind](../../jackson-databind)
 
