@@ -61,6 +61,11 @@ Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper
 
 * Maximum of 1_000_000 (1 million) input units (bytes/chars depending on input source)
 
+### Changes, behavior, other
+
+* Java 8 Date/Time handling:
+     * https://github.com/FasterXML/jackson-modules-java8/pull/267: Normalize zone id during ZonedDateTime deserialization
+
 -----
 
 ## Major focus areas planned
@@ -140,7 +145,8 @@ Changes to be included in the release.
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#259](../../jackson-modules-java8/issues/259): Wrong module auto-registered when using JPMS
-* [#266](../../jackson-modules-java8/pulls/266): Optimize `InstantDeserializer` method `replaceZeroOffsetAsZIfNecessary()`
+* [#266](../../jackson-modules-java8/pull/266): Optimize `InstantDeserializer` method `replaceZeroOffsetAsZIfNecessary()`
+* [#267](../../jackson-modules-java8/pull/267): Normalize zone id during ZonedDateTime deserialization
 
 ### Changes, Other modules
 
