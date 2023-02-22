@@ -11,7 +11,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
-None yet
+* [#3784](../../jackson-databind/issues/3784): `PrimitiveArrayDeserializers$ByteDeser.deserialize` ignores `DeserializationProblemHandler` for invalid Base64 content
 
 ### Changes, data formats
 
