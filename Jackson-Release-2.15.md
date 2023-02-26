@@ -20,11 +20,21 @@ None written yet.
 
 ## Changes, compatibility
 
-None yet
-
 ### Compatibility: JDK requirements
 
 Same as [Jackson 2.14](Jackson-Release-2.14) except:
+
+* No changes
+
+### Compatibility: transitive dependencies
+
+#### YAML format module
+
+As per [YAML#390](../../jackson-dataformats-text/pull/390) `SnakeYAML` dependency upgrade to Snakeyaml 2.0 from 2.13, to resolve [CVE-2022-1471](https://nvd.nist.gov/vuln/detail/CVE-2022-1471).
+
+Despite seeming major version upgrade, should NOT affect compatibility of Jackson YAML format module -- SnakeYAML version scheme only uses 2 digits so this is more like a minor version upgrade, affecting API that Jackson does not use.
+
+### Compatibility: build/artifact changes
 
 #### Jar changes
 
