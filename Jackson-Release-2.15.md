@@ -1,4 +1,4 @@
-[Jackson Version](Jackson-Releases) 2.15 is being developed as of January 2023.
+[Jackson Version](Jackson-Releases) 2.15 is being developed as of February 2023.
 
 There is tentative goal of getting the first Release Candidate out by March 2023.
 
@@ -135,6 +135,7 @@ Changes to be included in the release.
 #### YAML
 
 * [#373](../../jackson-dataformats-text/issues/373): Positive numbers with plus sign not quoted correctly with `ALWAYS_QUOTE_NUMBERS_AS_STRINGS`
+* [#390](../../jackson-dataformats-text/pull/390): Upgrade to Snakeyaml 2.0 (resolves CVE-2022-1471)
 
 ### Changes, datatypes
 
