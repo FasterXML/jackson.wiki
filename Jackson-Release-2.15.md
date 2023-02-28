@@ -128,7 +128,7 @@ Changes to be included in the release.
 * [#3742](../../jackson-databind/issues/3742): schemaType of `LongSerializer` is wrong
 * [#3745](../../jackson-databind/issues/3745): Deprecate classes in package `com.fasterxml.jackson.databind.jsonschema`
 * [#3748](../../jackson-databind/issues/3748): `DelegatingDeserializer` missing override of `getAbsentValue()` (and couple of other methods)
-* [#3976](../../jackson-databind/issues/3976): Enum Deserialisation Failing with Polymorphic type validator
+* [#3796](../../jackson-databind/issues/3796): Enum Deserialisation Failing with Polymorphic type validator
 
 ### Changes, data formats
 
