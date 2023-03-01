@@ -34,6 +34,10 @@ As per [YAML#390](../../jackson-dataformats-text/pull/390) `SnakeYAML` dependenc
 
 Despite seeming major version upgrade, should NOT affect compatibility of Jackson YAML format module -- SnakeYAML version scheme only uses 2 digits so this is more like a minor version upgrade, affecting API that Jackson does not use.
 
+##### Guava Module
+
+Default/baseline Guava dependency now `23.6.1-jre` (was `21.0` in 2.14), but module still works with full range of Guava versions from `14.0` to the latest (`31.1-jre` as of writing this)
+
 ### Compatibility: build/artifact changes
 
 #### Jar changes
@@ -150,6 +154,10 @@ Changes to be included in the release.
 * [#390](../../jackson-dataformats-text/pull/390): Upgrade to Snakeyaml 2.0 (resolves CVE-2022-1471)
 
 ### Changes, datatypes
+
+#### Guava
+
+* [#105](../../jackson-datatypes-collections/issues/105): Update default Guava dependency for Jackson 2.15 from Guava 21.0 to 23.6.1-jre
 
 #### [Hibernate](../../jackson-datatype-hibernate)
 
