@@ -23,6 +23,12 @@ Following fixes will be included in this patch release.
 
 * [#378](../../jackson-dataformats-text/issues/378): Some artifacts missing `NOTICE`, `LICENSE` files
 
+### Changes, datatypes
+
+#### Guava
+
+* [#104](../../jackson-datatypes-collections/issues/104): `ArrayListMultimapDeserializer` does not support multimaps inside another object as a property
+
 ### Changes, Other modules
 
 #### JAXB
