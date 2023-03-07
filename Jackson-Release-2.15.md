@@ -158,6 +158,7 @@ Changes to be included in the release.
 
 #### Guava
 
+* [#102](../../jackson-datatypes-collections/issues/102): accept lowerCase enums for `Range` `BoundType` serialization
 * [#105](../../jackson-datatypes-collections/issues/105): Update default Guava dependency for Jackson 2.15 from Guava 21.0 to 23.6.1-jre
 
 #### [Hibernate](../../jackson-datatype-hibernate)
