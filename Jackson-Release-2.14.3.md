@@ -23,6 +23,10 @@ Following fixes will be included in this patch release.
 
 * [#378](../../jackson-dataformats-text/issues/378): Some artifacts missing `NOTICE`, `LICENSE` files
 
+#### CBOR
+
+* [#366](../../jackson-dataformats-binary/issues/366): `CBORGenerator.writeRawUTF8String()` seems to ignore offset
+
 ### Changes, datatypes
 
 #### Guava
