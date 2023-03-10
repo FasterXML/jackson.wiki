@@ -24,7 +24,9 @@ None written yet.
 
 Same as [Jackson 2.14](Jackson-Release-2.14) except:
 
-* No changes
+#### Hibernate
+
+`jackson-datatype-hibernate` requires JDK 11 to build (due to Hibernate 6 support)
 
 ### Compatibility: transitive dependencies
 
