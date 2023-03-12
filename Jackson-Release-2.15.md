@@ -138,6 +138,7 @@ Changes to be included in the release.
 * [#3745](../../jackson-databind/issues/3745): Deprecate classes in package `com.fasterxml.jackson.databind.jsonschema`
 * [#3748](../../jackson-databind/issues/3748): `DelegatingDeserializer` missing override of `getAbsentValue()` (and couple of other methods)
 * [#3796](../../jackson-databind/issues/3796): Enum Deserialisation Failing with Polymorphic type validator
+* [#3816](../../jackson-databind/issues/3816): `TokenBuffer`does not implement `writeString(Reader reader, int len)`
 * [#3819](../../jackson-databind/pulls/3819): Add convenience method `SimpleBeanPropertyFilter.filterOutAll()` as symmetric counterpart of `serializeAll()`
 
 ### Changes, data formats
