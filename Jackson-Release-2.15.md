@@ -89,6 +89,10 @@ Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper
 
 ### Processing limits
 
+* Implemented limits -- as explained earlier -- for
+    * Maximum String and Number token lengths
+    * Maximum input nesting
+
 ### Further number decoding performance optimizations
 
 -----
@@ -116,6 +120,7 @@ Changes to be included in the release.
 #### [Databind](../../jackson-databind)
 
 * [#2536](../../jackson-databind/issues/2536): Add `EnumFeature.READ_ENUM_KEYS_USING_INDEX` to work with existing "WRITE_ENUM_KEYS_USING_INDEX"
+* [#2667](../../jackson-databind/issues/2667): Add `@EnumNaming`, `EnumNamingStrategy` to allow use of naming strategies for Enums
 * [#2968](../../jackson-databind/issues/2968): Deserialization of `@JsonTypeInfo` annotated type fails with missing type id even for explicit concrete subtypes
 * [#2974](../../jackson-databind/issues/2974): Null coercion with `@JsonSetter` does not work with `java.lang.Record`
 * [#2992](../../jackson-databind/issues/2992): Properties naming strategy do not work with Record
