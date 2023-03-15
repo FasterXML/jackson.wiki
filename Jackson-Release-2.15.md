@@ -85,7 +85,7 @@ Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper
 
 -----
 
-## Major focus areas planned
+## Major focus areas, features included
 
 ### Processing limits
 
@@ -95,9 +95,12 @@ Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper
 
 ### Further number decoding performance optimizations
 
------
+### Other Most Wanted Issues included
 
-Changes to be included in the release.
+* [#2667](../../jackson-databind/issues/2667): Add `@EnumNaming`, `EnumNamingStrategy` to allow use of naming strategies for Enums
+* [#2968](../../jackson-databind/issues/2968): Deserialization of `@JsonTypeInfo` annotated type fails with missing type id even for explicit concrete subtypes
+
+-----
 
 ## Full Change list
 
