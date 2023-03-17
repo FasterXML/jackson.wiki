@@ -197,4 +197,13 @@ Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper
 
 #### [Kotlin](../../jackson-module-kotlin)
 
-* [#560](../../jackson-module-kotlin/issues/560): Lazy load UNIT_TYPE
+* [#396](../../jackson-module-kotlin/issues/396): (regression) no default no-arguments constructor found
+* [#580](../../jackson-module-kotlin/issues/580): Lazy load UNIT_TYPE
+* [#627](../../jackson-module-kotlin/issues/627): Merge creator cache for Constructor and Method (related to \#584)
+* [#628](../../jackson-module-kotlin/issues/628): Remove unnecessary cache (related to \#584)
+* [#629](../../jackson-module-kotlin/issues/629): Changed to not cache valueParameters (related to \#584)
+* [#631](../../jackson-module-kotlin/issues/631): Fix minor bugs in SimpleModule.addSerializer/addDeserializer
+* [#634](../../jackson-module-kotlin/issues/634): Fix ReflectionCache to be serializable
+* [#641](../../jackson-module-kotlin/issues/641): Fixed is-getter names to match parameters and fields
+* [#646](../../jackson-module-kotlin/issues/646): Drop Kotlin 1.4 support from Kotlin module 2.15
+* [#647](../../jackson-module-kotlin/issues/647): Added deprecation to MissingKotlinParameterException (related to \#617)
