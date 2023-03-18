@@ -145,10 +145,12 @@ Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper
 * [#3682](../../jackson-databind/issues/3682): Transient `Field`s are not ignored as Mutators if there is visible Getter
 * [#3690](../../jackson-databind/issues/3690): Incorrect target type for arrays when disabling coercion
 * [#3708](../../jackson-databind/issues/3708): Seems like `java.nio.file.Path` is safe for Android API level 26
+* [#3730](../../jackson-databind/issues/3730): Add support in `TokenBuffer` for lazily decoded (big) numbers
 * [#3736](../../jackson-databind/issues/3736): Try to avoid auto-detecting Fields for Record types
 * [#3742](../../jackson-databind/issues/3742): schemaType of `LongSerializer` is wrong
 * [#3745](../../jackson-databind/issues/3745): Deprecate classes in package `com.fasterxml.jackson.databind.jsonschema`
 * [#3748](../../jackson-databind/issues/3748): `DelegatingDeserializer` missing override of `getAbsentValue()` (and couple of other methods)
+* [#3771](../../jackson-databind/issues/3771): Classloader leak: DEFAULT_ANNOTATION_INTROSPECTOR holds annotation reference
 * [#3796](../../jackson-databind/issues/3796): Enum Deserialisation Failing with Polymorphic type validator
 * [#3809](../../jackson-databind/issues/3809): Add Stream-friendly alternative to `ObjectNode.fields()`: `Set<Map.Entry<String, JsonNode>> properties()`
 * [#3816](../../jackson-databind/issues/3816): `TokenBuffer`does not implement `writeString(Reader reader, int len)`
