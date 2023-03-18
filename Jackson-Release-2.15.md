@@ -163,6 +163,10 @@ Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper
 * [#347](../../jackson-dataformats-binary/issues/347): Add support for CBOR stringref extension (`CBORGenerator.Feature.STRINGREF`)
 * [#356](../../jackson-dataformats-binary/issues/356): Add `CBORGenerat.Feature.WRITE_MINIMAL_DOUBLES` for writing `double`s as `float`s if safe to do so
 
+#### TOML
+
+* [#387](../../jackson-dataformats-text/issues/387): Stack overflow (50083) found by OSS-Fuzz
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#533](../../jackson-dataformat-xml/issues/533): 
