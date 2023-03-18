@@ -112,12 +112,15 @@ Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper
 
 #### [Streaming](../../jackson-core)
 
-* [#827](../../jackson-core/isses/827): Add numeric value size limits via `StreamReadConstraints` (fixes `sonatype-2022-6438`)
+* [#827](../../jackson-core/issues/827): Add numeric value size limits via `StreamReadConstraints` (fixes `sonatype-2022-6438`)
+* [#844](../../jackson-core/issues/844): Add SLSA provenance via build script
 * [#851](../../jackson-core/pull/851): Add `StreamReadFeature.USE_FAST_BIG_NUMBER_PARSER` to enable faster `BigDecimal`, `BigInteger` parsing
-* [#863](../../jackson-core/isses/863): Add `StreamReadConstraints` limit for longest textual value to allow (default: 1M)
-* [#865](../../jackson-core/isses/865): Optimize parsing 19 digit longs
-* [#898](../../jackson-core/isses/898): Possible flaw in `TokenFilterContext#skipParentChecks()`
+* [#863](../../jackson-core/issues/863): Add `StreamReadConstraints` limit for longest textual value to allow (default: 1M)
+* [#865](../../jackson-core/issues/865): Optimize parsing 19 digit longs
+* [#898](../../jackson-core/issues/898): Possible flaw in `TokenFilterContext#skipParentChecks()`
 * [#902](../../jackson-core/issues/902): Add `Object JsonParser.getNumberValueDeferred()` method to allow for deferred decoding in some cases
+* [#921](../../jackson-core/issues/921): Add `JsonFactory.Feature.CHARSET_DETECTION` to disable charset detection 
+* [#948](../../jackson-core/issues/948): Use `StreamConstraintsException` in name canonicalizers
 * Build uses package type "jar" but still produces valid OSGi bundle (changed needed to keep class timestamps with Reproducible Build)
 
 #### [Databind](../../jackson-databind)
