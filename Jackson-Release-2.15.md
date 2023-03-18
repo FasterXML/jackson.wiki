@@ -8,7 +8,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is under active development as of January 2023; the first release is expected around March 2023.
+Branch is under active development as of March 2023; the first release candidate being release on March 18th, 2023 and the release expected in early April.
 
 ## Patches
 
