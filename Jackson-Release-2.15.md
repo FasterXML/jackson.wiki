@@ -169,10 +169,11 @@ Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper
 
 #### [XML](../../jackson-dataformat-xml)
 
-* [#533](../../jackson-dataformat-xml/issues/533): 
+* [#533](../../jackson-dataformat-xml/issues/533): (Android) java.lang.NoClassDefFoundError: Failed resolution of: Ljavax/xml/stream/XMLInputFactory
 * [#542](../../jackson-dataformat-xml/issues/542): `XmlMapper` does not find no-argument record constructor for deserialization of empty XML
 * [#547](../../jackson-dataformat-xml/issues/547): Parsing empty tags without default no-arguments constructor fails in 2.14
 * [#560](../../jackson-dataformat-xml/issues/560): Add `DefaultXmlPrettyPrinter.withCustomNewLine()` to configure linefeed for XML pretty-printing
+* [#584](../../jackson-dataformat-xml/issues/584):  Deserialization of `null` String values in Arrays / `Collection`s (and probably `Map`s) not working as expected
 
 #### YAML
 
