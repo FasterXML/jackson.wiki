@@ -185,6 +185,7 @@ Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper
 
 #### Guava
 
+* [#7](../../jackson-datatypes-collections/issues/7): Add support for `WRITE_SORTED_MAP_ENTRIES` for Guava `Multimap`s
 * [#102](../../jackson-datatypes-collections/issues/102): accept lowerCase enums for `Range` `BoundType` serialization
 * [#105](../../jackson-datatypes-collections/issues/105): Update default Guava dependency for Jackson 2.15 from Guava 21.0 to 23.6.1-jre
 
