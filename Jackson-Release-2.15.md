@@ -65,7 +65,7 @@ Default/baseline Guava dependency now `23.6.1-jre` (was `21.0` in 2.14), but mod
 
 #### Maximum number token lengths
 
-Implementation of [jackson-core#827](../../jackson-core/isses/827) sets up upper limit on maximum length of numeric tokens read from input.
+Implementation of [jackson-core#827](../../jackson-core/issues/827) sets up upper limit on maximum length of numeric tokens read from input.
 Default limit is:
 
 * Maximum 1000 for both integral and floating-point numbers.
@@ -74,7 +74,7 @@ Note that dataformat modules need to add support for enforcing the limits so cov
 
 #### Maximum String value length
 
-Implementation of [jackson-core#863](../../jackson-core/isses/863) sets up upper limit on maximum length of String values read from input. Default limit is:
+Implementation of [jackson-core#863](../../jackson-core/issues/863) sets up upper limit on maximum length of String values read from input. Default limit is:
 
 * Maximum of 1_000_000 (1 million) input units (bytes/chars depending on input source)
 
