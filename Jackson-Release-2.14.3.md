@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#3784](../../jackson-databind/issues/3784): `PrimitiveArrayDeserializers$ByteDeser.deserialize` ignores `DeserializationProblemHandler` for invalid Base64 content
+* [#3837](../../jackson-databind/pull/3837): Set transformer factory attributes to improve protection against XXE
 
 ### Changes, data formats
 
