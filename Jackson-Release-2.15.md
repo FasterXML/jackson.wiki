@@ -8,7 +8,10 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is about to be released as of March 2023; the first release candidate was release on March 18th, 2023 and the release isexpected in early/mid April.
+Branch is about to be released as of March 2023: 2.15.0-final expected by mid-April. So far released
+
+* 2.15.0-rc1: 18-Mar-2023
+* 2.15.0-rc2: 28-Mar-2023
 
 ## Patches
 
