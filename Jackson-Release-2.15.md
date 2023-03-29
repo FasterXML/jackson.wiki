@@ -158,6 +158,7 @@ Implementation of [jackson-core#863](../../jackson-core/issues/863) sets up uppe
 * [#3809](../../jackson-databind/issues/3809): Add Stream-friendly alternative to `ObjectNode.fields()`: `Set<Map.Entry<String, JsonNode>> properties()`
 * [#3816](../../jackson-databind/issues/3816): `TokenBuffer`does not implement `writeString(Reader reader, int len)`
 * [#3819](../../jackson-databind/pulls/3819): Add convenience method `SimpleBeanPropertyFilter.filterOutAll()` as symmetric counterpart of `serializeAll()`
+* [#3836](../../jackson-databind/issues/3836): `Optional<Boolean>` is not recognized as boolean field
 
 ### Changes, data formats
 
