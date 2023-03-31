@@ -219,11 +219,12 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 
 * [#396](../../jackson-module-kotlin/issues/396): (regression) no default no-arguments constructor found
 * [#580](../../jackson-module-kotlin/issues/580): Lazy load UNIT_TYPE
-* [#627](../../jackson-module-kotlin/issues/627): Merge creator cache for Constructor and Method (related to \#584)
-* [#628](../../jackson-module-kotlin/issues/628): Remove unnecessary cache (related to \#584)
-* [#629](../../jackson-module-kotlin/issues/629): Changed to not cache valueParameters (related to \#584)
+* [#627](../../jackson-module-kotlin/issues/627): Merge creator cache for Constructor and Method
+* [#628](../../jackson-module-kotlin/issues/628): Remove unnecessary cache
+* [#629](../../jackson-module-kotlin/issues/629): Changed to not cache valueParameters
 * [#631](../../jackson-module-kotlin/issues/631): Fix minor bugs in SimpleModule.addSerializer/addDeserializer
 * [#634](../../jackson-module-kotlin/issues/634): Fix ReflectionCache to be serializable
 * [#641](../../jackson-module-kotlin/issues/641): Fixed is-getter names to match parameters and fields
 * [#646](../../jackson-module-kotlin/issues/646): Drop Kotlin 1.4 support from Kotlin module 2.15
-* [#647](../../jackson-module-kotlin/issues/647): Added deprecation to MissingKotlinParameterException (related to \#617)
+* [#647](../../jackson-module-kotlin/issues/647): Added deprecation to MissingKotlinParameterException
+* [#654](../../jackson-module-kotlin/issues/654): Change MKPE.parameter property to transient(fixes #572)
