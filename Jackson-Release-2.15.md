@@ -23,13 +23,15 @@ None written yet.
 
 ## Changes, compatibility
 
-### Compatibility: JDK requirements
+### Compatibility: platform requirements
 
-Same as [Jackson 2.14](Jackson-Release-2.14) except:
+#### JDK
 
-#### Hibernate
+Same as [Jackson 2.14](Jackson-Release-2.14)
 
-`jackson-datatype-hibernate` requires JDK 11 to build (due to Hibernate 6 support)
+#### Kotlin
+
+Jackson 2.15 no longer supports Kotlin 1.4 -- supported versions are 1.5 - 1.8
 
 ### Compatibility: transitive dependencies
 
@@ -46,13 +48,13 @@ Default/baseline Guava dependency now `23.6.1-jre` (was `21.0` in 2.14), but mod
 
 ### Compatibility: build/artifact changes
 
-#### Jar changes
-
-* jackson-core is now a [Multi-Release jar](https://openjdk.org/jeps/238) to support more optimal handling for newer JDKs wrt number parsing.
-
 #### Build JDK changes
 
 * Hibernate module build now requires JDK 11 (due to Hibernate 6 module)
+
+#### Jar changes
+
+* jackson-core is now a [Multi-Release jar](https://openjdk.org/jeps/238) to support more optimal handling for newer JDKs wrt number parsing.
 
 ## Changes, behavior
 
