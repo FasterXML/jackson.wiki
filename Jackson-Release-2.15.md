@@ -98,6 +98,8 @@ Implementation of [jackson-core#863](../../jackson-core/issues/863) sets up uppe
 
 ### Further number decoding performance optimizations
 
+Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) library in more places, more widely (2.14 already used it in some places) may yield incremental performance improvements. Also uses the latest release of FDP.
+
 ### Other Most Wanted Issues included
 
 * [#2667](../../jackson-databind/issues/2667): Add `@EnumNaming`, `EnumNamingStrategy` to allow use of naming strategies for Enums
