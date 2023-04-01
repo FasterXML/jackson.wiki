@@ -143,6 +143,7 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 * [#3297](../../jackson-databind/issues/3297): `@JsonDeserialize(converter = ...)` does not work with Records
 * [#3342](../../jackson-databind/issues/3342): `JsonTypeInfo.As.EXTERNAL_PROPERTY` does not work with record wrappers
 * [#3352](../../jackson-databind/issues/3352): Do not require the usage of opens in a modular app when using records
+* [#3566](../../jackson-databind/issues/3566): https://github.com/FasterXML/jackson-databind/issues/3566
 * [#3637](../../jackson-databind/issues/3637): Add enum features into `@JsonFormat.Feature`
 * [#3638](../../jackson-databind/issues/3638): Case-insensitive and number-based enum deserialization are (unnecessarily) mutually exclusive
 * [#3651](../../jackson-databind/issues/3651): Deprecate "exact values" setting from `JsonNodeFactory`, replace with `JsonNodeFeature.STRIP_TRAILING_BIGDECIMAL_ZEROES`
