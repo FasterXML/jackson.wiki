@@ -8,6 +8,7 @@ Following fixes will be included in this patch release.
 
 * [#909](../../jackson-core/issues/909): Revert schubfach changes in #854
 * [#912](../../jackson-core/issues/912): Optional padding Base64Variant still throws exception on missing padding character
+* [#967](../../jackson-core/issues/967): Address performance issue with `BigDecimalParser`
 
 #### [Databind](../../jackson-databind)
 
