@@ -159,7 +159,7 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 * [#3745](../../jackson-databind/issues/3745): Deprecate classes in package `com.fasterxml.jackson.databind.jsonschema`
 * [#3748](../../jackson-databind/issues/3748): `DelegatingDeserializer` missing override of `getAbsentValue()` (and couple of other methods)
 * [#3771](../../jackson-databind/issues/3771): Classloader leak: DEFAULT_ANNOTATION_INTROSPECTOR holds annotation reference
-* [#3791](../../jackson-databind/pull/3779): Flush readonly map together with shared on `SerializerCache.flush()`
+* [#3791](../../jackson-databind/pull/3791): Flush readonly map together with shared on `SerializerCache.flush()`
 * [#3796](../../jackson-databind/issues/3796): Enum Deserialisation Failing with Polymorphic type validator
 * [#3809](../../jackson-databind/issues/3809): Add Stream-friendly alternative to `ObjectNode.fields()`: `Set<Map.Entry<String, JsonNode>> properties()`
 * [#3814](../../jackson-databind/issues/3814): Enhance `StdNodeBasedDeserializer` to support `readerForUpdating`
