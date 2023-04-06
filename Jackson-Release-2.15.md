@@ -119,6 +119,7 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 
 #### [Streaming](../../jackson-core)
 
+* [#730](../../jackson-core/issues/730): JSON precision loss on `JsonParser.copyCurrentEvent()` for floats that require greater than `double` precision
 * [#827](../../jackson-core/issues/827): Add numeric value size limits via `StreamReadConstraints` (fixes `sonatype-2022-6438`)
 * [#844](../../jackson-core/issues/844): Add SLSA provenance via build script
 * [#851](../../jackson-core/pull/851): Add `StreamReadFeature.USE_FAST_BIG_NUMBER_PARSER` to enable faster `BigDecimal`, `BigInteger` parsing
