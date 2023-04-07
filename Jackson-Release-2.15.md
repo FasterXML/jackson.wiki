@@ -174,7 +174,8 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 #### CBOR
 
 * [#347](../../jackson-dataformats-binary/issues/347): Add support for CBOR stringref extension (`CBORGenerator.Feature.STRINGREF`)
-* [#356](../../jackson-dataformats-binary/issues/356): Add `CBORGenerat.Feature.WRITE_MINIMAL_DOUBLES` for writing `double`s as `float`s if safe to do so
+* [#356](../../jackson-dataformats-binary/issues/356): Add `CBORGenerator.Feature.WRITE_MINIMAL_DOUBLES` for writing `double`s as `float`s if safe to do so
+* [#373](../../jackson-dataformats-binary/issues/373): Remove optimized `CBORParser.nextTextValue()` implementation
 
 #### TOML
 
