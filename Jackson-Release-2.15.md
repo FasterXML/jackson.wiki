@@ -119,7 +119,6 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 
 #### [Streaming](../../jackson-core)
 
-* [#730](../../jackson-core/issues/730): JSON precision loss on `JsonParser.copyCurrentEvent()` for floats that require greater than `double` precision
 * [#827](../../jackson-core/issues/827): Add numeric value size limits via `StreamReadConstraints` (fixes `sonatype-2022-6438`)
 * [#844](../../jackson-core/issues/844): Add SLSA provenance via build script
 * [#851](../../jackson-core/pull/851): Add `StreamReadFeature.USE_FAST_BIG_NUMBER_PARSER` to enable faster `BigDecimal`, `BigInteger` parsing
@@ -130,6 +129,7 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 * [#921](../../jackson-core/issues/921): Add `JsonFactory.Feature.CHARSET_DETECTION` to disable charset detection 
 * [#948](../../jackson-core/issues/948): Use `StreamConstraintsException` in name canonicalizers
 * [#968](../../jackson-core/issues/968): Prevent inefficient internal conversion from `BigDecimal` to `BigInteger` wrt ultra-large scale
+* [#984](../../jackson-core/issues/984): Add `JsonGenerator.copyCurrentEventExact` as alternative to `copyCurrentEvent()`
 * Build uses package type "jar" but still produces valid OSGi bundle (changed needed to keep class timestamps with Reproducible Build)
 
 #### [Databind](../../jackson-databind)
