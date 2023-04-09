@@ -230,6 +230,7 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 #### [Kotlin](../../jackson-module-kotlin)
 
 * [#396](../../jackson-module-kotlin/issues/396): (regression) no default no-arguments constructor found
+* [#554](../../jackson-module-kotlin/issues/554): Add extension function for addMixin.
 * [#580](../../jackson-module-kotlin/issues/580): Lazy load UNIT_TYPE
 * [#627](../../jackson-module-kotlin/issues/627): Merge creator cache for Constructor and Method
 * [#628](../../jackson-module-kotlin/issues/628): Remove unnecessary cache
