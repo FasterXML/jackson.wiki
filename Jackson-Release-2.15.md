@@ -209,6 +209,10 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 
 * [#158](../../jackson-datatype-hibernate/issues/158): Add `jackson-datatype-hibernate6` for Hibernate 6
 
+#### [JSONP/JSR-353](../../jackson-datatypes-misc)
+
+* [#31](../../jackson-datatypes-misc/pull/31): Fix issue with `BigInteger` handling
+
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#259](../../jackson-modules-java8/issues/259): Wrong module auto-registered when using JPMS
