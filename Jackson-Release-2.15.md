@@ -19,7 +19,9 @@ No release yet
 
 ## Documentation
 
-None written yet.
+### Articles, Blog posts
+
+* [Jackson 2.15 floating-point performance improvements](https://cowtowncoder.medium.com/jackson-2-15-yet-faster-floating-point-reads-fd6d5a0b769a)
 
 ## Changes, compatibility
 
