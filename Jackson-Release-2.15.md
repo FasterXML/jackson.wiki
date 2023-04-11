@@ -182,6 +182,7 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 #### TOML
 
 * [#387](../../jackson-dataformats-text/issues/387): Stack overflow (50083) found by OSS-Fuzz
+* [#411](../../jackson-dataformats-text/issues/411): Fuzzer-found issue #57237 (buffer boundary condition)
 
 #### [XML](../../jackson-dataformat-xml)
 
