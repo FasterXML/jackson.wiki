@@ -218,6 +218,7 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 #### [JSONP/JSR-353](../../jackson-datatypes-misc)
 
 * [#31](../../jackson-datatypes-misc/pull/31): Fix issue with `BigInteger` handling
+* [#35](../../jackson-datatypes-misc/issues/35): Update `org.json` dependency from `20190722` to `20230227`
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
