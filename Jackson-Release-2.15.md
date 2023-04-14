@@ -12,6 +12,7 @@ Branch is about to be released as of March 2023: 2.15.0-final expected by mid-Ap
 
 * 2.15.0-rc1: 18-Mar-2023
 * 2.15.0-rc2: 28-Mar-2023
+* 2.15.0-rc3: 14-Apr-2023
 
 ## Patches
 
