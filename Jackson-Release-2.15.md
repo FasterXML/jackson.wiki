@@ -119,6 +119,8 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 #### [Annotations](../../jackson-annotations)
 
 * [#211](../../jackson-annotations/issues/211): Add `JsonFormat.Feature`s: READ_UNKNOWN_ENUM_VALUES_AS_NULL, READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE
+* [#214](../../jackson-annotations/issues/214): Add NOTICE file with copyright information
+* [#221](../../jackson-annotations/issues/221): Add `JsonFormat.Feature.READ_DATE_TIMESTAMPS_AS_NANOSECONDS`
 
 #### [Streaming](../../jackson-core)
 
