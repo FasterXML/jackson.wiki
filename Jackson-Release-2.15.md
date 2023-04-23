@@ -1,6 +1,4 @@
-[Jackson Version](Jackson-Releases) 2.15 is being developed as of March 2023.
-
-There is tentative goal of getting the first Release Candidate out by March 2023.
+[Jackson Version](Jackson-Releases) 2.15 is about to be released in April 2023.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about some of the active plans for changes and fixes to include.
 
