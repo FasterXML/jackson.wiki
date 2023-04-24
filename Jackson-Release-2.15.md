@@ -251,7 +251,7 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 
 #### [JAX-RS Providers](../../jackson-jaxrs-providers)
 
-* [#170](../../jackson-jaxrs-providers/170): Add `JaxRsFeature.READ_FULL_STREAM` to consume all content, on by default
+* [#170](../../jackson-jaxrs-providers/issues/170): Add `JaxRsFeature.READ_FULL_STREAM` to consume all content, on by default
 
 #### [Jakarts-RS Providers](../../jackson-jakarta-rs-providers)
 
