@@ -11,8 +11,6 @@ Branch is open (as of April 2023) and new patch releases are expected.
 
 * [2.15.1](Jackson-Release-2.15.1) (not yet released)
 
-No release yet
-
 ## Documentation
 
 ### Articles, Blog posts
@@ -248,3 +246,14 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 * [#646](../../jackson-module-kotlin/issues/646): Drop Kotlin 1.4 support from Kotlin module 2.15
 * [#647](../../jackson-module-kotlin/issues/647): Added deprecation to MissingKotlinParameterException
 * [#654](../../jackson-module-kotlin/issues/654): Change MKPE.parameter property to transient(fixes #572)
+
+### Changes, Providers
+
+#### [JAX-RS Providers](../../jackson-jaxrs-providers)
+
+* [#170](../../jackson-jaxrs-providers/170): Add `JaxRsFeature.READ_FULL_STREAM` to consume all content, on by default
+
+#### [Jakarts-RS Providers](../../jackson-jakarta-rs-providers)
+
+* [#16](../../jackson-jakarta-rs-providers/issues/16): Add `JakartaRsFeature.READ_FULL_STREAM` to consume all content, on by default
+
