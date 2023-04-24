@@ -4,7 +4,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open (as of January 2023) and new patch releases are expected.
+Branch is open (as of April 2023) and new patch releases are expected.
 
 ## Patches
 
