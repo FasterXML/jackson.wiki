@@ -13,3 +13,50 @@ No release yet
 ## Documentation
 
 ### Articles, Blog posts
+
+## Changes, compatibility
+
+### Compatibility: platform requirements
+
+#### JDK
+
+Same as [Jackson 2.15](Jackson-Release-2.15)
+
+## Changes, behavior
+
+-----
+
+## Major focus areas, features included
+
+-----
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+#### [Streaming](../../jackson-core)
+
+#### [Databind](../../jackson-databind)
+
+### Changes, data formats
+
+...
+
+### Changes, datatypes
+
+...
+
+### Changes, Other modules
+
+...
+
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+### Changes, Providers
+
+...
+
