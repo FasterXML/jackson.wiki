@@ -249,7 +249,8 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 
 #### [Scala](../../jackson-module-scala)
 
-(to be added)
+* [#622](../../jackson-module-scala/pull/622): Remove use of `ClassKey`
+* [#628](../../jackson-module-scala/issues/628): Cannot deserialize `None` values in a tuple
 
 ### Changes, Providers
 
