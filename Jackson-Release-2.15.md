@@ -92,8 +92,8 @@ Implementation of [jackson-core#863](../../jackson-core/issues/863) sets up uppe
 ### Processing limits
 
 * Implemented limits -- as explained earlier -- for
-    * Maximum Number and String token lengths (core#827, core#863)
-    * Maximum input nesting (core#943)
+    * Maximum Number and String token lengths ([core#827](../../jackson-core/issues/827), [core#863](../../jackson-core/issues/863))
+    * Maximum input nesting ([core#943](../../jackson-core/pull/943))
 
 ### Further number decoding performance optimizations
 
