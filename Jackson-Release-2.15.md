@@ -247,6 +247,10 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 * [#647](../../jackson-module-kotlin/issues/647): Added deprecation to MissingKotlinParameterException
 * [#654](../../jackson-module-kotlin/issues/654): Change MKPE.parameter property to transient(fixes #572)
 
+#### [Scala](../../jackson-module-scala)
+
+(to be added)
+
 ### Changes, Providers
 
 #### [JAX-RS Providers](../../jackson-jaxrs-providers)
