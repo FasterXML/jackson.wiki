@@ -76,9 +76,15 @@ Note that dataformat modules need to add support for enforcing the limits so cov
 
 #### Maximum String value length
 
-Implementation of [jackson-core#863](../../jackson-core/issues/863) sets up upper limit on maximum length of String values read from input. Default limit is:
+Implementation of [jackson-core#863](../../jackson-core/issues/863) sets upper limit on maximum length of String values read from input. Default limit is:
 
 * Maximum of 5_000_000 (5 million) input units (bytes/chars depending on input source)
+
+#### Maximum Input nesting depth
+
+Implementation of [jackson-core#943](../../jackson-core/pull/943) sets upper limit on maximum input nesting (Objects, Arrays) read from input. Default limit is:
+
+* 1000 levels
 
 ### Changes, behavior, other
 
