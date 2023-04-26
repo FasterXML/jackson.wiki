@@ -78,7 +78,7 @@ Note that dataformat modules need to add support for enforcing the limits so cov
 
 Implementation of [jackson-core#863](../../jackson-core/issues/863) sets up upper limit on maximum length of String values read from input. Default limit is:
 
-* Maximum of 1_000_000 (1 million) input units (bytes/chars depending on input source)
+* Maximum of 5_000_000 (5 million) input units (bytes/chars depending on input source)
 
 ### Changes, behavior, other
 
@@ -121,7 +121,7 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 * [#827](../../jackson-core/issues/827): Add numeric value size limits via `StreamReadConstraints` (fixes `sonatype-2022-6438`)
 * [#844](../../jackson-core/issues/844): Add SLSA provenance via build script
 * [#851](../../jackson-core/pull/851): Add `StreamReadFeature.USE_FAST_BIG_NUMBER_PARSER` to enable faster `BigDecimal`, `BigInteger` parsing
-* [#863](../../jackson-core/issues/863): Add `StreamReadConstraints` limit for longest textual value to allow (default: 1M)
+* [#863](../../jackson-core/issues/863): Add `StreamReadConstraints` limit for longest textual value to allow (default: 5M)
 * [#865](../../jackson-core/issues/865): Optimize parsing 19 digit longs
 * [#898](../../jackson-core/issues/898): Possible flaw in `TokenFilterContext#skipParentChecks()`
 * [#902](../../jackson-core/issues/902): Add `Object JsonParser.getNumberValueDeferred()` method to allow for deferred decoding in some cases
