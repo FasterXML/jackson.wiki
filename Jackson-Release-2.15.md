@@ -92,8 +92,8 @@ Implementation of [jackson-core#863](../../jackson-core/issues/863) sets up uppe
 ### Processing limits
 
 * Implemented limits -- as explained earlier -- for
-    * Maximum String and Number token lengths
-    * Maximum input nesting
+    * Maximum Number and String token lengths (core#827, core#863)
+    * Maximum input nesting (core#943)
 
 ### Further number decoding performance optimizations
 
@@ -126,6 +126,7 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 * [#898](../../jackson-core/issues/898): Possible flaw in `TokenFilterContext#skipParentChecks()`
 * [#902](../../jackson-core/issues/902): Add `Object JsonParser.getNumberValueDeferred()` method to allow for deferred decoding in some cases
 * [#921](../../jackson-core/issues/921): Add `JsonFactory.Feature.CHARSET_DETECTION` to disable charset detection 
+* [#943](../../jackson-core/pull/943): Add `StreamReadConstraints.maxNestingDepth()` to constraint max nesting depth (default: 1000)
 * [#948](../../jackson-core/issues/948): Use `StreamConstraintsException` in name canonicalizers
 * [#968](../../jackson-core/issues/968): Prevent inefficient internal conversion from `BigDecimal` to `BigInteger` wrt ultra-large scale
 * [#984](../../jackson-core/issues/984): Add `JsonGenerator.copyCurrentEventExact` as alternative to `copyCurrentEvent()`
