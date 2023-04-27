@@ -8,3 +8,10 @@ Following fixes will be included in this patch release.
 
 * [#999](../../jackson-core/issues/999): Gradle metadata for `jackson-core` `2.15.0` adds dependency on  `ch.randelshofer:fastdoubleparser`
 
+#### [Databind](../../jackson-databind)
+
+### Changes, Other modules
+
+#### Afterburner
+
+* [#204](../../jackson-modules-base/issues/204): Gradle metadata for `jackson-core` `2.15.0` adds dependency on shaded `org.ow2.asm:asm`
