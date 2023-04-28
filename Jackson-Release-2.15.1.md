@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#999](../../jackson-core/issues/999): Gradle metadata for `jackson-core` `2.15.0` adds dependency on  `ch.randelshofer:fastdoubleparser`
+* [#999](../../jackson-core/pull/1003): Add FastDoubleParser section to `NOTICE`
 
 #### [Databind](../../jackson-databind)
 
