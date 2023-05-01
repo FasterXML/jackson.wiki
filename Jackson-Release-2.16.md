@@ -51,6 +51,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 #### Guava
 
 * [#90](../../jackson-datatypes-collections/issues/90): Cache Serialization serializes empty contents
+* [#113](../../jackson-datatypes-collections/issues/113): Update default Guava dependency for Jackson 2.16 from Guava 23.x to 25.x
 
 ### Changes, Other modules
 
