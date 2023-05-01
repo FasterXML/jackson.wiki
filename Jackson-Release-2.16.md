@@ -48,7 +48,9 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 
 ### Changes, datatypes
 
-...
+#### Guava
+
+* [#90](../../jackson-datatypes-collections/issues/90): Cache Serialization serializes empty contents
 
 ### Changes, Other modules
 
