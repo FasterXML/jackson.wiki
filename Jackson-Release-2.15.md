@@ -169,7 +169,7 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 * [#3771](../../jackson-databind/issues/3771): Classloader leak: DEFAULT_ANNOTATION_INTROSPECTOR holds annotation reference
 * [#3791](../../jackson-databind/pull/3791): Flush readonly map together with shared on `SerializerCache.flush()`
 * [#3796](../../jackson-databind/issues/3796): Enum Deserialisation Failing with Polymorphic type validator
-* [#3809](../../jackson-databind/issues/3809): Add Stream-friendly alternative to `ObjectNode.fields()`: `Set<Map.Entry<String, JsonNode>> properties()`
+* [#3809](../../jackson-databind/issues/3809): Add Stream-friendly alternative to `JsonNode.fields()`: `Set<Map.Entry<String, JsonNode>> properties()`
 * [#3814](../../jackson-databind/issues/3814): Enhance `StdNodeBasedDeserializer` to support `readerForUpdating`
 * [#3816](../../jackson-databind/issues/3816): `TokenBuffer`does not implement `writeString(Reader reader, int len)`
 * [#3819](../../jackson-databind/pull/3819): Add convenience method `SimpleBeanPropertyFilter.filterOutAll()` as symmetric counterpart of `serializeAll()`
