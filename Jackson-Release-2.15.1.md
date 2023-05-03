@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#3894](../../jackson-databind/issues/3894): Only avoid Records fields detection for deserialization
+* [#3913](../../jackson-databind/issues/3913): Issue with deserialization when there are unexpected properties (due to null `StreamReadConstraints`)
 
 ### Changes, Other modules
 
