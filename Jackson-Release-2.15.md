@@ -237,6 +237,10 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 
 * [#190](../../jackson-modules-base/issues/190): Filter annotated by JsonInclude.Include.CUSTOM does not get called if the field is null with Afterburner/Blackbird module registered 
 
+#### [JSON Schema](../../jackson-module-jsonSchema/)
+
+* [#151](../../jackson-module-jsonSchema/pull/151): Support jakarta EE 9: split into 2 modules, old `jackson-module-jsonSchema` and new `jackson-module-jsonSchema-jakarta`
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
