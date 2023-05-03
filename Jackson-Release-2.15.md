@@ -18,6 +18,16 @@ Branch is open (as of April 2023) and new patch releases are expected.
 * [Jackson 2.15 floating-point read performance improvements](https://cowtowncoder.medium.com/jackson-2-15-yet-faster-floating-point-reads-fd6d5a0b769a)
 * [Jackson 2.15 floating-point write performance improvements](https://medium.com/@cowtowncoder/jackson-2-15-faster-floating-point-writes-too-19958e310185)
 
+## New Modules
+
+### Hibernate 6
+
+[Hibernate](../../jackson-datatype-hibernate) repo now provides `jackson-datatype-hibernate6` to work with Hibernate 6: it requires JDK 11.
+
+### Jakarta-variant of JSON-Schema
+
+[JSON Schema](../../jackson-module-jsonSchema/) module now provides both JAXB API-based "old" `jackson-module-jsonSchema` and new `jackson-module-jsonSchema-jakarta` (Jakarta API) modules.
+
 ## Changes, compatibility
 
 ### Compatibility: platform requirements
