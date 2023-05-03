@@ -11,6 +11,8 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#3894](../../jackson-databind/issues/3894): Only avoid Records fields detection for deserialization
+
 ### Changes, Other modules
 
 #### Afterburner
