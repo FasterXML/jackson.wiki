@@ -78,7 +78,6 @@ The new `jackson-jakarta-rs-providers` requires JDK 11 to build (due to Jetty te
 * As reported in [databind#3510](../../jackson-databind/issues/3510) earlier "accidental" support for deserializing `javax.mail.internet.InternetAddress` no longer exists (likely removed from 2.12.0 already) due to security improvements. Since this type is nore part of Core JDK, support would need to be added as a Module (cannot add new library dependencies in `jackson-databind`)
     * No module currently exists: users will need to, for now, provide a custom deserializer to deserialize this type.
 
-
 ## New Modules
 
 ### TOML Dataformat Module
