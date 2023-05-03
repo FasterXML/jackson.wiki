@@ -220,16 +220,21 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 
 * [#158](../../jackson-datatype-hibernate/issues/158): Add `jackson-datatype-hibernate6` for Hibernate 6
 
-#### [JSONP/JSR-353](../../jackson-datatypes-misc)
-
-* [#31](../../jackson-datatypes-misc/pull/31): Fix issue with `BigInteger` handling
-* [#35](../../jackson-datatypes-misc/issues/35): Update `org.json` dependency from `20190722` to `20230227`
-
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#259](../../jackson-modules-java8/issues/259): Wrong module auto-registered when using JPMS
 * [#266](../../jackson-modules-java8/pull/266): Optimize `InstantDeserializer` method `replaceZeroOffsetAsZIfNecessary()`
 * [#267](../../jackson-modules-java8/pull/267): Normalize zone id during ZonedDateTime deserialization
+
+#### [JSONP/JSR-353](../../jackson-datatypes-misc)
+
+* [#31](../../jackson-datatypes-misc/pull/31): Fix issue with `BigInteger` handling
+* [#34](../../jackson-datatypes-misc/pull/34): Upgrade `jakarta.json-api` dependency to 2.1.1 (from 2.0.0)
+
+#### [org.json](../../jackson-datatypes-misc)
+
+* [#35](../../jackson-datatypes-misc/issues/35): Update `org.json` dependency from `20190722` to `20230227`
+
 
 ### Changes, Other modules
 
