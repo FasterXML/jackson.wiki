@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 * [#967](../../jackson-core/issues/967): Address performance issue with `BigDecimalParser`
 * [#990](../../jackson-core/pull/990): Backport removal of BigDecimal to BigInt conversion
 * [#1004](../../jackson-core/pull/1004): FastDoubleParser license
+* [#1012](../../jackson-core/pull/1012): Got `NegativeArraySizeException` when calling `writeValueAsString()`
 
 #### [Databind](../../jackson-databind)
 
