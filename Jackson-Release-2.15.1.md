@@ -15,6 +15,12 @@ Following fixes will be included in this patch release.
 * [#3913](../../jackson-databind/issues/3913): Issue with deserialization when there are unexpected properties (due to null `StreamReadConstraints`)
 * [#3914](../../jackson-databind/issues/3914): Fix TypeId serialization for `JsonTypeInfo.Id.DEDUCTION`, native type ids
 
+### Changes, data formats
+
+#### YAML
+
+* [#404](../../jackson-dataformats-text/issues/404): Cannot serialize YAML with Deduction-Based Polymorphism
+
 ### Changes, Other modules
 
 #### Afterburner
