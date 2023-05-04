@@ -13,6 +13,7 @@ Following fixes will be included in this patch release.
 
 * [#3894](../../jackson-databind/issues/3894): Only avoid Records fields detection for deserialization
 * [#3895](../../jackson-databind/issues/3895): 2.15.0 breaking behaviour change for records and Getter Visibility
+* [#3897](../../jackson-databind/issues/3897): 2.15.0 breaks deserialization when POJO/Record only has a single field and is marked `Access.WRITE_ONLY`
 * [#3913](../../jackson-databind/issues/3913): Issue with deserialization when there are unexpected properties (due to null `StreamReadConstraints`)
 * [#3914](../../jackson-databind/issues/3914): Fix TypeId serialization for `JsonTypeInfo.Id.DEDUCTION`, native type ids
 
