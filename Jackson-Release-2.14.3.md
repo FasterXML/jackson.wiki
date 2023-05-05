@@ -51,3 +51,4 @@ Following fixes are included in this patch release.
 #### [Jackson-jr](../../jackson-jr)
 
 * [#102](../../jackson-jr/issues/102): Missing module-info dependency from `jackson-jr-annotation-support`
+* [#103](../../jackson-jr/issues/103): Some artifacts missing `NOTICE`, `LICENSE` files
