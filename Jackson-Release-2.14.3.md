@@ -36,8 +36,8 @@ Following fixes are included in this patch release.
 
 #### Guava
 
-* [#104](../../jackson-datatypes-collections/issues/104): `ArrayListMultimapDeserializer` does not support multimaps inside another object as a property
 * [#92](../../jackson-datatypes-collections/issues/92): `@JsonDeserialize.contentConverter` does not work for non-builtin collections
+* [#104](../../jackson-datatypes-collections/issues/104): `ArrayListMultimapDeserializer` does not support multimaps inside another object as a property
 
 ### Changes, Other modules
 
