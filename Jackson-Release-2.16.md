@@ -39,6 +39,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 #### [Streaming](../../jackson-core)
 
 * [#1007](../../jackson-core/issues/1007): Improve error message for `StreamReadConstraints` violations
+* [#1015](../../jackson-core/issues/1015): `JsonFactory` implementations should respect `CANONICALIZE_FIELD_NAMES`
 
 #### [Databind](../../jackson-databind)
 
