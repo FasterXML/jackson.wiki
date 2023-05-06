@@ -40,8 +40,7 @@ Same as [Jackson 2.14](Jackson-Release-2.14)
 
 Jackson 2.15 no longer supports Kotlin 1.4 -- supported versions are 1.5 - 1.8
 
-Alsom, Jackson 2.15 has a regression regarding the serialization result of `getter-like` functions starting with `is`.
-For example, a function defined as `fun isValid(): Boolean`, which was previously output with the name `valid`, is now output with the name `isValid`.
+jackson-module-kotlin changes the serialization result of getter-like functions starting with 'is'. For example, a function defined as `fun isValid(): Boolean`, which was previously output with the name valid, is now output with the name `isValid` (https://github.com/FasterXML/jackson-module-kotlin/issues/670).
 
 ### Compatibility: transitive dependencies
 
