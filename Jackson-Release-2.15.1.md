@@ -27,4 +27,4 @@ Following fixes will be included in this patch release.
 
 #### Afterburner
 
-* [#204](../../jackson-modules-base/issues/204): Gradle metadata for `jackson-core` `2.15.0` adds dependency on shaded `org.ow2.asm:asm`
+* [#204](../../jackson-modules-base/issues/204): Gradle metadata for `jackson-module-afterburner` and `jackson-module-mrbean` `2.15.0` adds dependency on shaded `org.ow2.asm:asm`
