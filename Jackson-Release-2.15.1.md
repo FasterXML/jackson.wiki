@@ -8,6 +8,7 @@ Following fixes will be included in this patch release.
 
 * [#999](../../jackson-core/issues/999): Gradle metadata for `jackson-core` `2.15.0` adds dependency on  `ch.randelshofer:fastdoubleparser`
 * [#1003](../../jackson-core/pull/1003): Add FastDoubleParser section to `NOTICE`
+* [#1014](../../jackson-core/pull/1014): Increase default max allowed String value length from 5 megs to 20 megs
 
 #### [Databind](../../jackson-databind)
 
