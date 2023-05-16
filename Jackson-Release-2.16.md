@@ -36,6 +36,8 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 
 #### [Annotations](../../jackson-annotations)
 
+* [#223](../../jackson-annotations/pull/223): Add new `OptBoolean` valued property in `@JsonTypeInfo` to allow per-type configuration of strict type id handling
+
 #### [Streaming](../../jackson-core)
 
 * [#1007](../../jackson-core/issues/1007): Improve error message for `StreamReadConstraints` violations
