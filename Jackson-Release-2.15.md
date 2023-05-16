@@ -5,11 +5,12 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open (as of April 2023) and new patch releases are expected.
+Branch is open (as of May 2023) and new patch releases are expected.
 
 ## Patches
 
-* [2.15.1](Jackson-Release-2.15.1) (not yet released)
+* [2.15.1](Jackson-Release-2.15.1) (2023-05-16)
+* [2.15.2](Jackson-Release-2.15.2) (not yet released)
 
 ## Documentation
 
