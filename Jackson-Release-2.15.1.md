@@ -1,6 +1,6 @@
 Patch version of [2.15](Jackson-Release-2.15), released on May 16, 2023.
 
-Following fixes will be included in this patch release.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
