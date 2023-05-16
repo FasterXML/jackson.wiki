@@ -13,6 +13,7 @@ Following fixes are included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#3882](../../jackson-databind/issues/3882): Error in creating nested `ArrayNode`s with `JsonNode.withArray()`
 * [#3894](../../jackson-databind/issues/3894): Only avoid Records fields detection for deserialization
 * [#3895](../../jackson-databind/issues/3895): 2.15.0 breaking behaviour change for records and Getter Visibility
 * [#3897](../../jackson-databind/issues/3897): 2.15.0 breaks deserialization when POJO/Record only has a single field and is marked `Access.WRITE_ONLY`
