@@ -6,6 +6,8 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#1027](../../jackson-core/issues/1027): Extra module-info.class in 2.15.1
+
 #### [Databind](../../jackson-databind)
 
 ### Changes, data formats
