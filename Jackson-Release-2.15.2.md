@@ -8,6 +8,7 @@ Following fixes will be included in this patch release.
 
 * [#1027](../../jackson-core/issues/1027): Extra module-info.class in 2.15.1
 * [#1028](../../jackson-core/issues/1028): Wrong checksums in `module.json` (2.15.0, 2.15.1)
+* [#1032](../../jackson-core/issues/1032): `LICENSE` misssing from 2.15.1 jar
 
 #### [Databind](../../jackson-databind)
 
