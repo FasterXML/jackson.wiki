@@ -12,6 +12,8 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#3938](../../jackson-databind/issues/3938): Record setter not included from interface (2.15 regression)
+
 ### Changes, data formats
 
 #### Avro
