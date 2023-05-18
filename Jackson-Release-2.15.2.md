@@ -7,3 +7,9 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+### Changes, data formats
+
+#### Avro
+
+* [#379](../../jackson-dataformats-binary/issues/379): `logback-test.xml` in wrong place (avro/src/main/resources)
