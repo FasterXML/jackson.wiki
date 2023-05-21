@@ -22,6 +22,11 @@ Following fixes will be included in this patch release.
 
 ### Changes, Other modules
 
+#### Afterburner
+
+* `Asm` dependency updated to 9.5 (from 9.4)
+
 #### Mr Bean
 
 * [#207](../../jackson-modules-base/issues/207): Mr Bean exposing `Asm` as Maven dependency despite shading
+* `Asm` dependency updated to 9.5 (from 9.4)
