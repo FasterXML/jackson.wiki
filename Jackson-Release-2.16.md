@@ -14,6 +14,10 @@ No release yet
 
 ### Articles, Blog posts
 
+## New Modules
+
+* Guice 7 module ("Jakarta" variant)
+
 ## Changes, compatibility
 
 ### Compatibility: platform requirements
@@ -64,7 +68,9 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 
 ### Changes, Other modules
 
-...
+#### Guice
+
+* [#209](../../jackson-modules-base/pull/209): Add guice7 (`jakarta.inject`) module
 
 ### Changes, JVM Languages
 
