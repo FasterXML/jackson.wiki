@@ -49,6 +49,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 * [#1007](../../jackson-core/issues/1007): Improve error message for `StreamReadConstraints` violations
 * [#1015](../../jackson-core/issues/1015): `JsonFactory` implementations should respect `CANONICALIZE_FIELD_NAMES`
 * [#1035](../../jackson-core/issues/1035): Root cause for failing test for `testMangledIntsBytes()` in `ParserErrorHandlingTest`
+* [#1036](../../jackson-core/pull/1036): Allow all array elements in `JsonPointerBasedFilter`
 
 #### [Databind](../../jackson-databind)
 
