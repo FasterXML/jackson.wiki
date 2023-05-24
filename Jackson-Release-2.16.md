@@ -53,6 +53,9 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 
 #### [Databind](../../jackson-databind)
 
+* [#3928](../../jackson-databind/issues/3928): `@JsonProperty` on constructor parameter changes default field serialization order
+* [#3950](../../jackson-databind/issues/3950): Create new `JavaType` subtype `IterationType` (extending `SimpleType`)
+
 ### Changes, data formats
 
 #### [XML](../../jackson-dataformat-xml)
