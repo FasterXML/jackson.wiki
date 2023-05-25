@@ -63,6 +63,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 * [#148](../../jackson-dataformat/issues/148): `@JacksonXmlElementWrapper` not respected when serializing `Iterator`s / `Iterable`s
 * [#302](../../jackson-dataformat/issues/302): Unable to serialize top-level Java8 Stream
 * [#329](../../jackson-dataformat/issues/329): `@JacksonXmlElementWrapper` ignored on `Stream`
+* [#599](../../jackson-dataformat/pull/599): Use `IterationType` in `TypeUtil`
 
 ### Changes, datatypes
 
