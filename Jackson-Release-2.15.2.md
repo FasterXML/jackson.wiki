@@ -1,6 +1,6 @@
-atch version of [2.15](Jackson-Release-2.15), under development.
+Patch version of [2.15](Jackson-Release-2.15), released on May 30th, 2023.
 
-Following fixes will be included in this patch release.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
