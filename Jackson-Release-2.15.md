@@ -10,7 +10,8 @@ Branch is open (as of May 2023) and new patch releases are expected.
 ## Patches
 
 * [2.15.1](Jackson-Release-2.15.1) (2023-05-16)
-* [2.15.2](Jackson-Release-2.15.2) (not yet released)
+* [2.15.2](Jackson-Release-2.15.2) (2023-05-30)
+* [2.15.3](Jackson-Release-2.15.3) (not yet released)
 
 ## Documentation
 
