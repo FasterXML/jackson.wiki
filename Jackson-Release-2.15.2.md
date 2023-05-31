@@ -21,6 +21,12 @@ Following fixes are included in this patch release.
 
 * [#379](../../jackson-dataformats-binary/issues/379): `logback-test.xml` in wrong place (avro/src/main/resources)
 
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#675](../../jackson-module-kotlin/issues/675): Modified to use Converter in Sequence serialization. This change allows serialization-related annotations, such as `JsonSerialize(contentUsing = ...)`, to work on `Sequence`. Also fixes [#674](../jackson-module-kotlin/issues/674).
+
 ### Changes, Other modules
 
 #### Afterburner
