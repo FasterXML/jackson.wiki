@@ -57,6 +57,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 * [#1035](../../jackson-core/issues/1035): Root cause for failing test for `testMangledIntsBytes()` in `ParserErrorHandlingTest`
 * [#1036](../../jackson-core/pull/1036): Allow all array elements in `JsonPointerBasedFilter`
 * [#1039](../../jackson-core/issues/1039): Indicate explicitly blocked sources as "REDACTED" instead of "UNKNOWN" in `JsonLocation`
+* [#1041](../../jackson-core/issues/1041): Start using AssertJ in unit tests
 
 #### [Databind](../../jackson-databind)
 
