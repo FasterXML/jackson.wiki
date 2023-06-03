@@ -32,8 +32,9 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 
 ### Streaming (`jackson-core`)
 
-* Default setting for `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` (aka `JsonParser.Feature.INCLUDE_SOURCE_IN_LOCATION`) changed to `false` for improved defaults wrt security (less information leakage by default)
-    * See [jackson-core#991](../../jackson-core/issues/991) for details
+* Default setting for `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` (aka `JsonParser.Feature.INCLUDE_SOURCE_IN_LOCATION`) changed to `false` for improved defaults wrt security (less information leakage by default).
+    * See [jackson-core#991](../../jackson-core/issues/991) for details.
+    * Message for non-included source now "REDACTED" (instead of "UNKNOWN"), see [jackson-core#1039](../../jackson-core/issues/1039) for details.
 
 -----
 
