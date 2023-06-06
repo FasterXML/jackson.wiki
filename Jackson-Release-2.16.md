@@ -62,6 +62,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 
 #### [Databind](../../jackson-databind)
 
+* [#3877](../../jackson-databind/issues/3877): Add new `OptBoolean` valued property in `@JsonTypeInfo`, handling, to allow per-polymorphic type loose Type Id handling
 * [#3924](../../jackson-databind/issues/3924): Incorrect target type when disabling coercion, trying to deserialize String from Array/Object
 * [#3928](../../jackson-databind/issues/3928): `@JsonProperty` on constructor parameter changes default field serialization order
 * [#3950](../../jackson-databind/issues/3950): Create new `JavaType` subtype `IterationType` (extending `SimpleType`)
