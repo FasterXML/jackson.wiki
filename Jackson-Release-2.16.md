@@ -85,6 +85,10 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 * [#116](../../jackson-datatypes-collections/pull/116): Suppport simple deserialization of `Cache`
 * [#117](../../jackson-datatypes-collections/issues/117): `ImmutableRangeSet` fails to deserialize without explicit deserializer
 
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#140](../../jackson-datatype-hibernate/issues/140): `HibernateModule.REPLACE_PERSISTENT_COLLECTIONS` not working when `FetchType.EAGER`
+
 ### Changes, Other modules
 
 #### Guice
