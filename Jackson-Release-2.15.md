@@ -74,7 +74,10 @@ Default/baseline Guava dependency now `23.6.1-jre` (was `21.0` in 2.14), but mod
 
 #### General
 
-2.15 adds maximum token limits for different tokens as described below. All limits are:
+2.15 adds maximum processing limits for certain aspects of parsing as described below.
+Issues were included under umbrella issue [#637](../../jackson-core/issues/637).
+
+Implemented limits are:
 
 * Expressed in input units -- `byte`s or `char`s -- depending on input source
 * Defined as longest allowed length, but not necessarily imposed at 100% accuracy: that is, if maximum allowed length is specified as 1000 units, something with length of, say 1003 may not cause exception (but 1500 would)
