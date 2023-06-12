@@ -126,6 +126,17 @@ Use of [FastDoubleParser](https://github.com/wrandelshofer/FastDoubleParser) lib
 * [#2667](../../jackson-databind/issues/2667): Add `@EnumNaming`, `EnumNamingStrategy` to allow use of naming strategies for Enums
 * [#2968](../../jackson-databind/issues/2968): Deserialization of `@JsonTypeInfo` annotated type fails with missing type id even for explicit concrete subtypes
 
+## Major focus areas planned -- but postponed due to lack of time
+
+### Rewrite Creator Detection wrt Property Discovery
+
+Postponed already since at least 2.13, needs to become priority for 2.16
+
+### Some other processing limits
+
+* Writer-side max-nesting was planned, did not make it
+* Maximum input (input doc) size also planned but not included
+
 -----
 
 ## Full Change list
