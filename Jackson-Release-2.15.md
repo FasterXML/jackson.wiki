@@ -82,7 +82,7 @@ Default/baseline Guava dependency now `23.6.1-jre` (was `21.0` in 2.14), but mod
 
 #### Maximum number token lengths
 
-Implementation of [jackson-core#827](../../jackson-core/issues/827) sets up upper limit on maximum length of numeric tokens read from input.
+Implementation of [jackson-core#815](../../jackson-core/issues/815) sets up upper limit on maximum length of numeric tokens read from input.
 Default limit is:
 
 * Maximum 1000 for both integral and floating-point numbers.
@@ -114,7 +114,7 @@ Implementation of [jackson-core#943](../../jackson-core/pull/943) sets upper lim
 ### Processing limits
 
 * Implemented limits -- as explained earlier -- for
-    * Maximum Number and String token lengths ([core#827](../../jackson-core/issues/827), [core#863](../../jackson-core/issues/863))
+    * Maximum Number and String token lengths ([core#815](../../jackson-core/issues/815), [core#863](../../jackson-core/issues/863))
     * Maximum input nesting ([core#943](../../jackson-core/pull/943))
 
 ### Further number decoding performance optimizations
@@ -151,7 +151,7 @@ Postponed already since at least 2.13, needs to become priority for 2.16
 
 #### [Streaming](../../jackson-core)
 
-* [#827](../../jackson-core/issues/827): Add numeric value size limits via `StreamReadConstraints` (fixes `sonatype-2022-6438`)
+* [#815](../../jackson-core/issues/815): Add numeric value size limits via `StreamReadConstraints` (fixes `sonatype-2022-6438`)
 * [#844](../../jackson-core/issues/844): Add SLSA provenance via build script
 * [#851](../../jackson-core/pull/851): Add `StreamReadFeature.USE_FAST_BIG_NUMBER_PARSER` to enable faster `BigDecimal`, `BigInteger` parsing
 * [#863](../../jackson-core/issues/863): Add `StreamReadConstraints` limit for longest textual value to allow (default: 5M)
