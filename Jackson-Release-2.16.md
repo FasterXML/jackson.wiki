@@ -59,6 +59,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 * [#1036](../../jackson-core/pull/1036): Allow all array elements in `JsonPointerBasedFilter`
 * [#1039](../../jackson-core/issues/1039): Indicate explicitly blocked sources as "REDACTED" instead of "UNKNOWN" in `JsonLocation`
 * [#1041](../../jackson-core/issues/1041): Start using AssertJ in unit tests
+* [#1042](../../jackson-core/pull/1042): Allow configuring spaces before and/or after the colon in `DefaultPrettyPrinter`
 
 #### [Databind](../../jackson-databind)
 
