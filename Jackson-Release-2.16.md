@@ -63,6 +63,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 
 #### [Databind](../../jackson-databind)
 
+* [#2787](../../jackson-databind/issues/2787): Mix-ins do not work for `Enum`s
 * [#3838](../../jackson-databind/issues/3838):  Difference in the handling of `ObjectId-property` in `JsonIdentityInfo` depending on the deserialization route
 * [#3877](../../jackson-databind/issues/3877): Add new `OptBoolean` valued property in `@JsonTypeInfo`, handling, to allow per-polymorphic type loose Type Id handling
 * [#3924](../../jackson-databind/issues/3924): Incorrect target type when disabling coercion, trying to deserialize String from Array/Object
