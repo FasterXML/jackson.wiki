@@ -35,6 +35,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 * Default setting for `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` (aka `JsonParser.Feature.INCLUDE_SOURCE_IN_LOCATION`) changed to `false` for improved defaults wrt security (less information leakage by default).
     * See [jackson-core#991](../../jackson-core/issues/991) for details.
     * Message for non-included source now "REDACTED" (instead of "UNKNOWN"), see [jackson-core#1039](../../jackson-core/issues/1039) for details.
+* Behavior of `Version` (accessible by `JsonFactory.version()` and similar accessors in `JsonParser`, `JsonGenerator` etc) comparsion (`Version.compareTo()`) changed to consider Snapshot version, if any, 
 
 -----
 
@@ -60,6 +61,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 * [#1039](../../jackson-core/issues/1039): Indicate explicitly blocked sources as "REDACTED" instead of "UNKNOWN" in `JsonLocation`
 * [#1041](../../jackson-core/issues/1041): Start using AssertJ in unit tests
 * [#1042](../../jackson-core/pull/1042): Allow configuring spaces before and/or after the colon in `DefaultPrettyPrinter`
+* [#1050](../../jackson-core/issues/1050): Compare `_snapshotInfo` in `Version`
 
 #### [Databind](../../jackson-databind)
 
