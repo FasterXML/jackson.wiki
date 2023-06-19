@@ -84,6 +84,10 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 
 ### Changes, datatypes
 
+#### [Java 8 date/time](../../jackson-modules-java8/datetime)
+
+* [#272](../../jackson-modules-java8/issues/272): `JsonFormat.Feature.WRITE_DATE_TIMESTAMPS_AS_NANOSECONDS` not respected when deserialising `Instant`s
+
 #### Guava
 
 * [#90](../../jackson-datatypes-collections/issues/90): Cache Serialization serializes empty contents
