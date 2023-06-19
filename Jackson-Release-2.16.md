@@ -72,6 +72,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 * [#3928](../../jackson-databind/issues/3928): `@JsonProperty` on constructor parameter changes default field serialization order
 * [#3950](../../jackson-databind/issues/3950): Create new `JavaType` subtype `IterationType` (extending `SimpleType`)
 * [#3953](../../jackson-databind/pull/3953): Use `JsonTypeInfo.Value` for annotation handling
+* [#3965](../../jackson-databind/issues/3965):  Add `JsonNodeFeature.WRITE_PROPERTIES_SORTED` for sorting `ObjectNode` properties on serialization
 
 ### Changes, data formats
 
