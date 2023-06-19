@@ -10,3 +10,8 @@ Following fixes will be included in this patch release.
 
 * [#3968](../../jackson-databind/issues/3968): Records with additional constructors failed to deserialize
 
+### Changes, dataformats
+
+#### Smile
+
+* [#384](../../jackson-dataformats-binary/issues/384): `Smile` decoding issue with `NonBlockingByteArrayParser`, concurrency
