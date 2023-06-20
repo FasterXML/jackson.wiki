@@ -62,6 +62,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 * [#1041](../../jackson-core/issues/1041): Start using AssertJ in unit tests
 * [#1042](../../jackson-core/pull/1042): Allow configuring spaces before and/or after the colon in `DefaultPrettyPrinter`
 * [#1050](../../jackson-core/issues/1050): Compare `_snapshotInfo` in `Version`
+* [#1051](../../jackson-core/pull/1051): Add `JsonGeneratorDecorator` to allow decorating `JsonGenerator`s
 
 #### [Databind](../../jackson-databind)
 
