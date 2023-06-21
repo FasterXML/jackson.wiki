@@ -103,6 +103,10 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 
 ### Changes, Other modules
 
+#### Blackbird
+
+* [#181](../../jackson-modules-base/pull/181): BlackBird proxy object error in Java 17
+
 #### Guice
 
 * [#209](../../jackson-modules-base/pull/209): Add guice7 (`jakarta.inject`) module
