@@ -74,8 +74,8 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 * [#3950](../../jackson-databind/issues/3950): Create new `JavaType` subtype `IterationType` (extending `SimpleType`)
 * [#3953](../../jackson-databind/pull/3953): Use `JsonTypeInfo.Value` for annotation handling
 * [#3965](../../jackson-databind/issues/3965): Add `JsonNodeFeature.WRITE_PROPERTIES_SORTED` for sorting `ObjectNode` properties on serialization
-* [#4009](../../jackson-databind/pull/4009): Optimize `ObjectNode` findValue(s) and findParent(s) fast paths
-https://github.com/FasterXML/jackson-databind/issues/4011
+* [#4008](../../jackson-databind/pull/4008): Optimize `ObjectNode` findValue(s) and findParent(s) fast paths
+* [#4009](../../jackson-databind/issues/4009): Locale "" is deserialised as `null` if `ACCEPT_EMPTY_STRING_AS_NULL_OBJECT` is enabled
 * [#4011](../../jackson-databind/issues/4011): Add guardrail setting for `TypeParser` handling of type parameters
 
 ### Changes, data formats
