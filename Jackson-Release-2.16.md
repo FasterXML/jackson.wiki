@@ -37,6 +37,10 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
     * Message for non-included source now "REDACTED" (instead of "UNKNOWN"), see [jackson-core#1039](../../jackson-core/issues/1039) for details.
 * Behavior of `Version` (accessible by `JsonFactory.version()` and similar accessors in `JsonParser`, `JsonGenerator` etc) comparsion (`Version.compareTo()`) changed to consider Snapshot version, if any, 
 
+### Databind
+
+* `java.util.Locale` coercion from empty String will now result in `Locale.ROOT` (and not `null`) even if `DeserializationFeature.ACCEPT_EMPTY_STRING_AS_NULL_OBJECT` is enabled (see [databind#4009](../../jackson-databind/issues/4009))
+
 -----
 
 ## Major focus areas, features included
