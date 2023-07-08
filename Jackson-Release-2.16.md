@@ -65,6 +65,7 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 * [#1039](../../jackson-core/issues/1039): Indicate explicitly blocked sources as "REDACTED" instead of "UNKNOWN" in `JsonLocation`
 * [#1041](../../jackson-core/issues/1041): Start using AssertJ in unit tests
 * [#1042](../../jackson-core/pull/1042): Allow configuring spaces before and/or after the colon in `DefaultPrettyPrinter`
+* [#1048](../../jackson-core/issues/1048): Add configurable processing limits for JSON generator (`StreamWriteConstraints`)
 * [#1050](../../jackson-core/issues/1050): Compare `_snapshotInfo` in `Version`
 * [#1051](../../jackson-core/pull/1051): Add `JsonGeneratorDecorator` to allow decorating `JsonGenerator`s
 
