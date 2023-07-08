@@ -41,9 +41,36 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 
 * `java.util.Locale` coercion from empty String will now result in `Locale.ROOT` (and not `null`) even if `DeserializationFeature.ACCEPT_EMPTY_STRING_AS_NULL_OBJECT` is enabled (see [databind#4009](../../jackson-databind/issues/4009))
 
+### Processing Limits (for jackson-core, format modules)
+
+#### General
+
+2.16 adds maximum processing limits for certain aspects of content generation (writing, serialization) as described below.
+Addition of the general feature (and one of limits) was included under [jackson-core#1048](../../jackson-core/issues/1048).
+
+Implemented limits are:
+
+* Expressed in input units -- `byte`s or `char`s -- depending on input source
+* Defined as longest allowed length, but not necessarily imposed at 100% accuracy: that is, if maximum allowed length is specified as 1000 units, something with length of, say 1003 may not cause exception (but 1500 would)
+* Defined in new `StreamWriteConstraints` class, configurable on per-`JsonFactory` basis
+
+#### Maximum Output nesting depth
+
+Implementation of [jackson-core#1055](../../jackson-core/pull/1055) sets upper limit on maximum output nesting (Objects, Arrays) when generating output (writing JSON etc). Default limit is:
+
+* 1000 levels
+
 -----
 
 ## Major focus areas, features included
+
+### Improved/Extended Processing Limits
+
+See above wrt Changes in Behavior
+
+### Canonical JSON Output
+
+### Rewrite of Property Introspection (internal)
 
 -----
 
