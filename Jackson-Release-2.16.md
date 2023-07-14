@@ -37,6 +37,8 @@ Same as [Jackson 2.15](Jackson-Release-2.15)
 
 that is, support for `1.5` was dropped and support for `1.9` now verified.
 
+jackson-module-kotlin removes MissingKotlinParameterException and replaces it with MismatchedInputException, which was its parent class([KOTLIN#617](https://github.com/FasterXML/jackson-module-kotlin/issues/617)).
+
 ## Changes, behavior
 
 ### Streaming (`jackson-core`)
