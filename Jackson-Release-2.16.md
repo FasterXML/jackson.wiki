@@ -28,6 +28,15 @@ No release yet
 
 Same as [Jackson 2.15](Jackson-Release-2.15)
 
+#### Kotlin
+
+`kotlin-core` versions supported changed, as follows (see [module-kotlin#684](../../jackson-module-kotlin/pull/684) for details)
+
+* Jackson 2.15.x: Kotlin-core 1.5 - 1.8
+* Jackson 2.16.x: Kotlin-core 1.6 - 1.9
+
+that is, support for `1.5` was dropped and support for `1.9` now verified.
+
 ## Changes, behavior
 
 ### Streaming (`jackson-core`)
