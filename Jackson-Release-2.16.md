@@ -121,8 +121,9 @@ See above wrt Changes in Behavior
 * [#4009](../../jackson-databind/issues/4009): Locale "" is deserialised as `null` if `ACCEPT_EMPTY_STRING_AS_NULL_OBJECT` is enabled
 * [#4011](../../jackson-databind/issues/4011): Add guardrail setting for `TypeParser` handling of type parameters
 * [#4036](../../jackson-databind/pull/4036): Use `@JsonProperty` for Enum values also when `READ_ENUMS_USING_TO_STRING` enabled
-* [#4041](../../jackson-databind/pull/4041): Actually cache EnumValues#internalMap
 * [#4037](../../jackson-databind/pull/4037): Fix `Enum` deserialization to use `@JsonProperty`, `@JsonAlias` even if `EnumNamingStrategy` used
+* [#4039](../../jackson-databind/pull/4039): Use `@JsonProperty` and lowercase feature when serializing Enums despite using toString()
+* [#4041](../../jackson-databind/pull/4041): Actually cache EnumValues#internalMap
 
 ### Changes, data formats
 
