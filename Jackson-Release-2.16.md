@@ -120,6 +120,7 @@ See above wrt Changes in Behavior
 * [#4008](../../jackson-databind/pull/4008): Optimize `ObjectNode` findValue(s) and findParent(s) fast paths
 * [#4009](../../jackson-databind/issues/4009): Locale "" is deserialised as `null` if `ACCEPT_EMPTY_STRING_AS_NULL_OBJECT` is enabled
 * [#4011](../../jackson-databind/issues/4011): Add guardrail setting for `TypeParser` handling of type parameters
+* [#4041](../../jackson-databind/pull/4041): Actually cache EnumValues#internalMap
 
 ### Changes, data formats
 
