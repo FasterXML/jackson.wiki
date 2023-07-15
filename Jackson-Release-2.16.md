@@ -122,6 +122,7 @@ See above wrt Changes in Behavior
 * [#4011](../../jackson-databind/issues/4011): Add guardrail setting for `TypeParser` handling of type parameters
 * [#4036](../../jackson-databind/pull/4036): Use `@JsonProperty` for Enum values also when `READ_ENUMS_USING_TO_STRING` enabled
 * [#4041](../../jackson-databind/pull/4041): Actually cache EnumValues#internalMap
+* [#4037](../../jackson-databind/pull/4037): Fix `Enum` deserialization to use `@JsonProperty`, `@JsonAlias` even if `EnumNamingStrategy` used
 
 ### Changes, data formats
 
