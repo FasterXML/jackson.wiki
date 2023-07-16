@@ -123,6 +123,7 @@ See above wrt Changes in Behavior
 * [#4036](../../jackson-databind/pull/4036): Use `@JsonProperty` for Enum values also when `READ_ENUMS_USING_TO_STRING` enabled
 * [#4037](../../jackson-databind/pull/4037): Fix `Enum` deserialization to use `@JsonProperty`, `@JsonAlias` even if `EnumNamingStrategy` used
 * [#4039](../../jackson-databind/pull/4039): Use `@JsonProperty` and lowercase feature when serializing Enums despite using toString()
+* [#4040](../../jackson-databind/pull/4040): Use `@JsonProperty` over `EnumNamingStrategy` for Enum serialization
 * [#4041](../../jackson-databind/pull/4041): Actually cache EnumValues#internalMap
 
 ### Changes, data formats
