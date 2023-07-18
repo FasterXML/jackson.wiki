@@ -152,6 +152,10 @@ See above wrt Changes in Behavior
 
 * [#140](../../jackson-datatype-hibernate/issues/140): `HibernateModule.REPLACE_PERSISTENT_COLLECTIONS` not working when `FetchType.EAGER`
 
+#### [JSONP/JSR-353](../../jackson-datatypes-misc)
+
+* [#37](../../jackson-datatypes-misc/pull/37): Fix class path scaning on each deserialization
+
 ### Changes, Other modules
 
 #### Blackbird
