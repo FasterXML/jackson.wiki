@@ -112,6 +112,7 @@ See above wrt Changes in Behavior
 * [#2787](../../jackson-databind/issues/2787): Mix-ins do not work for `Enum`s
 * [#3838](../../jackson-databind/issues/3838):  Difference in the handling of `ObjectId-property` in `JsonIdentityInfo` depending on the deserialization route
 * [#3877](../../jackson-databind/issues/3877): Add new `OptBoolean` valued property in `@JsonTypeInfo`, handling, to allow per-polymorphic type loose Type Id handling
+* [#3906](../../jackson-databind/issues/3906): Regression: 2.15.0 breaks deserialization for records when `mapper.setVisibility(PropertyAccessor.ALL, Visibility.NONE)`
 * [#3924](../../jackson-databind/issues/3924): Incorrect target type when disabling coercion, trying to deserialize String from Array/Object
 * [#3928](../../jackson-databind/issues/3928): `@JsonProperty` on constructor parameter changes default field serialization order
 * [#3950](../../jackson-databind/issues/3950): Create new `JavaType` subtype `IterationType` (extending `SimpleType`)
