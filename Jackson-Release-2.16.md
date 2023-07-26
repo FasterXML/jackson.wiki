@@ -126,6 +126,7 @@ See above wrt Changes in Behavior
 * [#4039](../../jackson-databind/pull/4039): Use `@JsonProperty` and lowercase feature when serializing Enums despite using toString()
 * [#4040](../../jackson-databind/pull/4040): Use `@JsonProperty` over `EnumNamingStrategy` for Enum serialization
 * [#4041](../../jackson-databind/pull/4041): Actually cache EnumValues#internalMap
+* [#4047](../../jackson-databind/pull/4047): `ObjectMapper.valueToTree()` will ignore the configuration `SerializationFeature.WRAP_ROOT_VALUE`
 
 ### Changes, data formats
 
