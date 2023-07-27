@@ -128,6 +128,7 @@ See above wrt Changes in Behavior
 * [#4041](../../jackson-databind/pull/4041): Actually cache EnumValues#internalMap
 * [#4047](../../jackson-databind/issues/4047): `ObjectMapper.valueToTree()` will ignore the configuration `SerializationFeature.WRAP_ROOT_VALUE`
 * [#4056](../../jackson-databind/pull/4056): Provide the "ObjectMapper.treeToValue(TreeNode, TypeReference)" method
+* [#4060](../../jackson-databind/pull/4060): Expose `NativeImageUtil.isRunningInNativeImage()` method
 
 ### Changes, data formats
 
