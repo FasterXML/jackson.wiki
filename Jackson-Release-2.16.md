@@ -163,9 +163,14 @@ See above wrt Changes in Behavior
 
 ### Changes, Other modules
 
+#### Afterburner
+
+* [#216](../../jackson-modules-base/pull/216): Disable when running in native-image
+
 #### Blackbird
 
 * [#181](../../jackson-modules-base/pull/181): BlackBird proxy object error in Java 17
+* [#216](../../jackson-modules-base/pull/216): Disable when running in native-image
 
 #### Guice
 
