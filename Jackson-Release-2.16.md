@@ -106,7 +106,7 @@ See above wrt Changes in Behavior
 * [#1048](../../jackson-core/issues/1048): Add configurable processing limits for JSON generator (`StreamWriteConstraints`)
 * [#1050](../../jackson-core/issues/1050): Compare `_snapshotInfo` in `Version`
 * [#1051](../../jackson-core/pull/1051): Add `JsonGeneratorDecorator` to allow decorating `JsonGenerator`s
-* [#1067](../../jackson-core/pull/1067): Add `ErrorReportConfiguration`
+* [#1066](../../jackson-core/issues/1066): Add configurable error report behavior via `ErrorReportConfiguration`
 
 #### [Databind](../../jackson-databind)
 
