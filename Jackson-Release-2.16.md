@@ -107,6 +107,7 @@ See above wrt Changes in Behavior
 * [#1050](../../jackson-core/issues/1050): Compare `_snapshotInfo` in `Version`
 * [#1051](../../jackson-core/pull/1051): Add `JsonGeneratorDecorator` to allow decorating `JsonGenerator`s
 * [#1066](../../jackson-core/issues/1066): Add configurable error report behavior via `ErrorReportConfiguration`
+* [#1081](../../jackson-core/pull/1081): Make `ByteSourceJsonBootstrapper` use `StringReader` for < 8KiB byte[] inputs
 
 #### [Databind](../../jackson-databind)
 
