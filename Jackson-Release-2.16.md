@@ -92,6 +92,8 @@ See above wrt Changes in Behavior
 #### [Annotations](../../jackson-annotations)
 
 * [#223](../../jackson-annotations/pull/223): Add new `OptBoolean` valued property in `@JsonTypeInfo` to allow per-type configuration of strict type id handling
+* [#229](../../jackson-annotations/pull/229): Add `JsonTypeInfo.Value` object (backport from 3.0)
+* [#234](../../jackson-annotations/pull/234): Add new `JsonTypeInfo.Id.SIMPLE_NAME`
 
 #### [Streaming](../../jackson-core)
 
