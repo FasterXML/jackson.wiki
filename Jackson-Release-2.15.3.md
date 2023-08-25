@@ -15,3 +15,8 @@ Following fixes will be included in this patch release.
 #### Smile
 
 * [#384](../../jackson-dataformats-binary/issues/384): `Smile` decoding issue with `NonBlockingByteArrayParser`, concurrency
+
+#### YAML
+
+* [#406](../../jackson-dataformats-text/issues/406): `NumberFormatException` from SnakeYAML due to int overflow for corrupt YAML version
+* [#426](../../jackson-dataformats-text/issues/426): Update to SnakeYAML 2.1
