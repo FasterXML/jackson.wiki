@@ -18,5 +18,6 @@ Following fixes will be included in this patch release.
 
 #### YAML
 
+* [#400](../../jackson-dataformats-text/issues/400): `IllegalArgumentException` when attempting to decode invalid UTF-8 surrogate by SnakeYAML
 * [#406](../../jackson-dataformats-text/issues/406): `NumberFormatException` from SnakeYAML due to int overflow for corrupt YAML version
 * [#426](../../jackson-dataformats-text/issues/426): Update to SnakeYAML 2.1
