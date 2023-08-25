@@ -147,6 +147,12 @@ See above wrt Changes in Behavior
 * [#329](../../jackson-dataformat/issues/329): `@JacksonXmlElementWrapper` ignored on `Stream`
 * [#599](../../jackson-dataformat/pull/599): Use `IterationType` in `TypeUtil`
 
+#### YAML
+
+* [#400](../../jackson-dataformats-text/issues/400): `IllegalArgumentException` when attempting to decode invalid UTF-8 surrogate by SnakeYAML
+* [#406](../../jackson-dataformats-text/issues/406): `NumberFormatException` from SnakeYAML due to int overflow for corrupt YAML version
+* [#426](../../jackson-dataformats-text/issues/426): Update to SnakeYAML 2.1
+
 ### Changes, datatypes
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
