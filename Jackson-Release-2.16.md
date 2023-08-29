@@ -71,6 +71,13 @@ Implementation of [jackson-core#1055](../../jackson-core/pull/1055) sets upper l
 
 * 1000 levels
 
+#### Maximum Property name length
+
+Implementation of [jackson-core#1047](../../jackson-core/issues/1047) sets maximum length of allowed Property names when parsing input.
+Default limit is:
+
+* 50,000 units (bytes or chars, depending on input source)
+
 -----
 
 ## Major focus areas, features included
@@ -105,6 +112,7 @@ See above wrt Changes in Behavior
 * [#1039](../../jackson-core/issues/1039): Indicate explicitly blocked sources as "REDACTED" instead of "UNKNOWN" in `JsonLocation`
 * [#1041](../../jackson-core/issues/1041): Start using AssertJ in unit tests
 * [#1042](../../jackson-core/pull/1042): Allow configuring spaces before and/or after the colon in `DefaultPrettyPrinter`
+* [#1047](../../jackson-core/issues/1047): Add configurable limit for the maximum length of Object property names to parse before failing
 * [#1048](../../jackson-core/issues/1048): Add configurable processing limits for JSON generator (`StreamWriteConstraints`)
 * [#1050](../../jackson-core/issues/1050): Compare `_snapshotInfo` in `Version`
 * [#1051](../../jackson-core/pull/1051): Add `JsonGeneratorDecorator` to allow decorating `JsonGenerator`s
