@@ -116,8 +116,10 @@ See above wrt Changes in Behavior
 * [#1048](../../jackson-core/issues/1048): Add configurable processing limits for JSON generator (`StreamWriteConstraints`)
 * [#1050](../../jackson-core/issues/1050): Compare `_snapshotInfo` in `Version`
 * [#1051](../../jackson-core/pull/1051): Add `JsonGeneratorDecorator` to allow decorating `JsonGenerator`s
+* [#1064](../../jackson-core/pull/1064): Add full set of `BufferRecyclerPool` implementations
 * [#1066](../../jackson-core/issues/1066): Add configurable error report behavior via `ErrorReportConfiguration`
 * [#1081](../../jackson-core/pull/1081): Make `ByteSourceJsonBootstrapper` use `StringReader` for < 8KiB byte[] inputs
+* [#1089](../../jackson-core/issues/1089): Allow pluggable buffer recycling via new `BufferRecyclerPool` extension point
 
 #### [Databind](../../jackson-databind)
 
