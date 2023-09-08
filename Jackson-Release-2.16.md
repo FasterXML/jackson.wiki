@@ -91,11 +91,17 @@ Default limit is:
 
 ### Improved/Extended Processing Limits
 
-See above wrt Changes in Behavior
+Implemented, See Above.
 
 ### Canonical JSON Output
 
+Partial work, including:
+
+* TO DOCUMENT
+
 ### Rewrite of Property Introspection (internal)
+
+Not Started Yet (same old story...)
 
 -----
 
