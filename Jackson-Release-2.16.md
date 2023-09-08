@@ -65,6 +65,13 @@ Implemented limits are:
 * Defined as longest allowed length, but not necessarily imposed at 100% accuracy: that is, if maximum allowed length is specified as 1000 units, something with length of, say 1003 may not cause exception (but 1500 would)
 * Defined in new `StreamWriteConstraints` class, configurable on per-`JsonFactory` basis
 
+#### Maximum Document length
+
+Implementation of [jackson-core#1046](../../jackson-core/pull/1046) sets upper limit of longest accepted input for parsing.
+Default limits is:
+
+* Unlimited (marked as `-1`) -- no maximum length specified for input
+
 #### Maximum Output nesting depth
 
 Implementation of [jackson-core#1055](../../jackson-core/pull/1055) sets upper limit on maximum output nesting (Objects, Arrays) when generating output (writing JSON etc). Default limit is:
