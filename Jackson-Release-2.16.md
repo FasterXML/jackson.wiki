@@ -137,6 +137,7 @@ Not Started Yet (same old story...)
 
 #### [Databind](../../jackson-databind)
 
+* [#2502](../../jackson-databind/issues/2502): Add a way to configure caches Jackson uses
 * [#2787](../../jackson-databind/issues/2787): Mix-ins do not work for `Enum`s
 * [#3838](../../jackson-databind/issues/3838):  Difference in the handling of `ObjectId-property` in `JsonIdentityInfo` depending on the deserialization route
 * [#3877](../../jackson-databind/issues/3877): Add new `OptBoolean` valued property in `@JsonTypeInfo`, handling, to allow per-polymorphic type loose Type Id handling
