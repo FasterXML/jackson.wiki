@@ -6,6 +6,8 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#1111](../../jackson-core/pull/1111): Call the right `filterFinishArray()`/`filterFinishObject()` from `FilteringParserDelegate`
+
 #### [Databind](../../jackson-databind)
 
 * [#3968](../../jackson-databind/issues/3968): Records with additional constructors failed to deserialize
