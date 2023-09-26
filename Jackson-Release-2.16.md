@@ -163,6 +163,7 @@ Not Started Yet (same old story...)
 * [#4078](../../jackson-databind/issues/4078): `java.desktop` module is no longer optional
 * [#4082](../../jackson-databind/issues/4082): `ClassUtil` fails with `java.lang.reflect.InaccessibleObjectException` trying to setAccessible on `OptionalInt` with JDK 17+
 * [#4090](../../jackson-databind/pull/4090): Support sequenced collections (JDK 21)
+* [#4122](../../jackson-databind/pull/4122): Do not resolve wildcards if upper bound is too non-specific
 
 ### Changes, data formats
 
