@@ -97,7 +97,8 @@ Implemented, See Above.
 
 Partial work, including:
 
-* TO DOCUMENT
+* [#1042](../../jackson-core/pull/1042): Allow configuring spaces before and/or after the colon in `DefaultPrettyPrinter`
+* [#3965](../../jackson-databind/issues/3965): Add `JsonNodeFeature.WRITE_PROPERTIES_SORTED` for sorting `ObjectNode` properties on serialization
 
 ### Rewrite of Property Introspection (internal)
 
@@ -124,7 +125,7 @@ Not Started Yet (same old story...)
 * [#1036](../../jackson-core/pull/1036): Allow all array elements in `JsonPointerBasedFilter`
 * [#1039](../../jackson-core/issues/1039): Indicate explicitly blocked sources as "REDACTED" instead of "UNKNOWN" in `JsonLocation`
 * [#1041](../../jackson-core/issues/1041): Start using AssertJ in unit tests
-* [#1042](../../jackson-core/pull/1042): Allow configuring spaces before and/or after the colon in `DefaultPrettyPrinter`
+* [#1042](../../jackson-core/pull/1042): Allow configuring spaces before and/or after the colon in `DefaultPrettyPrinter` (for Canonical JSON)
 * [#1046](../../jackson-core/issues/1046): Add configurable limit for the maximum number of bytes/chars of content to parse before failing
 * [#1047](../../jackson-core/issues/1047): Add configurable limit for the maximum length of Object property names to parse before failing
 * [#1048](../../jackson-core/issues/1048): Add configurable processing limits for JSON generator (`StreamWriteConstraints`)
@@ -146,7 +147,7 @@ Not Started Yet (same old story...)
 * [#3928](../../jackson-databind/issues/3928): `@JsonProperty` on constructor parameter changes default field serialization order
 * [#3950](../../jackson-databind/issues/3950): Create new `JavaType` subtype `IterationType` (extending `SimpleType`)
 * [#3953](../../jackson-databind/pull/3953): Use `JsonTypeInfo.Value` for annotation handling
-* [#3965](../../jackson-databind/issues/3965): Add `JsonNodeFeature.WRITE_PROPERTIES_SORTED` for sorting `ObjectNode` properties on serialization
+* [#3965](../../jackson-databind/issues/3965): Add `JsonNodeFeature.WRITE_PROPERTIES_SORTED` for sorting `ObjectNode` properties on serialization (for Canonical JSON)
 * [#4008](../../jackson-databind/pull/4008): Optimize `ObjectNode` findValue(s) and findParent(s) fast paths
 * [#4009](../../jackson-databind/issues/4009): Locale "" is deserialised as `null` if `ACCEPT_EMPTY_STRING_AS_NULL_OBJECT` is enabled
 * [#4011](../../jackson-databind/issues/4011): Add guardrail setting for `TypeParser` handling of type parameters
