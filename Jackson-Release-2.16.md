@@ -140,6 +140,7 @@ Not Started Yet (same old story...)
 
 * [#2502](../../jackson-databind/issues/2502): Add a way to configure caches Jackson uses
 * [#2787](../../jackson-databind/issues/2787): Mix-ins do not work for `Enum`s
+* [#3780](../../jackson-databind/issues/3780):  Deprecated JsonNode.with(String) suggests using JsonNode.withObject(String) but it is not the same thing
 * [#3838](../../jackson-databind/issues/3838):  Difference in the handling of `ObjectId-property` in `JsonIdentityInfo` depending on the deserialization route
 * [#3877](../../jackson-databind/issues/3877): Add new `OptBoolean` valued property in `@JsonTypeInfo`, handling, to allow per-polymorphic type loose Type Id handling
 * [#3906](../../jackson-databind/issues/3906): Regression: 2.15.0 breaks deserialization for records when `mapper.setVisibility(PropertyAccessor.ALL, Visibility.NONE)`
