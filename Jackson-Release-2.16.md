@@ -165,6 +165,7 @@ Not Started Yet (same old story...)
 * [#4082](../../jackson-databind/issues/4082): `ClassUtil` fails with `java.lang.reflect.InaccessibleObjectException` trying to setAccessible on `OptionalInt` with JDK 17+
 * [#4090](../../jackson-databind/pull/4090): Support sequenced collections (JDK 21)
 * [#4095](../../jackson-databind/issues/4095): Add `withObjectProperty(String)`, `withArrayProperty(String)` in `JsonNode`
+* [#4096](../../jackson-databind/issues/4096): Change `JsonNode.withObject(String)` to work similar to `withArray()` wrt argument
 * [#4122](../../jackson-databind/pull/4122): Do not resolve wildcards if upper bound is too non-specific
 
 ### Changes, data formats
