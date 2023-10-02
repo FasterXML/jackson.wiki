@@ -221,6 +221,10 @@ Not Started Yet (same old story...)
 
 * [#209](../../jackson-modules-base/pull/209): Add guice7 (`jakarta.inject`) module
 
+#### Jakarta XML Bind Annotations
+
+* [#219](../../jackson-modules-base/issues/219): Using `jackson-module-jakarta-xmlbind-annotations` 2.15.2 fails in OSGi Environment with JAXB 4
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
