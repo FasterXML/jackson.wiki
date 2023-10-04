@@ -173,6 +173,10 @@ Not Started Yet (same old story...)
 
 ### Changes, data formats
 
+#### [Smile](../../jackson-dataformats-binary)
+
+* [#403](../../jackson-dataformats-binary/issues/403): Remove Smile-specific buffer-recycling
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#148](../../jackson-dataformat/issues/148): `@JacksonXmlElementWrapper` not respected when serializing `Iterator`s / `Iterable`s
