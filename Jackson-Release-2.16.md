@@ -170,6 +170,7 @@ Not Started Yet (same old story...)
 * [#4095](../../jackson-databind/issues/4095): Add `withObjectProperty(String)`, `withArrayProperty(String)` in `JsonNode`
 * [#4096](../../jackson-databind/issues/4096): Change `JsonNode.withObject(String)` to work similar to `withArray()` wrt argument
 * [#4122](../../jackson-databind/pull/4122): Do not resolve wildcards if upper bound is too non-specific
+* [#4145](../../jackson-databind/issues/4145): NPE when transforming a tree to a model class object, at `ArrayNode.elements()`
 
 ### Changes, data formats
 
