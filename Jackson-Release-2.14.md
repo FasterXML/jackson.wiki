@@ -23,7 +23,7 @@ Branch is open (as of April 2023) and new patch releases are expected.
 
 ### Compatibility: JDK requirements
 
-JDK baseline for most components has been raised to Java 8 for `jackson-core` and `jackson-jr` components, leaving `jackson-annotations` the only component that only requires Java 6: all other components already required Java 8.
+JDK baseline has been raised to Java 8 for `jackson-core` and `jackson-jr` components, leaving `jackson-annotations` the only component that only requires Java 6: all other components already required Java 8.
 
 ### Compatibility: min Android SDK
 
