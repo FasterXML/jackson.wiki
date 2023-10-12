@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#3968](../../jackson-databind/issues/3968): Records with additional constructors failed to deserialize
+* [#4121](../../jackson-databind/issues/4121): Preserve the original component type in merging to an array
 
 ### Changes, dataformats
 
