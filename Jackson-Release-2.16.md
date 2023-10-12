@@ -169,6 +169,7 @@ Not Started Yet (same old story...)
 * [#4090](../../jackson-databind/pull/4090): Support sequenced collections (JDK 21)
 * [#4095](../../jackson-databind/issues/4095): Add `withObjectProperty(String)`, `withArrayProperty(String)` in `JsonNode`
 * [#4096](../../jackson-databind/issues/4096): Change `JsonNode.withObject(String)` to work similar to `withArray()` wrt argument
+* [#4144](../../jackson-databind/pull/4144): Log WARN if deprecated subclasses of `PropertyNamingStrategy` is used
 * [#4145](../../jackson-databind/issues/4145): NPE when transforming a tree to a model class object, at `ArrayNode.elements()`
 * [#4153](../../jackson-databind/issues/4153): Deprecated `ObjectReader.withType(Type)` has no direct replacement; need `forType(Type)`
 
