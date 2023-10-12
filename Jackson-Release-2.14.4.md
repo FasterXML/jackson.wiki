@@ -1,4 +1,4 @@
-Possible patch version of [2.14](Jackson-Release-2.14), not yet under development as of May 2023.
+Possible patch version of [2.14](Jackson-Release-2.14), open for development as of October 2023.
 
 Following fixes will be included in this patch release, if released.
 
