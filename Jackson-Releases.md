@@ -2,8 +2,8 @@
 
 ### Under development
 
-* [3.0](Jackson-Release-3.0): under development; not expected to be released before Q3 of 2023
-* [2.16](Jackson-Release-2.16): under development since May 2023
+* [3.0](Jackson-Release-3.0): under development; not expected to be released before Q4 of 2023
+* [2.16](Jackson-Release-2.16): under development as of October 2023
 
 ### Open branches
 
@@ -21,9 +21,9 @@ These are branches for which new releases are planned.
 These are branches for which new releases are no longer planned: it is possible that in some rare cases micro-patches of components might get released.
 
 * [2.12](Jackson-Release-2.12) 
-    * Closed on 2022-04 when 2.15.0 released
+    * Closed on 2022/04 when `2.15.0` was released
 * [2.11](Jackson-Release-2.11):
-    * Closed on 2022-11 when 2.14.0 released
+    * Closed on 2022/11 when `2.14.0` was released
 * [2.10](Jackson-Release-2.10)
     * Closed on 2021-09-30 when `2.13.0` was released
 * [2.9](Jackson-Release-2.9)
