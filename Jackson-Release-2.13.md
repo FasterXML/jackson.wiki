@@ -5,7 +5,8 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 -----
 ## Status
 
-Branch is closed as of January 2023: only micro-patches are expected after `2.13.5` release.
+Branch is still technically open as of October 2023 (due to being the last release to support various older platforms): however, only micro-patches are expected after `2.13.5` release.
+It is expected to be closed by end of 2023.
 
 ## Patches
 
