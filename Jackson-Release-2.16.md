@@ -191,6 +191,7 @@ Not Started Yet (same old story...)
 * [#400](../../jackson-dataformats-text/issues/400): `IllegalArgumentException` when attempting to decode invalid UTF-8 surrogate by SnakeYAML
 * [#406](../../jackson-dataformats-text/issues/406): `NumberFormatException` from SnakeYAML due to int overflow for corrupt YAML version
 * [#426](../../jackson-dataformats-text/issues/426): Update to SnakeYAML 2.1
+* [#435](../../jackson-dataformats-text/issues/435): Minor parsing validation miss: tagged as `int`, exception on underscore-only values 
 
 ### Changes, datatypes
 
