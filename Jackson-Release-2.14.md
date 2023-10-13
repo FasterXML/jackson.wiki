@@ -4,7 +4,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open (as of April 2023) and new patch releases are expected.
+Branch is open (as of October 2023) but new patch releases are not expected; branch will likely be closed once 2.16.0 is released.
 
 ## Patches
 
