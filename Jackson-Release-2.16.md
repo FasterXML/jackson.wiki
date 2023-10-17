@@ -172,6 +172,7 @@ Not Started Yet (same old story...)
 * [#4144](../../jackson-databind/pull/4144): Log WARN if deprecated subclasses of `PropertyNamingStrategy` is used
 * [#4145](../../jackson-databind/issues/4145): NPE when transforming a tree to a model class object, at `ArrayNode.elements()`
 * [#4153](../../jackson-databind/issues/4153): Deprecated `ObjectReader.withType(Type)` has no direct replacement; need `forType(Type)`
+* [#4164](../../jackson-databind/pull/4164): Do not rewind `position` when serializing direct `ByteBuffer`
 
 ### Changes, data formats
 
