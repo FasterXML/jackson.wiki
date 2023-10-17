@@ -214,6 +214,10 @@ Not Started Yet (same old story...)
 
 * [#37](../../jackson-datatypes-misc/pull/37): Fix class path scaning on each deserialization
 
+#### [PCollections](../../jackson-datatypes-collections)
+
+* [#117](../../jackson-datatypes-collections/issues/122): PCollections module info (`module-info.class`) incorrect
+
 ### Changes, Other modules
 
 #### Afterburner
