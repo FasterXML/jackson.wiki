@@ -39,6 +39,10 @@ that is, support for `1.5` was dropped and support for `1.9` now verified.
 
 jackson-module-kotlin removes MissingKotlinParameterException and replaces it with MismatchedInputException, which was its parent class([KOTLIN#617](https://github.com/FasterXML/jackson-module-kotlin/issues/617)).
 
+### Compatibility, dependencies
+
+* [jackson-datatype-pcollections](https://github.com/FasterXML/jackson-datatypes-collections/tree/2.16/pcollections): dependency to [PCollections](https://github.com/hrldcpr/pcollections) updates from 2.x to 4.x
+
 ## Changes, behavior
 
 ### Streaming (`jackson-core`)
