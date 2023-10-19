@@ -181,6 +181,10 @@ Not Started Yet (same old story...)
 
 ### Changes, data formats
 
+#### [CSV](../../jackson-dataformats-text)
+
+* [#438](../../jackson-dataformats-text/issues/438): `BigInteger` and `BigDecimal` are quoted if `CsvGenerator.Feature.ALWAYS_QUOTE_STRINGS` enabled
+
 #### [Smile](../../jackson-dataformats-binary)
 
 * [#403](../../jackson-dataformats-binary/issues/403): Remove Smile-specific buffer-recycling
