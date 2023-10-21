@@ -252,6 +252,15 @@ Not Started Yet (same old story...)
 
 #### [Kotlin](../../jackson-module-kotlin)
 
+* [#682](../../jackson-module-kotlin/issues/682): Remove MissingKotlinParameterException and replace with MismatchedInputException
+* [#684](../../jackson-module-kotlin/issues/684): Kotlin 1.5 has been deprecated and the minimum supported Kotlin version will be updated to 1.6
+* [#685](../../jackson-module-kotlin/issues/685): Streamline default value management for KotlinFeatures. This improves the initialization cost of kotlin-module a little.
+* [#686](../../jackson-module-kotlin/issues/686): Added KotlinPropertyNameAsImplicitName feature to use Kotlin property names as implicit names for getters. Enabling this feature eliminates some of the problems summarized in \#630, but also causes some behavioral changes and performance degradation.
+* [#687](../../jackson-module-kotlin/issues/687): Optimize and Refactor KotlinValueInstantiator.createFromObjectWith. This improves deserialization throughput about 1.3 ~ 1.5 times faster.
+* [#689](../../jackson-module-kotlin/issues/689): Added UseJavaDurationConversion feature. By enabling this feature and adding the Java Time module, Kotlin Duration can be handled in the same way as Java Duration.
+* [#700](../../jackson-module-kotlin/issues/700): Reduce the load on the search process for serializers.
+* [#707](../../jackson-module-kotlin/issues/707): If JsonSetter(nulls = Nulls.SKIP) is specified, the default argument is now used when null.
+
 ### Changes, Providers
 
 ...
