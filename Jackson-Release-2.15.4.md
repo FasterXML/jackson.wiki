@@ -7,3 +7,5 @@ Following fixes will be included in this patch release, if released.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+* [#1172](../../jackson-databind/issues/1172): `@JsonView` doesn't work with `@JsonCreator`
