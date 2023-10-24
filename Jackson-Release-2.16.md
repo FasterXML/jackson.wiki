@@ -234,6 +234,7 @@ Not Started Yet (same old story...)
 #### Afterburner
 
 * [#216](../../jackson-modules-base/pull/216): Disable when running in native-image
+* [#223](../../jackson-modules-base/issues/223): IncompatibleClassChangeError when deserializing a class implementing an interface with default get/set implementations
 
 #### Blackbird
 
