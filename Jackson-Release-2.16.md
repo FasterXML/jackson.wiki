@@ -107,7 +107,7 @@ Partial work, including:
 
 ### Rewrite of Property Introspection (internal)
 
-Not Started Yet (same old story...)
+Was Not Started Yet (same old story...) during 2.16 development.
 
 -----
 
