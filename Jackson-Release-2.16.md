@@ -40,6 +40,11 @@ that is, support for `1.5` was dropped and support for `1.9` now verified.
 
 jackson-module-kotlin removes MissingKotlinParameterException and replaces it with MismatchedInputException, which was its parent class([KOTLIN#617](https://github.com/FasterXML/jackson-module-kotlin/issues/617)).
 
+#### Scala
+
+Jackson 2.16 has full support for Scala 2.11, 2.12, 2.13 and 3.3+.
+Java 8 is the minimum supported Java version.
+
 ### Compatibility, dependencies
 
 * [jackson-datatype-pcollections](https://github.com/FasterXML/jackson-datatypes-collections/tree/2.16/pcollections): dependency to [PCollections](https://github.com/hrldcpr/pcollections) updates from 2.x to 4.x
@@ -262,11 +267,18 @@ Was Not Started Yet (same old story...) during 2.16 development.
 * [#687](../../jackson-module-kotlin/issues/687): Optimize and Refactor KotlinValueInstantiator.createFromObjectWith. This improves deserialization throughput about 1.3 ~ 1.5 times faster.
 * [#689](../../jackson-module-kotlin/issues/689): Added UseJavaDurationConversion feature. By enabling this feature and adding the Java Time module, Kotlin Duration can be handled in the same way as Java Duration.
 * [#700](../../jackson-module-kotlin/issues/700): Reduce the load on the search process for serializers.
-* [#707](../../jackson-module-kotlin/issues/707): If JsonSetter(nulls = Nulls.SKIP) is specified, the default argument is now used when null.
+* [#707](../../jackson-module-kotlin/issues/707): If `JsonSetter(nulls = Nulls.SKIP)` is specified, the default argument is now used when null.
 
 #### [Scala](../../jackson-module-scala)
 
-(TO BE ADDED)
+* [#635](../../jackson-module-scala/issues/635): upgrade to Scala 3.3 (LTS release)
+* [#532](../../jackson-module-scala/issues/532): Issue reading `@JsonValue` annotations. This is fixed by using Scala 3.3. Users who need this issue fixed should be able to just upgrade their Scala version without waiting on a jackson-module-scala 2.16.0 release
+* [#644](../../jackson-module-scala/issues/644): Registering Jackson Module Scala in an ObjectMapper can affect the property name resolution of non-Scala classes which can affect the behavior when you serialize/deserialize those classes.
+* [#647](../../jackson-module-scala/pull/647): Make ScalaObjectDeserializerModule part of DefaultScalaModule
+* [#](../../jackson-module-scala/): 
+* [#](../../jackson-module-scala/): 
+* [#](../../jackson-module-scala/): 
+* [#](../../jackson-module-scala/): 
 
 ### Changes, Providers
 
