@@ -264,6 +264,10 @@ Not Started Yet (same old story...)
 * [#700](../../jackson-module-kotlin/issues/700): Reduce the load on the search process for serializers.
 * [#707](../../jackson-module-kotlin/issues/707): If JsonSetter(nulls = Nulls.SKIP) is specified, the default argument is now used when null.
 
+#### [Scala](../../jackson-module-scala)
+
+(TO BE ADDED)
+
 ### Changes, Providers
 
 ...
