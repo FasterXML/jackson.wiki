@@ -184,6 +184,8 @@ Not Started Yet (same old story...)
 
 #### [CSV](../../jackson-dataformats-text)
 
+* [#198](../../jackson-dataformats-text/issues/198): Support writing numbers as quoted Strings with `CsvGenerator.Feature.ALWAYS_QUOTE_NUMBERS`
+* [#422](../../jackson-dataformats-text/issues/422): Add `removeColumn()` method in `CsvSchema.Builder`
 * [#438](../../jackson-dataformats-text/issues/438): `BigInteger` and `BigDecimal` are quoted if `CsvGenerator.Feature.ALWAYS_QUOTE_STRINGS` enabled
 
 #### [Smile](../../jackson-dataformats-binary)
