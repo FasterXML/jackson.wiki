@@ -225,7 +225,7 @@ Was Not Started Yet (same old story...) during 2.16 development.
 
 #### [JSONP/JSR-353](../../jackson-datatypes-misc)
 
-* [#37](../../jackson-datatypes-misc/pull/37): Fix class path scaning on each deserialization
+* [#37](../../jackson-datatypes-misc/pull/37): Fix class path scanning on each deserialization
 
 #### [PCollections](../../jackson-datatypes-collections)
 
