@@ -184,6 +184,7 @@ Was Not Started Yet (same old story...) during 2.16 development.
 * [#4153](../../jackson-databind/issues/4153): Deprecated `ObjectReader.withType(Type)` has no direct replacement; need `forType(Type)`
 * [#4159](../../jackson-databind/pull/4159): Add new `DefaultTyping.NON_FINAL_AND_ENUMS` to allow Default Typing  for `Enum`s
 * [#4164](../../jackson-databind/pull/4164): Do not rewind `position` when serializing direct `ByteBuffer`
+* [#4175](../../jackson-databind/issues/4175): Exception when deserialization of `private` record with default constructor
 
 ### Changes, data formats
 
