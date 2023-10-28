@@ -77,7 +77,7 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Kotlin
 
-* [#385](https://github.com/FasterXML/jackson-module-kotlin/issues/385): Add Moditect, source module info, to allow Kotlin module usage with Java Module system
+- none currently -
 
 ## Friends of Jackson projects
 
