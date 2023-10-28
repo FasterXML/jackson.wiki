@@ -36,19 +36,18 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Databind
 
-* [#2302](https://github.com/FasterXML/jackson-databind/issues/2302) -- Improve exception used, message, when indicating a `required` property is not set (only need to add test case first!)
+- none currently -
 
 ## Jackson Datatype modules
 
 ### Java 8 Date/Time
 
 * [#108](https://github.com/FasterXML/jackson-modules-java8/issues/108): Default string formats that will deserialize successfully to an Instant? (DOCUMENTATION)
-* [#130](https://github.com/FasterXML/jackson-modules-java8/issues/130): Why is there no concrete `OffsetDateTimeDeserializer` class to use via annotations
 * [#168](https://github.com/FasterXML/jackson-modules-java8/issues/168): InstantSerializer doesn't respect any format-related settings without replacing serializer instance
 
 ### Joda
 
-* [#98](https://github.com/FasterXML/jackson-datatype-joda/issues/98): `JsonFormat` timezone attribute effect overwritten if pattern attribute present
+- none currently -
 
 ### Guava
 
