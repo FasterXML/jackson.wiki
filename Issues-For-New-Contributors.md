@@ -1,3 +1,7 @@
+*** OUT OF DATA: Not updated since 2020 ***
+
+-------
+
 # New Contributor Friendly issues
 
 This is a new (created October 2019) Wiki page that tries to link to those issues across Jackson components
