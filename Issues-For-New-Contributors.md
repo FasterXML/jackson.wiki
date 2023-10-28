@@ -1,4 +1,4 @@
-*** OUT OF DATA: Not updated since 2020 ***
+**OUT OF DATE -- Not updated since 2020**
 
 -------
 
