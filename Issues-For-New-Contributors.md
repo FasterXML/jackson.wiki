@@ -51,17 +51,17 @@ But we trust our community so if you would like to help add/update/delete entrie
 
 ### Guava
 
-* [#2](https://github.com/FasterXML/jackson-datatypes-collections/issues/2): : Better multiset serialization / deserialization
-* [#7](https://github.com/FasterXML/jackson-datatypes-collections/issues/7): Add support for `WRITE_SORTED_MAP_ENTRIES`
-* [#78](https://github.com/FasterXML/jackson-datatypes-collections/issues/78): Add README for "eclipse-collections" (DOCUMENTATION)
+* [#2](https://github.com/FasterXML/jackson-datatypes-collections/issues/2): Better multiset serialization / deserialization
 
 ## Jackson Dataformat Modules
 
 ### CSV
 
-* [#198](https://github.com/FasterXML/jackson-dataformats-text/issues/198): Support writing numbers as strings for CSV
+- none currently -
 
 ### Properties
+
+- none currently -
 
 ### XML
 
