@@ -9,3 +9,4 @@ Following fixes will be included in this patch release, if released.
 #### [Databind](../../jackson-databind)
 
 * [#1172](../../jackson-databind/issues/1172): `@JsonView` doesn't work with `@JsonCreator`
+* [#4185](../../jackson-databind/issues/4185): `@JsonIgnoreProperties` with `@JsonTypeInfo(include = JsonTypeInfo.As.EXTERNAL_PROPERTY)` does not work
