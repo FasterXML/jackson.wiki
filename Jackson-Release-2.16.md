@@ -149,6 +149,7 @@ Was Not Started Yet (same old story...) during 2.16 development.
 
 #### [Databind](../../jackson-databind)
 
+* [#1770](../../jackson-databind/issues/1770): Incorrect deserialization for `BigDecimal` numbers
 * [#2502](../../jackson-databind/issues/2502): Add a way to configure caches Jackson uses
 * [#2787](../../jackson-databind/issues/2787): Mix-ins do not work for `Enum`s
 * [#3251](../../jackson-databind/issues/3251): Generic class with generic field of runtime type `Double` is deserialized as `BigDecimal` when used with `@JsonTypeInfo` and `JsonTypeInfo.As.EXISTING_PROPERTY`
