@@ -145,6 +145,7 @@ Was Not Started Yet (same old story...) during 2.16 development.
 * [#1066](../../jackson-core/issues/1066): Add configurable error report behavior via `ErrorReportConfiguration`
 * [#1081](../../jackson-core/pull/1081): Make `ByteSourceJsonBootstrapper` use `StringReader` for < 8KiB byte[] inputs
 * [#1089](../../jackson-core/issues/1089): Allow pluggable buffer recycling via new `RecyclerPool` extension point
+* [#1136](../../jackson-core/pull/1136): Change parsing error message to mention `-INF`
 
 #### [Databind](../../jackson-databind)
 
