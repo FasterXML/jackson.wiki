@@ -17,6 +17,10 @@ No release yet
 
 ## New Modules
 
+#### Android Record module
+
+[jackson-module-android-record](https://github.com/FasterXML/jackson-modules-base/tree/2.16/android-record) offers support for Record type on Android platform, where Java records are supported through "de-sugaring".
+
 #### "Jakarta" variant of Guice module
 
 [Guice 7](https://github.com/FasterXML/jackson-modules-base/tree/2.16/guice7) module is a "Jakarta" variant with `jakarta.inject` instead of `javax.inject`): needed to work with Guice 7.
