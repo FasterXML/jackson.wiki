@@ -223,6 +223,7 @@ Was Not Started Yet (same old story...) during 2.16 development.
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
+* [#263](../../jackson-modules-java8/issues/263): Add `JavaTimeFeature.ALWAYS_ALLOW_STRINGIFIED_TIMESTAMPS` to allow parsing quoted numbers when using a custom DateTimeFormatter
 * [#272](../../jackson-modules-java8/issues/272): `JsonFormat.Feature.WRITE_DATE_TIMESTAMPS_AS_NANOSECONDS` not respected when deserialising `Instant`s
 * [#281](../../jackson-modules-java8/issues/281): Add `JavaTimeFeature.NORMALIZE_DESERIALIZED_ZONE_ID` to allow disabling ZoneId normalization on deserialization
 
