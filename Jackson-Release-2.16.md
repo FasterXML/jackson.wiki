@@ -1,11 +1,11 @@
-[Jackson Version](Jackson-Releases) 2.16 development started in May 2023, after release of [2.15](Jackson-Release-2.15).
-One Release Candidate has been released so far: 2.16.0-rc1 on October 20, 2023.
+Jackson Version](Jackson-Releases) 2.16 was released on November 15, 2023.
+One release candidate (2.16.0-rc1) was released prior to the final 2.16.0.
 
-This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about plans for bigger changes.
+This wiki page gives a list of links to all changes (with brief descriptions) that are included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
 ## Status
 
-Branch is under development as of October 2023.
+Branch is open and patch releases will be released.
 
 ## Patches
 
