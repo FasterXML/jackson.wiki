@@ -1,0 +1,49 @@
+[Jackson Version](Jackson-Releases) 2.17 development started in November 2023.
+
+This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
+
+## Status
+
+Branch is open for development.
+
+## Patches
+
+No release yet
+
+## Documentation
+
+### Articles, Blog posts
+
+## Changes, compatibility
+
+### Compatibility: platform requirements
+
+#### JDK
+
+Same as [Jackson 2.16](Jackson-Release-2.16)
+
+## Changes, behavior
+
+-
+
+-----
+
+## Major focus areas, features included
+
+-----
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+-
+
+#### [Streaming](../../jackson-core)
+
+-
+
+#### [Databind](../../jackson-databind)
+
+-
