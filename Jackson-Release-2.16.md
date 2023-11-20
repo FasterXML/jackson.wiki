@@ -15,6 +15,9 @@ No release yet
 
 ### Articles, Blog posts
 
+* [Jackson 2.16.0-rc1 overview](https://cowtowncoder.medium.com/jackson-2-16-rc1-overview-55dbb90c22d9)
+    * [Jackson 2.16.0 released](https://cowtowncoder.medium.com/jackson-2-16-0-released-815198562b5b)
+
 ## New Modules
 
 #### Android Record module
