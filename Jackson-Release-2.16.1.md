@@ -6,6 +6,8 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#1141](../../jackson-core/issues/1141): NPE in `Version.equals()` if snapshot-info `null`
+
 #### [Databind](../../jackson-databind)
 
 ### Changes, datatypes
