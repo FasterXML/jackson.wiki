@@ -17,6 +17,7 @@ Branch is open and patch releases will be released.
 
 * [Jackson 2.16.0-rc1 overview](https://cowtowncoder.medium.com/jackson-2-16-rc1-overview-55dbb90c22d9)
     * [Jackson 2.16.0 released](https://cowtowncoder.medium.com/jackson-2-16-0-released-815198562b5b) (additions beyond 2.16.0-rc1)
+    * [Faster BigDecimal reads with Jackson 2.16](https://cowtowncoder.medium.com/jackson-2-16-faster-bigdecimal-reads-b65eb127b899)
 
 ## New Modules
 
