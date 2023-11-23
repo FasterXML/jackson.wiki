@@ -46,4 +46,4 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 #### [Databind](../../jackson-databind)
 
--
+* [#4209](../../jackson-databind/issues/4209): Make `BeanDeserializerModifier`/`BeanSerializerModifier` implement `java.io.Serializable`
