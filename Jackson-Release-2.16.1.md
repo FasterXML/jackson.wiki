@@ -10,6 +10,8 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [4216](../../jackson-databind/issues/4216): Primitive array deserializer not being captured by `DeserializerModifier`
+
 ### Changes, datatypes
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
