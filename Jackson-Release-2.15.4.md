@@ -6,7 +6,7 @@ Following fixes will be included in this patch release, if released.
 
 #### [Streaming](../../jackson-core)
 
-* [#1146](../../jackson-core/issues/1146): `JsonParserDelegate` missing overrides for `canParseAsyn()`, `getNonBlockingInputFeeder()`
+* [#1146](../../jackson-core/issues/1146): `JsonParserDelegate` missing overrides for `canParseAsync()`, `getNonBlockingInputFeeder()`
 
 #### [Databind](../../jackson-databind)
 
