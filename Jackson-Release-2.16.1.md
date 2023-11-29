@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 
 * [#4200](../../jackson-databind/issues/4200): `JsonSetter(contentNulls = FAIL)` is ignored in delegating `@JsonCreator` argument
 * [#4216](../../jackson-databind/issues/4216): Primitive array deserializer not being captured by `DeserializerModifier`
+* [#4219](../../jackson-databind/issues/4219): `JsonNode.findValues()` and `findParents()` missing expected values in 2.16.0
 
 ### Changes, datatypes
 
