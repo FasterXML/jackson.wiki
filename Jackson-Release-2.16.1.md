@@ -14,6 +14,12 @@ Following fixes will be included in this patch release.
 * [#4216](../../jackson-databind/issues/4216): Primitive array deserializer not being captured by `DeserializerModifier`
 * [#4219](../../jackson-databind/issues/4219): `JsonNode.findValues()` and `findParents()` missing expected values in 2.16.0
 
+### Changes, dataformats
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#616](../../jackson-dataformat-xml/pull/616): Fix mismatch in `setNextIsUnwrapped(boolean)` in `XmlBeanSerializerBase#serializeFieldsFiltered()`
+
 ### Changes, datatypes
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
