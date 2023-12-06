@@ -57,3 +57,9 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 #### [Ion](../../jackson-dataformats-binary)
 
 * [#417](../../jackson-dataformats-binary/issues/417): `IonReader` classes contain assert statement which could throw unexpected `AssertionError`
+
+### Changes, datatypes
+
+#### Guava
+
+* [#124](../../jackson-datatypes-collections/issues/124): Some deserializers throw unexpected `NullPointerException` when handling invalid input
