@@ -51,3 +51,9 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#4205](../../jackson-databind/issues/4205): Consider types in `sun.*` package(s) to be JDK (platform) types for purposes of handling
 * [#4209](../../jackson-databind/issues/4209): Make `BeanDeserializerModifier`/`BeanSerializerModifier` implement `java.io.Serializable`
 * [#4214](../../jackson-databind/issues/4214): `EnumSet` deserialization does not work when we activate default typing in `ObjectMapper`
+
+### Changes, data formats
+
+#### [Ion](../../jackson-dataformats-binary)
+
+* [#417](../../jackson-dataformats-binary/issues/417): `IonReader` classes contain assert statement which could throw unexpected `AssertionError`
