@@ -42,7 +42,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 #### [Streaming](../../jackson-core)
 
--
+* [#1157](../../jackson-code/pull/1157): Use fast parser (FDP) for large `BigDecimal`s (500+ chars)
 
 #### [Databind](../../jackson-databind)
 
