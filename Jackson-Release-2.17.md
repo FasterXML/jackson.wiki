@@ -52,6 +52,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#4209](../../jackson-databind/issues/4209): Make `BeanDeserializerModifier`/`BeanSerializerModifier` implement `java.io.Serializable`
 * [#4214](../../jackson-databind/issues/4214): `EnumSet` deserialization does not work when we activate default typing in `ObjectMapper`
 * [#4248](../../jackson-databind/issues/4248): `ThrowableDeserializer` does not handle `null` well for `cause`
+* [#4250](../../jackson-databind/issues/4250): Add input validation for `NumberDeserializers` deserializers for "stringified" FP numbers
 
 ### Changes, data formats
 
