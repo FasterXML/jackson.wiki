@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1141](../../jackson-core/issues/1141): NPE in `Version.equals()` if snapshot-info `null`
+* [#1161](../../jackson-core/issues/1161): NPE in "FastDoubleParser", method "JavaBigDecimalParser.parseBigDecimal()"
 
 #### [Databind](../../jackson-databind)
 
