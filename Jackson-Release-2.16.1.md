@@ -21,6 +21,10 @@ Following fixes will be included in this patch release.
 
 * [#616](../../jackson-dataformat-xml/pull/616): Fix mismatch in `setNextIsUnwrapped(boolean)` in `XmlBeanSerializerBase#serializeFieldsFiltered()`
 
+#### [YAML]
+
+* [#445](../../jackson-dataformats-text/issues/445): `YAMLParser` throws unexpected `NullPointerException` in certain number parsing cases
+
 ### Changes, datatypes
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
