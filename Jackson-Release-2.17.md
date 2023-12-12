@@ -64,4 +64,5 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 #### Guava
 
+* [#118](../../jackson-datatypes-collections/issues/118): Support `@JsonFormat(shape=STRING)` on `Range<T>`
 * [#124](../../jackson-datatypes-collections/issues/124): Some deserializers throw unexpected `NullPointerException` when handling invalid input
