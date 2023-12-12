@@ -7,6 +7,7 @@ Following fixes will be included in this patch release, if released.
 #### [Streaming](../../jackson-core)
 
 * [#1146](../../jackson-core/issues/1146): `JsonParserDelegate` missing overrides for `canParseAsync()`, `getNonBlockingInputFeeder()`
+* [#1161](../../jackson-core/issues/1161): NPE in "FastDoubleParser", method "JavaBigDecimalParser.parseBigDecimal()"
 
 #### [Databind](../../jackson-databind)
 
