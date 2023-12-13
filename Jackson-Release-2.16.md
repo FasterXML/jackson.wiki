@@ -162,6 +162,7 @@ Was Not Started Yet (same old story...) during 2.16 development.
 * [#2787](../../jackson-databind/issues/2787): Mix-ins do not work for `Enum`s
 * [#3133](../../jackson-databind/issues/3133): Map deserialization results in different numeric classes based on json ordering (BigDecimal / Double) when used in combination with @JsonSubTypes
 * [#3251](../../jackson-databind/issues/3251): Generic class with generic field of runtime type `Double` is deserialized as `BigDecimal` when used with `@JsonTypeInfo` and `JsonTypeInfo.As.EXISTING_PROPERTY`
+* [#3277](../../jackson-databind/issues/3277): Combination of `@JsonUnwrapped` and `@JsonAnySetter` results in `BigDecimal` instead of `Double`
 * [#3647](../../jackson-databind/issues/3647): `@JsonIgnoreProperties` not working with `@JsonValue`
 * [#3780](../../jackson-databind/issues/3780): Deprecated JsonNode.with(String) suggests using JsonNode.withObject(String) but it is not the same thing
 * [#3838](../../jackson-databind/issues/3838): Difference in the handling of `ObjectId-property` in `JsonIdentityInfo` depending on the deserialization route
