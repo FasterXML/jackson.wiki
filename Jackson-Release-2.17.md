@@ -54,6 +54,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#4214](../../jackson-databind/issues/4214): `EnumSet` deserialization does not work when we activate default typing in `ObjectMapper`
 * [#4248](../../jackson-databind/issues/4248): `ThrowableDeserializer` does not handle `null` well for `cause`
 * [#4250](../../jackson-databind/issues/4250): Add input validation for `NumberDeserializers` deserializers for "stringified" FP numbers
+* [#4263](../../jackson-databind/issues/4263): Change `ObjectArrayDeserializer` to use "generic" type parameter (`java.lang.Object`) to remove co-variant return type
 
 ### Changes, data formats
 
