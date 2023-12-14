@@ -43,6 +43,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 #### [Streaming](../../jackson-core)
 
 * [#1157](../../jackson-code/pull/1157): Use fast parser (FDP) for large `BigDecimal`s (500+ chars)
+* [#1169](../../jackson-code/pull/1169): `ArrayIndexOutOfBoundsException` for specific invalid content, with Reader-based parser
 
 #### [Databind](../../jackson-databind)
 
