@@ -8,6 +8,7 @@ Following fixes will be included in this patch release.
 
 * [#1141](../../jackson-core/issues/1141): NPE in `Version.equals()` if snapshot-info `null`
 * [#1161](../../jackson-core/issues/1161): NPE in "FastDoubleParser", method "JavaBigDecimalParser.parseBigDecimal()"
+* [#1168](../../jackson-code/issues/1168): `JsonPointer.append(JsonPointer.tail())` includes the original pointer 
 
 #### [Databind](../../jackson-databind)
 
