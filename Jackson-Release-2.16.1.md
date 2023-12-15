@@ -30,5 +30,5 @@ Following fixes will be included in this patch release.
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
-* [#286](../../jackson-modules-java8/issues/286): Breaking change in `InstantDeserializer API between 2.15 and 2.16
+* [#286](../../jackson-modules-java8/issues/286): Breaking change in `InstantDeserializer` API between 2.15 and 2.16
 * [#288](../../jackson-modules-java8/issues/288): `LocalDateTime` serialization issue with custom-configured `LocalDateTimeSerializer`
