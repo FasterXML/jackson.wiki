@@ -62,6 +62,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 #### [Ion](../../jackson-dataformats-binary)
 
 * [#417](../../jackson-dataformats-binary/issues/417): `IonReader` classes contain assert statement which could throw unexpected `AssertionError`
+* [#420](../../jackson-dataformats-binary/issues/420): `IndexOutOfBoundsException` thrown by `IonReader` implementations are not handled
 
 ### Changes, datatypes
 
