@@ -32,3 +32,9 @@ Following fixes will be included in this patch release.
 
 * [#286](../../jackson-modules-java8/issues/286): Breaking change in `InstantDeserializer` API between 2.15 and 2.16
 * [#288](../../jackson-modules-java8/issues/288): `LocalDateTime` serialization issue with custom-configured `LocalDateTimeSerializer`
+
+### Changes, Providers
+
+#### JAX-RS Providers
+
+* [#178](../../jackson-jaxrs-providers/issues/178): Deprecate local `LRUMap`, use `jackson-databind` provided one instead
