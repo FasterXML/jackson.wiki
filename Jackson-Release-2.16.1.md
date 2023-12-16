@@ -35,6 +35,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, Providers
 
+#### Jakarta-RS Providers
+
+* [#178](../../jackson-jakarta-rs-providers/issues/23): Deprecate local `LRUMap`, use `jackson-databind` provided one instead
+
 #### JAX-RS Providers
 
 * [#178](../../jackson-jaxrs-providers/issues/178): Deprecate local `LRUMap`, use `jackson-databind` provided one instead
