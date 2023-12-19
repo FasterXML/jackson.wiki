@@ -65,6 +65,10 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#420](../../jackson-dataformats-binary/issues/420): `IndexOutOfBoundsException` thrown by `IonReader` implementations are not handled
 * [#424](../../jackson-dataformats-binary/issues/424): `IonReader` throws `NullPointerException` for unchecked invalid data
 
+#### [Smile](../../jackson-dataformats-binary)
+
+* [#426](../../jackson-dataformats-binary/issues/426): `SmileParser` throws unexpected IOOBE for corrupt content
+
 ### Changes, datatypes
 
 #### Guava
