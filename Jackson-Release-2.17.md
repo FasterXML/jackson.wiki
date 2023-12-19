@@ -70,3 +70,5 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 * [#118](../../jackson-datatypes-collections/issues/118): Support `@JsonFormat(shape=STRING)` on `Range<T>`
 * [#124](../../jackson-datatypes-collections/issues/124): Some deserializers throw unexpected `NullPointerException` when handling invalid input
+* [#136](../../jackson-datatypes-collections/issues/136): Fix for failing Guava `Optional` test
+* [#138](../../jackson-datatypes-collections/issues/138): `GuavaCollectionDeserializer` still throws NPE in some circumstances
