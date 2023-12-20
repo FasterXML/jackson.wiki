@@ -18,6 +18,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, dataformats
 
+#### [Ion]
+
+* [#303](../../jackson-dataformats-binary/issues/303): `NullPointerException` in `IonParser.nextToken()`
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#616](../../jackson-dataformat-xml/pull/616): Fix mismatch in `setNextIsUnwrapped(boolean)` in `XmlBeanSerializerBase#serializeFieldsFiltered()`
