@@ -37,6 +37,12 @@ Following fixes will be included in this patch release.
 * [#286](../../jackson-modules-java8/issues/286): Breaking change in `InstantDeserializer` API between 2.15 and 2.16
 * [#288](../../jackson-modules-java8/issues/288): `LocalDateTime` serialization issue with custom-configured `LocalDateTimeSerializer`
 
+### Changes, Other modules
+
+#### Jakarta XML Bind Annotations
+
+* [#231](../../jackson-modules-base/issues/231): Missed change of `javax.activation;resolution:=optional` to `jakarta.activation;resolution:=optional` in `jakarta-xmlbind/pom.xml`
+
 ### Changes, Providers
 
 #### Jakarta-RS Providers
