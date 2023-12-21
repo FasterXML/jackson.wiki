@@ -78,3 +78,4 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#136](../../jackson-datatypes-collections/issues/136): Fix for failing Guava `Optional` test
 * [#138](../../jackson-datatypes-collections/issues/138): `GuavaCollectionDeserializer` still throws NPE in some circumstances
 * [#140](../../jackson-datatypes-collections/issues/140): `Cache` deserialization fails with NPE for `null` valued entries
+* [#142](../../jackson-datatypes-collections/issues/142): `RangeSet` deserializer fails for content `null`s with NPE
