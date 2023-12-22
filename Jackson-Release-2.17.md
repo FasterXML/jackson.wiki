@@ -53,6 +53,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 #### [Databind](../../jackson-databind)
 
 * [#437](../../jackson-databind/issues/437): Support throwing `MismatchedInputException` when deserializing properties that are not part of the view
+* [#736](../../jackson-databind/issues/736): `MapperFeature.REQUIRE_SETTERS_FOR_GETTERS` has no effect
 * [#4160](../../jackson-databind/issues/4160): Deprecate `DefaultTyping.EVERYTHING` in `2.x` and remove in `3.0`
 * [#4194](../../jackson-databind/issues/4194): Add `JsonNodeFeature.FAIL_ON_NAN_TO_BIG_DECIMAL_COERCION` option to fail on attempting to coerce `NaN` into `BigDecimal`
 * [#4205](../../jackson-databind/issues/4205): Consider types in `sun.*` package(s) to be JDK (platform) types for purposes of handling
@@ -60,6 +61,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#4214](../../jackson-databind/issues/4214): `EnumSet` deserialization does not work when we activate default typing in `ObjectMapper`
 * [#4248](../../jackson-databind/issues/4248): `ThrowableDeserializer` does not handle `null` well for `cause`
 * [#4250](../../jackson-databind/issues/4250): Add input validation for `NumberDeserializers` deserializers for "stringified" FP numbers
+* [#4262](../../jackson-databind/issues/4262): Improve handling of `null` insertion failure for `TreeSet`
 * [#4263](../../jackson-databind/issues/4263): Change `ObjectArrayDeserializer` to use "generic" type parameter (`java.lang.Object`) to remove co-variant return type
 
 ### Changes, data formats
