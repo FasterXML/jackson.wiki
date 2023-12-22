@@ -30,6 +30,10 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 ## Major focus areas, features included
 
+### Most Wanted features implemented
+
+* [#437](../../jackson-databind/issues/437): Adds `DeserializationFeature.FAIL_ON_UNEXPECTED_VIEW_PROPERTIES`, enabling of which starts failing known properties that are not part of the active view
+
 -----
 
 ## Full Change list
