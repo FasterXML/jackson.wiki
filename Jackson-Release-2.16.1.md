@@ -1,4 +1,4 @@
-Patch version of [2.16](Jackson-Release-2.16), released November 24th 2023.
+Patch version of [2.16](Jackson-Release-2.16), released December 24th 2023.
 
 Following fixes are included in this patch release.
 
