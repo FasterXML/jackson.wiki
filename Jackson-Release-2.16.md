@@ -9,7 +9,8 @@ Branch is open and patch releases will be released.
 
 ## Patches
 
-* [2.16.1](Jackson-Release-2.16.1) (not yet released)
+* [2.16.1](Jackson-Release-2.16.1) (24-Dec-2023)
+* [2.16.2](Jackson-Release-2.16.2) (not yet released)
 
 ## Documentation
 
