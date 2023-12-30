@@ -72,6 +72,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#420](../../jackson-dataformats-binary/issues/420): `IndexOutOfBoundsException` thrown by `IonReader` implementations are not handled
 * [#424](../../jackson-dataformats-binary/issues/424): `IonReader` throws `NullPointerException` for unchecked invalid data
 * [#432](../../jackson-dataformats-binary/issues/432): More methods from `IonReader` could throw an unexpected `AssertionError`
+* [#434](../../jackson-dataformats-binary/issues/434): Unexpected `NullPointerException` thrown from `IonParser::getNumberType()`
 
 #### [Smile](../../jackson-dataformats-binary)
 
