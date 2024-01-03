@@ -1,7 +1,13 @@
-Upcoming patch version of [2.16](Jackson-Release-2.16), open for development as of December 2023.
+Upcoming patch version of [2.16](Jackson-Release-2.16), open for development as of January 2024.
 
 Following fixes will be included in this patch release.
 
 ### Changes, core
 
 #### [Streaming](../../jackson-core)
+
+### Changes, datatypes
+
+#### [Java 8 date/time](../../jackson-modules-java8/datetime)
+
+* [#296](../../jackson-modules-java8/issues/296): NPE when serializing a `LocalDate` or `LocalDateTime` using `AsDeductionTypeSerializer`
