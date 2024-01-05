@@ -47,6 +47,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 #### [Streaming](../../jackson-core)
 
 * [#1145](../../jackson-code/issues/1145): `JsonPointer.appendProperty(String)` does not escape the property name
+* [#1149](../../jackson-code/issues/1149): Add `JsonParser.getNumberTypeFP()`
 * [#1157](../../jackson-code/pull/1157): Use fast parser (FDP) for large `BigDecimal`s (500+ chars)
 * [#1169](../../jackson-code/pull/1169): `ArrayIndexOutOfBoundsException` for specific invalid content, with Reader-based parser
 * [#1179](../../jackson-code/pull/1179): Allow configuring `DefaultPrettyPrinter` separators for empty Arrays and Objects
