@@ -6,6 +6,10 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+#### [Databind](../../jackson-databind)
+
+* [#4303](../../jackson-databind/issues/4303): `ObjectReader` is not serializable if it's configured for polymorphism
+
 ### Changes, datatypes
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
