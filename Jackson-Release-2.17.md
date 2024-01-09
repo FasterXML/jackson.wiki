@@ -68,6 +68,10 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 ### Changes, data formats
 
+#### [Avro](../../jackson-dataformats-binary)
+
+* [#449](../../jackson-dataformats-binary/issues/449): `IndexOutOfBoundsException` in `JacksonAvroParserImpl` for invalid input
+
 #### [Ion](../../jackson-dataformats-binary)
 
 * [#417](../../jackson-dataformats-binary/issues/417): `IonReader` classes contain assert statement which could throw unexpected `AssertionError`
