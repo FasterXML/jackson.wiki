@@ -51,6 +51,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#1157](../../jackson-code/pull/1157): Use fast parser (FDP) for large `BigDecimal`s (500+ chars)
 * [#1169](../../jackson-code/pull/1169): `ArrayIndexOutOfBoundsException` for specific invalid content, with Reader-based parser
 * [#1179](../../jackson-code/pull/1179): Allow configuring `DefaultPrettyPrinter` separators for empty Arrays and Objects
+* [#1186](../../jackson-code/pull/1186): `BufferRecycler` should avoid setting replacement if one already returned, bigger
 
 #### [Databind](../../jackson-databind)
 
