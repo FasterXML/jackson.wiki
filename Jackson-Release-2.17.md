@@ -78,6 +78,10 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 * [#451](../../jackson-dataformats-binary/issues/451): `IndexOutOfBoundsException` in `CBORParser` for invalid input
 
+#### [CSV](../../jackson-dataformats-text)
+
+* [#45](../../jackson-dataformats-text/issues/45): Allow skipping ending line break (`CsvGenerator.Feature.WRITE_LINEFEED_AFTER_LAST_ROW`)
+
 #### [Ion](../../jackson-dataformats-binary)
 
 * [#417](../../jackson-dataformats-binary/issues/417): `IonReader` classes contain assert statement which could throw unexpected `AssertionError`
