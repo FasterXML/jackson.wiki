@@ -10,6 +10,7 @@ Following fixes will be included in this patch release.
 
 * [#4302](../../jackson-databind/issues/4302): Problem deserializing some type of Enums when using `PropertyNamingStrategy`
 * [#4303](../../jackson-databind/issues/4303): `ObjectReader` is not serializable if it's configured for polymorphism
+* [#4316](../../jackson-databind/issues/4316): NPE when deserializing `JsonAnySetter` in `Throwable`
 
 ### Changes, datatypes
 
