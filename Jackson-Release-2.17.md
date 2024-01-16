@@ -77,6 +77,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 #### [CBOR](../../jackson-dataformats-binary)
 
 * [#451](../../jackson-dataformats-binary/issues/451): `IndexOutOfBoundsException` in `CBORParser` for invalid input
+* [#458](../../jackson-dataformats-binary/issues/458): Unexpected NullPointerException in `CBORParser`
 
 #### [CSV](../../jackson-dataformats-text)
 
