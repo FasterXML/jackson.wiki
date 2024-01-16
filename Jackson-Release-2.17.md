@@ -99,7 +99,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
-* [#272](../../jackson-modules-java8/issues/272): Add 1-based `Month[De]serializer` enabled with `JavaTimeFeature.ONE_BASED_MONTHS` option
+* [#274](../../jackson-modules-java8/issues/274): Add 1-based `Month[De]serializer` enabled with `JavaTimeFeature.ONE_BASED_MONTHS` option
 
 #### Guava
 
