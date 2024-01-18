@@ -83,7 +83,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 * [#45](../../jackson-dataformats-text/issues/45): Allow skipping ending line break (`CsvGenerator.Feature.WRITE_LINEFEED_AFTER_LAST_ROW`)
 
-#### [Ion](../../jackson-dataformats-binary)
+#### [Ion]
 
 * [#417](../../jackson-dataformats-binary/issues/417): `IonReader` classes contain assert statement which could throw unexpected `AssertionError`
 * [#420](../../jackson-dataformats-binary/issues/420): `IndexOutOfBoundsException` thrown by `IonReader` implementations are not handled
@@ -92,7 +92,11 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#434](../../jackson-dataformats-binary/issues/434): Unexpected `NullPointerException` thrown from `IonParser::getNumberType()`
 * [#437](../../jackson-dataformats-binary/issues/437): `IonReader.next()` throws NPEs for some invalid content
 
-#### [Smile](../../jackson-dataformats-binary)
+#### [Protobuf]
+
+* [#462](../../jackson-dataformats-binary/issues/462): `ProtobufParser.currentName()` returns wrong value at root level
+
+#### [Smile]
 
 * [#426](../../jackson-dataformats-binary/issues/426): `SmileParser` throws unexpected IOOBE for corrupt content
 
