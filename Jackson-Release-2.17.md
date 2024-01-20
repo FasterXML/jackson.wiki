@@ -67,6 +67,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#4250](../../jackson-databind/issues/4250): Add input validation for `NumberDeserializers` deserializers for "stringified" FP numbers
 * [#4262](../../jackson-databind/issues/4262): Improve handling of `null` insertion failure for `TreeSet`
 * [#4263](../../jackson-databind/issues/4263): Change `ObjectArrayDeserializer` to use "generic" type parameter (`java.lang.Object`) to remove co-variant return type
+* [#4299](../../jackson-databind/issues/4299): Some `Collection` and `Map` fallbacks don't work in GraalVM native image
 
 ### Changes, data formats
 
