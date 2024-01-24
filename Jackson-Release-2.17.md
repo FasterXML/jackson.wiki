@@ -106,11 +106,11 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 ### Changes, datatypes
 
-#### [Java 8 date/time](../../jackson-modules-java8/datetime)
+#### [Java 8 date/time](../../jackson-modules-java8/)
 
 * [#274](../../jackson-modules-java8/issues/274): Add 1-based `Month[De]serializer` enabled with `JavaTimeFeature.ONE_BASED_MONTHS` option
 
-#### [Java 8 datatypes](../../jackson-modules-java8/datatypes)
+#### [Java 8 datatypes](../../jackson-modules-java8/)
 
 * [#294](../../jackson-modules-java8/issues/294): `Optional` deserialization, serialization ignore `contentConverter`
 
