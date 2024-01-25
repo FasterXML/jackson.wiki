@@ -104,6 +104,11 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 * [#426](../../jackson-dataformats-binary/issues/426): `SmileParser` throws unexpected IOOBE for corrupt content
 
+#### [YAML]
+
+* [#454](../../jackson-dataformats-text/issues/454): Unexpected `NumberFormatException` in `YAMLParser`
+* [#456](../../jackson-dataformats-text/issues/456):  Support max Read/Write nesting depth limits (`StreamReadConstraints`/ `StreamWriteConstraints`) for YAML
+
 ### Changes, datatypes
 
 #### [Java 8 date/time](../../jackson-modules-java8/)
