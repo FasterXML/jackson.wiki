@@ -46,16 +46,16 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 #### [Streaming](../../jackson-core)
 
-* [#507](../../jackson-code/issues/507): Add `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` to allow escaping of '/' for String values
-* [#1137](../../jackson-code/issues/1137): Improve detection of "is a NaN" to only consider explicit cases, not `double` overflow/underflow
-* [#1145](../../jackson-code/issues/1145): `JsonPointer.appendProperty(String)` does not escape the property name
-* [#1149](../../jackson-code/issues/1149): Add `JsonParser.getNumberTypeFP()`
-* [#1157](../../jackson-code/pull/1157): Use fast parser (FDP) for large `BigDecimal`s (500+ chars)
-* [#1169](../../jackson-code/pull/1169): `ArrayIndexOutOfBoundsException` for specific invalid content, with Reader-based parser
-* [#1179](../../jackson-code/pull/1179): Allow configuring `DefaultPrettyPrinter` separators for empty Arrays and Objects
-* [#1186](../../jackson-code/pull/1186): `BufferRecycler` should avoid setting replacement if one already returned, bigger
-* [#1195](../../jackson-code/issues/1195): Use `BufferRecycler` provided by output (`OutputStream`, `Writer`) object if available
-* [#1202](../../jackson-code/issues/1202): Add `RecyclerPool.clear()` method for dropping all recycled instances
+* [#507](../../jackson-core/issues/507): Add `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` to allow escaping of '/' for String values
+* [#1137](../../jackson-core/issues/1137): Improve detection of "is a NaN" to only consider explicit cases, not `double` overflow/underflow
+* [#1145](../../jackson-core/issues/1145): `JsonPointer.appendProperty(String)` does not escape the property name
+* [#1149](../../jackson-core/issues/1149): Add `JsonParser.getNumberTypeFP()`
+* [#1157](../../jackson-core/pull/1157): Use fast parser (FDP) for large `BigDecimal`s (500+ chars)
+* [#1169](../../jackson-core/pull/1169): `ArrayIndexOutOfBoundsException` for specific invalid content, with Reader-based parser
+* [#1179](../../jackson-core/pull/1179): Allow configuring `DefaultPrettyPrinter` separators for empty Arrays and Objects
+* [#1186](../../jackson-core/pull/1186): `BufferRecycler` should avoid setting replacement if one already returned, bigger
+* [#1195](../../jackson-core/issues/1195): Use `BufferRecycler` provided by output (`OutputStream`, `Writer`) object if available
+* [#1202](../../jackson-core/issues/1202): Add `RecyclerPool.clear()` method for dropping all recycled instances
 
 #### [Databind](../../jackson-databind)
 
