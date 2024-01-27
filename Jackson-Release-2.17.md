@@ -47,6 +47,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 #### [Streaming](../../jackson-core)
 
 * [#507](../../jackson-core/issues/507): Add `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` to allow escaping of '/' for String values
+* [#1117](../../jackson-core/issues/1117): Change default `RecylerPool` implementation to `newLockFreePool` (from `threadLocalPool`)
 * [#1137](../../jackson-core/issues/1137): Improve detection of "is a NaN" to only consider explicit cases, not `double` overflow/underflow
 * [#1145](../../jackson-core/issues/1145): `JsonPointer.appendProperty(String)` does not escape the property name
 * [#1149](../../jackson-core/issues/1149): Add `JsonParser.getNumberTypeFP()`
