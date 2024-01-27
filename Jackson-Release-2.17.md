@@ -54,7 +54,8 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#1169](../../jackson-code/pull/1169): `ArrayIndexOutOfBoundsException` for specific invalid content, with Reader-based parser
 * [#1179](../../jackson-code/pull/1179): Allow configuring `DefaultPrettyPrinter` separators for empty Arrays and Objects
 * [#1186](../../jackson-code/pull/1186): `BufferRecycler` should avoid setting replacement if one already returned, bigger
-* [#1195](../../jackson-code/pull/1195): Use `BufferRecycler` provided by output (`OutputStream`, `Writer`) object if available
+* [#1195](../../jackson-code/issues/1195): Use `BufferRecycler` provided by output (`OutputStream`, `Writer`) object if available
+* [#1202](../../jackson-code/issues/1202): Add `RecyclerPool.clear()` method for dropping all recycled instances
 
 #### [Databind](../../jackson-databind)
 
