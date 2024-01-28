@@ -42,7 +42,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 #### [Annotations](../../jackson-annotations)
 
--
+* [#242](../../jackson-annotations/issues/242): Allow `@JsonAnySetter` on `ElementType.PARAMETER` (for use on constructor parameters)
 
 #### [Streaming](../../jackson-core)
 
