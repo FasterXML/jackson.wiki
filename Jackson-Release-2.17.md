@@ -106,6 +106,11 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 * [#426](../../jackson-dataformats-binary/issues/426): `SmileParser` throws unexpected IOOBE for corrupt content
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#618](../../jackson-dataformat-xml/issues/618): `ArrayIndexOutOfBoundsException` thrown for invalid ending XML string when using JDK default Stax XML parser
+* [#631](../../jackson-dataformat-xml/issues/631): Add `XmlMapper.createGenerator(XMLStreamWriter)` and `XmlMapper.createParser(XMLStreamReader)` overloads
+
 #### [YAML]
 
 * [#454](../../jackson-dataformats-text/issues/454): Unexpected `NumberFormatException` in `YAMLParser`
