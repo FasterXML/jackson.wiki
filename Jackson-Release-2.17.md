@@ -108,6 +108,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 #### [XML](../../jackson-dataformat-xml)
 
+* [#324](../../jackson-dataformat-xml/issues/324): Support use of `xsi:type` for polymorphic serialization (`ToXmlGenerator.Feature.AUTO_DETECT_XSI_TYPE`)
 * [#618](../../jackson-dataformat-xml/issues/618): `ArrayIndexOutOfBoundsException` thrown for invalid ending XML string when using JDK default Stax XML parser
 * [#631](../../jackson-dataformat-xml/issues/631): Add `XmlMapper.createGenerator(XMLStreamWriter)` and `XmlMapper.createParser(XMLStreamReader)` overloads
 
