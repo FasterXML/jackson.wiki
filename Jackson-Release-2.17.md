@@ -57,6 +57,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#1186](../../jackson-core/pull/1186): `BufferRecycler` should avoid setting replacement if one already returned, bigger
 * [#1195](../../jackson-core/issues/1195): Use `BufferRecycler` provided by output (`OutputStream`, `Writer`) object if available
 * [#1202](../../jackson-core/issues/1202): Add `RecyclerPool.clear()` method for dropping all recycled instances
+* [#1207](../../jackson-core/issues/1207): JsonFactory.setStreamReadConstraints(StreamReadConstraints) fails to update "maxNameLength" for symbol tables
 
 #### [Databind](../../jackson-databind)
 
