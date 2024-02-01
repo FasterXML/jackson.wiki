@@ -92,6 +92,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 #### [Ion]
 
+* [#251](../../jackson-dataformats-binary/issues/251): Unable to deserialize Object with unknown `Timestamp` field
 * [#417](../../jackson-dataformats-binary/issues/417): `IonReader` classes contain assert statement which could throw unexpected `AssertionError`
 * [#420](../../jackson-dataformats-binary/issues/420): `IndexOutOfBoundsException` thrown by `IonReader` implementations are not handled
 * [#424](../../jackson-dataformats-binary/issues/424): `IonReader` throws `NullPointerException` for unchecked invalid data
