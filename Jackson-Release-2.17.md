@@ -73,6 +73,9 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#4262](../../jackson-databind/issues/4262): Improve handling of `null` insertion failure for `TreeSet`
 * [#4263](../../jackson-databind/issues/4263): Change `ObjectArrayDeserializer` to use "generic" type parameter (`java.lang.Object`) to remove co-variant return type
 * [#4299](../../jackson-databind/issues/4299): Some `Collection` and `Map` fallbacks don't work in GraalVM native image
+* [#4327](../../jackson-databind/issues/4327): `@JsonAlias` not respected by polymorphic deduction
+* [#4337](../../jackson-databind/issues/4337): `AtomicReference` serializer does not support `@JsonSerialize(contentConverter=...)`
+* [#4364](../../jackson-databind/issues/4364): `@JsonProperty` and equivalents should merge with `AnnotationIntrospectorPair`
 
 ### Changes, data formats
 
