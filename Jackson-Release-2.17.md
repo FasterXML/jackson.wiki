@@ -105,6 +105,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#469](../../jackson-dataformats-binary/issues/469): IonReader.newBytes() throwing `NegativeArraySizeException`
 * [#471](../../jackson-dataformats-binary/issues/471): `IonReader` throws `AssertionError` for Timestamp value
 * [#473](../../jackson-dataformats-binary/issues/473): `IonReader.next()` throws `ArrayIndexOutOfBoundsException` for some corrupt content
+* [#473](../../jackson-dataformats-binary/pull/482): Upgrade `ion-java` to 1.11.2 and remove handling of exceptions that are no longer leaked
 
 #### [Protobuf]
 
