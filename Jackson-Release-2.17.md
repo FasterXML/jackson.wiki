@@ -102,6 +102,9 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#432](../../jackson-dataformats-binary/issues/432): More methods from `IonReader` could throw an unexpected `AssertionError`
 * [#434](../../jackson-dataformats-binary/issues/434): Unexpected `NullPointerException` thrown from `IonParser::getNumberType()`
 * [#437](../../jackson-dataformats-binary/issues/437): `IonReader.next()` throws NPEs for some invalid content
+* [#469](../../jackson-dataformats-binary/issues/469): IonReader.newBytes() throwing `NegativeArraySizeException`
+* [#471](../../jackson-dataformats-binary/issues/471): `IonReader` throws `AssertionError` for Timestamp value
+* [#473](../../jackson-dataformats-binary/issues/473): `IonReader.next()` throws `ArrayIndexOutOfBoundsException` for some corrupt content
 
 #### [Protobuf]
 
