@@ -99,6 +99,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#417](../../jackson-dataformats-binary/issues/417): `IonReader` classes contain assert statement which could throw unexpected `AssertionError`
 * [#420](../../jackson-dataformats-binary/issues/420): `IndexOutOfBoundsException` thrown by `IonReader` implementations are not handled
 * [#424](../../jackson-dataformats-binary/issues/424): `IonReader` throws `NullPointerException` for unchecked invalid data
+* [#428](../../jackson-dataformats-binary/issues/428): `IonParser.getIntValue()` fails or does not handle value overflow checks
 * [#432](../../jackson-dataformats-binary/issues/432): More methods from `IonReader` could throw an unexpected `AssertionError`
 * [#434](../../jackson-dataformats-binary/issues/434): Unexpected `NullPointerException` thrown from `IonParser::getNumberType()`
 * [#437](../../jackson-dataformats-binary/issues/437): `IonReader.next()` throws NPEs for some invalid content
