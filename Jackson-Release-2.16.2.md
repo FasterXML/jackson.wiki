@@ -18,3 +18,7 @@ Following fixes will be included in this patch release.
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#296](../../jackson-modules-java8/issues/296): NPE when serializing a `LocalDate` or `LocalDateTime` using `AsDeductionTypeSerializer`
+
+#### Guava
+
+* [#145](../../jackson-datatypes-collections/issues/145): `GuavaOptionalDeserializer.getEmptyValue()` should not call itself recursively
