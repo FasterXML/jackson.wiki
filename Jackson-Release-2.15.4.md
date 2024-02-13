@@ -16,3 +16,4 @@ Following fixes will be included in this patch release, if released.
 * [#3133](../../jackson-databind/issues/3133): Map deserialization results in different numeric classes based on json ordering (BigDecimal / Double) when used in combination with @JsonSubTypes
 * [#4185](../../jackson-databind/issues/4185): `@JsonIgnoreProperties` with `@JsonTypeInfo(include = JsonTypeInfo.As.EXTERNAL_PROPERTY)` does not work
 * [#4303](../../jackson-databind/issues/4303): `ObjectReader` is not serializable if it's configured for polymorphism
+* [#4378](../../jackson-databind/issues/4378): `TextNode.equals()` throws `NullPointerException` when `TextNode` constructed with `null`
