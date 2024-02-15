@@ -20,6 +20,10 @@ Following fixes are included in this patch release.
 
 ### Changes, datatypes
 
+#### [Org.json](../../jackson-datatypes-misc/)
+
+* Upgrade `org.json:json`` dependency to 20231013 (from 20230227)
+
 #### PCollections
 
 * [#122](../../jackson-datatypes-collections/issues/122): PCollections module info (`module-info.class`) incorrect
