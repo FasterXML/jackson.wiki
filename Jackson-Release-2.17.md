@@ -59,6 +59,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#1202](../../jackson-core/issues/1202): Add `RecyclerPool.clear()` method for dropping all recycled instances
 * [#1203](../../jackson-core/pull/1203): Faster division by 1000
 * [#1207](../../jackson-core/issues/1207): JsonFactory.setStreamReadConstraints(StreamReadConstraints) fails to update "maxNameLength" for symbol tables
+* [#1217](../../jackson-core/pull/1217): Optimize char comparison using bitwise OR
 
 #### [Databind](../../jackson-databind)
 
