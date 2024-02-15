@@ -60,6 +60,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#1203](../../jackson-core/pull/1203): Faster division by 1000
 * [#1207](../../jackson-core/issues/1207): JsonFactory.setStreamReadConstraints(StreamReadConstraints) fails to update "maxNameLength" for symbol tables
 * [#1217](../../jackson-core/pull/1217): Optimize char comparison using bitwise OR
+* [#1218](../../jackson-core/pull/1218): Simplify Unicode surrogate pair conversion for generation
 
 #### [Databind](../../jackson-databind)
 
