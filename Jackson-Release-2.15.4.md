@@ -1,7 +1,7 @@
-Possible patch version of [2.15](Jackson-Release-2.15), open for development as of December 2023.
-If released is likely to be the last full patch release for 2.15 branch.
+Possible patch version of [2.15](Jackson-Release-2.15), released on December 15, 2023.
+It may be the last full patch release for 2.15 branch.
 
-Following fixes will be included in this patch release, if released.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
