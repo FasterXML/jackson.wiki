@@ -53,6 +53,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#1149](../../jackson-core/issues/1149): Add `JsonParser.getNumberTypeFP()`
 * [#1157](../../jackson-core/pull/1157): Use fast parser (FDP) for large `BigDecimal`s (500+ chars)
 * [#1169](../../jackson-core/pull/1169): `ArrayIndexOutOfBoundsException` for specific invalid content, with Reader-based parser
+* [#1173](../../jackson-core/issues/1173): `JsonLocation` consistently off by one character for many invalid JSON parsing cases
 * [#1179](../../jackson-core/pull/1179): Allow configuring `DefaultPrettyPrinter` separators for empty Arrays and Objects
 * [#1186](../../jackson-core/pull/1186): `BufferRecycler` should avoid setting replacement if one already returned, bigger
 * [#1195](../../jackson-core/issues/1195): Use `BufferRecycler` provided by output (`OutputStream`, `Writer`) object if available
