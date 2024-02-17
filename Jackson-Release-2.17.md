@@ -157,3 +157,4 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 * [#78](../../jackson-jr/issues/78): Deserializes "null" to "0.0" for `java.lang.Double` (wrapper)
 * [#112](../../jackson-jr/issues/112): `overrideStandardValueWriter` only applied to first `java.nio.file.Path` valued field of bean
+* [#116](../../jackson-jr/issues/116): Add read/write support for `java.nio.file.Path`
