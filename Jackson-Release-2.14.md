@@ -264,4 +264,5 @@ lasses are not Scala (to avoid having to check them again)
 #### [Jackson-jr](../../jackson-jr)
 
 * [#91](../../jackson-jr/issues/91): Annotation support should allow `@JsonValue`/`JsonCreator` on `enum`
-
+* [#95](../../jackson-jr/issues/95): Increase minimum Java baseline from 6 to 8
+* [#98](../../jackson-jr/issues/98): `module-info.java` of `jr-stree` refers to module `com.fasterxml.jackson.jr.ob.api`, which is not defined
