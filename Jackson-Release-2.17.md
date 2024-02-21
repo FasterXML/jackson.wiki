@@ -80,6 +80,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#4327](../../jackson-databind/issues/4327): `@JsonAlias` not respected by polymorphic deduction
 * [#4337](../../jackson-databind/issues/4337): `AtomicReference` serializer does not support `@JsonSerialize(contentConverter=...)`
 * [#4364](../../jackson-databind/issues/4364): `@JsonProperty` and equivalents should merge with `AnnotationIntrospectorPair`
+* [#4393](../../jackson-databind/pull/4393): Deserialize `java.util.UUID` encoded as Base64 and base64Url with or without padding
 
 ### Changes, data formats
 
