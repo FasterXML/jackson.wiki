@@ -166,12 +166,12 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#744](../../jackson-module-kotlin/issues/744): Functions that were already marked as deprecated, such as the primary constructor in KotlinModule and some functions in Builder, are scheduled for removal in 2.18 and their DeprecationLevel has been raised to Error. Hidden constructors that were left in for compatibility are also marked for removal. This PR also adds a hidden no-argument constructor to facilitate initialization from reflection.
 * [#745](../../jackson-module-kotlin/issues/745): Modified isKotlinClass determination method
 * [#746](../../jackson-module-kotlin/issues/746): The KotlinModule#serialVersionUID is set to private
-* [#](../../jackson-module-kotlin/issues/): 
-* [#](../../jackson-module-kotlin/issues/): 
-* [#](../../jackson-module-kotlin/issues/): 
-* [#](../../jackson-module-kotlin/issues/): 
-* [#](../../jackson-module-kotlin/issues/): 
-* [#](../../jackson-module-kotlin/issues/): 
+* [#747](../../jackson-module-kotlin/issues/747): Improved performance related to KotlinModule initialization and setupModule. With this change, the KotlinModule initialization error when using Kotlin 1.4 or lower has been eliminated
+* [#751](../../jackson-module-kotlin/issues/751): `KotlinModule#useKotlinPropertyNameForGetter` property was deprecated because it differed from the name of the `KotlinFeature`
+* [#755](../../jackson-module-kotlin/issues/755): Changes in constructor invocation and argument management. This change degrades performance in cases where the constructor is called without default arguments, but improves performance in other cases
+* [#758](../../jackson-module-kotlin/issues/758): Deprecated `SingletonSupport` and related properties to be consistent with `KotlinFeature.SingletonSupport`
+* [#760](../../jackson-module-kotlin/issues/760): Caching is now applied to the entire parameter parsing process on Kotlin
+* [#768](../../jackson-module-kotlin/issues/768): Added value class deserialization support
 
 ### Changes, other
 
