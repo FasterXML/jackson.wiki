@@ -132,6 +132,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 * [#454](../../jackson-dataformats-text/issues/454): Unexpected `NumberFormatException` in `YAMLParser`
 * [#456](../../jackson-dataformats-text/issues/456):  Support max Read/Write nesting depth limits (`StreamReadConstraints`/ `StreamWriteConstraints`) for YAML
+* [#465](../../jackson-dataformats-text/pull/465): YAML: consider starting `#` and ending `:` as quotable characters
 
 ### Changes, datatypes
 
