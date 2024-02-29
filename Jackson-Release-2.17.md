@@ -178,6 +178,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 #### [Jackson-jr](../../jackson-jr)
 
+* [#7](../../jackson-jr/issues/7): Support deserialization of `int[]`
 * [#25](../../jackson-jr/issues/25): Add support for single-int Constructors
 * [#78](../../jackson-jr/issues/78): Deserializes "null" to "0.0" for `java.lang.Double` (wrapper)
 * [#93](../../jackson-jr/issues/93): Skip serialization of `groovy.lang.MetaClass` values to avoid `StackOverflowError` 
