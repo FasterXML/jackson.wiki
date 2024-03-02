@@ -42,11 +42,14 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 * Fix handling of `null` Type Id with `JsonGenerator.writeTypePrefix()` (and databind-level `TypeIdSerializer`)
     * Issue: [databind#4407](../../jackson-databind/issues/4407)
-    * See [databind#4354](../../jackson-databind/issues/4354) for background
+    * Background:
+        * See [databind#4354](../../jackson-databind/issues/4354) for immediate problem with `null` type id
+        * See [databind#3307](../../jackson-databind/issues/3307) that seems like regression
 
 ### Performance improvements
 
 * More optimized `JsonParser.getFloatValue()` / `JsonParser.getDoubleValue()`: avoid `String` creation when calling `FastDoubleParser`
+    * Issue reported: [core#1229](../../jackson-core/issue/1229): Add char[] versions for NumberInput parseFloat, parseDouble, parseBigInteger
     * possible regression for "Deferred" number parsing
 
 
