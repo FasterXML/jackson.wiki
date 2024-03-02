@@ -73,6 +73,7 @@ Java 8 is now required for all components.
 * [#1973](../../jackson-databind/issues/1973): Remove support for "default [Map] key serializer" configuration from
 `SerializerProvider`
 * [#2040](../../jackson-databind/issues/2040): Remove `JsonSerializer.isEmpty()`
+* [#4160](../../jackson-databind/issues/4160): Deprecate `DefaultTyping.EVERYTHING` in `2.x` and remove in `3.0`
 * Remove `MappingJsonFactory`
 
 #### Functionality changes
@@ -92,10 +93,14 @@ Java 8 is now required for all components.
 * [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
 * [#3028](../../jackson-databind/issues/3028): Change `UUIDSerializer` to use `StreamWriteCapability` check instead of
   `JsonGenerator.canWriteBinaryNatively()`
+* [#4381](../../jackson-databind/issues/4381): Prevent construction of `null`-valued `JsonNode`s (like `TextNode`)
 
 #### Naming changes
 
 * [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
+* [#3044](../../jackson-databind/issues/3044): Rename `JsonDeserializer`/`JsonSerializer` as `ValueDeserializer`/`ValueSerializer`
+* [#3046](../../jackson-databind/issues/3046): Rename `JsonSerializable` as `JacksonSerializable`
+* [#3047](../../jackson-databind/issues/3047): Rename `Bean[De]SerializerModifier` as `Value[De]SerializerModifier`
 
 #### New features
 
