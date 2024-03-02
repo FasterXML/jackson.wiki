@@ -1,0 +1,64 @@
+[Jackson Version](Jackson-Releases) 2.18 development is planned to start in March, 2024.
+
+This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
+
+## Status
+
+Branch is waiting to be created.
+
+## Patches
+
+No release yet
+
+## Documentation
+
+### Articles, Blog posts
+
+## Changes, compatibility
+
+### Compatibility: platform requirements
+
+#### JDK
+
+Same as [Jackson 2.17](Jackson-Release-2.17)
+
+## Changes, behavior
+
+-
+
+-----
+
+## Major focus areas, features included
+
+### The Focus!
+
+* REWRITE BEAN PROPERTY INTROSPECTION -- AND ESPECIALLY CREATOR INTROSPECTION
+
+### Most Wanted features planned
+
+* [#512](../../jackson-databind/issues/512): Add `@JsonWrapped`
+
+### Functionality improvements
+
+* Fix handling of `null` Type Id with `JsonGenerator.writeTypePrefix()` (and databind-level `TypeIdSerializer`)
+    * Issue: [databind#4407](../../jackson-databind/issues/4407)
+    * See [databind#4354](../../jackson-databind/issues/4354) for background
+
+### Performance improvements
+
+* More optimized `JsonParser.getFloatValue()` / `JsonParser.getDoubleValue()`: avoid `String` creation when calling `FastDoubleParser`
+    * possible regression for "Deferred" number parsing
+
+
+-----
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+#### [Streaming](../../jackson-core)
+
+#### [Databind](../../jackson-databind)
+
