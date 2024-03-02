@@ -37,6 +37,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 ### Most Wanted features planned
 
 * [#512](../../jackson-databind/issues/512): Add `@JsonWrapped`
+    * Matching annotations issue: [annotations#42](../../jackson-annotations/issue/42)
 
 ### Functionality improvements
 
