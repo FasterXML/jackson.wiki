@@ -12,6 +12,7 @@ Following fixes will be included in this patch release, in addition to fixes fro
 * [#4303](../../jackson-databind/issues/4303): `ObjectReader` is not serializable if it's configured for polymorphism
 * [#4316](../../jackson-databind/issues/4316): NPE when deserializing `JsonAnySetter` in `Throwable`
 * [#4355](../../jackson-databind/issues/4355): Jackson 2.16 fails attempting to obtain `ObjectWriter` for an `Enum` of which some value returns null from `toString()`
+* [#4409](../../jackson-databind/issues/4409): Deserialization of enums with name defined with different cases leads to `InvalidDefinitionException`: Multiple fields representing property
 
 ### Changes, datatypes
 
