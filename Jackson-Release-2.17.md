@@ -81,6 +81,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#4337](../../jackson-databind/issues/4337): `AtomicReference` serializer does not support `@JsonSerialize(contentConverter=...)`
 * [#4364](../../jackson-databind/issues/4364): `@JsonProperty` and equivalents should merge with `AnnotationIntrospectorPair`
 * [#4394](../../jackson-databind/issues/4394): Better Base64 support for `java.util.UUID`s
+* [#4416](../../jackson-databind/issues/4416): Deprecate `JsonNode.asText(String)`
 
 ### Changes, data formats
 
