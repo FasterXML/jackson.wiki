@@ -187,3 +187,4 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#100](../../jackson-jr/issues/100): Add support for `java.time` (Java 8 date/time) types
 * [#112](../../jackson-jr/issues/112): `overrideStandardValueWriter` only applied to first `java.nio.file.Path` valued field of bean
 * [#116](../../jackson-jr/issues/116): Add read/write support for `java.nio.file.Path`
+* [#131](../../jackson-jr/issues/131): Add mechanism for `JacksonJrExtension`s to access state of `JSON.Feature`s
