@@ -1,4 +1,4 @@
-Upcoming patch version of [2.16](Jackson-Release-2.16), released on March 9, 2024.
+Patch version of [2.16](Jackson-Release-2.16), released on March 9, 2024.
 
 Following fixes are included in this patch release, in addition to fixes from [2.15.4](Jackson-Release-2.15.4).
 
