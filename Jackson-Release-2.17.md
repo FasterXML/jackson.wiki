@@ -182,6 +182,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 * [#7](../../jackson-jr/issues/7): Support deserialization of `int[]`
 * [#25](../../jackson-jr/issues/25): Add support for single-int Constructors
+* [#51](../../jackson-jr/issues/51): Duplicate key detection does not work for (simple) Trees
 * [#78](../../jackson-jr/issues/78): Deserializes "null" to "0.0" for `java.lang.Double` (wrapper)
 * [#93](../../jackson-jr/issues/93): Skip serialization of `groovy.lang.MetaClass` values to avoid `StackOverflowError` 
 * [#100](../../jackson-jr/issues/100): Add support for `java.time` (Java 8 date/time) types
