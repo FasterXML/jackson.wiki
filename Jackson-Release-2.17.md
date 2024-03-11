@@ -184,7 +184,8 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 * [#25](../../jackson-jr/issues/25): Add support for single-int Constructors
 * [#51](../../jackson-jr/issues/51): Duplicate key detection does not work for (simple) Trees
 * [#78](../../jackson-jr/issues/78): Deserializes "null" to "0.0" for `java.lang.Double` (wrapper)
-* [#93](../../jackson-jr/issues/93): Skip serialization of `groovy.lang.MetaClass` values to avoid `StackOverflowError` 
+* [#93](../../jackson-jr/issues/93): Skip serialization of `groovy.lang.MetaClass` values to avoid `StackOverflowError`
+* [#94](../../jackson-jr/issues/94): Support for serializing Java Records
 * [#100](../../jackson-jr/issues/100): Add support for `java.time` (Java 8 date/time) types
 * [#112](../../jackson-jr/issues/112): `overrideStandardValueWriter` only applied to first `java.nio.file.Path` valued field of bean
 * [#116](../../jackson-jr/issues/116): Add read/write support for `java.nio.file.Path`
