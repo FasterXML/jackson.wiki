@@ -67,6 +67,7 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 * [#437](../../jackson-databind/issues/437): Support throwing `MismatchedInputException` when deserializing properties that are not part of the view
 * [#736](../../jackson-databind/issues/736): `MapperFeature.REQUIRE_SETTERS_FOR_GETTERS` has no effect
+* [#2543](../../jackson-databind/issues/2543): Introspection includes delegating ctor's only parameter as a property in `BeanDescription`
 * [#4160](../../jackson-databind/issues/4160): Deprecate `DefaultTyping.EVERYTHING` in `2.x` and remove in `3.0`
 * [#4194](../../jackson-databind/issues/4194): Add `JsonNodeFeature.FAIL_ON_NAN_TO_BIG_DECIMAL_COERCION` option to fail on attempting to coerce `NaN` into `BigDecimal`
 * [#4205](../../jackson-databind/issues/4205): Consider types in `sun.*` package(s) to be JDK (platform) types for purposes of handling
