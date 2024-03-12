@@ -1,6 +1,7 @@
-[Jackson Version](Jackson-Releases) 2.17 development started in November 2023.
+[Jackson Version](Jackson-Releases) 2.17 was released on March 12, 2024.
+One release candidate (2.17.0-rc1) was released prior to final 2.17.0.
 
-This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
+This wiki page gives a list of links to all changes (with brief descriptions) that are included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
 ## Status
 
