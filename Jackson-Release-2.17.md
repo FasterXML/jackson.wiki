@@ -15,6 +15,22 @@ No release yet
 
 ### Articles, Blog posts
 
+## New Modules
+
+### Jackson-jr
+
+A skeletal extension, `jackson-jr-extension-javatime` was added with initial support for just `java.time.LocalDateTime`:
+the main goal is to have a place to add support for new types via contributions.
+To use it, just register extension and support is enabled:
+
+```java
+    JSON json = JSON.builder()
+        .register(new JacksonJrJavaTimeExtension())
+        .build();
+    String jsonString = json.asString(new ValueWithTime()); 
+```
+
+
 ## Changes, compatibility
 
 ### Compatibility: platform requirements
