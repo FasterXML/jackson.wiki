@@ -41,7 +41,9 @@ Same as [Jackson 2.16](Jackson-Release-2.16)
 
 ## Changes, behavior
 
--
+### Slightly stricter "stringified" numbers
+
+In 2.17, JSON Strings like "07" (leading zeroes) will no longer be recognized as coercible numbers for things like `Enum` indexes.
 
 -----
 
