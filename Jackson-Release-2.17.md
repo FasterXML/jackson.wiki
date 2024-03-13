@@ -9,7 +9,7 @@ Branch is open for development.
 
 ## Patches
 
-No release yet
+* [2.17.1](Jackson-Release-2.17.1) (not yet released)
 
 ## Documentation
 
@@ -17,7 +17,7 @@ No release yet
 
 ## New Modules
 
-### Jackson-jr
+### Jackson-jr extension(s)
 
 A skeletal extension, `jackson-jr-extension-javatime` was added with initial support for just `java.time.LocalDateTime`:
 the main goal is to have a place to add support for new types via contributions.
