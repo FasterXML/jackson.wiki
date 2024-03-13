@@ -47,11 +47,15 @@ In 2.17, JSON Strings like "07" (leading zeroes) will no longer be recognized as
 
 -----
 
-## Major focus areas, features included
-
-### Most Wanted features implemented
+## Most Wanted features implemented
 
 * [#437](../../jackson-databind/issues/437): Adds `DeserializationFeature.FAIL_ON_UNEXPECTED_VIEW_PROPERTIES`, enabling of which starts failing known properties that are not part of the active view
+
+## Major focus areas, planned vs implemented
+
+### Rewrite of Property Introspection (internal)
+
+Was Not Started Yet (same old story...) during 2.17 development.
 
 -----
 
