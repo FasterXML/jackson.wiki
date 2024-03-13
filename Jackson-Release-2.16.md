@@ -107,7 +107,7 @@ Default limit is:
 
 -----
 
-## Major focus areas, features included
+## Major focus areas, planned
 
 ### Improved/Extended Processing Limits
 
