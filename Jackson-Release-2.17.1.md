@@ -11,3 +11,4 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#4428](../../jackson-databind/issues/4428): `ByteBuddy` scope went beyond `test` in version 2.17.0
+* [#4435](../../jackson-databind/issues/4435): Cannot deserialize value of type `java.math.BigDecimal` from String ".05": not a valid representation
