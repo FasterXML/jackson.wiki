@@ -66,3 +66,8 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 #### [Databind](../../jackson-databind)
 
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#](../../jackson-jr/issues/): 
