@@ -12,3 +12,9 @@ Following fixes will be included in this patch release.
 
 * [#4428](../../jackson-databind/issues/4428): `ByteBuddy` scope went beyond `test` in version 2.17.0
 * [#4435](../../jackson-databind/issues/4435): Cannot deserialize value of type `java.math.BigDecimal` from String ".05": not a valid representation
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#90](../../jackson-jr/issues/90): `USE_BIG_DECIMAL_FOR_FLOATS` feature not working when using `JSON.treeFrom()`
