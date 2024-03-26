@@ -13,6 +13,13 @@ Following fixes will be included in this patch release.
 * [#4428](../../jackson-databind/issues/4428): `ByteBuddy` scope went beyond `test` in version 2.17.0
 * [#4435](../../jackson-databind/issues/4435): Cannot deserialize value of type `java.math.BigDecimal` from String ".05": not a valid representation
 
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#776](../../jackson-module-kotlin/issues/776): Delete Duration conversion that was no longer needed.
+* [#779](../../jackson-module-kotlin/issues/779): Errors no longer occur when processing Record types defined in Java.
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
