@@ -13,6 +13,12 @@ Following fixes will be included in this patch release.
 * [#4428](../../jackson-databind/issues/4428): `ByteBuddy` scope went beyond `test` in version 2.17.0
 * [#4435](../../jackson-databind/issues/4435): Cannot deserialize value of type `java.math.BigDecimal` from String ".05": not a valid representation
 
+### Changes, datatypes
+
+#### [Java 8 date/time](../../jackson-modules-java8/)
+
+* [#306](../../jackson-modules-java8/issues/306): Only `DateTimeFormatter.ISO_OFFSET_DATE_TIME` accepted by `ZonedDateTimeKeyDeserializer`
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
