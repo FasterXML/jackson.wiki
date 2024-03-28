@@ -64,6 +64,8 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 #### [Streaming](../../jackson-core)
 
+* [#1251](../../jackson-core/pull/1251): InternCache - replace synchronized with `ReentrantLock`
+
 #### [Databind](../../jackson-databind)
 
 ### Changes, data formats
