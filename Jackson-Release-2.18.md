@@ -65,6 +65,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 #### [Streaming](../../jackson-core)
 
 * [#1251](../../jackson-core/pull/1251): InternCache - replace synchronized with `ReentrantLock`
+* [#1257](../../jackson-core/pull/1257): Increase InternCache default max size from 100 to 200
 
 #### [Databind](../../jackson-databind)
 
