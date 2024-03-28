@@ -66,6 +66,12 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 #### [Databind](../../jackson-databind)
 
+### Changes, data formats
+
+#### [CSV](../../jackson-dataformats-text)
+
+* [#468](../../jackson-dataformats-text/pull/468): Remove synchronization from `CsvMapper`
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
