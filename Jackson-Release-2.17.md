@@ -202,6 +202,10 @@ Was Not Started Yet (same old story...) during 2.17 development.
 * [#760](../../jackson-module-kotlin/issues/760): Caching is now applied to the entire parameter parsing process on Kotlin
 * [#768](../../jackson-module-kotlin/issues/768): Added value class deserialization support
 
+### Changes, Providers
+
+No changes to JAX-RS or Jakarta-RS providers.
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
