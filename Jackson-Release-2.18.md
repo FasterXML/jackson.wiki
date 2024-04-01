@@ -75,6 +75,22 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 * [#468](../../jackson-dataformats-text/pull/468): Remove synchronization from `CsvMapper`
 
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+-
+
+#### [Scala](../../jackson-module-scala)
+
+-
+
+### Changes, Providers
+
+#### [JAX-RS Providers](../../jackson-jaxrs-providers)
+
+* [#184](../../jackson-jaxrs-providers/pull/184): Use `ReentrantLock`s instead of synchronized blocks
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
