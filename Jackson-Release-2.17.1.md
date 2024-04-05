@@ -27,6 +27,12 @@ Following fixes will be included in this patch release.
 * [#776](../../jackson-module-kotlin/pull/776): Delete Duration conversion that was no longer needed.
 * [#779](../../jackson-module-kotlin/pull/779): Errors no longer occur when processing Record types defined in Java.
 
+### Changes, Providers
+
+#### [JAX-RS Providers](../../jackson-jaxrs-providers)
+
+* [#184](../../jackson-jaxrs-providers/pull/184): Use `ReentrantLock`s instead of synchronized blocks
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
