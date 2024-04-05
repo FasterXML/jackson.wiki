@@ -87,9 +87,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 ### Changes, Providers
 
-#### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
-
-* [#26](../../jackson-jakarta-rs-providers/pull/26): Replace synchronized blocks with `ReentrantLock`s
+-
 
 ### Changes, other
 
