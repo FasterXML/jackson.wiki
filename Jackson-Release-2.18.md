@@ -91,10 +91,6 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 * [#26](../../jackson-jakarta-rs-providers/pull/26): Replace synchronized blocks with `ReentrantLock`s
 
-#### [JAX-RS Providers](../../jackson-jaxrs-providers)
-
-* [#184](../../jackson-jaxrs-providers/pull/184): Use `ReentrantLock`s instead of synchronized blocks
-
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
