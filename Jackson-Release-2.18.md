@@ -69,6 +69,8 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 #### [Databind](../../jackson-databind)
 
+* [#4464](../../jackson-databind/issues/4464): When `Include.NON_DEFAULT` setting is used, `isEmpty()` method is not called on the serializer
+
 ### Changes, data formats
 
 #### [CSV](../../jackson-dataformats-text)
