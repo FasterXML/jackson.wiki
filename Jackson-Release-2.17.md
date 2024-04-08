@@ -204,7 +204,8 @@ Was Not Started Yet (same old story...) during 2.17 development.
 
 #### [Scala](../../jackson-module-scala)
 
-(to be added)
+* [#501](https://github.com/FasterXML/jackson-module-scala/issues/501): make Scala3 enum support part of DefaultScalaModule - and no longer require users to load a separate module
+* [#666](https://github.com/FasterXML/jackson-module-scala/pull/666): Support deserialization of TreeSeqMap
 
 ### Changes, Providers
 
