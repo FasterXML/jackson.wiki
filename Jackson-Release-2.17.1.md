@@ -45,6 +45,7 @@ Following fixes will be included in this patch release.
 #### [JAX-RS Providers](../../jackson-jaxrs-providers)
 
 * [#184](../../jackson-jaxrs-providers/pull/184): Use `ReentrantLock`s instead of synchronized blocks
+* [#187](../../jackson-jaxrs-providers/pull/187): Mark variables as volatile for safe concurrent access
 
 ### Changes, other
 
