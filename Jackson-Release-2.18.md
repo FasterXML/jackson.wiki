@@ -69,6 +69,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 #### [Databind](../../jackson-databind)
 
+* [#4453](../../jackson-databind/pull/4453): Allow JSON Integer to deserialize into a single-arg constructor of parameter type `double`
 * [#4456](../../jackson-databind/pull/4456): Rework locking in `DeserializerCache`
 * [#4458](../../jackson-databind/pull/4458): Rework synchronized block from `BeanDeserializerBase`
 * [#4464](../../jackson-databind/issues/4464): When `Include.NON_DEFAULT` setting is used, `isEmpty()` method is not called on the serializer
