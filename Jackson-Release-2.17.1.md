@@ -16,6 +16,12 @@ Following fixes will be included in this patch release.
 * [#4441](../../jackson-databind/issues/4441): `@JsonSetter(nulls = Nulls.SKIP)` doesn't work in some situations
 * [#4450](../../jackson-databind/issues/4450): Empty QName deserialized as `null`
 
+### Changes, data formats
+
+#### [Ion]
+
+* [#484](../../jackson-dataformats-binary/issues/485): Upgrade `ion-java` to 1.11.4 (from 1.11.2)
+
 ### Changes, datatypes
 
 #### [Java 8 date/time](../../jackson-modules-java8/)
