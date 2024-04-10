@@ -79,6 +79,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 #### [CSV](../../jackson-dataformats-text)
 
 * [#468](../../jackson-dataformats-text/pull/468): Remove synchronization from `CsvMapper`
+* [#469](../../jackson-dataformats-text/issues/469): Allow CSV to differentiate between `null` and empty fields (foo,,bar vs. foo,"",bar)
 
 #### [Protobuf](../../jackson-dataformats-binary)
 
