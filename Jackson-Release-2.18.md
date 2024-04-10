@@ -80,7 +80,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 * [#468](../../jackson-dataformats-text/pull/468): Remove synchronization from `CsvMapper`
 
-#### [Protbuf](../../jackson-dataformats-binary)
+#### [Protobuf](../../jackson-dataformats-binary)
 
 * [#484](../../jackson-dataformats-binary/pull/484): Rework synchronization in `ProtobufMapper`
 
