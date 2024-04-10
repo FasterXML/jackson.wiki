@@ -40,6 +40,7 @@ Following fixes will be included in this patch release.
 #### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
 * [#26](../../jackson-jakarta-rs-providers/pull/26): Replace synchronized blocks with `ReentrantLock`s
+* [#28](../../jackson-jakarta-rs-providers/pull/28): Mark variables as volatile for safe concurrent access
 
 #### [JAX-RS Providers](../../jackson-jaxrs-providers)
 
