@@ -75,6 +75,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 * [#4458](../../jackson-databind/pull/4458): Rework synchronized block from `BeanDeserializerBase`
 * [#4464](../../jackson-databind/issues/4464): When `Include.NON_DEFAULT` setting is used, `isEmpty()` method is not called on the serializer
 * [#4472](../../jackson-databind/pull/4472): Rework synchronized block in `TypeDeserializerBase`
+* [#4483](../../jackson-databind/pull/4483): Remove `final` on method BeanSerializer.serialize()
 
 ### Changes, data formats
 
