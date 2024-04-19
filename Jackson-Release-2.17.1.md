@@ -15,6 +15,7 @@ Following fixes will be included in this patch release.
 * [#4435](../../jackson-databind/issues/4435): Cannot deserialize value of type `java.math.BigDecimal` from String ".05": not a valid representation
 * [#4441](../../jackson-databind/issues/4441): `@JsonSetter(nulls = Nulls.SKIP)` doesn't work in some situations
 * [#4450](../../jackson-databind/issues/4450): Empty QName deserialized as `null`
+* [#4481](../../jackson-databind/issues/4481): Unable to override `DeserializationFeature.READ_UNKNOWN_ENUM_VALUES_AS_NULL` with `JsonFormat.Feature.READ_UNKNOWN_ENUM_VALUES_AS_NULL`
 
 ### Changes, data formats
 
