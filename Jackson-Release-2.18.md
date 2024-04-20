@@ -67,6 +67,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 * [#1251](../../jackson-core/pull/1251): InternCache - replace synchronized with `ReentrantLock`
 * [#1257](../../jackson-core/pull/1257): Increase InternCache default max size from 100 to 200
 * [#1262](../../jackson-core/issues/1262): Add diagnostic method pooledCount() in RecyclerPool
+* [#1266](../../jackson-core/issues/1266): Change default recycler pool to `bewConcurrentDequePool()` in 2.18
 
 #### [Databind](../../jackson-databind)
 
