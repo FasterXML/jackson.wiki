@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1241](../../jackson-core/pull/1241): Fix `NumberInput.looksLikeValidNumber()` implementation
+* [#1256](../../jackson-core/pull/1256): Revert [\#1117]: change default recycler pool back to `threadLocalPool()` for 2.17.1
 
 #### [Databind](../../jackson-databind)
 
