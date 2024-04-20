@@ -18,6 +18,8 @@ Following fixes will be included in this patch release.
 * [#4450](../../jackson-databind/issues/4450): Empty QName deserialized as `null`
 * [#4481](../../jackson-databind/issues/4481): Unable to override `DeserializationFeature.READ_UNKNOWN_ENUM_VALUES_AS_NULL` with `JsonFormat.Feature.READ_UNKNOWN_ENUM_VALUES_AS_NULL`
 
+* [#4489](../../jackson-databind/issues/4489): Unable to override `DeserializationFeature.READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE` with `JsonFormat.Feature.READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE` 
+
 ### Changes, data formats
 
 #### [Ion]
