@@ -72,7 +72,6 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 #### [Databind](../../jackson-databind)
 
-* [#4443](../../jackson-databind/pull/4443): Add `Iterable<T>` as recognized `IterationType` instance (along with `Iterable`, `Stream`)
 * [#4453](../../jackson-databind/pull/4453): Allow JSON Integer to deserialize into a single-arg constructor of parameter type `double`
 * [#4456](../../jackson-databind/pull/4456): Rework locking in `DeserializerCache`
 * [#4458](../../jackson-databind/pull/4458): Rework synchronized block from `BeanDeserializerBase`
