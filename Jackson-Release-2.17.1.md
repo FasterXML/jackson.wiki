@@ -24,7 +24,9 @@ Following fixes will be included in this patch release.
 
 #### [Ion]
 
-* [#484](../../jackson-dataformats-binary/issues/485): Upgrade `ion-java` to 1.11.4 (from 1.11.2)
+* [#487](../../jackson-dataformats-binary/issues/487): Don't close IonParser on EOF to be compatible with `MappingIterator` when source is an empty `InputStream`
+* [#488](../../jackson-dataformats-binary/issues/488): Upgrade `ion-java` to 1.11.7 (from 1.11.2)
+* [#490](../../jackson-dataformats-binary/issues/490): ION deserialization type change from Double to Float in 2.17.0
 
 ### Changes, datatypes
 
