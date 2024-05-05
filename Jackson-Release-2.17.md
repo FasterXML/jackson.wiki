@@ -9,11 +9,14 @@ Branch is open for development.
 
 ## Patches
 
-* [2.17.1](Jackson-Release-2.17.1) (not yet released)
+* [2.17.1](Jackson-Release-2.17.1) (04-May-2024)
+* [2.17.2](Jackson-Release-2.17.2) (not yet released)
 
 ## Documentation
 
 ### Articles, Blog posts
+
+* [Jackson 2.17 released](https://medium.com/@cowtowncoder/jackson-2-17-released-cf2c72996f20)
 
 ## New Modules
 
