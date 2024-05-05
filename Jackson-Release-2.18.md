@@ -66,9 +66,12 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 * [#1230](../../jackson-core/pull/1230): Improve performance of `float` and `double` parsing from `TextBuffer`
 * [#1251](../../jackson-core/pull/1251): InternCache - replace synchronized with `ReentrantLock`
+* [#1252](../../jackson-core/pull/1252): `ThreadLocalBufferManager` replace synchronized with `ReentrantLock`
 * [#1257](../../jackson-core/pull/1257): Increase InternCache default max size from 100 to 200
 * [#1262](../../jackson-core/issues/1262): Add diagnostic method pooledCount() in RecyclerPool
+* [#1264](../../jackson-core/issues/1264): Rename shaded `ch.randelshofer:fastdoubleparser` classes to prevent use by downstream consumers
 * [#1266](../../jackson-core/issues/1266): Change default recycler pool to `bewConcurrentDequePool()` in 2.18
+* [#1267](../../jackson-core/issues/1267): Add back Java 22 optimisation in FastDoubleParser
 
 #### [Databind](../../jackson-databind)
 
