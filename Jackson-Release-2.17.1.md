@@ -28,6 +28,11 @@ Following fixes are be included in this patch release.
 * [#488](../../jackson-dataformats-binary/issues/488): Upgrade `ion-java` to 1.11.7 (from 1.11.2)
 * [#490](../../jackson-dataformats-binary/issues/490): ION deserialization type change from Double to Float in 2.17.0
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#646](../../jackson-dataformat-xml/issues/646): Deserializing fails when using builder classes with `Iterable` Collection setters
+* Upgrade Woodstox to 6.6.2
+
 ### Changes, datatypes
 
 #### [Java 8 date/time](../../jackson-modules-java8/)
