@@ -1,6 +1,6 @@
-Patch version of [2.17](Jackson-Release-2.17), open for development as of mid-March 2024.
+Patch version of [2.17](Jackson-Release-2.17), released May 4th, 2024.
 
-Following fixes will be included in this patch release.
+Following fixes are be included in this patch release.
 
 ### Changes, core
 
