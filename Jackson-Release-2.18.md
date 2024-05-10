@@ -72,6 +72,8 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 * [#1264](../../jackson-core/issues/1264): Rename shaded `ch.randelshofer:fastdoubleparser` classes to prevent use by downstream consumers
 * [#1266](../../jackson-core/issues/1266): Change default recycler pool to `bewConcurrentDequePool()` in 2.18
 * [#1267](../../jackson-core/issues/1267): Add back Java 22 optimisation in FastDoubleParser
+* [#1271](../../jackson-core/issues/1271): Deprecate `LockFreePool` implementation in 2.18 (remove from 3.0)
+* [#1277](../../jackson-core/issues/1277): Add back Java 22 optimisation in FastDoubleParser
 
 #### [Databind](../../jackson-databind)
 
