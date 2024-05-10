@@ -8,3 +8,8 @@ Following fixes will be included in this patch release, if released.
 
 #### [Databind](../../jackson-databind)
 
+### Changes, data formats
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#509](../../jackson-dataformat-xml/issues/509): Exception when parsing `List`s of mixed content (since 2.13.0)
