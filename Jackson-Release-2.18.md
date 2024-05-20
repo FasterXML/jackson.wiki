@@ -96,6 +96,12 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 * [#484](../../jackson-dataformats-binary/pull/484): Rework synchronization in `ProtobufMapper`
 
+### Changes, Other modules
+
+#### JAXB Annotations
+
+* [#233](../../jackson-modules-base/issues/233): Tolerate JAX-RS 2.2 in jackson-module-jaxb-annotations so that it can be deployed in Liberty alongside features which use 2.2
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
