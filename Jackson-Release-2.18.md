@@ -77,6 +77,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 #### [Databind](../../jackson-databind)
 
+* [#2977](../../jackson-databind/issues/2977): Incompatible `FAIL_ON_MISSING_PRIMITIVE_PROPERTIES` and field level `@JsonProperty`
 * [#3241](../../jackson-databind/issues/3241): `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
 * [#4119](../../jackson-databind/issues/4119): Exception when deserialization uses a record with a constructor property with `access=READ_ONLY`
 * [#4452](../../jackson-databind/issues/4452): `@JsonProperty` not serializing field names properly on `@JsonCreator` in Record
