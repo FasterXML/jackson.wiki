@@ -28,12 +28,14 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 -----
 
-## Most Wanted features planned
+## Planned major things
+
+### Most wanted Features planned
 
 * [#512](../../jackson-databind/issues/512): Add `@JsonWrapped`
     * Matching annotations issue: [annotations#42](../../jackson-annotations/issue/42)
 
-### Functionality improvements
+### Functionality improvements planned
 
 * Fix handling of `null` Type Id with `JsonGenerator.writeTypePrefix()` (and databind-level `TypeIdSerializer`)
     * Issue: [databind#4407](../../jackson-databind/issues/4407)
@@ -41,7 +43,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
         * See [databind#4354](../../jackson-databind/issues/4354) for immediate problem with `null` type id
         * See [databind#3307](../../jackson-databind/issues/3307) that seems like regression
 
-### Performance improvements
+### Performance improvements planned
 
 * More optimized `JsonParser.getFloatValue()` / `JsonParser.getDoubleValue()`: avoid `String` creation when calling `FastDoubleParser`
     * Issue reported: [core#1229](../../jackson-core/issue/1229): Add char[] versions for NumberInput parseFloat, parseDouble, parseBigInteger
@@ -49,7 +51,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 -----
 
-## Major focus area(s), implemented
+## Major focus area(s) implemented
 
 ### The Focus: Rewrite POJO Property Introspection
 
