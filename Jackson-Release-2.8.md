@@ -187,7 +187,7 @@ These methods will get invoked via `DeserializationContext` that has similarly n
 Handler methods may try to recover from the failure (either for full processing, or to keep track of all failure types), or provide more meaningful exception messages based on contextual information.
 It is possible that with future versions we may try to add some form of "do not fail on first problem", aggregation of multiple failures, but with 2.8 this is just foundational support for building such support externally.
 
-### Parser support `DataInput` source (for some formats)
+### Parser support for `DataInput` source (for some formats)
 
 One potentially significant improvement is possibility of using `java.io.DataInput` as input source.
 Due to strict limitations with look-ahead, this input source can only be supported for some formats;
