@@ -77,6 +77,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 #### [Databind](../../jackson-databind)
 
+* [#4119](../../jackson-databind/issues/4119): Exception when deserialization uses a record with a constructor property with `access=READ_ONLY`
 * [#4452](../../jackson-databind/issues/4452): `@JsonProperty` not serializing field names properly on `@JsonCreator` in Record
 * [#4453](../../jackson-databind/pull/4453): Allow JSON Integer to deserialize into a single-arg constructor of parameter type `double`
 * [#4456](../../jackson-databind/pull/4456): Rework locking in `DeserializerCache`
