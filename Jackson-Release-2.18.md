@@ -55,11 +55,11 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 * [https://github.com/FasterXML/jackson-databind/issues/4515] -- fully rewritten POJO (including Record) Property Introspection
     * Solved 5 previously failing unit tests:
-        * [#538](https://github.com/FasterXML/jackson-databind/issues/)
-        * [#806](https://github.com/FasterXML/jackson-databind/issues/)
-        * [#2977](https://github.com/FasterXML/jackson-databind/issues/)
-        * [#3241](https://github.com/FasterXML/jackson-databind/issues/)
-        * [#4119](https://github.com/FasterXML/jackson-databind/issues/)
+        * [#538](https://github.com/FasterXML/jackson-databind/issues/538): 
+        * [#806](https://github.com/FasterXML/jackson-databind/issues/806): Problem with `NamingStrategy`, creator methods with implicit names
+        * [#2977](https://github.com/FasterXML/jackson-databind/issues/2977): Incompatible `FAIL_ON_MISSING_PRIMITIVE_PROPERTIES` and field level `@JsonProperty`
+        * [#3241](https://github.com/FasterXML/jackson-databind/issues/3241): `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
+        * [#4119](https://github.com/FasterXML/jackson-databind/issues/4119): Exception when deserialization uses a record with a constructor property with `access=READ_ONLY`
 
 -----
 
