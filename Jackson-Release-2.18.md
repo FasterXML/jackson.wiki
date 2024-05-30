@@ -28,13 +28,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 -----
 
-## Major focus areas, features included
-
-### The Focus!
-
-* REWRITE BEAN PROPERTY INTROSPECTION -- AND ESPECIALLY CREATOR INTROSPECTION
-
-### Most Wanted features planned
+## Most Wanted features planned
 
 * [#512](../../jackson-databind/issues/512): Add `@JsonWrapped`
     * Matching annotations issue: [annotations#42](../../jackson-annotations/issue/42)
@@ -53,6 +47,19 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
     * Issue reported: [core#1229](../../jackson-core/issue/1229): Add char[] versions for NumberInput parseFloat, parseDouble, parseBigInteger
     * possible regression for "Deferred" number parsing
 
+-----
+
+## Major focus area(s), implemented
+
+### The Focus: Rewrite POJO Property Introspection
+
+* [https://github.com/FasterXML/jackson-databind/issues/4515] -- fully rewritten POJO (including Record) Property Introspection
+    * Solved 5 previously failing unit tests:
+        * [#538](https://github.com/FasterXML/jackson-databind/issues/)
+        * [#806](https://github.com/FasterXML/jackson-databind/issues/)
+        * [#2977](https://github.com/FasterXML/jackson-databind/issues/)
+        * [#3241](https://github.com/FasterXML/jackson-databind/issues/)
+        * [#4119](https://github.com/FasterXML/jackson-databind/issues/)
 
 -----
 
