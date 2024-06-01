@@ -90,6 +90,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 * [#2977](../../jackson-databind/issues/2977): Incompatible `FAIL_ON_MISSING_PRIMITIVE_PROPERTIES` and field level `@JsonProperty`
 * [#3241](../../jackson-databind/issues/3241): `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
 * [#4119](../../jackson-databind/issues/4119): Exception when deserialization uses a record with a constructor property with `access=READ_ONLY`
+* [#4356](../../jackson-databind/issues/4356): `BeanDeserializerModifier::updateBuilder()` doesn't work for beans with Creator methods
 * [#4452](../../jackson-databind/issues/4452): `@JsonProperty` not serializing field names properly on `@JsonCreator` in Record
 * [#4453](../../jackson-databind/pull/4453): Allow JSON Integer to deserialize into a single-arg constructor of parameter type `double`
 * [#4456](../../jackson-databind/pull/4456): Rework locking in `DeserializerCache`
