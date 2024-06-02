@@ -32,7 +32,9 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 ### Most wanted Features planned
 
-* [#512](../../jackson-databind/issues/512): Add `@JsonWrapped`
+* [databind#562](../../jackson-databind/issues/562): Allow `@JsonAnySetter` to flow through Creators
+    * In-progress, likely to get included
+* [databind#512](../../jackson-databind/issues/512): Add `@JsonWrapped`
     * Matching annotations issue: [annotations#42](../../jackson-annotations/issue/42)
 
 ### Functionality improvements planned
@@ -46,8 +48,10 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 ### Performance improvements planned
 
 * More optimized `JsonParser.getFloatValue()` / `JsonParser.getDoubleValue()`: avoid `String` creation when calling `FastDoubleParser`
-    * Issue reported: [core#1229](../../jackson-core/issue/1229): Add char[] versions for NumberInput parseFloat, parseDouble, parseBigInteger
-    * possible regression for "Deferred" number parsing
+    * [core#1229](../../jackson-core/issue/1229): Add char[] versions for NumberInput parseFloat, parseDouble, parseBigInteger
+        * implemented; but not used by databind or core itself
+    * [core#1284](../../jackson-core/issue/1284): Optimize `JsonParser.getDoubleValue()/getFloatValue()/getDecimalValue()` to avoid String allocation
+        * possible regression for Deferred handling: currently eagerly construct `String` to ensure most accurate representations (but should instead only do when required)
 
 -----
 
