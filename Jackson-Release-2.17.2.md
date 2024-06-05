@@ -10,4 +10,4 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
--
+* [#4561](../../jackson-databind/issues/4561): Issues using jackson-databind 2.17.1 with Reactor
