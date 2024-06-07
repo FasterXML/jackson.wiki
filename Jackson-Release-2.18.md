@@ -101,6 +101,7 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 * [#4472](../../jackson-databind/pull/4472): Rework synchronized block in `TypeDeserializerBase`
 * [#4483](../../jackson-databind/pull/4483): Remove `final` on method BeanSerializer.serialize()
 * [#4515](../../jackson-databind/issues/4515): Rewrite Bean Property Introspection logic in Jackson 2.x
+* [#4570](../../jackson-databind/issues/4570): Deprecate `ObjectMapper.canDeserialize()`/`ObjectMapper.canSerialize()`
 
 ### Changes, data formats
 
