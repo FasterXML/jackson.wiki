@@ -8,6 +8,8 @@ Following fixes will be included in this patch release, if released.
 
 #### [Databind](../../jackson-databind)
 
+* [#4564](../../jackson-databind/issues/4564): Possible 2.16.0 Enum-as-JSON-Object serialization regression
+
 ### Changes, data formats
 
 #### [XML](../../jackson-dataformat-xml)
