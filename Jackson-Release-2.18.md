@@ -104,6 +104,10 @@ Same as [Jackson 2.17](Jackson-Release-2.17)
 
 ### Changes, data formats
 
+#### [Avro](../../jackson-dataformats-binary)
+
+* [#494](../../jackson-dataformats-binary/issues/494): Avro Schema generation: allow mapping Java Enum properties to Avro String values
+
 #### [CSV](../../jackson-dataformats-text)
 
 * [#468](../../jackson-dataformats-text/pull/468): Remove synchronization from `CsvMapper`
