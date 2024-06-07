@@ -11,3 +11,9 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#4561](../../jackson-databind/issues/4561): Issues using `jackson-databind` 2.17.1 with Reactor (wrt `DeserializerCache` and `ReentrantLock`)
+
+### Changes, data formats
+
+#### [Ion](../../jackson-dataformats-binary)
+
+* [#497](../../jackson-dataformats-binary/issues/497): Failed copy(): `IonValueMapper` does not override copy()
