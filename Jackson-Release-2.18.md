@@ -22,6 +22,10 @@ No release yet
 
 Same as [Jackson 2.17](Jackson-Release-2.17)
 
+#### Kotlin
+
+Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [TO DO ADD LINK TO ISSUE]
+
 ## Changes, behavior
 
 -
