@@ -132,7 +132,8 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [TO DO ADD LINK TO ISSUE]
 
 #### [Kotlin](../../jackson-module-kotlin)
 
--
+* [#782](../../jackson-module-kotlin/issues/782): Content marked as deprecated has been reorganized. Several constructors and accessors to properties of KotlinModule.Builder that were marked as DeprecationLevel.ERROR have been removed. Also, the content marked as DeprecationLevel.WARNING is now DeprecationLevel.ERROR.
+* [#803](../../jackson-module-kotlin/issues/803): Default Kotlin dependency has been upgraded to 1.8.10. (1.8.22 is not used to avoid KT-65156)
 
 #### [Scala](../../jackson-module-scala)
 
