@@ -4,7 +4,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is waiting to be created.
+Branch is under actively development as of June 2024.
 
 ## Patches
 
@@ -36,8 +36,6 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [TO DO ADD LINK TO ISSUE]
 
 ### Most wanted Features planned
 
-* [databind#562](../../jackson-databind/issues/562): Allow `@JsonAnySetter` to flow through Creators
-    * In-progress, likely to get included
 * [databind#512](../../jackson-databind/issues/512): Add `@JsonWrapped`
     * Matching annotations issue: [annotations#42](../../jackson-annotations/issues/42)
 
@@ -59,10 +57,11 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [TO DO ADD LINK TO ISSUE]
 
 -----
 
-## Major focus area(s) implemented
+## Major focus area(s), implemented
 
-### The Focus: Rewrite POJO Property Introspection
+### Rewrite POJO Property Introspection
 
+* Has been on top spot of priority lists since at least 2.8 (mentioned in release notes) -- 8 years ago!!!
 * [https://github.com/FasterXML/jackson-databind/issues/4515] -- fully rewritten POJO (including Record) Property Introspection
     * Solved 5 previously failing unit tests:
         * (only for 3.0) [#538](https://github.com/FasterXML/jackson-databind/issues/538): Injection when there is cyclic references fails
@@ -70,6 +69,10 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [TO DO ADD LINK TO ISSUE]
         * [#2977](https://github.com/FasterXML/jackson-databind/issues/2977): Incompatible `FAIL_ON_MISSING_PRIMITIVE_PROPERTIES` and field level `@JsonProperty`
         * [#3241](https://github.com/FasterXML/jackson-databind/issues/3241): `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
         * [#4119](https://github.com/FasterXML/jackson-databind/issues/4119): Exception when deserialization uses a record with a constructor property with `access=READ_ONLY`
+
+### Most wanted Features implemented
+
+* [databind#562](../../jackson-databind/issues/562): Allow `@JsonAnySetter` to flow through Creators
 
 -----
 
@@ -92,6 +95,7 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [TO DO ADD LINK TO ISSUE]
 
 #### [Databind](../../jackson-databind)
 
+* [#562](../../jackson-databind/issues/562): Allow `@JsonAnySetter` to flow through Creators
 * [#806](../../jackson-databind/issues/806): Problem with `NamingStrategy`, creator methods with implicit names
 * [#2977](../../jackson-databind/issues/2977): Incompatible `FAIL_ON_MISSING_PRIMITIVE_PROPERTIES` and field level `@JsonProperty`
 * [#3241](../../jackson-databind/issues/3241): `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
