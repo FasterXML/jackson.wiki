@@ -91,6 +91,7 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [TO DO ADD LINK TO ISSUE]
 * [#1262](../../jackson-core/issues/1262): Add diagnostic method pooledCount() in RecyclerPool
 * [#1264](../../jackson-core/issues/1264): Rename shaded `ch.randelshofer:fastdoubleparser` classes to prevent use by downstream consumers
 * [#1271](../../jackson-core/issues/1271): Deprecate `LockFreePool` implementation in 2.18 (remove from 3.0)
+* [#1274](../../jackson-core/issues/1274): `NUL`-corrupted keys, values on JSON serialization
 * [#1277](../../jackson-core/issues/1277): Add back Java 22 optimisation in `FastDoubleParser`
 
 #### [Databind](../../jackson-databind)
