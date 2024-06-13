@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#4561](../../jackson-databind/issues/4561): Issues using `jackson-databind` 2.17.1 with Reactor (wrt `DeserializerCache` and `ReentrantLock`)
+* [#4575](../../jackson-databind/issues/4575): StdDelegatingSerializer does not consider a Converter that may return null for a non-null input
 
 ### Changes, data formats
 
