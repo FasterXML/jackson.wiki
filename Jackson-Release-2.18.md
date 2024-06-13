@@ -152,4 +152,4 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [TO DO ADD LINK TO ISSUE]
 
 #### [Jackson-jr](../../jackson-jr)
 
-* [#](../../jackson-jr/issues/): 
+* [#148](../../jackson-jr/pull/148): Add support for Java Record deserialization
