@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
--
+* [#1308](../../jackson-core/issues/1308): Relax validation by `NumberInput.looksLikeValidNumber()` to allow trailing dot (like `3.`)
 
 #### [Databind](../../jackson-databind)
 
