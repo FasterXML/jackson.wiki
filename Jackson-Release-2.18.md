@@ -34,18 +34,10 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 
 ## Planned major things
 
-### Most wanted Features planned
+### Most wanted Features considered
 
 * [databind#512](../../jackson-databind/issues/512): Add `@JsonWrapped`
     * Matching annotations issue: [annotations#42](../../jackson-annotations/issues/42)
-
-### Functionality improvements planned
-
-* Fix handling of `null` Type Id with `JsonGenerator.writeTypePrefix()` (and databind-level `TypeIdSerializer`)
-    * Issue: [databind#4407](../../jackson-databind/issues/4407)
-    * Background:
-        * See [databind#4354](../../jackson-databind/issues/4354) for immediate problem with `null` type id
-        * See [databind#3307](../../jackson-databind/issues/3307) that seems like regression
 
 ### Performance improvements planned
 
@@ -102,6 +94,7 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 * [#3241](../../jackson-databind/issues/3241): `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
 * [#4119](../../jackson-databind/issues/4119): Exception when deserialization uses a record with a constructor property with `access=READ_ONLY`
 * [#4356](../../jackson-databind/issues/4356): `BeanDeserializerModifier::updateBuilder()` doesn't work for beans with Creator methods
+* [#4407](../../jackson-databind/issues/4407): `null` type id handling does not work with `writeTypePrefix()`
 * [#4452](../../jackson-databind/issues/4452): `@JsonProperty` not serializing field names properly on `@JsonCreator` in Record
 * [#4453](../../jackson-databind/pull/4453): Allow JSON Integer to deserialize into a single-arg constructor of parameter type `double`
 * [#4456](../../jackson-databind/pull/4456): Rework locking in `DeserializerCache`
