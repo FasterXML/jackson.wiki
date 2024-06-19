@@ -105,6 +105,7 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 * [#4483](../../jackson-databind/pull/4483): Remove `final` on method BeanSerializer.serialize()
 * [#4515](../../jackson-databind/issues/4515): Rewrite Bean Property Introspection logic in Jackson 2.x
 * [#4570](../../jackson-databind/issues/4570): Deprecate `ObjectMapper.canDeserialize()`/`ObjectMapper.canSerialize()`
+* [#4580](../../jackson-databind/issues/4580): Add `MapperFeature.SORT_CREATOR_PROPERTIES_BY_DECLARATION_ORDER` to use Creator properties' declaration order for sorting
 
 ### Changes, data formats
 
