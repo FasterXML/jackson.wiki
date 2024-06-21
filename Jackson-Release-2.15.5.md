@@ -12,3 +12,10 @@ Following fixes will be included in this patch release, if released.
 #### [Databind](../../jackson-databind)
 
 -
+
+### Changes, datatypes
+
+#### jakarta-jsonp
+
+* [#46](../../jackson-datatypes-misc/issue/46): Invalid module info for `jakarta-jsonp`
+
