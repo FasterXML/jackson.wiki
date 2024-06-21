@@ -21,6 +21,10 @@ Following fixes will be included in this patch release.
 * [#497](../../jackson-dataformats-binary/issues/497): Failed copy(): `IonValueMapper` does not override copy()
 * [#501](../../jackson-dataformats-binary/issues/501): Upgrade `ion-java` dependency to 1.11.8
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#657](../../jackson-dataformat-xml/issues/657): Nesting depth in `XmlReadContext` is not incremented/decremented on JsonToken.START_OBJECT/JsonToken.END_OBJECT
+
 ### Changes, datatypes
 
 #### jakarta-jsonp
