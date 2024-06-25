@@ -39,14 +39,6 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 * [databind#512](../../jackson-databind/issues/512): Add `@JsonWrapped`
     * Matching annotations issue: [annotations#42](../../jackson-annotations/issues/42)
 
-### Performance improvements planned
-
-* More optimized `JsonParser.getFloatValue()` / `JsonParser.getDoubleValue()`: avoid `String` creation when calling `FastDoubleParser`
-    * [core#1229](../../jackson-core/issues/1229): Add char[] versions for NumberInput parseFloat, parseDouble, parseBigInteger
-        * implemented; but not used by databind or core itself
-    * [core#1284](../../jackson-core/issues/1284): Optimize `JsonParser.getDoubleValue()/getFloatValue()/getDecimalValue()` to avoid String allocation
-        * possible regression for Deferred handling: currently eagerly construct `String` to ensure most accurate representations (but should instead only do when required)
-
 -----
 
 ## Major focus area(s), implemented
@@ -65,6 +57,12 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 ### Most wanted Features implemented
 
 * [databind#562](../../jackson-databind/issues/562): Allow `@JsonAnySetter` to flow through Creators
+
+### Performance improvements implemented
+
+* More optimized `JsonParser.getFloatValue()` / `JsonParser.getDoubleValue()`: avoid `String` creation when calling `FastDoubleParser`:
+    * [core#1229](../../jackson-core/issues/1229): Add char[] versions for NumberInput parseFloat, parseDouble, parseBigInteger
+    * [core#1284](../../jackson-core/issues/1284): Optimize `JsonParser.getDoubleValue()/getFloatValue()/getDecimalValue()` to avoid String allocation
 
 -----
 
