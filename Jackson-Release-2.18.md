@@ -85,6 +85,7 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 * [#1271](../../jackson-core/issues/1271): Deprecate `LockFreePool` implementation in 2.18 (remove from 3.0)
 * [#1274](../../jackson-core/issues/1274): `NUL`-corrupted keys, values on JSON serialization
 * [#1277](../../jackson-core/issues/1277): Add back Java 22 optimisation in `FastDoubleParser`
+* [#1284](../../jackson-core/issues/1284): Optimize `JsonParser.getDoubleValue()/getFloatValue()/getDecimalValue()` to avoid String allocation
 * [#1310](../../jackson-core/issues/1310): Add new `StreamReadConstraints` (`maxTokenCount`) to limit maximum number of Tokens allowed per document
 
 #### [Databind](../../jackson-databind)
