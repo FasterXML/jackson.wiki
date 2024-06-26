@@ -16,6 +16,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
+#### [CSV](../../jackson-dataformats-text)
+
+* [#481](../../jackson-dataformats-text/issues/481): Fix issue in `setSchema()`
+
 #### [Ion](../../jackson-dataformats-binary)
 
 * [#497](../../jackson-dataformats-binary/issues/497): Failed copy(): `IonValueMapper` does not override copy()
