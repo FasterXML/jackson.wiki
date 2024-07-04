@@ -13,6 +13,9 @@ Following fixes will be included in this patch release.
 * [#4561](../../jackson-databind/issues/4561): Issues using `jackson-databind` 2.17.1 with Reactor (wrt `DeserializerCache` and `ReentrantLock`)
 * [#4575](../../jackson-databind/issues/4575): StdDelegatingSerializer does not consider a Converter that may return null for a non-null input
 * [#4577](../../jackson-databind/issues/4577): Cannot deserialize value of type `java.math.BigDecimal` from String "3." (not a valid representation)
+* [#4595](../../jackson-databind/issues/4595): No way to explicitly disable wrapping in custom annotation processor
+* [#4610](../../jackson-databind/issues/4610): `DeserializationFeature.FAIL_ON_UNRESOLVED_OBJECT_IDS` does not work when
+ used with Polymorphic type handling
 
 ### Changes, data formats
 
