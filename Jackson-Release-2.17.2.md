@@ -14,6 +14,7 @@ Following fixes will be included in this patch release.
 * [#4575](../../jackson-databind/issues/4575): StdDelegatingSerializer does not consider a Converter that may return null for a non-null input
 * [#4577](../../jackson-databind/issues/4577): Cannot deserialize value of type `java.math.BigDecimal` from String "3." (not a valid representation)
 * [#4595](../../jackson-databind/issues/4595): No way to explicitly disable wrapping in custom annotation processor
+* [#4607](../../jackson-databind/issues/4607): `MismatchedInput`: No Object Id found for an instance of X to assign to property '@id'
 * [#4610](../../jackson-databind/issues/4610): `DeserializationFeature.FAIL_ON_UNRESOLVED_OBJECT_IDS` does not work when
  used with Polymorphic type handling
 
