@@ -40,3 +40,8 @@ Following fixes are included in this patch release.
 
 * [#46](../../jackson-datatypes-misc/issue/46): Invalid module info for `jakarta-jsonp`
 
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#799](../../jackson-module-kotlin/issues/799): Fixed problem with code compiled with 2.17.x losing backward compatibility.
