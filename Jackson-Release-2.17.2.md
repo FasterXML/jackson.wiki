@@ -32,6 +32,7 @@ Following fixes are included in this patch release.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#657](../../jackson-dataformat-xml/issues/657): Nesting depth in `XmlReadContext` is not incremented/decremented on JsonToken.START_OBJECT/JsonToken.END_OBJECT
+* Upgrade Woodstox dep to 6.7.0 
 
 ### Changes, datatypes
 
