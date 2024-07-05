@@ -1,6 +1,6 @@
-Patch version of [2.17](Jackson-Release-2.17), is the next patch to be released from 2.17 branch.
+Patch version of [2.17](Jackson-Release-2.17), released July 5, 2024.
 
-Following fixes will be included in this patch release.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
