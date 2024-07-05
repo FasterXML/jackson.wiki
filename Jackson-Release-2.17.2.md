@@ -44,4 +44,4 @@ Following fixes are included in this patch release.
 
 #### [Kotlin](../../jackson-module-kotlin)
 
-* [#799](../../jackson-module-kotlin/issues/799): Fixed problem with code compiled with 2.17.x losing backward compatibility.
+* [#799](../../jackson-module-kotlin/pull/799): Fixed problem with code compiled with 2.17.x losing backward compatibility.
