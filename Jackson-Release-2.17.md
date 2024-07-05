@@ -10,7 +10,8 @@ Branch is open for development.
 ## Patches
 
 * [2.17.1](Jackson-Release-2.17.1) (04-May-2024)
-* [2.17.2](Jackson-Release-2.17.2) (not yet released)
+* [2.17.2](Jackson-Release-2.17.2) (05-Jul-2024)
+* [2.17.3](Jackson-Release-2.17.3) (not yet released)
 
 ## Documentation
 
