@@ -45,6 +45,7 @@ None
     * Formerly (2.13.x and before) `@JsonIgnore` would have been often ignored giving `@JsonProperty` priority; with 2.14 active `@JsonIgnore` will have predence ("ignoral wins")
 * Behavior of `JsonNode` methods `with(String)` and `withArray(String)` changed as per [databind#](https://github.com/FasterXML/jackson-databind/issues/3568)
     * Formerly `String` argument was used as the name of an Object Property, quoted as necessary: was changed to auto-detect apparent `JsonPointer` expressions (name starting with "/").
+    * A solution from Jackson 2.16 (see [#4095](../../jackson-databind/issues/4095)) is new method `JsonNode.withObjectProperty()`
 
 -----
 
