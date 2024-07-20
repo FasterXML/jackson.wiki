@@ -44,8 +44,10 @@ None
     * Reported as [#3722](../../jackson-databind/issues/3722)
     * Formerly (2.13.x and before) `@JsonIgnore` would have been often ignored giving `@JsonProperty` priority; with 2.14 active `@JsonIgnore` will have predence ("ignoral wins")
 * Behavior of `JsonNode` methods `with(String)` and `withArray(String)` changed as per [databind#](https://github.com/FasterXML/jackson-databind/issues/3568)
-    * Formerly `String` argument was used as the name of an Object Property, quoted as necessary: was changed to auto-detect apparent `JsonPointer` expressions (name starting with "/").
-    * A solution from Jackson 2.16 (see [#4095](../../jackson-databind/issues/4095)) is new method `JsonNode.withObjectProperty()`
+    * `JsonNode.with()` and `JsonNode.withArray()` now treat parameters with leading forward slashes ('/') as `JsonPointer` expressions.
+    * Formerly `with("/fruit")` would resolve the object at the property `"/fruit"`. In 2.14, the object at the property `"fruit"` would be resolved instead.
+    * To resolve parameters with forward slashes as `JsonPointer` expressions going forward, ensure that the parameter name is fully escaped. For example: `with("/~1fruit")`
+    * To maintain the previous behavior and keep using an explicit property name and NOT try to auto-detect `JsonPointer` expressions, `JsonNode.withObjectProperty(String)` or `JsonNode.withArrayProperty(String)` can be used in the place of `JsonNode.with(String)` and `JsonNode.withArray(String)` respectively (added in Jackson 2.16, see [#4095](../../jackson-databind/issues/4095))
 
 -----
 
