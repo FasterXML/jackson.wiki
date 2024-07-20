@@ -43,7 +43,7 @@ None
 * Handling of conflicting/ambiguous `@JsonIgnore`/`@JsonProperty` annotations for a single property (but possible across inheritance hierarchy, different accessors) changed with [databind#3357](../../jackson-databind/issues/3357)
     * Reported as [#3722](../../jackson-databind/issues/3722)
     * Formerly (2.13.x and before) `@JsonIgnore` would have been often ignored giving `@JsonProperty` priority; with 2.14 active `@JsonIgnore` will have predence ("ignoral wins")
-* Behavior of `JsonNode` methods `with(String)` and `withArray(String)` changed as per [databind#](https://github.com/FasterXML/jackson-databind/issues/3568)
+* Behavior of `JsonNode` methods `with(String)` and `withArray(String)` changed as per [databind#3568](https://github.com/FasterXML/jackson-databind/issues/3568)
     * `JsonNode.with()` and `JsonNode.withArray()` now treat parameters with leading forward slashes ('/') as `JsonPointer` expressions.
     * Formerly `with("/fruit")` would resolve the object at the property `"/fruit"`. In 2.14, the object at the property `"fruit"` would be resolved instead.
     * To resolve parameters with forward slashes as `JsonPointer` expressions going forward, ensure that the parameter name is fully escaped. For example: `with("/~1fruit")`
