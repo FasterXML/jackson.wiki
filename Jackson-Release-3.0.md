@@ -79,6 +79,7 @@ Java 8 is now required for all components.
 
 #### Functionality changes
 
+* [#493](../../jackson-databind/issues/493): Change `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default to `false`
 * [#1600](../../jackson-databind/issues/1600): Serializing locale with underscore, not standard hyphen
 * [#1762](../../jackson-databind/issues/1762): `StdDateFormat`: serialize time offset using colon
 * [#1774](../../jackson-databind/issues/1774): Merge Java8 datatype (`Optional`, `Stream`) support in core databind
