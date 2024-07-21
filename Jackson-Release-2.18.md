@@ -123,6 +123,10 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 
 * [#484](../../jackson-dataformats-binary/pull/484): Rework synchronization in `ProtobufMapper`
 
+#### [YAML](../../jackson-dataformats-text)
+
+* [#482](../../jackson-dataformats-text/pull/482): Allow passing `ParserImpl` by a subclass or overwrite the events
+
 ### Changes, Other modules
 
 #### JAXB Annotations
