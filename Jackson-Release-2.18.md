@@ -72,6 +72,8 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 
 #### [Annotations](../../jackson-annotations)
 
+* [#258](../../jackson-annotations/issues/258): Add `ElementType.PARAMETER` to `@JsonIgnore` to allow use for Constructor parameters
+
 #### [Streaming](../../jackson-core)
 
 * [#1230](../../jackson-core/pull/1230): Improve performance of `float` and `double` parsing from `TextBuffer`
