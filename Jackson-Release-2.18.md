@@ -110,6 +110,9 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 * [#4584](../../jackson-databind/issues/4584): Provide extension point for detecting "primary" Constructor for Kotlin (and similar) data classes
 * [#4602](../../jackson-databind/issues/4602): Possible wrong use of _arrayDelegateDeserializer in `BeanDeserializerBase::deserializeFromObjectUsingNonDefault()`
 * [#4617](../../jackson-databind/issues/4617): Record property serialization order not preserved
+* [#4626](../../jackson-databind/issues/4626): ` @JsonIgnore` on Record property ignored for deserialization, if there is getter override
+* [#4630](../../jackson-databind/issues/4630): `@JsonIncludeProperties`, `@JsonIgnoreProperties` ignored when serializing Records,
+  if there is getter override
 
 ### Changes, data formats
 
