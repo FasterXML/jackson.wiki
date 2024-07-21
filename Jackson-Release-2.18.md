@@ -107,6 +107,7 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 * [#4580](../../jackson-databind/issues/4580): Add `MapperFeature.SORT_CREATOR_PROPERTIES_BY_DECLARATION_ORDER` to use Creator properties' declaration order for sorting
 * [#4584](../../jackson-databind/issues/4584): Provide extension point for detecting "primary" Constructor for Kotlin (and similar) data classes
 * [#4602](../../jackson-databind/issues/4602): Possible wrong use of _arrayDelegateDeserializer in `BeanDeserializerBase::deserializeFromObjectUsingNonDefault()`
+* [#4617](../../jackson-databind/issues/4617): Record property serialization order not preserved
 
 ### Changes, data formats
 
