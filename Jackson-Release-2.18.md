@@ -94,6 +94,7 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 * [#806](../../jackson-databind/issues/806): Problem with `NamingStrategy`, creator methods with implicit names
 * [#2977](../../jackson-databind/issues/2977): Incompatible `FAIL_ON_MISSING_PRIMITIVE_PROPERTIES` and field level `@JsonProperty`
 * [#3241](../../jackson-databind/issues/3241): `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
+* [#3439](../../jackson-databind/issues/3439): Java Record `@JsonAnySetter` value is null after deserialization
 * [#4119](../../jackson-databind/issues/4119): Exception when deserialization uses a record with a constructor property with `access=READ_ONLY`
 * [#4356](../../jackson-databind/issues/4356): `BeanDeserializerModifier::updateBuilder()` doesn't work for beans with Creator methods
 * [#4407](../../jackson-databind/issues/4407): `null` type id handling does not work with `writeTypePrefix()`
