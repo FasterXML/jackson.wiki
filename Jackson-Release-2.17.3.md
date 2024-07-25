@@ -5,3 +5,10 @@ Following fixes will be included in this patch release.
 ### Changes, core
 
 #### [Streaming](../../jackson-core)
+
+### Changes, data formats
+
+#### [Protobif](../../jackson-dataformats-binary)
+
+* [#506](../../jackson-dataformats-binary/issues/506): Cannot deserialize `UUID` values
+
