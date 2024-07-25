@@ -8,6 +8,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
+#### [Ion](../../jackson-dataformats-binary)
+
+* Upgrade `ion-java` to 1.11.9 (from 1.11.8)
+
 #### [Protobuf](../../jackson-dataformats-binary)
 
 * [#506](../../jackson-dataformats-binary/issues/506): Cannot deserialize `UUID` values
