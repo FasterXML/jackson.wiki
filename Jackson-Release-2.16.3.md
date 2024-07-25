@@ -12,6 +12,10 @@ Following fixes will be included in this patch release, if released.
 
 ### Changes, data formats
 
+#### [Protobuf](../../jackson-dataformats-binary)
+
+* [#506](../../jackson-dataformats-binary/issues/506): Cannot deserialize `UUID` values
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#509](../../jackson-dataformat-xml/issues/509): Exception when parsing `List`s of mixed content (since 2.13.0)
