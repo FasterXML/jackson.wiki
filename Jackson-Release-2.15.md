@@ -39,7 +39,7 @@ Branch is open (as of May 2023) and at least one patch releases may be released.
 
 #### Android
 
-Changed from [Jackson 2.14](Jackson-Release-2.14), now requires SDK 26
+Same as [Jackson 2.14](Jackson-Release-2.14), SDK 26
 
 #### JDK
 
