@@ -30,7 +30,7 @@ JDK baseline has been raised to Java 8 for `jackson-core` and `jackson-jr` compo
 Due to changes after 2.13 (see [databind#3412](../../jackson-databind/pull/3412)) the minimum Android SDK version required is now 26
 (released in 2017; see https://en.wikipedia.org/wiki/Android_version_history for details).
 
-Older Android SDK versions are still supported by Jackson 2.13 (TODO: figure out exact supported Android SDK version).
+Older Android SDK versions are still supported by Jackson 2.13.
 
 ## Changes, behavior
 
