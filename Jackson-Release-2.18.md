@@ -18,6 +18,10 @@ No release yet
 
 ### Compatibility: platform requirements
 
+#### Android
+
+Same as [Jackson 2.17](Jackson-Release-2.17), SDK 26
+
 #### JDK
 
 Same as [Jackson 2.17](Jackson-Release-2.17)
