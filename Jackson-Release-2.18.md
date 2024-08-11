@@ -130,6 +130,7 @@ where support had been earlier removed from Jackson 2.13. Support will not conti
 #### [Avro](../../jackson-dataformats-binary)
 
 * [#494](../../jackson-dataformats-binary/issues/494): Avro Schema generation: allow mapping Java Enum properties to Avro String values
+* [#508](../../jackson-dataformats-binary/pull/508): Ignore `specificData` field on serialization
 
 #### [CSV](../../jackson-dataformats-text)
 
