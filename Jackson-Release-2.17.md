@@ -39,6 +39,10 @@ To use it, just register extension and support is enabled:
 
 ### Compatibility: platform requirements
 
+#### Android
+
+Same as [Jackson 2.17](Jackson-Release-2.16), SDK 26
+
 #### JDK
 
 Same as [Jackson 2.16](Jackson-Release-2.16)
