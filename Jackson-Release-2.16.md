@@ -43,7 +43,7 @@ Branch is open and patches will be released.
 
 #### Android
 
-Same as [Jackson 2.17](Jackson-Release-2.15), SDK 26
+Same as [Jackson 2.15](Jackson-Release-2.15), SDK 26
 
 #### JDK
 
