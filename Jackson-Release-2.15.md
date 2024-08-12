@@ -5,7 +5,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open (as of May 2023) and at least one patch releases may be released.
+Branch is nominally open (as of August 2024); one more patch releases may be released -- although due to there being just one fix in the branch, this is not likely to happen.
 
 ## Patches
 
