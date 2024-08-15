@@ -147,6 +147,10 @@ where support had been earlier removed from Jackson 2.13. Support will not conti
 
 ### Changes, Other modules
 
+#### Android Records
+
+* [#248](../../jackson-modules-base/issues/248): jClass annotations and polymorphic types are ignored when deserializing Android Record fields
+
 #### JAXB Annotations
 
 * [#233](../../jackson-modules-base/issues/233): Tolerate JAX-RS 2.2 in jackson-module-jaxb-annotations so that it can be deployed in Liberty alongside features which use 2.2
