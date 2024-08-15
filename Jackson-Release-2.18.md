@@ -137,6 +137,10 @@ where support had been earlier removed from Jackson 2.13. Support will not conti
 * [#468](../../jackson-dataformats-text/pull/468): Remove synchronization from `CsvMapper`
 * [#469](../../jackson-dataformats-text/issues/469): Allow CSV to differentiate between `null` and empty fields (foo,,bar vs. foo,"",bar)
 
+#### [Ion](../../jackson-dataformats-binary)
+
+* [#509](../../jackson-dataformats-binary/issues/509): IonValueMapper.builder() not implemented, does not register modules
+
 #### [Protobuf](../../jackson-dataformats-binary)
 
 * [#484](../../jackson-dataformats-binary/pull/484): Rework synchronization in `ProtobufMapper`
