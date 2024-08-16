@@ -124,7 +124,6 @@ where support had been earlier removed from Jackson 2.13. Support will not conti
 * [#4602](../../jackson-databind/issues/4602): Possible wrong use of _arrayDelegateDeserializer in `BeanDeserializerBase::deserializeFromObjectUsingNonDefault()`
 * [#4617](../../jackson-databind/issues/4617): Record property serialization order not preserved
 * [#4634](../../jackson-databind/issues/4634): `@JsonAnySetter` not working when annotated on both constructor parameter & field
-* [#4663](../../jackson-databind/issues/4663): Add `UpperCamelCase` naming strategy to `EnumNamingStrategies`
 
 ### Changes, data formats
 
