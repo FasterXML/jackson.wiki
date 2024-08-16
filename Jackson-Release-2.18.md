@@ -136,6 +136,7 @@ where support had been earlier removed from Jackson 2.13. Support will not conti
 
 * [#468](../../jackson-dataformats-text/pull/468): Remove synchronization from `CsvMapper`
 * [#469](../../jackson-dataformats-text/issues/469): Allow CSV to differentiate between `null` and empty fields (foo,,bar vs. foo,"",bar)
+* [#485](../../jackson-dataformats-text/issues/485): CSVDecoder: No Long and Int out of range exceptions
 
 #### [Ion](../../jackson-dataformats-binary)
 
