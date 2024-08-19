@@ -1,4 +1,4 @@
-[Jackson Version](Jackson-Releases) 2.18 started in March, 2024 and is planned to complete during July, 2024, with release following in August, 2024.
+[Jackson Version](Jackson-Releases) 2.18 started in March, 2024 and is planned to complete during August, 2024, with release following in September, 2024.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
