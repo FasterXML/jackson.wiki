@@ -4,7 +4,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is under actively development as of July 2024.
+Branch is being close to release lock-down as of August 2024.
 
 ## Patches
 
