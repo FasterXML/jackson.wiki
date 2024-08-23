@@ -177,6 +177,7 @@ where support had been earlier removed from Jackson 2.13. Support will not conti
 #### [JAX-RS Providers](../../jackson-jaxrs-providers)
 
 * [#192](../../jackson-jaxrs-providers/pull/192): Bring back code to support JAXRS v1 (revert #134 for 2.18)
+* [#192](../../jackson-jaxrs-providers/issues/193): JacksonJsonProvider has @Produces(MediaType.WILDCARD) and yet hasMatchingMediaType(MediaType.WILDCARD) return false
 
 ### Changes, other
 
