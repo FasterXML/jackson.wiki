@@ -40,7 +40,16 @@ where support had been earlier removed from Jackson 2.13. Support will not conti
 
 ## Changes, behavior
 
--
+### Avro
+
+As per:
+
+* [Avro#167](../../jackson-dataformats-binary/issues/167): Incompatibility with Avro >=1.9.0 (upgrade to Avro 1.11.3)
+
+Avro module now depends on Apache Avro library 1.11.3 (instead of 1.8.2). Update should not affect wire-compatibility, but:
+
+1. It is important to ensure that the transitive dependency to `org.apache.avro:avro` has correct version (1.11.3 or higher; but at minimum 1.9.x)
+2. Avro schemas generated with Jackson 2.18 for classes with multiple nesting levels cannot be read with older versions of Jackson Avro module (see issue above for details)
 
 -----
 
