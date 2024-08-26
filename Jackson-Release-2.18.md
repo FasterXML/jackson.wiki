@@ -145,6 +145,7 @@ Avro module now depends on Apache Avro library 1.11.3 (instead of 1.8.2). Update
 
 #### [CSV](../../jackson-dataformats-text)
 
+* [#442](../../jackson-dataformats-text/issues/442): Allow use of "value decorators" (like `[` and `]` for arrays) for reading `CsvSchema` columns
 * [#468](../../jackson-dataformats-text/pull/468): Remove synchronization from `CsvMapper`
 * [#469](../../jackson-dataformats-text/issues/469): Allow CSV to differentiate between `null` and empty fields (foo,,bar vs. foo,"",bar)
 * [#483](../../jackson-dataformats-text/issues/483): Incorrect location of CSV errors
