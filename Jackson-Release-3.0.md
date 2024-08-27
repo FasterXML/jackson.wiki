@@ -100,6 +100,7 @@ Java 8 is now required for all components.
 * [#4567](../../jackson-databind/pull/4567): Enable `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` by default
 * [#4572](../../jackson-databind/pull/4572): Change `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY` default to true (3.x)
 * [#4589](../../jackson-databind/pull/4589): Remove `MapperFeature.SORT_CREATOR_PROPERTIES_BY_DECLARATION_ORDER` from 3.0; make logic default
+* [#4664](../../jackson-databind/issues/4664): Change `EnumNamingStrategy.convertEnumToExternalName()` to take `MapperConfig` argument
 
 #### Naming changes
 
