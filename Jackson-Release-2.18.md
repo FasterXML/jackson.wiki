@@ -150,6 +150,7 @@ Avro module now depends on Apache Avro library 1.11.3 (instead of 1.8.2). Update
 * [#469](../../jackson-dataformats-text/issues/469): Allow CSV to differentiate between `null` and empty fields (foo,,bar vs. foo,"",bar)
 * [#483](../../jackson-dataformats-text/issues/483): Incorrect location of CSV errors
 * [#485](../../jackson-dataformats-text/issues/485): CSVDecoder: No Long and Int out of range exceptions
+* [#495](../../jackson-dataformats-text/issues/495): Support use of `CsvValueDecorator` for writing CSV column values
 
 #### [Ion](../../jackson-dataformats-binary)
 
