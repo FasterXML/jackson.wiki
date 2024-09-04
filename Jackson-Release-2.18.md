@@ -1,4 +1,4 @@
-[Jackson Version](Jackson-Releases) 2.18 started in March, 2024 and is planned to complete during August, 2024, with release following in September, 2024.
+[Jackson Version](Jackson-Releases) 2.18 started in March, 2024 and development was completed during August, 2024, with release to follow in September, 2024.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
@@ -169,6 +169,7 @@ Avro module now depends on Apache Avro library 1.11.3 (instead of 1.8.2). Update
 #### Android Records
 
 * [#248](../../jackson-modules-base/issues/248): jClass annotations and polymorphic types are ignored when deserializing Android Record fields
+* [#251](../../jackson-modules-base/issues/251): Constructor is not recognized when a record uses both arrays and generic types
 
 #### JAXB Annotations
 
