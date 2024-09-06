@@ -134,6 +134,7 @@ Avro module now depends on Apache Avro library 1.11.3 (instead of 1.8.2). Update
 * [#4617](../../jackson-databind/issues/4617): Record property serialization order not preserved
 * [#4634](../../jackson-databind/issues/4634): `@JsonAnySetter` not working when annotated on both constructor parameter & field
 * [#4678](../../jackson-databind/issues/4678): Java records don't serialize with `MapperFeature.REQUIRE_SETTERS_FOR_GETTERS` since 2.16
+* [#4688](../../jackson-databind/issues/4688): Should allow deserializing with no-arg `@JsonCreator(mode = DELEGATING)`
 
 ### Changes, data formats
 
