@@ -178,8 +178,11 @@ Following features were considered for implementation but did not get implemente
 
 #### [Kotlin](../../jackson-module-kotlin)
 
-* [#782](../../jackson-module-kotlin/issues/782): Content marked as deprecated has been reorganized. Several constructors and accessors to properties of KotlinModule.Builder that were marked as DeprecationLevel.ERROR have been removed. Also, the content marked as DeprecationLevel.WARNING is now DeprecationLevel.ERROR.
+* [#542](../../jackson-module-kotlin/pull/542): Remove meaningless checks and properties in KNAI.
+* [#782](../../jackson-module-kotlin/issues/782): Content marked as deprecated has been reorganized. Several constructors and accessors to properties of KotlinModule.Builder that were marked as `DeprecationLevel.ERROR` have been removed. Also, the content marked as DeprecationLevel.WARNING is now DeprecationLevel.ERROR.
 * [#803](../../jackson-module-kotlin/pull/803): Update Kotlin version; remove support for 1.7
+* [#817](../../jackson-module-kotlin/pull/817): The convertValue extension function now accepts null
+* [#818](../../jackson-module-kotlin/pull/818): The implementation of the search process for the `JsonCreator` (often the primary constructor) used by default for deserialization has been changed to `AnnotationIntrospector#findDefaultCreator`. This has improved first-time processing performance and memory usage. It also solves the problem of `findCreatorAnnotation` results by `AnnotationIntrospector` registered by the user being ignored depending on the order in which modules are registered.
 
 #### [Scala](../../jackson-module-scala)
 
