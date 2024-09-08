@@ -53,16 +53,7 @@ Avro module now depends on Apache Avro library 1.11.3 (instead of 1.8.2). Update
 
 -----
 
-## Planned major things
-
-### Most wanted Features considered
-
-* [databind#512](../../jackson-databind/issues/512): Add `@JsonWrapped`
-    * Matching annotations issue: [annotations#42](../../jackson-annotations/issues/42)
-
------
-
-## Major focus area(s), implemented
+## Major focus area(s), final status
 
 ### Rewrite POJO Property Introspection
 
@@ -84,6 +75,13 @@ Avro module now depends on Apache Avro library 1.11.3 (instead of 1.8.2). Update
 * More optimized `JsonParser.getFloatValue()` / `JsonParser.getDoubleValue()`: avoid `String` creation when calling `FastDoubleParser`:
     * [core#1229](../../jackson-core/issues/1229): Add char[] versions for NumberInput parseFloat, parseDouble, parseBigInteger
     * [core#1284](../../jackson-core/issues/1284): Optimize `JsonParser.getDoubleValue()/getFloatValue()/getDecimalValue()` to avoid String allocation
+
+### Most wanted Features considered but not implemented
+
+Following features were considered for implementation but did not get implemented for this version
+
+* [databind#512](../../jackson-databind/issues/512): Add `@JsonWrapped`
+    * Matching annotations issue: [annotations#42](../../jackson-annotations/issues/42)
 
 -----
 
