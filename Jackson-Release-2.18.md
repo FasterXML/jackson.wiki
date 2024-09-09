@@ -15,6 +15,8 @@ No release yet
 
 ### Articles, Blog posts
 
+* [Jackson 2.18.0-rc1 Overview](https://cowtowncoder.medium.com/jackson-2-18-rc1-overview-765e29a33371)
+
 ## Changes, compatibility
 
 ### Compatibility: platform requirements
