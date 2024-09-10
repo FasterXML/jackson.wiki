@@ -166,6 +166,12 @@ Following features were considered for implementation but did not get implemente
 
 * [#482](../../jackson-dataformats-text/pull/482): Allow passing `ParserImpl` by a subclass or overwrite the events
 
+### Changes, datatypes
+
+#### Guava
+
+* [#160](../../jackson-datatypes-collections/issues/160): Defect wrt guava OSGi dependency version specified
+
 ### Changes, Other modules
 
 #### Android Records
