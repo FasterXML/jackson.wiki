@@ -6,6 +6,8 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#1331](../../jackson-core/pull/1331): Update to FastDoubleParser v1.0.1 to fix `BigDecimal` decoding problem
+
 ### Changes, data formats
 
 #### [Ion](../../jackson-dataformats-binary)
