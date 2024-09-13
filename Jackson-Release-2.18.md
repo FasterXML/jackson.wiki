@@ -109,6 +109,7 @@ Following features were considered for implementation but did not get implemente
 * [#1277](../../jackson-core/issues/1277): Add back Java 22 optimisation in `FastDoubleParser`
 * [#1284](../../jackson-core/issues/1284): Optimize `JsonParser.getDoubleValue()/getFloatValue()/getDecimalValue()` to avoid String allocation
 * [#1310](../../jackson-core/issues/1310): Add new `StreamReadConstraints` (`maxTokenCount`) to limit maximum number of Tokens allowed per document
+* [#1331](../../jackson-core/pull/1331): Update to FastDoubleParser v1.0.1 to fix `BigDecimal` decoding problem
 
 #### [Databind](../../jackson-databind)
 
