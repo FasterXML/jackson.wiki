@@ -137,6 +137,7 @@ Following features were considered for implementation but did not get implemente
 * [#4634](../../jackson-databind/issues/4634): `@JsonAnySetter` not working when annotated on both constructor parameter & field
 * [#4678](../../jackson-databind/issues/4678): Java records don't serialize with `MapperFeature.REQUIRE_SETTERS_FOR_GETTERS` since 2.16
 * [#4688](../../jackson-databind/issues/4688): Should allow deserializing with no-arg `@JsonCreator(mode = DELEGATING)`
+* [#4699](../../jackson-databind/pull/4699): Add extra `writeNumber()` method in `TokenBuffer`
 
 ### Changes, data formats
 
