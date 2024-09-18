@@ -98,6 +98,7 @@ Following features were considered for implementation but did not get implemente
 
 #### [Streaming](../../jackson-core)
 
+* [#223](../../jackson-core/issues/223): `UTF8JsonGenerator` writes supplementary characters as a surrogate pair -- should use 4-byte encoding
 * [#1230](../../jackson-core/pull/1230): Improve performance of `float` and `double` parsing from `TextBuffer`
 * [#1251](../../jackson-core/pull/1251): InternCache - replace synchronized with `ReentrantLock`
 * [#1252](../../jackson-core/pull/1252): `ThreadLocalBufferManager` replace synchronized with `ReentrantLock`
