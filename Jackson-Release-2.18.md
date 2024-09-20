@@ -139,6 +139,7 @@ Following features were considered for implementation but did not get implemente
 * [#4678](../../jackson-databind/issues/4678): Java records don't serialize with `MapperFeature.REQUIRE_SETTERS_FOR_GETTERS` since 2.16
 * [#4688](../../jackson-databind/issues/4688): Should allow deserializing with no-arg `@JsonCreator(mode = DELEGATING)`
 * [#4699](../../jackson-databind/pull/4699): Add extra `writeNumber()` method in `TokenBuffer`
+* [#4709](../../jackson-databind/pull/4709): Add `JacksonCollectors` with `toArrayNode()` implementation
 
 ### Changes, data formats
 
