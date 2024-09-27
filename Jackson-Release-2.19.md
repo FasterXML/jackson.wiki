@@ -1,0 +1,62 @@
+[Jackson Version](Jackson-Releases) 2.19 development is being started in September, 2024.
+
+This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
+
+## Status
+
+Branch is under development.
+
+## Patches
+
+No release yet
+
+## Documentation
+
+### Articles, Blog posts
+
+## Changes, compatibility
+
+### Compatibility: platform requirements
+
+#### Android
+
+Same as [Jackson 2.18](Jackson-Release-2.18), SDK 26
+
+#### JDK
+
+Same as [Jackson 2.18](Jackson-Release-2.18)
+
+#### Kotlin
+
+## Changes, behavior
+
+-----
+
+## Major focus area(s), final status
+
+### Most wanted Features to implement
+
+### Most wanted Features implemented
+
+### Most wanted Features considered but not implemented
+
+
+-----
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+- No changes since 2.18
+
+#### [Streaming](../../jackson-core)
+
+#### [Databind](../../jackson-databind)
+
+### Changes, data formats
+
+### Changes, datatypes
+
+### Changes, Other modules
