@@ -5,7 +5,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open for development.
+Branch is open for patch releases.
 
 ## Patches
 
