@@ -14,3 +14,9 @@ Following fixes will be included in this patch release.
 #### [YAML](../../jackson-dataformats-text)
 
 * [#499](../../jackson-dataformats-text/pull/499): SnakeYAML upgrade to 2.3
+
+### Changes, datatypes
+
+#### [Java 8 date/time](../../jackson-modules-java8/)
+
+* [#319](../../jackson-modules-java8/issues/319): `java.time.DateTimeException` serialization fails
