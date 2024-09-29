@@ -8,7 +8,7 @@ Branch is open for patch releases.
 
 ## Patches
 
-No release yet
+* [2.17.1](Jackson-Release-2.17.1) (not yet released)
 
 ## Documentation
 
