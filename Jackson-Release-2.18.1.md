@@ -4,6 +4,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
+#### [Databind](../../jackson-databind)
+
+* [#4508](../../jackson-databind/issues/4508): Deserialized JsonAnySetter field in Kotlin data class is null
+
 ### Changes, data formats
 
 #### [YAML](../../jackson-dataformats-text)
