@@ -19,3 +19,6 @@ Following fixes will be included in this patch release.
 
 * [#506](../../jackson-dataformats-binary/issues/506): Cannot deserialize `UUID` values
 
+#### [YAML](../../jackson-dataformats-text)
+
+* [#499](../../jackson-dataformats-text/pull/499): SnakeYAML upgrade to 2.3
