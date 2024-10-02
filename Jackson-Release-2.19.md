@@ -55,6 +55,8 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 #### [Databind](../../jackson-databind)
 
+* [#4676](../../jackson-databind/issues/4676): Support other enum naming strategies than camelCase
+
 ### Changes, data formats
 
 ### Changes, datatypes
