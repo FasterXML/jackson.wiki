@@ -55,6 +55,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 #### [Databind](../../jackson-databind)
 
+* [#2461](../../jackson-databind/issues/2461): Nested `@JsonUnwrapped` property names not correctly handled
 * [#4676](../../jackson-databind/issues/4676): Support other enum naming strategies than camelCase
 
 ### Changes, data formats
