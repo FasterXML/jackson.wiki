@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#4508](../../jackson-databind/issues/4508): Deserialized JsonAnySetter field in Kotlin data class is null
+* [#4639](../../jackson-databind/issues/4639): `@JsonAnySetter` on field ignoring unrecognized properties if they are declared before the last recognized properties in JSON
 * [#4718](../../jackson-databind/issues/4718): Should not fail on trying to serialize `java.time.DateTimeException`
 * [#4724](../../jackson-databind/issues/4724): Deserialization behavior change with Records, `@JsonCreator` and `@JsonValue` between 2.17 and 2.18
 
