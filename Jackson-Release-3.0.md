@@ -76,6 +76,7 @@ Java 8 is now required for all components.
 * [#2040](../../jackson-databind/issues/2040): Remove `JsonSerializer.isEmpty()`
 * [#4160](../../jackson-databind/issues/4160): Deprecate `DefaultTyping.EVERYTHING` in `2.x` and remove in `3.0`
 * Remove `MappingJsonFactory`
+* [#4659](../../jackson-databind/issues/4659): Remove use of global static `TypeFactory` singleton from 3.0
 
 #### Functionality changes
 
