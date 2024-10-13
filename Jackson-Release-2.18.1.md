@@ -4,6 +4,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
+#### [jackson-parent](../../jackson-parent)
+
+* [#15](../../jackson-parent/issues/15): Add override to downgrade `moditect-maven-plugin` from 1.2.2 to 1.1.0 to work around Eclipse issues
+
 #### [Databind](../../jackson-databind)
 
 * [#4508](../../jackson-databind/issues/4508): Deserialized JsonAnySetter field in Kotlin data class is null
