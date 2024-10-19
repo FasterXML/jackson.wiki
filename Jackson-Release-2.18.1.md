@@ -20,6 +20,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
+#### [CBOR](../../jackson-dataformats-binary)
+
+* [#518](../../jackson-dataformats-binary/pull/518): Should not read past end for CBOR string values
+
 #### [YAML](../../jackson-dataformats-text)
 
 * [#499](../../jackson-dataformats-text/pull/499): SnakeYAML upgrade to 2.3
