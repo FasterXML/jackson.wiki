@@ -33,3 +33,9 @@ Following fixes will be included in this patch release.
 #### [Java 8 date/time](../../jackson-modules-java8/)
 
 * [#319](../../jackson-modules-java8/issues/319): `java.time.DateTimeException` serialization fails
+
+### Changes, other
+
+#### [Jackson jr](../../jackson-jr)
+
+* [#167](../../jackson-jr/issues/167): Deserialization of record fails on constructor parameter ordering
