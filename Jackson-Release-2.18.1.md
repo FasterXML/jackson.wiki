@@ -1,6 +1,6 @@
-Patch version of [2.18](Jackson-Release-2.18), the very patch to be released from 2.18 branch.
+Patch version of [2.18](Jackson-Release-2.18), released October 28, 2024.
 
-Following fixes will be included in this patch release.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
