@@ -53,6 +53,8 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 #### [Streaming](../../jackson-core)
 
+* [#1328](../../jackson-core/issues/1328): Optimize handling of `JsonPointer.head()`
+
 #### [Databind](../../jackson-databind)
 
 * [#2461](../../jackson-databind/issues/2461): Nested `@JsonUnwrapped` property names not correctly handled
