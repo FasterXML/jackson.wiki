@@ -7,3 +7,9 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+### Changes, data formats
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#678](../../jackson-dataformat-xml/issues/678): XML module not registered correctly when setting a custom `SerializerFactory`
