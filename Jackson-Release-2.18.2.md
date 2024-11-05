@@ -15,3 +15,9 @@ Following fixes will be included in this patch release.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#678](../../jackson-dataformat-xml/issues/678): XML module not registered correctly when setting a custom `SerializerFactory`
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#172](../../jackson-jr/issues/172): Record deserialisation with instance methods fails
