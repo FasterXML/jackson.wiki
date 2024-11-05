@@ -72,3 +72,9 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#1](../../jackson-datatypes-collections/issues/1): Add deserialization support for `Table<R, C, V>`
 
 ### Changes, Other modules
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#171](../../jackson-jr/issues/171): Add a `JSON.Feature.WRITE_RECORD_FIELDS_IN_DECLARATION_ORDER` for retaining Serialization order of Java Records (instead of alphabetic)
