@@ -61,7 +61,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#2951](../../jackson-databind/issues/2951): Allow inverting `@JsonProperty(access=)` with `MapperFeature.INVERSE_READ_WRITE_ACCESS` to work differently on server and client side
 * [#4674](../../jackson-databind/issues/4674): Allow setting global enum naming strategy similar to property naming strategy
 * [#4676](../../jackson-databind/issues/4676): Support other enum naming strategies than camelCase
-* [#4680](../../jackson-databind/issues/4680): Custom key deserializer registered for `String.class` is ignored when Map key type not defined
+* [#4680](../../jackson-databind/issues/4680): Custom key deserialiser registered for `Object.class` in nested Map object is ignored when Map key type not defined
 * [#4773](../../jackson-databind/issues/4773): `SerializationFeature.ORDER_MAP_ENTRIES_BY_KEYS` should not apply to Maps with uncomparable keys
 
 ### Changes, data formats
