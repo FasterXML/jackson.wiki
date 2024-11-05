@@ -8,6 +8,8 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#4733](../../jackson-databind/issues/4733): Wrong serialization of Type Ids for certain types of Enum values
+
 ### Changes, data formats
 
 #### [XML](../../jackson-dataformat-xml)
