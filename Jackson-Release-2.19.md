@@ -67,4 +67,8 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 ### Changes, datatypes
 
+#### Guava
+
+* [#1](../../jackson-datatypes-collections/issues/1): Add deserialization support for `Table<R, C, V>`
+
 ### Changes, Other modules
