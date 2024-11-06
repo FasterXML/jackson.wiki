@@ -13,9 +13,9 @@ These are branches for which new releases are planned.
     * Backports accepted for fixes
 * [2.17](Jackson-Release-2.17): open branch (2.17.0 was released in March 2024)
     * Backports accepted for fixes
-* [2.16](Jackson-Release-2.16): nominally open branch: new releases possible
+* [2.16](Jackson-Release-2.16): nominally open branch: new releases possible but unlikely
     * Only Critical fix PRs accepted
-    * To be closed after 2.18.0 released
+    * To be closed after 2.19.0 released
 
 ### Closed branches
 
