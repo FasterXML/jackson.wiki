@@ -5,7 +5,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is nominally open (as of August 2024); one more patch releases may be released -- although due to there being just one fix in the branch, this is not likely to happen.
+Branch is closed as of September 2024, no more releases planned (but as usual, micro-patches possible)
 
 ## Patches
 
@@ -13,7 +13,7 @@ Branch is nominally open (as of August 2024); one more patch releases may be rel
 * [2.15.2](Jackson-Release-2.15.2) (2023-05-30)
 * [2.15.3](Jackson-Release-2.15.3) (2023-10-12)
 * [2.15.4](Jackson-Release-2.15.4) (2024-02-15)
-* [2.15.5](Jackson-Release-2.15.5) (not yet released)
+* [2.15.5](Jackson-Release-2.15.5) (not released -- no plans to release)
 
 ## Documentation
 
