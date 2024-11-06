@@ -5,7 +5,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open and patches will be released.
+Branch is nominally open and one more patch might be released.
 
 ## Patches
 
