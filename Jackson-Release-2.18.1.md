@@ -19,9 +19,8 @@ Following fixes are included in this patch release.
 * [#4718](../../jackson-databind/issues/4718): Should not fail on trying to serialize `java.time.DateTimeException`
 * [#4724](../../jackson-databind/issues/4724): Deserialization behavior change with Records, `@JsonCreator` and `@JsonValue` between 2.17 and 2.18
 * [#4727](../../jackson-databind/issues/4727): Eclipse having issues due`module-info` class "lost" on 2.18.0 jars
-* [#4749](../../jackson-databind/pull/4749): Problem in `StdDelegatingSerializer#serializeWithType` where final serializer lookup was done on the pre-converted value when `_delegateSerializer` was `null`.
 * [#4741](../../jackson-databind/issues/4741): When `Include.NON_DEFAULT` setting is used on POJO, empty values are not included in json if default is `null`
-* [#4790](../../jackson-databind/pull/4790): Fix `@JsonAnySetter` issue with "setter" method (related to \#4639)
+* [#4749](../../jackson-databind/pull/4749): Problem in `StdDelegatingSerializer#serializeWithType` where final serializer lookup was done on the pre-converted value when `_delegateSerializer` was `null`.
 
 ### Changes, data formats
 
