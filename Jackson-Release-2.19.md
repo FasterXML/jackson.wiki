@@ -54,6 +54,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 #### [Streaming](../../jackson-core)
 
 * [#1328](../../jackson-core/issues/1328): Optimize handling of `JsonPointer.head()`
+* [#1356](../../jackson-core/pull/1356): Make `JsonGenerator::writeTypePrefix` method to not write a `WRAPPER_ARRAY` when `typeIdDef.id == null`
 
 #### [Databind](../../jackson-databind)
 
