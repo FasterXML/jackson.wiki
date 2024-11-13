@@ -9,6 +9,8 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#4733](../../jackson-databind/issues/4733): Wrong serialization of Type Ids for certain types of Enum values
+* [#4742](../../jackson-databind/issues/4742): Deserialization with Builder, External type id, `@JsonCreator` failing
+* [#4777](../../jackson-databind/issues/4777): `StdValueInstantiator.withArgsCreator` is now set for creators with no arguments
 * [#4783](../../jackson-databind/issues/4783): Possibly wrong behavior of @JsonMerge
 * [#4787](../../jackson-databind/issues/4787): Wrong `String.format()` in `StdDelegatingDeserializer` hides actual error
 * [#4788](../../jackson-databind/issues/4788): `EnumFeature.WRITE_ENUMS_TO_LOWERCASE` overrides `@JsonProperty` values
