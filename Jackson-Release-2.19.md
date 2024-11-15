@@ -32,14 +32,15 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 -----
 
-## Major focus area(s), final status
+## Major focus area(s)
 
 ### Most wanted Features to implement
 
 ### Most wanted Features implemented
 
-### Most wanted Features considered but not implemented
+* [#1467](../../jackson-databind/issues/1467): Support `@JsonUnwrapped` with `@JsonCreator`
 
+### Most wanted Features considered but not implemented
 
 -----
 
@@ -58,6 +59,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 #### [Databind](../../jackson-databind)
 
+* [#1467](../../jackson-databind/issues/1467): Support `@JsonUnwrapped` with `@JsonCreator`
 * [#2461](../../jackson-databind/issues/2461): Nested `@JsonUnwrapped` property names not correctly handled
 * [#2951](../../jackson-databind/issues/2951): Allow inverting `@JsonProperty(access=)` with `MapperFeature.INVERSE_READ_WRITE_ACCESS` to work differently on server and client side
 * [#4674](../../jackson-databind/issues/4674): Allow setting global enum naming strategy similar to property naming strategy
