@@ -6,6 +6,8 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#1359](../../jackson-core/issues/1359): Non-surrogate characters being incorrectly combined when `JsonWriteFeature.COMBINE_UNICODE_SURROGATES_IN_UTF8` is enabled
+
 #### [Databind](../../jackson-databind)
 
 * [#4733](../../jackson-databind/issues/4733): Wrong serialization of Type Ids for certain types of Enum values
