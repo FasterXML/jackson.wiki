@@ -30,6 +30,15 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 ## Changes, behavior
 
+### JsonPointer
+
+* Handling of "orphan" tildes (`~` not part of `~0` or `~1` escape sequence) changed:
+    * [#1361](../../jackson-core/issues/1361): `JsonPointer` parsing of '~' not followed by "0" or "1" unexpected
+    * NOTE: use of such "orphan" tildes is not (well) covered by JSON Pointer specs so expected handling is not defined.
+    * Old behavior used `~` as "general escape", i.e. skipped `~` and included following character
+    * New behavior feels more expected: unpaired `~` will simply be included as-is
+
+
 -----
 
 ## Major focus area(s)
@@ -56,6 +65,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 * [#1328](../../jackson-core/issues/1328): Optimize handling of `JsonPointer.head()`
 * [#1356](../../jackson-core/pull/1356): Make `JsonGenerator::writeTypePrefix` method to not write a `WRAPPER_ARRAY` when `typeIdDef.id == null`
+* [#1361](../../jackson-core/issues/1361): `JsonPointer` parsing of '~' not followed by "0" or "1" unexpected
 
 #### [Databind](../../jackson-databind)
 
