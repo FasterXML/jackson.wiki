@@ -24,6 +24,12 @@ Following fixes will be included in this patch release.
 
 * [#678](../../jackson-dataformat-xml/issues/678): XML module not registered correctly when setting a custom `SerializerFactory`
 
+### Changes, data types
+
+#### [Java 8 Date/Time](../../jackson-modules-java8)
+
+* [#308](../../jackson-modules-java8/issues/308): Can't deserialize `OffsetDateTime.MIN`: Invalid value for EpochDay
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
