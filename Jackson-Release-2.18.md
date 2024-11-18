@@ -200,7 +200,7 @@ Following features were considered for implementation but did not get implemente
 
 #### [Scala](../../jackson-module-scala)
 
--
+There are no new fixes in this release.
 
 ### Changes, Providers
 
