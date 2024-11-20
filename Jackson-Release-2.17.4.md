@@ -6,3 +6,9 @@ Following fixes will be included in this patch release.
 ### Changes, core
 
 #### [Streaming](../../jackson-core)
+
+### Changes, datatypes
+
+#### [Java 8 date/time](../../jackson-modules-java8/)
+
+* [#124](../../jackson-modules-java8/issues/124): Issue serializing and deserializing `LocalDateTime.MAX` and `LocalDateTime.MIN`
