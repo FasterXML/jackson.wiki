@@ -18,6 +18,7 @@ Following fixes will be included in this patch release.
 * [#4788](../../jackson-databind/issues/4788): `EnumFeature.WRITE_ENUMS_TO_LOWERCASE` overrides `@JsonProperty` values
 * [#4790](../../jackson-databind/pull/4790): Fix `@JsonAnySetter` issue with "setter" method (related to \#4639)
 * [#4807](../../jackson-databind/issues/4807): Improve `FactoryBasedEnumDeserializer` to work better with XML module
+* [#4810](../../jackson-databind/issues/4810): Deserialization using `@JsonCreator` with renamed property failing (since 2.18)
 
 ### Changes, data formats
 
