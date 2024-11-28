@@ -88,6 +88,16 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 ### Changes, Other modules
 
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#835](../../jackson-module-kotlin/pull/835): Remove old SingletonSupport class and unified with KotlinFeature.SingletonSupport.
+* [#839](../../jackson-module-kotlin/pull/839): Remove useKotlinPropertyNameForGetter and unify with kotlinPropertyNameAsImplicitName.
+* [#858](../../jackson-module-kotlin/pull/858): Minor performance improvement of findDefaultCreator in edge cases.
+
+#### [Scala](../../jackson-module-scala)
+
 ### Changes, Providers
 
 #### [JAX-RS Providers](../../jackson-jaxrs-providers)
