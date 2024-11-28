@@ -25,6 +25,7 @@ Following fixes are included in this patch release.
 #### [XML](../../jackson-dataformat-xml)
 
 * [#678](../../jackson-dataformat-xml/issues/678): XML module not registered correctly when setting a custom `SerializerFactory`
+* [#682](../../jackson-dataformat-xml/issues/682): `MismatchedInputException` encountered while deserializing XML to an Enum type using a factory method
 
 ### Changes, data types
 
