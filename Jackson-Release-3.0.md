@@ -106,6 +106,7 @@ Java 8 is now required for all components.
 #### Naming changes
 
 * [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
+* [#3043](../../jackson-databind/issues/3043): Rename `SerializerProvider` as `SerializationContext` 
 * [#3044](../../jackson-databind/issues/3044): Rename `JsonDeserializer`/`JsonSerializer` as `ValueDeserializer`/`ValueSerializer`
 * [#3046](../../jackson-databind/issues/3046): Rename `JsonSerializable` as `JacksonSerializable`
 * [#3047](../../jackson-databind/issues/3047): Rename `Bean[De]SerializerModifier` as `Value[De]SerializerModifier`
