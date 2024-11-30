@@ -149,6 +149,10 @@ Java 8 is now required for all components.
 
 * [#687](../../jackson-dataformat-xml/issues/687): JSTEP-8: rename `FromXmlParser.Feature` as `XmlReadFeature`, `ToXmlGenerator.Feature` as `XmlWriteFeature`
 
+#### YAML
+
+* [#512](../../jackson-dataformats-text/issues/512): JSTEP-8: rename `YAMLParser.Feature` as `YAMLReadFeature`, `YAMLGenerator.Feature` as `YAMLWriteFeature`
+
 ## Changes, datatypes
 
 ### Guava
