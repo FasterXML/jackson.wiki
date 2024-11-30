@@ -137,6 +137,10 @@ Java 8 is now required for all components.
 
 * [#526](../../jackson-dataformats-binary/issues/526): JSTEP-8: rename `IonParser.Feature` as `IonReadFeature`, `IonGenerator.Feature` as `IonWriteFeature`
 
+### Smile
+
+* [#528](../../jackson-dataformats-binary/issues/528): JSTEP-8: rename `SmileParser.Feature` as `SmileReadFeature`, `SmileGenerator.Feature` as `SmileWriteFeature`
+
 ## Changes, datatypes
 
 ### Guava
