@@ -141,6 +141,10 @@ Java 8 is now required for all components.
 
 * [#528](../../jackson-dataformats-binary/issues/528): JSTEP-8: rename `SmileParser.Feature` as `SmileReadFeature`, `SmileGenerator.Feature` as `SmileWriteFeature`
 
+### [XML](../../jackson-dataformat-xml)
+
+* [#687](../../jackson-dataformat-xml/issues/687): JSTEP-8: rename `FromXmlParser.Feature` as `XmlReadFeature`, `ToXmlGenerator.Feature` as `XmlWriteFeature`
+
 ## Changes, datatypes
 
 ### Guava
