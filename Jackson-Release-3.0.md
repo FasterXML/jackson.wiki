@@ -129,6 +129,10 @@ Java 8 is now required for all components.
 
 * [#522](../../jackson-dataformats-binary/issues/522): JSTEP-8: rename `AvroParser.Feature` as `AvroReadFeature`, `AvroGenerator.Feature` as `AvroWriteFeature`
 
+### CBOR
+
+* [#524](../../jackson-dataformats-binary/issues/524): JSTEP-8: rename `CBORGenerator.Feature` as `CBORWriteFeature`
+
 ## Changes, datatypes
 
 ### Guava
