@@ -133,6 +133,10 @@ Java 8 is now required for all components.
 
 * [#524](../../jackson-dataformats-binary/issues/524): JSTEP-8: rename `CBORGenerator.Feature` as `CBORWriteFeature`
 
+### CSV
+
+* [#510](../../jackson-dataformats-text/issues/510): JSTEP-8: rename `CsvParser.Feature` as `CsvReadFeature`, `CsvGenerator.Feature` as `CsvWriteFeature`
+
 ### Ion
 
 * [#526](../../jackson-dataformats-binary/issues/526): JSTEP-8: rename `IonParser.Feature` as `IonReadFeature`, `IonGenerator.Feature` as `IonWriteFeature`
