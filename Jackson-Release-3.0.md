@@ -133,6 +133,10 @@ Java 8 is now required for all components.
 
 * [#524](../../jackson-dataformats-binary/issues/524): JSTEP-8: rename `CBORGenerator.Feature` as `CBORWriteFeature`
 
+### Ion
+
+* [#526](../../jackson-dataformats-binary/issues/526): JSTEP-8: rename `IonParser.Feature` as `IonReadFeature`, `IonGenerator.Feature` as `IonWriteFeature`
+
 ## Changes, datatypes
 
 ### Guava
