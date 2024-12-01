@@ -97,6 +97,7 @@ Java 8 is now required for all components.
 * [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
 * [#3028](../../jackson-databind/issues/3028): Change `UUIDSerializer` to use `StreamWriteCapability` check instead of
   `JsonGenerator.canWriteBinaryNatively()`
+* [#3070](../../jackson-databind/issues/3070): Disable `SerializationFeature.FAIL_ON_EMPTY_BEANS` by default
 * [#4381](../../jackson-databind/issues/4381): Prevent construction of `null`-valued `JsonNode`s (like `TextNode`)
 * [#4566](../../jackson-databind/pull/4566): Enable `DeserializationFeature.READ_ENUMS_USING_TO_STRING` by default
 * [#4567](../../jackson-databind/pull/4567): Enable `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` by default
