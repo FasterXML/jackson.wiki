@@ -112,6 +112,7 @@ Java 8 is now required for all components.
 * [#3044](../../jackson-databind/issues/3044): Rename `JsonDeserializer`/`JsonSerializer` as `ValueDeserializer`/`ValueSerializer`
 * [#3046](../../jackson-databind/issues/3046): Rename `JsonSerializable` as `JacksonSerializable`
 * [#3047](../../jackson-databind/issues/3047): Rename `Bean[De]SerializerModifier` as `Value[De]SerializerModifier`
+* [#4818](../../jackson-databind/issues/4818): Rename `AnnotationIntrospector.findDefaultCreator()` as `findPreferredCreator()`
 
 #### New features
 
