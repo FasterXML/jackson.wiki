@@ -35,6 +35,8 @@ Java 8 is now required for all components.
 
 ### [Annotations](../../jackson-annotations)
 
+* [#267](../../jackson-annotations/issues/267): Raise minimum Java version for `jackson-annotations` to Java 8 for Jackson 3.x
+
 ### [Streaming](../../jackson-core)
 
 * [#378](../../jackson-core/issues/378): Change default for `TokenStreamFactory.Feature.INTERN_FIELD_NAMES` to `false`
