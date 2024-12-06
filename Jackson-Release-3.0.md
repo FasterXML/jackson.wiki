@@ -124,6 +124,7 @@ Java 8 is now required for all components.
 * [#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
 * [#1955](../../jackson-databind/issues/1955): Change the way `Module`s configure, interact with `ObjectMapper`
 * [#2013](../../jackson-databind/issues/2013): Allow use of `java.nio.file.Path` for `readValue()`, `writeValue()`
+* [#2382](../../jackson-databind/issues/2382): Support `AutoCloseable` with `SerializationFeature.CLOSE_CLOSEABLE`
 * [#2411](../../jackson-databind/issues/2411): `valueToTree()` during serialization (via `SerializerProvider()`)
 * [#2828](../../jackson-databind/issues/2828): Add `DatabindException` as intermediate subtype of `JsonMappingException`
 * [#3536](../../jackson-databind/issues/3536): Create new exception type `JsonNodeException` for use by `JsonNode`-related problems
