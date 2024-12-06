@@ -173,6 +173,8 @@ Java 8 is now required for all components.
 
 #### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
+* Change `jackson-module-jakarta-xmlbind-annotations` dependency to `optional` in `pom.xml`s
+
 ## Changes, JVM Languages
 
 ## Changes, Other modules
