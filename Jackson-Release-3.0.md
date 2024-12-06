@@ -165,7 +165,13 @@ Java 8 is now required for all components.
 * [#24](../../jackson-datatypes-collections/issues/24): Support for Guava's `Immutable{Double,Int,Long}Array`
 * [#69](../../jackson-datatypes-collections/issues/69): Add support for Guava primitives during deserialization
 
-## Changes, JAX-RS
+### Changes, Providers
+
+#### [JAX-RS Providers](../../jackson-jaxrs-providers)
+
+* [#123](../../jackson-jaxrs-providers/issues/123): Change `jackson-module-jaxb-annotations` dependency to `optional` in `pom.xml`s
+
+#### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
 ## Changes, JVM Languages
 
