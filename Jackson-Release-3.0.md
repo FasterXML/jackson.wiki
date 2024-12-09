@@ -96,6 +96,7 @@ Java 8 is now required for all components.
 * [#1994](../../jackson-databind/issues/1994): Limit size of `SerializerCache`, auto-flush on exceeding
 * [#1995](../../jackson-databind/issues/1995): Limit size of `DeserializerCache`, auto-flush on exceeding
 * [#2177](../../jackson-databind/issues/2177): Change parent type of `JsonProcessingException` to be `RuntimeException`
+* [#2593](../../jackson-databind/issues/2593): StackTraceElement w/ >= Java 9 doesn't deserialize properly
 * [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
 * [#3028](../../jackson-databind/issues/3028): Change `UUIDSerializer` to use `StreamWriteCapability` check instead of
   `JsonGenerator.canWriteBinaryNatively()`
@@ -106,6 +107,7 @@ Java 8 is now required for all components.
 * [#4572](../../jackson-databind/pull/4572): Change `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY` default to true (3.x)
 * [#4589](../../jackson-databind/pull/4589): Remove `MapperFeature.SORT_CREATOR_PROPERTIES_BY_DECLARATION_ORDER` from 3.0; make logic default
 * [#4664](../../jackson-databind/issues/4664): Change `EnumNamingStrategy.convertEnumToExternalName()` to take `MapperConfig` argument
+* [#4835](../../jackson-databind/issues/4835): Remove dynamic work-arounds wrt accessing `Record` definition
 
 #### Naming changes
 
