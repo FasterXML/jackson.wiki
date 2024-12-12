@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#4827](../../jackson-databind/issues/4827): Subclassed Throwable deserialization fails since v2.18.0 - no creator index for property 'cause'
+* [#4844](../../jackson-databind/pull/4844): Fix wrapped array hanlding wrt `null` by `StdDeserializer`
 
 ### Changes, data types
 
