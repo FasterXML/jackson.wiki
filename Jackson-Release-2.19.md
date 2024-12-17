@@ -86,6 +86,11 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 * [#1](../../jackson-datatypes-collections/issues/1): Add deserialization support for `Table<R, C, V>`
 
+#### [Java 8 date/time](../../jackson-modules-java8/datetime)
+
+* [#336](../../jackson-modules-java8/pull/336): Optimize `InstantDeserializer` `addInColonToOffsetIfMissing()`
+
+
 ### Changes, Other modules
 
 ### Changes, JVM Languages
