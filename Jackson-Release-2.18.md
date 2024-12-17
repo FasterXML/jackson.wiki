@@ -36,7 +36,7 @@ Kotlin 1.7.x no longer supported (1.8, 1.9, 2.0 are): [kotlin#803](../../jackson
 
 #### JAX-RS
 
-JAX-RS Provides will once again support JAX-RS 1.x as per:
+JAX-RS Provider will once again support JAX-RS 1.x as per:
 
 * [#192](../../jackson-jaxrs-providers/pull/192): Bring back code to support JAXRS v1 (revert #134 for 2.18)
 
