@@ -273,7 +273,6 @@ Postponed already since at least 2.13, needs to become priority for 2.16
 
 * [#35](../../jackson-datatypes-misc/issues/35): Update `org.json` dependency from `20190722` to `20230227`
 
-
 ### Changes, Other modules
 
 #### Afterburner
