@@ -18,3 +18,9 @@ Following fixes will be included in this patch release.
 #### [Java 8 Date/Time](../../jackson-modules-java8)
 
 * [#333](../../jackson-modules-java8/issues/333): `ZonedDateTime` serialization with `@JsonFormat.pattern` never uses it while `WRITE_DATES_WITH_ZONE_ID` enabled
+
+### Changes, Other modules
+
+#### [JSON Schema](../../jackson-module-jsonSchema/)
+
+* [#161](../../jackson-module-jsonSchema/issues/161): Jakarta does not have `jakarta.validation` as `module-info` dependency
