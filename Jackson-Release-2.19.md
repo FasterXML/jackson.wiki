@@ -77,7 +77,8 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#4680](../../jackson-databind/issues/4680): Custom key deserialiser registered for `Object.class` in nested Map object is ignored when Map key type not defined
 * [#4772](../../jackson-databind/issues/4772): Serialization and deserialization issue of sub-types used with `JsonTypeInfo.Id.DEDUCTION` where sub-types are Object and Array
 * [#4773](../../jackson-databind/issues/4773): `SerializationFeature.ORDER_MAP_ENTRIES_BY_KEYS` should not apply to Maps with uncomparable keys
-* [#4773](../../jackson-databind/issues/4849): Not able to deserialize Enum with default typing after upgrading 2.15.4 -> 2.17.1
+* [#4849](../../jackson-databind/issues/4849): Not able to deserialize Enum with default typing after upgrading 2.15.4 -> 2.17.1
+* [#4863](../../jackson-databind/issues/4863): Add basic Stream support in `JsonNode`: `valueStream()`, `entryStream()`, `forEachEntry()`
 
 ### Changes, data formats
 
