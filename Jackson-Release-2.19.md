@@ -82,6 +82,10 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 ### Changes, data formats
 
+#### Avro
+
+* [#536](../../jackson-dataformats-binary/pull/536): Add Logical Type support for `java.util.UUID`
+
 #### YAML
 
 * [#502](../../jackson-dataformats-text/pull/502): Add an optional extended parser subclass (`YAMLAnchorReplayingFactory`) able to inline anchors
