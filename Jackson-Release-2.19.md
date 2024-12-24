@@ -117,6 +117,8 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 #### [JAX-RS Providers](../../jackson-jaxrs-providers)
 
+* [#200](../../jackson-jaxrs-providers/issues/200): Narrow types to format specific (e.g. CBORMapper) when resolving via JAX-RS Providers 
+
 #### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
 * [#36](../../jackson-jakarta-rs-providers/issues/36): Narrow types to format specific (e.g. CBORMapper) when resolving via JAX-RS Providers 
