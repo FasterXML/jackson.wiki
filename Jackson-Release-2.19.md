@@ -70,6 +70,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 #### [Databind](../../jackson-databind)
 
 * [#1467](../../jackson-databind/issues/1467): Support `@JsonUnwrapped` with `@JsonCreator`
+* [#2145](../../jackson-databind/issues/2145): Add `JsonNode.optional(String name)` and `optional(int index)` methods
 * [#2461](../../jackson-databind/issues/2461): Nested `@JsonUnwrapped` property names not correctly handled
 * [#2951](../../jackson-databind/issues/2951): Allow inverting `@JsonProperty(access=)` with `MapperFeature.INVERSE_READ_WRITE_ACCESS` to work differently on server and client side
 * [#4674](../../jackson-databind/issues/4674): Allow setting global enum naming strategy similar to property naming strategy
