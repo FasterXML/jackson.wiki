@@ -9,7 +9,7 @@ Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-fut
 
 ### JDK
 
-Java 8 is now required for all components.
+Java 17 is now required for all components, except for `jackson-annotations` that still requires just Java 8
 
 ## Major changes/features in 3.0
 
@@ -63,6 +63,7 @@ Java 8 is now required for all components.
 * [#1233](../../jackson-core/issues/1233): Lower default `maxNestingDepth` of `StreamReadConstraints` / `StreamWriteConstraints` to 500 in 3.0
 * [#1269](../../jackson-core/issues/1269): Change `JsonFactory.builder()` configuration of `RecyclerPool` to avoid allocation default implementation (in 3.0)
 * [#1364](../../jackson-core/issues/1364): JSTEP-6: rename `JsonLocation` as `TokenStreamLocation`
+* [#1373](../../jackson-core/issues/1373): Change `TreeNode.propertyName()` return type from `Iterator<JsonNode>` to `Collection<JsonNode>` (3.0)
 * Rename `JsonGenerator.Feature.AUTO_CLOSE_JSON_CONTENT` as `AUTO_CLOSE_CONTENT`
 * Add `TreeCodec.nullNode()`, `TreeNode.isNull()` methods
 * Change the way `JsonLocation.NA` is included in exception messages
