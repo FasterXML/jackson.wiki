@@ -81,6 +81,7 @@ Java 17 is now required for all components, except for `jackson-annotations` tha
 * [#4160](../../jackson-databind/issues/4160): Deprecate `DefaultTyping.EVERYTHING` in `2.x` and remove in `3.0`
 * Remove `MappingJsonFactory`
 * [#4659](../../jackson-databind/issues/4659): Remove use of global static `TypeFactory` singleton from 3.0
+* [#4875](../../jackson-databind/issues/4875): Remove `JsonNode.fields()` from 3.0
 
 #### Functionality changes
 
