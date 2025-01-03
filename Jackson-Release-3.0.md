@@ -62,8 +62,9 @@ Java 17 is now required for all components, except for `jackson-annotations` tha
 * [#1231](../../jackson-core/issues/1231): Enable Fast Floating-Point reading/writing by default in 3.0
 * [#1233](../../jackson-core/issues/1233): Lower default `maxNestingDepth` of `StreamReadConstraints` / `StreamWriteConstraints` to 500 in 3.0
 * [#1269](../../jackson-core/issues/1269): Change `JsonFactory.builder()` configuration of `RecyclerPool` to avoid allocation default implementation (in 3.0)
-* [#1364](../../jackson-core/issues/1364): JSTEP-6: rename `JsonLocation` as `TokenStreamLocation`
+* [#1364](../../jackson-core/issues/1364): rename `JsonLocation` as `TokenStreamLocation` [JSTEP-6]
 * [#1373](../../jackson-core/issues/1373): Change `TreeNode.propertyName()` return type from `Iterator<JsonNode>` to `Collection<JsonNode>` (3.0)
+* [#1378](../../jackson-core/issues/1378): Rename `JsonParser.getText()` as `.getString()` [JSTEP-6]
 * Rename `JsonGenerator.Feature.AUTO_CLOSE_JSON_CONTENT` as `AUTO_CLOSE_CONTENT`
 * Add `TreeCodec.nullNode()`, `TreeNode.isNull()` methods
 * Change the way `JsonLocation.NA` is included in exception messages
