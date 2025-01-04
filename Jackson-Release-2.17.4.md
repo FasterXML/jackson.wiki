@@ -7,6 +7,12 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+### Changes, data formats
+
+#### Smile
+
+* [#541](../../jackson-dataformats-binary/issues/541): `SmileParser.getValueAsString()` FIELD_NAME bug (same for CBOR, Protobuf)
+
 ### Changes, datatypes
 
 #### [Java 8 date/time](../../jackson-modules-java8/)
