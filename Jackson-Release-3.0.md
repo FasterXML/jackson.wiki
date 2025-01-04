@@ -133,7 +133,6 @@ Java 17 is now required for all components, except for `jackson-annotations` tha
 * [#2411](../../jackson-databind/issues/2411): `valueToTree()` during serialization (via `SerializerProvider()`)
 * [#2828](../../jackson-databind/issues/2828): Add `DatabindException` as intermediate subtype of `JsonMappingException`
 * [#3536](../../jackson-databind/issues/3536): Create new exception type `JsonNodeException` for use by `JsonNode`-related problems
-* [#4865](../../jackson-databind/pull/4865): Add spliterator support in `JsonNode`
 
 ## Changes, dataformats
 
