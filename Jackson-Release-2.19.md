@@ -86,6 +86,8 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 #### Avro
 
+* [#308](../../jackson-dataformats-binary/issues/308): Incorrect serialization for `LogicalType.Decimal` (Java `BigDecimal`)
+* [#535](../../jackson-dataformats-binary/issues/535): AvroSchemaGenerator: logicalType(s) never set for non-date classes
 * [#536](../../jackson-dataformats-binary/pull/536): Add Logical Type support for `java.util.UUID`
 
 #### YAML
@@ -101,7 +103,6 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#336](../../jackson-modules-java8/pull/336): Optimize `InstantDeserializer` `addInColonToOffsetIfMissing()`
-
 
 ### Changes, Other modules
 
