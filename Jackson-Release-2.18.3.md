@@ -15,6 +15,12 @@ Following fixes will be included in this patch release.
 * [#4848](../../jackson-databind/pull/4848): Avoid type pollution in `StringCollectionDeserializer`
 * [#4860](../../jackson-databind/issues/4860): `ConstructorDetector.USE_PROPERTIES_BASED` does not work with multiple constructors since 2.18
 
+### Changes, data formats
+
+#### Smile
+
+* [#541](../../jackson-dataformats-binary/issues/541): `SmileParser.getValueAsString()` FIELD_NAME bug (same for CBOR, Protobuf)
+
 ### Changes, data types
 
 #### [Java 8 Date/Time](../../jackson-modules-java8)
