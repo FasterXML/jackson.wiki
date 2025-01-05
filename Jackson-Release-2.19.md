@@ -90,6 +90,10 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#535](../../jackson-dataformats-binary/issues/535): AvroSchemaGenerator: logicalType(s) never set for non-date classes
 * [#536](../../jackson-dataformats-binary/pull/536): Add Logical Type support for `java.util.UUID`
 
+#### CSV
+
+* [#502](../../jackson-dataformats-text/issues/31): Header names seem to be trimmed (add `CsvParser.Feature.TRIM_HEADER_SPACES)`)
+
 #### YAML
 
 * [#502](../../jackson-dataformats-text/pull/502): Add an optional extended parser subclass (`YAMLAnchorReplayingFactory`) able to inline anchors
