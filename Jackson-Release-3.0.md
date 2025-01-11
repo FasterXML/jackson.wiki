@@ -35,7 +35,8 @@ Java 17 is now required for all components, except for `jackson-annotations` tha
 
 ### [Annotations](../../jackson-annotations)
 
-* [#267](../../jackson-annotations/issues/267): Raise minimum Java version for `jackson-annotations` to Java 8 for Jackson 3.x
+* [#272](../../jackson-annotations/issues/272): Require JDK17 for jackson-annotations 3.0 for proper `module-info.java`
+* [#274](../../jackson-annotations/issues/274): Change 3.0 to use `module-info.java` directly for build (instead of via Moditect)
 
 ### [Streaming](../../jackson-core)
 
@@ -113,6 +114,7 @@ Java 17 is now required for all components, except for `jackson-annotations` tha
 * [#4664](../../jackson-databind/issues/4664): Change `EnumNamingStrategy.convertEnumToExternalName()` to take `MapperConfig` argument
 * [#4835](../../jackson-databind/issues/4835): Remove dynamic work-arounds wrt accessing `Record` definition
 * [#4858](../../jackson-databind/issues/4858): Change default of `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` to `true` for 3.0
+* [#4891](../../jackson-databind/issues/4891): Change 3.0 to use `module-info.java` directly for build (instead of via Moditect)
 
 #### Naming changes
 
