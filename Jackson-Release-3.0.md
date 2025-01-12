@@ -164,6 +164,7 @@ Java 17 is now required for all components, except for `jackson-annotations` tha
 ### [XML](../../jackson-dataformat-xml)
 
 * [#687](../../jackson-dataformat-xml/issues/687): JSTEP-8: rename `FromXmlParser.Feature` as `XmlReadFeature`, `ToXmlGenerator.Feature` as `XmlWriteFeature`
+* [#701](../../jackson-dataformat-xml/issues/701): Change 3.0 to use `module-info.java` directly, remove use of Moditect
 
 #### YAML
 
