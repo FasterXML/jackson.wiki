@@ -4,7 +4,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is closed (as of December 2024, no more releases planned (but as usual, micro-patches possible).
+Branch is closed (as of November 2023), no more releases planned (but as usual, micro-patches possible).
 
 ## Patches
 
