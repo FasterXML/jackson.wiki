@@ -4,14 +4,14 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open (as of October 2023) but new patch releases are not expected; branch will likely be closed once 2.16.0 is released.
+Branch is closed (as of December 2024, no more releases planned (but as usual, micro-patches possible).
 
 ## Patches
 
 * [2.14.1](Jackson-Release-2.14.1) (21-Nov-2022)
 * [2.14.2](Jackson-Release-2.14.2) (28-Jan-2023)
 * [2.14.3](Jackson-Release-2.14.3) (05-May-2023)
-* [2.14.4](Jackson-Release-2.14.4) (not yet released)
+* [2.14.4](Jackson-Release-2.14.4) (not released -- no plans to release)
 
 ## Documentation
 
