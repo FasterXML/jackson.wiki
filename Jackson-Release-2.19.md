@@ -1,4 +1,4 @@
-[Jackson Version](Jackson-Releases) 2.19 development is on-going in December, 2024.
+[Jackson Version](Jackson-Releases) 2.19 development is on-going in January, 2025.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
@@ -81,6 +81,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#4849](../../jackson-databind/issues/4849): Not able to deserialize Enum with default typing after upgrading 2.15.4 -> 2.17.1
 * [#4863](../../jackson-databind/issues/4863): Add basic Stream support in `JsonNode`: `valueStream()`, `entryStream()`, `forEachEntry()`
 * [#4867](../../jackson-databind/issues/4867): Add `Optional<JsonNode> JsonNode.asOptional()` convenience method
+* [#4896](../../jackson-databind/issues/4896): Coercion shouldn't be necessary for Enums specifying an empty string
 
 ### Changes, data formats
 
