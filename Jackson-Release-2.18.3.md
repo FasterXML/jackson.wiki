@@ -14,6 +14,7 @@ Following fixes will be included in this patch release.
 * [#4844](../../jackson-databind/pull/4844): Fix wrapped array hanlding wrt `null` by `StdDeserializer`
 * [#4848](../../jackson-databind/pull/4848): Avoid type pollution in `StringCollectionDeserializer`
 * [#4860](../../jackson-databind/issues/4860): `ConstructorDetector.USE_PROPERTIES_BASED` does not work with multiple constructors since 2.18
+* [#4878](../../jackson-databind/issues/4878): When serializing a Map via Converter(StdDelegatingSerializer), a NullPointerException is thrown due to missing key serializer
 * [#4908](../../jackson-databind/issues/4908): Deserialization behavior change with `@JsonCreator` and `@ConstructorProperties` between 2.17 and 2.18
 * [#4922](../../jackson-databind/issues/4922): Failing `@JsonMerge` with a custom Map
 
