@@ -10,6 +10,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#4444](../../jackson-databind/issues/4444): The `KeyDeserializer` specified in the class with `@JsonDeserialize(keyUsing = ...)` is overwritten by the `KeyDeserializer` specified in the `ObjectMapper`.
 * [#4827](../../jackson-databind/issues/4827): Subclassed Throwable deserialization fails since v2.18.0 - no creator index for property 'cause'
 * [#4844](../../jackson-databind/pull/4844): Fix wrapped array hanlding wrt `null` by `StdDeserializer`
 * [#4848](../../jackson-databind/pull/4848): Avoid type pollution in `StringCollectionDeserializer`
