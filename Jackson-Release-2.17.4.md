@@ -1,4 +1,4 @@
-Patch version of [2.17](Jackson-Release-2.17), is a possible patch to be released from 2.17 branch.
+Patch version of [2.17](Jackson-Release-2.17): a possible patch to be released from 2.17 branch.
 If it gets released, it will very likely be the last patch from the branch.
 
 Following fixes will be included in this patch release.
@@ -6,6 +6,8 @@ Following fixes will be included in this patch release.
 ### Changes, core
 
 #### [Streaming](../../jackson-core)
+
+* [#1391](../../jackson-core/pull/1391): Fix issue where the parser can read back old number state when parsing later numbers
 
 ### Changes, data formats
 
