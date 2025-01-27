@@ -9,6 +9,10 @@ Following fixes will be included in this patch release.
 
 * [#1391](../../jackson-core/pull/1391): Fix issue where the parser can read back old number state when parsing later numbers
 
+#### [Databind](../../jackson-databind)
+
+* [#4917](../../jackson-databind/issues/4917): `BigDecimal` deserialization issue when using `@JsonCreator`
+
 ### Changes, data formats
 
 #### Smile
