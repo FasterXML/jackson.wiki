@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-* None yet
+* [#1391](../../jackson-core/pull/1391): Fix issue where the parser can read back old number state when parsing later numbers
 
 #### [Databind](../../jackson-databind)
 
