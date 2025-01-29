@@ -109,6 +109,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#336](../../jackson-modules-java8/pull/336): Optimize `InstantDeserializer` `addInColonToOffsetIfMissing()`
+* [#337](../../jackson-modules-java8/issues/337): Negative `Duration` does not round-trip properly with `WRITE_DURATIONS_AS_TIMESTAMPS` enabled
 
 ### Changes, Other modules
 
