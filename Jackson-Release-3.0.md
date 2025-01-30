@@ -106,6 +106,7 @@ Java 17 is now required for all components, except for `jackson-annotations` tha
 * [#3028](../../jackson-databind/issues/3028): Change `UUIDSerializer` to use `StreamWriteCapability` check instead of
   `JsonGenerator.canWriteBinaryNatively()`
 * [#3070](../../jackson-databind/issues/3070): Disable `SerializationFeature.FAIL_ON_EMPTY_BEANS` by default
+* [#3406](../../jackson-databind/issues/3406): Change default of `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` to `true` for 3.0
 * [#4381](../../jackson-databind/issues/4381): Prevent construction of `null`-valued `JsonNode`s (like `TextNode`)
 * [#4566](../../jackson-databind/pull/4566): Enable `DeserializationFeature.READ_ENUMS_USING_TO_STRING` by default
 * [#4567](../../jackson-databind/pull/4567): Enable `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` by default
