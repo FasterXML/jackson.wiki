@@ -82,6 +82,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#4863](../../jackson-databind/issues/4863): Add basic Stream support in `JsonNode`: `valueStream()`, `entryStream()`, `forEachEntry()`
 * [#4867](../../jackson-databind/issues/4867): Add `Optional<JsonNode> JsonNode.asOptional()` convenience method
 * [#4896](../../jackson-databind/issues/4896): Coercion shouldn't be necessary for Enums specifying an empty string
+* [#4934](../../jackson-databind/issues/4934): `DeserializationContext.readTreeAsValue()` handles null nodes differently from `ObjectMapper.treeToValue()`
 
 ### Changes, data formats
 
