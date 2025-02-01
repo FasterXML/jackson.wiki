@@ -115,6 +115,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 * [#4589](../../jackson-databind/pull/4589): Remove `MapperFeature.SORT_CREATOR_PROPERTIES_BY_DECLARATION_ORDER` from 3.0; make logic default
 * [#4664](../../jackson-databind/issues/4664): Change `EnumNamingStrategy.convertEnumToExternalName()` to take `MapperConfig` argument
 * [#4835](../../jackson-databind/issues/4835): Remove dynamic work-arounds wrt accessing `Record` definition
+* [#4846](../../jackson-databind/issues/4846): Change default of `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` to `false` in 3.0
 * [#4858](../../jackson-databind/issues/4858): Change default of `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` to `true` for 3.0
 * [#4891](../../jackson-databind/issues/4891): Change 3.0 to use `module-info.java` directly for build (instead of via Moditect)
 
