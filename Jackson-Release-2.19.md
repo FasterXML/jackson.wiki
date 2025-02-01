@@ -38,7 +38,6 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
     * Old behavior used `~` as "general escape", i.e. skipped `~` and included following character
     * New behavior feels more expected: unpaired `~` will simply be included as-is
 
-
 -----
 
 ## Major focus area(s)
@@ -66,6 +65,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#1328](../../jackson-core/issues/1328): Optimize handling of `JsonPointer.head()`
 * [#1356](../../jackson-core/pull/1356): Make `JsonGenerator::writeTypePrefix` method to not write a `WRAPPER_ARRAY` when `typeIdDef.id == null`
 * [#1361](../../jackson-core/issues/1361): `JsonPointer` parsing of '~' not followed by "0" or "1" unexpected
+* [#1394](../../jackson-core/issues/1394): Wrong/misleading error for "extra" close token (`]` or `}`) when at root level
 
 #### [Databind](../../jackson-databind)
 
