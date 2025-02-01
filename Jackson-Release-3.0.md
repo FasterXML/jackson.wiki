@@ -9,7 +9,7 @@ Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-fut
 
 ### JDK
 
-Java 17 is now required for all components, except for `jackson-annotations` that still requires just Java 8
+Java 17 is now required for all components (even `jackson-annotations` that does not use post-JDK-8 features but has `module-info.java` to process)
 
 ## Major changes/features in 3.0
 
