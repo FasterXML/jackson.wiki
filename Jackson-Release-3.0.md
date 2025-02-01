@@ -24,12 +24,13 @@ Java 17 is now required for all components (even `jackson-annotations` that does
     * `ObjectMapper` remains shared API, but every format will have its own mapper subtype, including `JsonMapper` for JSON
         * Partly implemented in 2.x since 2.10, to support Builder-style construction (albeit without immutability)
     * Format-specific mapper will (have to) use format-specific `TokenStreamFactory`
-4. Unchecked exceptions (see [JSTEP-4](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-4)
+4. Unchecked exceptions (see [JSTEP-4](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-4))
     * Base 2.x exceptions will be replaced with new counterparts as follows (counterparts will be added in 2.x but mostly used in 3.0)
     * `JsonProcessingException` (root exception) becomes `JacksonException`
     * `JsonParseException`/`JsonGenerationException` (streaming) will become `StreamReadException`/`StreamWriteException`
     * `JsonMappingException` (root for databind exceptions) becomes `DatabindException`
     * While new exceptions will be added by Jackson 2.13, their use is limited: they CAN be caught but NOT thrown (sort of "read-only" upgrade) while retaining compatibility across minor versions
+5. Native use of `module-info.java` (instead of baking in via Moditect module) (see [JSTEP-11](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-11))
 
 ## Changes, core
 
