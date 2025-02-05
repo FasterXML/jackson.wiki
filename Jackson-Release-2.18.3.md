@@ -8,6 +8,7 @@ Following fixes will be included in this patch release.
 
 * [#1391](../../jackson-core/pull/1391): Fix issue where the parser can read back old number state when parsing later numbers
 * [#1397](../../jackson-core/issues/1397): Jackson changes additional values to infinite in case of special JSON structures and existing infinite values
+* [#1398](../../jackson-core/issues/1398): Fix issue that feature `COMBINE_UNICODE_SURROGATES_IN_UTF8` doesn't work when custom `CharacterEscapes` are used
 
 #### [Databind](../../jackson-databind)
 
