@@ -97,6 +97,11 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 * [#502](../../jackson-dataformats-text/issues/31): Header names seem to be trimmed (add `CsvParser.Feature.TRIM_HEADER_SPACES)`)
 
+#### Smile
+
+* [#300](../../jackson-dataformats-binary/issues/300): Floats are encoded with sign extension while doubles without
+
+
 #### YAML
 
 * [#502](../../jackson-dataformats-text/pull/502): Add an optional extended parser subclass (`YAMLAnchorReplayingFactory`) able to inline anchors
