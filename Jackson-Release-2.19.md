@@ -84,6 +84,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#4896](../../jackson-databind/issues/4896): Coercion shouldn't be necessary for Enums specifying an empty string
 * [#4934](../../jackson-databind/issues/4934): `DeserializationContext.readTreeAsValue()` handles null nodes differently from `ObjectMapper.treeToValue()`
 * [#4953](../../jackson-databind/issues/4953): Allow clearing all caches to avoid classloader leaks
+* [#4959](../../jackson-databind/pull/4959): Add explicit deserializer for `ThreadGroup`
 
 ### Changes, data formats
 
