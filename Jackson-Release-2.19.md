@@ -77,6 +77,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#4674](../../jackson-databind/issues/4674): Allow setting global enum naming strategy similar to property naming strategy
 * [#4676](../../jackson-databind/issues/4676): Support other enum naming strategies than camelCase
 * [#4680](../../jackson-databind/issues/4680): Custom key deserialiser registered for `Object.class` in nested Map object is ignored when Map key type not defined
+* [#4771](../../jackson-databind/issues/4771): `QName` (de)serialization ignores prefix
 * [#4772](../../jackson-databind/issues/4772): Serialization and deserialization issue of sub-types used with `JsonTypeInfo.Id.DEDUCTION` where sub-types are Object and Array
 * [#4773](../../jackson-databind/issues/4773): `SerializationFeature.ORDER_MAP_ENTRIES_BY_KEYS` should not apply to Maps with uncomparable keys
 * [#4849](../../jackson-databind/issues/4849): Not able to deserialize Enum with default typing after upgrading 2.15.4 -> 2.17.1
