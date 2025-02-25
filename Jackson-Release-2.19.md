@@ -113,6 +113,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 #### YAML
 
 * [#502](../../jackson-dataformats-text/pull/502): Add an optional extended parser subclass (`YAMLAnchorReplayingFactory`) able to inline anchors
+* [#537](../../jackson-dataformats-text/pull/537): Snakeyaml 2.4
 
 ### Changes, datatypes
 
