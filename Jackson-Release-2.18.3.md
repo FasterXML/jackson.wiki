@@ -20,6 +20,7 @@ Following fixes will be included in this patch release.
 * [#4878](../../jackson-databind/issues/4878): When serializing a Map via Converter(StdDelegatingSerializer), a NullPointerException is thrown due to missing key serializer
 * [#4908](../../jackson-databind/issues/4908): Deserialization behavior change with `@JsonCreator` and `@ConstructorProperties` between 2.17 and 2.18
 * [#4917](../../jackson-databind/issues/4917): `BigDecimal` deserialization issue when using `@JsonCreator`
+* [#4920](../../jackson-databind/issues/4920): Creator properties are ignored on abstract types when collecting bean properties, breaking AsExternalTypeDeserializer
 * [#4922](../../jackson-databind/issues/4922): Failing `@JsonMerge` with a custom Map
 * [#4932](../../jackson-databind/issues/4932): Conversion of `MissingNode` throws `JsonProcessingException`
 
