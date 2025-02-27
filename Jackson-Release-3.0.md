@@ -128,6 +128,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 * [#3046](../../jackson-databind/issues/3046): Rename `JsonSerializable` as `JacksonSerializable`
 * [#3047](../../jackson-databind/issues/3047): Rename `Bean[De]SerializerModifier` as `Value[De]SerializerModifier`
 * [#4818](../../jackson-databind/issues/4818): Rename `AnnotationIntrospector.findDefaultCreator()` as `findPreferredCreator()`
+* [#4992](../../jackson-databind/issues/4992): Add `JsonNodeFactory.stringNode()` as replacement for `JsonNodeFactory.textNode()` [JSTEP-3]
 
 #### New features
 
