@@ -67,6 +67,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#1356](../../jackson-core/pull/1356): Make `JsonGenerator::writeTypePrefix` method to not write a `WRAPPER_ARRAY` when `typeIdDef.id == null`
 * [#1361](../../jackson-core/issues/1361): `JsonPointer` parsing of '~' not followed by "0" or "1" unexpected
 * [#1394](../../jackson-core/issues/1394): Wrong/misleading error for "extra" close token (`]` or `}`) when at root level
+* [#1409](../../jackson-core/pull/1409): [gradle-module-metadata-maven-plugin] update to version 1.0
 
 #### [Databind](../../jackson-databind)
 
