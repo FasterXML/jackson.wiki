@@ -41,3 +41,9 @@ Following fixes will be included in this patch release.
 #### [JSON Schema](../../jackson-module-jsonSchema/)
 
 * [#161](../../jackson-module-jsonSchema/issues/161): Jakarta does not have `jakarta.validation` as `module-info` dependency
+
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#904](../../jackson-module-kotlin/pull/904): Fixed a problem where context was not being propagated properly when serializing an unboxed value of `value class` or a value retrieved with `JsonValue`. This fixes a problem where an error would occur when serializing a `value class` that wraps a `Map`
