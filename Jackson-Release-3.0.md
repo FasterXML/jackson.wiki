@@ -146,6 +146,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 * [#2828](../../jackson-databind/issues/2828): Add `DatabindException` as intermediate subtype of `JsonMappingException`
 * [#3522](../../jackson-databind/issues/3522): Support serializing `ByteArrayOutputStream` as "simple" Binary value
 * [#3536](../../jackson-databind/issues/3536): Create new exception type `JsonNodeException` for use by `JsonNode`-related problems
+* [#5004](../../jackson-databind/pull/5004): Add `JsonMapper.builderWithJackson2Defaults()`
 
 ## Changes, dataformats
 
