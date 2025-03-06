@@ -178,6 +178,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 * [#727](../../jackson-dataformat-xml/issues/727): Change `XmlWriteFeature.WRITE_NULLS_AS_XSI_NIL` default to `true`
 * [#728](../../jackson-dataformat-xml/issues/728): Change `XmlWriteFeature.AUTO_DETECT_XSI_TYPE` default to `true`
 * [#729](../../jackson-dataformat-xml/issues/729): Change `XmlWriteFeature.WRITE_XML_SCHEMA_CONFORMING_FLOATS` default to `true`
+* [#732](../../jackson-dataformat-xml/issues/732): Change `XmlReadFeature.AUTO_DETECT_XSI_TYPE` default to `true`
 
 #### YAML
 
