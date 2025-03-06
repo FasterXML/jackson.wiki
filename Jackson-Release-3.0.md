@@ -176,6 +176,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 #### YAML
 
 * [#512](../../jackson-dataformats-text/issues/512): JSTEP-8: rename `YAMLParser.Feature` as `YAMLReadFeature`, `YAMLGenerator.Feature` as `YAMLWriteFeature`
+* [#725](../../jackson-dataformats-text/issues/725): Change `XmlWriteFeature.UNWRAP_ROOT_OBJECT_NODE` default to `true`
 
 ## Changes, datatypes
 
