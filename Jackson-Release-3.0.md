@@ -68,6 +68,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 * [#1373](../../jackson-core/issues/1373): Change `TreeNode.propertyName()` return type from `Iterator<JsonNode>` to `Collection<JsonNode>` (3.0)
 * [#1378](../../jackson-core/issues/1378): Rename `JsonParser.getText()` as `.getString()` [JSTEP-6]
 * [#1380](../../jackson-core/issues/1380): Change 3.0 to use `module-info.java` directly (and not via Moditect)
+* [#1411](../../jackson-core/pull/1411): Add `JsonFactoryBuilder.configureForJackson2()`, `JsonFactoryBuilder builderWithJackson2Defaults()`
 * Rename `JsonGenerator.Feature.AUTO_CLOSE_JSON_CONTENT` as `AUTO_CLOSE_CONTENT`
 * Add `TreeCodec.nullNode()`, `TreeNode.isNull()` methods
 * Change the way `JsonLocation.NA` is included in exception messages
