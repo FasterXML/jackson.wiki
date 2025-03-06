@@ -172,11 +172,14 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 
 * [#687](../../jackson-dataformat-xml/issues/687): JSTEP-8: rename `FromXmlParser.Feature` as `XmlReadFeature`, `ToXmlGenerator.Feature` as `XmlWriteFeature`
 * [#701](../../jackson-dataformat-xml/issues/701): Change 3.0 to use `module-info.java` directly, remove use of Moditect
+* [#725](../../jackson-dataformat-xml/issues/725): Change `XmlWriteFeature.UNWRAP_ROOT_OBJECT_NODE` default to `true`
+* [#727](../../jackson-dataformat-xml/issues/727): Change `XmlWriteFeature.WRITE_NULLS_AS_XSI_NIL` default to `true`
+* [#728](../../jackson-dataformat-xml/issues/728): Change `XmlWriteFeature.AUTO_DETECT_XSI_TYPE` default to `true`
+* [#729](../../jackson-dataformat-xml/issues/729): Change `XmlWriteFeature.WRITE_XML_SCHEMA_CONFORMING_FLOATS` default to `true`
 
 #### YAML
 
 * [#512](../../jackson-dataformats-text/issues/512): JSTEP-8: rename `YAMLParser.Feature` as `YAMLReadFeature`, `YAMLGenerator.Feature` as `YAMLWriteFeature`
-* [#725](../../jackson-dataformats-text/issues/725): Change `XmlWriteFeature.UNWRAP_ROOT_OBJECT_NODE` default to `true`
 
 ## Changes, datatypes
 
