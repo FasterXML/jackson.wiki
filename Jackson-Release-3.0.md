@@ -1,4 +1,4 @@
-Version 3.0 is under development, as of March 2021 (and since late 2017).
+Version 3.0 is under development, as of March 2025 (and since late 2017).
 
 It is a major version update and thereby not API compatible with 2.x; however, since 2.10
 new methods have been added in 2.x line to reduce incompatibilities.
