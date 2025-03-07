@@ -121,6 +121,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 * [#4858](../../jackson-databind/issues/4858): Change default of `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` to `true` for 3.0
 * [#4891](../../jackson-databind/issues/4891): Change 3.0 to use `module-info.java` directly for build (instead of via Moditect)
 * [#4958](../../jackson-databind/issues/4958): Extend, improve set of number value accessors for `JsonNode` (`JsonNode.intValue()` etc) [JSTEP-3]
+* [#4991](../../jackson-databind/issues/4991): Extend, improve set of non-number scalar value accessors for `JsonNode` (`JsonNode.booleanValue()` etc) [JSTEP-3]
 
 #### Naming changes
 
