@@ -92,6 +92,8 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#4959](../../jackson-databind/pull/4959): Add explicit deserializer for `ThreadGroup`
 * [#4961](../../jackson-databind/issues/4961): Serialization for `JsonFormat.Shape.ARRAY` does not work when there is `@JsonAnyGetter`
 * [#4963](../../jackson-databind/issues/4963): Serializing `Map.Entry` as Bean with `@JsonFormat.shape = Shape.OBJECT` fails on JDK 17+
+* [#4997](../../jackson-databind/issues/4997): `ObjectNode` put methods should do null check for key
+* [#5014](../../jackson-databind/issues/5014): Add `java.lang.Runnable` as unsafe base type in `DefaultBaseTypeLimitingValidator`
 
 ### Changes, data formats
 
