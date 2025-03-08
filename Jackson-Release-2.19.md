@@ -131,6 +131,10 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 ### Changes, Other modules
 
+#### Blackbird
+
+* [#285](../../jackson-modules-base/issues/285): `JacksonBlackbirdAccess` Class access exception with Groovy Script serialization using `BlackbirdModule`
+
 ### Changes, JVM Languages
 
 #### [Kotlin](../../jackson-module-kotlin)
