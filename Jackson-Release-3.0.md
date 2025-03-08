@@ -110,13 +110,16 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 * [#1994](../../jackson-databind/issues/1994): Limit size of `SerializerCache`, auto-flush on exceeding
 * [#1995](../../jackson-databind/issues/1995): Limit size of `DeserializerCache`, auto-flush on exceeding
 * [#2177](../../jackson-databind/issues/2177): Change parent type of `JsonProcessingException` to be `RuntimeException`
+* [#2405](../../jackson-databind/issues/2405): Make `java.sql.Date` serializer default to same output as `java.util.Date`
 * [#2593](../../jackson-databind/issues/2593): StackTraceElement w/ >= Java 9 doesn't deserialize properly
-* [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
 * [#3028](../../jackson-databind/issues/3028): Change `UUIDSerializer` to use `StreamWriteCapability` check instead of
   `JsonGenerator.canWriteBinaryNatively()`
 * [#3070](../../jackson-databind/issues/3070): Disable `SerializationFeature.FAIL_ON_EMPTY_BEANS` by default
 * [#3406](../../jackson-databind/issues/3406): Change default of `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` to `true` for 3.0
+* [#3561](../../jackson-databind/issues/3561): Add `DeserializationContext` as an argument for `SettableBeanProperty.set(...)`
+* [#3601](../../jackson-databind/issues/3601): Change `Optional` deserialization from "absent" value into `null`, from "empty"
 * [#4381](../../jackson-databind/issues/4381): Prevent construction of `null`-valued `JsonNode`s (like `TextNode`)
+* [#4552](../../jackson-databind/issues/4552): Change `MapperFeature.ALLOW_FINAL_FIELDS_AS_MUTATORS` default to `false`
 * [#4566](../../jackson-databind/pull/4566): Enable `DeserializationFeature.READ_ENUMS_USING_TO_STRING` by default
 * [#4567](../../jackson-databind/pull/4567): Enable `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` by default
 * [#4572](../../jackson-databind/pull/4572): Change `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY` default to true (3.x)
@@ -132,6 +135,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 
 #### Naming changes
 
+* [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
 * [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
 * [#3043](../../jackson-databind/issues/3043): Rename `SerializerProvider` as `SerializationContext` 
 * [#3044](../../jackson-databind/issues/3044): Rename `JsonDeserializer`/`JsonSerializer` as `ValueDeserializer`/`ValueSerializer`
@@ -143,14 +147,17 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 
 #### New features
 
+* [#1058](../../jackson-databind/issues/1058): Add a way to pass std and format-specific parser/generator flags during parser/generation construction
 * [#1789](../../jackson-databind/issues/1781): Add `createGenerator` methods in `ObjectMapper`, `ObjectWriter`
 * [#1790](../../jackson-databind/issues/1790): Add `createParser` methods in `ObjectMapper`, `ObjectReader`
 * [#1883](../../jackson-databind/issues/1883): Add "abstract type mapping" for deserialization from `Map<ENUMTYPE,V>` into `EnumMap` (and `Set<ENUMTYPE>` to `EnumSet<EnumType>`)
 * [#1954](../../jackson-databind/issues/1954): Add Builder pattern for creating configured `ObjectMapper` instances
 * [#1955](../../jackson-databind/issues/1955): Change the way `Module`s configure, interact with `ObjectMapper`
 * [#2013](../../jackson-databind/issues/2013): Allow use of `java.nio.file.Path` for `readValue()`, `writeValue()`
+* [#2176](../../jackson-databind/issues/2176): Add `JsonMapper.shared()` static method
 * [#2382](../../jackson-databind/issues/2382): Support `AutoCloseable` with `SerializationFeature.CLOSE_CLOSEABLE`
-* [#2411](../../jackson-databind/issues/2411): `valueToTree()` during serialization (via `SerializerProvider()`)
+* [#2411](../../jackson-databind/issues/2411): Allow `valueToTree()` via `SerializationContext`, add to `ObjectWriter`
+* [#2539](../../jackson-databind/issues/2539): Add `Deserializers.hasDeserializerFor()` (and something for `DeserializerFactory`) to allow detection of explicitly supported types
 * [#2828](../../jackson-databind/issues/2828): Add `DatabindException` as intermediate subtype of `JsonMappingException`
 * [#3522](../../jackson-databind/issues/3522): Support serializing `ByteArrayOutputStream` as "simple" Binary value
 * [#3536](../../jackson-databind/issues/3536): Create new exception type `JsonNodeException` for use by `JsonNode`-related problems
