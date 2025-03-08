@@ -55,6 +55,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 * [#492](../../jackson-core/issues/492): Ensure primitive type names in error message enclosed in backticks
 * [#551](../../jackson-core/issues/551): Remove `JsonGenerator.setPrettyPrinter()` from 3.0
 * [#663](../../jackson-core/issues/663): Rename `JsonEOFException` as `UnexpectedEndOfInputException`
+* [#668](../../jackson-core/issues/668): Add `JacksonException.Reference` (demote from `JsonMappingException`/`DatabindException`)
 * [#670](../../jackson-core/issues/670): Replace references to "field" in `JsonGenerator`, `JsonParser` method names with "property"
 * [#671](../../jackson-core/issues/671): Replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()`
 * [#676](../../jackson-core/issues/676): Remove `JsonGenerator.canWriteBinaryNatively()`, `canWriteFormattedNumbers()` (replaced by `StreamWriteCapability` equivalents)
@@ -72,10 +73,12 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 * [#1373](../../jackson-core/issues/1373): Change `TreeNode.propertyName()` return type from `Iterator<JsonNode>` to `Collection<JsonNode>` (3.0)
 * [#1378](../../jackson-core/issues/1378): Rename `JsonParser.getText()` as `.getString()` [JSTEP-6]
 * [#1380](../../jackson-core/issues/1380): Change 3.0 to use `module-info.java` directly (and not via Moditect)
+* [#1401](../../jackson-core/issues/1401): Rename `TreeNode.isContainerNode()` as `isContainer()`
 * [#1411](../../jackson-core/pull/1411): Add `JsonFactoryBuilder.configureForJackson2()`, `JsonFactoryBuilder builderWithJackson2Defaults()`
 * Rename `JsonGenerator.Feature.AUTO_CLOSE_JSON_CONTENT` as `AUTO_CLOSE_CONTENT`
 * Add `TreeCodec.nullNode()`, `TreeNode.isNull()` methods
 * Change the way `JsonLocation.NA` is included in exception messages
+* Minimum Java baseline: Java 17
 
 ### [Databind](../../jackson-databind)
 
