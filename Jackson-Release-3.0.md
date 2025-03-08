@@ -31,6 +31,9 @@ Java 17 is now required for all components (even `jackson-annotations` that does
     * `JsonMappingException` (root for databind exceptions) becomes `DatabindException`
     * While new exceptions will be added by Jackson 2.13, their use is limited: they CAN be caught but NOT thrown (sort of "read-only" upgrade) while retaining compatibility across minor versions
 5. Native use of `module-info.java` (instead of baking in via Moditect module) (see [JSTEP-11](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-11))
+6. 2 modules from "Java 8 modules" repo, that were separate in Jackson 2.x are now built-in parts of `jackson-databind` (no need to register separately)
+    * `jackson-module-parameter-names`: auto-detection of Constructor parameter names
+    * `jackson-datatype-jdk8`: support for `java.util.Optional` and other optional types (`OptionalDouble`, ...)
 
 ## Changes, core
 
@@ -38,6 +41,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 
 * [#272](../../jackson-annotations/issues/272): Require JDK17 for jackson-annotations 3.0 for proper `module-info.java`
 * [#274](../../jackson-annotations/issues/274): Change 3.0 to use `module-info.java` directly for build (instead of via Moditect)
+* Change `JsonInclude.value`, `JsonInclude.content` to `USE_DEFAULTS` (from `ALWAYS`)
 
 ### [Streaming](../../jackson-core)
 
