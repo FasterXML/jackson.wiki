@@ -129,6 +129,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 * [#4589](../../jackson-databind/pull/4589): Remove `MapperFeature.SORT_CREATOR_PROPERTIES_BY_DECLARATION_ORDER` from 3.0; make logic default
 * [#4664](../../jackson-databind/issues/4664): Change `EnumNamingStrategy.convertEnumToExternalName()` to take `MapperConfig` argument
 * [#4835](../../jackson-databind/issues/4835): Remove dynamic work-arounds wrt accessing `Record` definition
+* [#4840](../../jackson-databind/issues/4840): Increase minimum Android SDK required to 34 for Jackson 3.0
 * [#4845](../../jackson-databind/issues/4845): Change default of `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` to `false` in 3.0
 * [#4846](../../jackson-databind/issues/4846): Change default of `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` to `false` in 3.0
 * [#4858](../../jackson-databind/issues/4858): Change default of `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` to `true` for 3.0
@@ -146,6 +147,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 * [#3047](../../jackson-databind/issues/3047): Rename `Bean[De]SerializerModifier` as `Value[De]SerializerModifier`
 * [#4818](../../jackson-databind/issues/4818): Rename `AnnotationIntrospector.findDefaultCreator()` as `findPreferredCreator()`
 * [#4879](../../jackson-databind/issues/4879): Rename `TextNode` as `StringNode`; `JsonNode.xxxTextYyy()` (mostly) as `JsonNode.xxxStringYyy()` [JSTEP-3]
+* [#4956](../../jackson-databind/issues/4956): Rename `JsonNode.isContainerNode()` as `isContainerNode()`
 * [#4992](../../jackson-databind/issues/4992): Rename `JsonNodeFactory.textNode()` as `JsonNodeFactory.stringNode()` [JSTEP-3]
 
 #### New features
