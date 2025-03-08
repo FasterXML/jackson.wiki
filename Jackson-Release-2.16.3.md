@@ -9,6 +9,8 @@ Following fixes will be included in this patch release, if released.
 #### [Databind](../../jackson-databind)
 
 * [#4564](../../jackson-databind/issues/4564): Possible 2.16.0 Enum-as-JSON-Object serialization regression
+* [#4581](../../jackson-databind/issues/4581): Incompatible Constructor Parameter Type in `EnumDeserializer`
+* [#4787](../../jackson-databind/issues/4787): Wrong `String.format()` in `StdDelegatingDeserializer` hides actual error
 
 ### Changes, data formats
 
