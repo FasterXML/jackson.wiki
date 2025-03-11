@@ -232,4 +232,13 @@ to 3.0 baseline of: ---
 
 ## Changes, JVM Languages
 
+### Scala
+
+The jackson-module-scala release notes are listed in its [GitHub repository](https://github.com/FasterXML/jackson-module-scala/blob/master/release-notes/VERSION3.md).
+
+The main compatibility issues, other than the `tool.jackson` package names are
+* New ScalaModule builder
+* Dropped Scala 2.11 support
+* Dropped paranamer dependency
+
 ## Changes, Other modules
