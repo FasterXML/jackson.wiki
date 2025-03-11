@@ -11,6 +11,14 @@ Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-fut
 
 Java 17 is now required for all components (even `jackson-annotations` that does not use post-JDK-8 features but has `module-info.java` to process)
 
+### Android
+
+From 2.18 baseline of: ---
+
+to 3.0 baseline of: ---
+
+[TO BE COMPLETED]
+
 ## Major changes/features in 3.0
 
 1. Removal of all deprecated methods, functionality, as of 2.x
