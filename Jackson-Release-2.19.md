@@ -136,6 +136,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 #### Blackbird
 
 * [#285](../../jackson-modules-base/issues/285): `JacksonBlackbirdAccess` Class access exception with Groovy Script serialization using `BlackbirdModule`
+* [#290](../../jackson-modules-base/issues/290): Update Paranamer dep from 2.8 to 2.8.3
 
 ### Changes, JVM Languages
 
