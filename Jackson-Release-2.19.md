@@ -77,6 +77,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 * [#2461](../../jackson-databind/issues/2461): Nested `@JsonUnwrapped` property names not correctly handled
 * [#2951](../../jackson-databind/issues/2951): Allow inverting `@JsonProperty(access=)` with `MapperFeature.INVERSE_READ_WRITE_ACCESS` to work differently on server and client side
 * [#4388](../../jackson-databind/issues/4388): Allow using `@JsonPropertyOrder` with "any" (`@JsonAnyGetter`)  properties
+* [#4650](../../jackson-databind/issues/4650): `PrimitiveArrayDeserializers` should deal with single String value if `DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY` enabled
 * [#4674](../../jackson-databind/issues/4674): Allow setting global enum naming strategy similar to property naming strategy
 * [#4676](../../jackson-databind/issues/4676): Support other enum naming strategies than camelCase
 * [#4680](../../jackson-databind/issues/4680): Custom key deserialiser registered for `Object.class` in nested Map object is ignored when Map key type not defined
