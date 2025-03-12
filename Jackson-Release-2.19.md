@@ -60,6 +60,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)
 
 * [#280](../../jackson-annotations/issues/280): Minor change to `module-info.java`: use "open module"
 * [#281](../../jackson-annotations/pull/281): [gradle-module-metadata-maven-plugin] update to version 1.0
+* [#284](../../jackson-annotations/issues/284): Add `OptBoolean` valued `@JsonProperty.isRequired` to (eventually) replace `@JsonProperty.required`
 
 #### [Streaming](../../jackson-core)
 
