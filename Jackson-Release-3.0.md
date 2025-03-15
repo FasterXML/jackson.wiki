@@ -5,6 +5,12 @@ new methods have been added in 2.x line to reduce incompatibilities.
 
 Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1)
 
+## Pre-releases
+
+So far, following pre-release versions have been released:
+
+* `3.0.0-rc1` (07-Mar-2025)
+
 ## Changes, compatibility
 
 ### JDK
@@ -45,6 +51,10 @@ to 3.0 baseline of: ---
     * `JsonParseException`/`JsonGenerationException` (streaming) will become `StreamReadException`/`StreamWriteException`
     * `JsonMappingException` (root for databind exceptions) becomes `DatabindException`
     * While new exceptions will be added by Jackson 2.13, their use is limited: they CAN be caught but NOT thrown (sort of "read-only" upgrade) while retaining compatibility across minor versions
+
+## Accumulated changes (by 3.0.0-rc2)
+
+Here are changes to be included by `3.0.0-rc2`
 
 ## Changes, core
 
