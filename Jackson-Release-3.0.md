@@ -19,11 +19,15 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 
 ### Android
 
-From 2.18 baseline of: ---
+From 2.18 baseline of:
 
-to 3.0 baseline of: ---
+* SDK / API Level 26
 
-[TO BE COMPLETED]
+to 3.0 baseline of:
+
+* SDK / API Level 34 (for Records)
+
+(see https://apilevels.com/ for details on levels)
 
 ## Major changes/features in 3.0
 
