@@ -107,7 +107,7 @@ Here are changes to be included by `3.0.0-rc2`
 
 ### [Databind](../../jackson-databind)
 
-#### Functionality removal
+#### Functionality removal (3.0.0-rc1)
 
 * [#1772](../../jackson-databind/issues/1772): Remove `MapperFeature. USE_STD_BEAN_NAMING`
 * [#1773](../../jackson-databind/issues/1773): Remove `MapperFeature.AUTO_DETECT_xxx` features
@@ -120,7 +120,7 @@ Here are changes to be included by `3.0.0-rc2`
 * [#4659](../../jackson-databind/issues/4659): Remove use of global static `TypeFactory` singleton from 3.0
 * [#4875](../../jackson-databind/issues/4875): Remove `JsonNode.fields()` from 3.0
 
-#### Functionality changes
+#### Functionality changes (3.0.0-rc1)
 
 * [#493](../../jackson-databind/issues/493): Change `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default to `false`
 * [#1600](../../jackson-databind/issues/1600): Serializing locale with underscore, not standard hyphen
@@ -159,7 +159,7 @@ Here are changes to be included by `3.0.0-rc2`
 * [#4958](../../jackson-databind/issues/4958): Extend, improve set of number value accessors for `JsonNode` (`JsonNode.intValue()` etc) [JSTEP-3]
 * [#4991](../../jackson-databind/issues/4991): Extend, improve set of non-number scalar value accessors for `JsonNode` (`JsonNode.booleanValue()` etc) [JSTEP-3]
 
-#### Naming changes
+#### Naming changes (3.0.0-rc1)
 
 * [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
 * [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
@@ -172,7 +172,7 @@ Here are changes to be included by `3.0.0-rc2`
 * [#4956](../../jackson-databind/issues/4956): Rename `JsonNode.isContainerNode()` as `isContainerNode()`
 * [#4992](../../jackson-databind/issues/4992): Rename `JsonNodeFactory.textNode()` as `JsonNodeFactory.stringNode()` [JSTEP-3]
 
-#### New features
+#### New features (3.0.0-rc1)
 
 * [#1058](../../jackson-databind/issues/1058): Add a way to pass standard and format-specific parser/generator flags during parser/generation construction
 * [#1789](../../jackson-databind/issues/1789): Add `createGenerator` methods in `ObjectMapper`, `ObjectWriter`
@@ -190,6 +190,9 @@ Here are changes to be included by `3.0.0-rc2`
 * [#3536](../../jackson-databind/issues/3536): Create new exception type `JsonNodeException` for use by `JsonNode`-related problems
 * [#4968](../../jackson-databind/issues/4968): Add JsonMapper builder support in Jackson 3.0 for optionally creating mappers with Jackson2 config defaults
 * [#5004](../../jackson-databind/pull/5004): Add `JsonMapper.builderWithJackson2Defaults()`
+
+#### For `3.0.0-rc2`
+
 * [#5025](../../jackson-databind/pull/5025): Add support for automatic detection of subtypes (like `@JsonSubTypes`) from Java 17 sealed types
 
 ## Changes, dataformats
