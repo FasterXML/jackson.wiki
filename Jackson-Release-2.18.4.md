@@ -12,6 +12,12 @@ Following fixes will be included in this patch release.
 
 -
 
+### Changes, data formats
+
+#### Ion
+
+* `ion-java` dependency to `1.11.10` (from `1.11.9`)
+
 ### Changes, data types
 
 #### [Java 8 Date/Time](../../jackson-modules-java8)
