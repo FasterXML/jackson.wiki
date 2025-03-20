@@ -35,7 +35,6 @@ To use it, just register extension and support is enabled:
     String jsonString = json.asString(new ValueWithTime()); 
 ```
 
-
 ## Changes, compatibility
 
 ### Compatibility: platform requirements
