@@ -14,6 +14,15 @@ No release yet
 
 ### Articles, Blog posts
 
+## New Modules
+
+### Javax.money datatype support
+
+Two new datatype modules added in [jackson-datatypes-misc](../../jackson-datatypes-misc):
+
+* `jackson-datatype-javax-money`: support for basic [Java Money (JSR-354)](https://javamoney.github.io/) datatypes
+* `jackson-datatype-moneta`: support for extended Java Money datatypes [JSR-354 RI, Moneta](https://github.com/JavaMoney/jsr354-ri) offers
+
 ## Changes, compatibility
 
 ### Compatibility: platform requirements
@@ -24,7 +33,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18), SDK 26
 
 #### JDK
 
-Same as [Jackson 2.18](Jackson-Release-2.18)
+Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 
 #### Kotlin
 
