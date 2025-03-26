@@ -193,8 +193,9 @@ Here are changes to be included by `3.0.0-rc2`
 
 #### For `3.0.0-rc2`
 
+* [#5003](../../jackson-databind/issues/5003): Extend, improve set of `JsonNode.asXxx()` methods for number types
 * [#5025](../../jackson-databind/pull/5025): Add support for automatic detection of subtypes (like `@JsonSubTypes`) from Java 17 sealed types
-* [#5025](../../jackson-databind/issues/5034): Extend, improve set of `JsonNode.asXxx()` methods for non-number types (Boolean, String)
+* [#5034](../../jackson-databind/issues/5034): Extend, improve set of `JsonNode.asXxx()` methods for non-number types (Boolean, String)
 
 ## Changes, dataformats
 
