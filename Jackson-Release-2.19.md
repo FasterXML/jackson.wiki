@@ -110,6 +110,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 * [#5006](../../jackson-databind/issues/5006): Add `MapperFeature.REQUIRE_HANDLERS_FOR_JAVA8_OPTIONALS` to prevent failure of `java.util.Optional` (de)serialization without Java 8 module
 * [#5014](../../jackson-databind/issues/5014): Add `java.lang.Runnable` as unsafe base type in `DefaultBaseTypeLimitingValidator`
 * [#5020](../../jackson-databind/issues/5020): Support new `@JsonProperty.isRequired` for overridable definition of "required-ness"
+* [#5052](../../jackson-databind/issues/5052): Minor bug in `FirstCharBasedValidator.forFirstNameRule()`: returns `null` in non-default case
 
 ### Changes, data formats
 
