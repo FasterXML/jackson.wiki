@@ -193,6 +193,7 @@ Here are changes to be included by `3.0.0-rc2`
 
 #### For `3.0.0-rc2`
 
+* [#2882](../../jackson-databind/issues/2882): Tighten accessor naming rules to not allow leading lower-case or non-letter character for getters/setters
 * [#5003](../../jackson-databind/issues/5003): Extend, improve set of `JsonNode.asXxx()` methods for number types
 * [#5025](../../jackson-databind/pull/5025): Add support for automatic detection of subtypes (like `@JsonSubTypes`) from Java 17 sealed types
 * [#5034](../../jackson-databind/issues/5034): Extend, improve set of `JsonNode.asXxx()` methods for non-number types (Boolean, String)
