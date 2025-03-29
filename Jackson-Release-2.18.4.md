@@ -18,8 +18,12 @@ Following fixes will be included in this patch release.
 
 * `ion-java` dependency to `1.11.10` (from `1.11.9`)
 
-### Changes, data types
+### Changes, datatypes
 
 #### [Java 8 Date/Time](../../jackson-modules-java8)
 
 * [#291](../../jackson-modules-java8/issues/291): `InstantDeserializer` fails to parse negative numeric timestamp strings for pre-1970 values
+
+#### [Joda](../../jackson-datatype-joda/)
+
+* [#160](../../jackson-datatype-joda/issues/160): Cannot serialize `org.joda.time.Days`
