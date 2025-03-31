@@ -125,7 +125,8 @@ Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 
 #### CSV
 
-* [#502](../../jackson-dataformats-text/issues/31): Header names seem to be trimmed (add `CsvParser.Feature.TRIM_HEADER_SPACES)`)
+* [#31](../../jackson-dataformats-text/issues/31): Header names seem to be trimmed (add `CsvParser.Feature.TRIM_HEADER_SPACES)`)
+* [#554](../../jackson-dataformats-text/issues/554): Enforce, document thread-safety of `CsvSchema`
 
 #### Smile
 
