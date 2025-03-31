@@ -27,3 +27,4 @@ Following fixes will be included in this patch release.
 #### [Joda](../../jackson-datatype-joda/)
 
 * [#160](../../jackson-datatype-joda/issues/160): Cannot serialize `org.joda.time.Days`
+* [#162](../../jackson-datatype-joda/issues/162): Cannot serialize `org.joda.time.Hours`/`Minutes`/`Seconds`/`Months`/`Years`/`Weeks`
