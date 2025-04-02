@@ -1,4 +1,4 @@
-[Jackson Version](Jackson-Releases) 2.19 development is on-going in February, 2025.
+[Jackson Version](Jackson-Releases) 2.19 development is on-going in April, 2025.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
