@@ -94,6 +94,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 * [#4771](../../jackson-databind/issues/4771): `QName` (de)serialization ignores prefix
 * [#4772](../../jackson-databind/issues/4772): Serialization and deserialization issue of sub-types used with `JsonTypeInfo.Id.DEDUCTION` where sub-types are Object and Array
 * [#4773](../../jackson-databind/issues/4773): `SerializationFeature.ORDER_MAP_ENTRIES_BY_KEYS` should not apply to Maps with uncomparable keys
+* [#4801](../../jackson-databind/issues/4801): Add `JsonNodeFeature.USE_BIG_DECIMAL_FOR_FLOATS` to allow overriding `DeserializationFeature.USE_BIG_DECIMAL_FOR_FLOATS`
 * [#4849](../../jackson-databind/issues/4849): Not able to deserialize Enum with default typing after upgrading 2.15.4 -> 2.17.1
 * [#4863](../../jackson-databind/issues/4863): Add basic Stream support in `JsonNode`: `valueStream()`, `entryStream()`, `forEachEntry()`
 * [#4867](../../jackson-databind/issues/4867): Add `Optional<JsonNode> JsonNode.asOptional()` convenience method
