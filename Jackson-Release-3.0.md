@@ -40,9 +40,10 @@ to 3.0 baseline of:
     * Maven group-ids: from "com.fasterxml.jackson" to "tools.jackson"
     * Java packages: from "com.fasterxml.jackson" to "tools.jackson"
 3. Native use of `module-info.java`, instead of baking in via Moditect module (as per [JSTEP-11](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-11))
-4. Out of 3 "Java 8 modules", that were separate in Jackson 2.x, two are now built-in to `jackson-databind` (no need to register separately)
+4. All 3 "Java 8 modules", that were separate in Jackson 2.x, are now built-in to `jackson-databind` (no need to register separately)
     * `jackson-module-parameter-names`: auto-detection of Constructor parameter names
     * `jackson-datatype-jdk8`: support for `java.util.Optional` and other optional types (`OptionalDouble`, ...)
+    * `jackson-datatype-jsr310`: support `java.time` types
 5. Full immutability of core entities, via Builder-style construction
     * `TokenStreamFactory` (old `JsonFactory`)
     * `ObjectMapper` (addition of format-specific sub-classes, from `JsonMapper` to `XmlMapper`)
@@ -203,7 +204,9 @@ Changes:
 
 #### For `3.0.0-rc3`
 
-None yet
+#### New features (3.0.0-rc3)
+
+* [#5032](../../jackson-databind/pull/5032): https://github.com/FasterXML/jackson-databind/pull/5032
 
 ## Changes, dataformats
 
