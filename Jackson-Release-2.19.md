@@ -114,6 +114,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 * [#5020](../../jackson-databind/issues/5020): Support new `@JsonProperty.isRequired` for overridable definition of "required-ness"
 * [#5027](../../jackson-databind/pull/5027): Add `DeserializationFeature.FAIL_ON_SUBTYPE_CLASS_NOT_REGISTERED`
 * [#5052](../../jackson-databind/issues/5052): Minor bug in `FirstCharBasedValidator.forFirstNameRule()`: returns `null` in non-default case
+* [#5069](../../jackson-databind/pull/5069): Add copy-constructor for `MappingIterator`
 
 ### Changes, data formats
 
