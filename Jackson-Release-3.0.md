@@ -204,6 +204,10 @@ Changes:
 
 #### For `3.0.0-rc3`
 
+#### Functionality changes (3.0.0-rc3)
+
+* [#2083](../../jackson-databind/issues/2083): Replace Reflection usage with `MethodHandle` (3.0)
+
 #### New features (3.0.0-rc3)
 
 * [#5032](../../jackson-databind/pull/5032): https://github.com/FasterXML/jackson-databind/pull/5032
