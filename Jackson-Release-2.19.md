@@ -74,6 +74,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 #### [Streaming](../../jackson-core)
 
 * [#633](../../jackson-core/issues/633): Allow skipping `RS` CTRL-CHAR to support JSON Text Sequences
+* [#1144](../../jackson-core/issues/1144): `FilteringParserDelegate` can go into an infinite loop if underlying parser is non-blocking
 * [#1328](../../jackson-core/issues/1328): Optimize handling of `JsonPointer.head()`
 * [#1356](../../jackson-core/pull/1356): Make `JsonGenerator::writeTypePrefix` method to not write a `WRAPPER_ARRAY` when `typeIdDef.id == null`
 * [#1361](../../jackson-core/issues/1361): `JsonPointer` parsing of '~' not followed by "0" or "1" unexpected
