@@ -4,7 +4,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is under development.
+Development closing to release: 2.19.0-rc2 being released on 07-Apr-2025.
 
 ## Patches
 
