@@ -87,6 +87,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 * [#2145](../../jackson-databind/issues/2145): Add `JsonNode.optional(String name)` and `optional(int index)` methods
 * [#2461](../../jackson-databind/issues/2461): Nested `@JsonUnwrapped` property names not correctly handled
 * [#2951](../../jackson-databind/issues/2951): Allow inverting `@JsonProperty(access=)` with `MapperFeature.INVERSE_READ_WRITE_ACCESS` to work differently on server and client side
+* [#3343](../../jackson-databind/issues/3343): Allow BeanPropertyWriter Sub-classes to Override `get()` (remove `final`)
 * [#4388](../../jackson-databind/issues/4388): Allow using `@JsonPropertyOrder` with "any" (`@JsonAnyGetter`)  properties
 * [#4650](../../jackson-databind/issues/4650): `PrimitiveArrayDeserializers` should deal with single String value if `DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY` enabled
 * [#4674](../../jackson-databind/issues/4674): Allow setting global enum naming strategy similar to property naming strategy
