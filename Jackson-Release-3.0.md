@@ -208,6 +208,7 @@ Changes:
 
 * (REVERTED) [#2083](../../jackson-databind/issues/2083): Replace Reflection usage with `MethodHandle` (3.0)
     * PR reverted: https://github.com/FasterXML/jackson-databind/pull/5046 using (https://github.com/FasterXML/jackson-databind/pull/5075)
+[#4603](../../jackson-databind/issues/4603): Keep full stacktrace when re-throwing exception with `DatabindException` during deserialization
 [#5065](../../jackson-databind/issues/5065): Change default for `DateTimeFeature.ONE_BASED_MONTHS` to `true` in 3.0
 [#5066](../../jackson-databind/issues/5066): Move date/time `SerializationFeature`s into `DateTimeFeature` (3.0)
 [#5067](../../jackson-databind/issues/5067): Move date/time `DeserializationFeature`s into `DateTimeFeature` (3.0)
