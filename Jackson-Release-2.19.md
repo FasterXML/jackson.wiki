@@ -138,6 +138,10 @@ Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 * [#31](../../jackson-dataformats-text/issues/31): Header names seem to be trimmed (add `CsvParser.Feature.TRIM_HEADER_SPACES)`)
 * [#554](../../jackson-dataformats-text/issues/554): Enforce, document thread-safety of `CsvSchema`
 
+#### Ion
+
+* [#571](../../jackson-dataformats-binary/issues/571): Unable to deserialize a pojo with `IonStruct`
+
 #### Smile
 
 * [#300](../../jackson-dataformats-binary/issues/300): Floats are encoded with sign extension while doubles without
