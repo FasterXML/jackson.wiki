@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#5049](../../jackson-databind/issues/5049): Duplicate creator property "b" (index 0 vs 1) on simple java record
+* [#4628](../../jackson-databind/issues/4628): `@JsonIgnore` and `@JsonProperty.access=READ_ONLY` on Record property ignored for deserialization
 
 ### Changes, data formats
 
