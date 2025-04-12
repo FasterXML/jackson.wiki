@@ -217,7 +217,7 @@ Changes:
 
 #### New features (3.0.0-rc3)
 
-* [#5032](../../jackson-databind/pull/5032): https://github.com/FasterXML/jackson-databind/pull/5032
+* [#5032](../../jackson-databind/pull/5032): Move `jackson-datatype-jsr310` into jackson-databind
 
 ## Changes, dataformats
 
