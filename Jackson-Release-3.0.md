@@ -275,6 +275,11 @@ Changes:
 
 ## Changes, JVM Languages
 
+### Kotlin
+
+* [#887](../../jackson-module-kotlin/issues/887): Change 3.0 to use `module-info.java` directly [JSTEP-11]
+* [#936](../../jackson-module-kotlin/pull/936): `StrictNullChecks` and `SingletonSupport` are now enabled by default
+
 ### Scala
 
 The jackson-module-scala release notes are listed in its [GitHub repository](https://github.com/FasterXML/jackson-module-scala/blob/master/release-notes/VERSION3.md).
