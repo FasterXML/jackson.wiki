@@ -13,6 +13,7 @@ So far, following pre-release versions have been released:
     * note: problems with Gradle metadata
 * `3.0.0-rc2` (28-Mar-2025)
     * note: still problems with Gradle metadata (some fixed, not all)
+* `3.0.0-rc3` (13-Apr-2025)
 
 ## Changes, compatibility
 
@@ -43,7 +44,7 @@ to 3.0 baseline of:
 4. All 3 "Java 8 modules", that were separate in Jackson 2.x, are now built-in to `jackson-databind` (no need to register separately)
     * `jackson-module-parameter-names`: auto-detection of Constructor parameter names
     * `jackson-datatype-jdk8`: support for `java.util.Optional` and other optional types (`OptionalDouble`, ...)
-    * `jackson-datatype-jsr310`: support `java.time` types
+    * `jackson-datatype-jsr310`: support `java.time` types (added in 3.0.0-rc3)
 5. Full immutability of core entities, via Builder-style construction
     * `TokenStreamFactory` (old `JsonFactory`)
     * `ObjectMapper` (addition of format-specific sub-classes, from `JsonMapper` to `XmlMapper`)
