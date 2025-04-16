@@ -146,6 +146,9 @@ Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 
 * [#300](../../jackson-dataformats-binary/issues/300): Floats are encoded with sign extension while doubles without
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#745](../../jackson-dataformat-xml/pull/745): Add feature to include `standalone='yes'` in xml declaration
 
 #### YAML
 
