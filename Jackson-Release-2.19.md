@@ -148,6 +148,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 
 #### [XML](../../jackson-dataformat-xml)
 
+* [#508](../../jackson-dataformat-xml/issues/508): `XmlMapper` is unable to deserialise into an empty record
 * [#745](../../jackson-dataformat-xml/pull/745): Add feature to include `standalone='yes'` in xml declaration
 
 #### YAML
