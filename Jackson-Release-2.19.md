@@ -37,6 +37,8 @@ Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 
 #### Kotlin
 
+Same as [Jackson 2.18](Jackson-Release-2.18)?
+
 ## Changes, behavior
 
 ### JsonPointer
@@ -186,6 +188,18 @@ Same as [Jackson 2.18](Jackson-Release-2.18) -- mostly Java 8
 * [#835](../../jackson-module-kotlin/pull/835): Remove old SingletonSupport class and unified with KotlinFeature.SingletonSupport.
 * [#839](../../jackson-module-kotlin/pull/839): Remove useKotlinPropertyNameForGetter and unify with kotlinPropertyNameAsImplicitName.
 * [#858](../../jackson-module-kotlin/pull/858): Minor performance improvement of findDefaultCreator in edge cases.
+* [#869](../../jackson-module-kotlin/pull/869): By using Enum.entries in the acquisition of KotlinFeature.defaults, the initialization load was reduced, albeit slightly.
+* [#878](../../jackson-module-kotlin/pull/878): Fixed a problem where settings like `@JsonSetter(nulls = AS_EMPTY)` were not being applied when the input was `undefined`.
+* [#883](../../jackson-module-kotlin/pull/883): The deprecation level has been raised to error for the `MissingKotlinParameterException` secondary constructor. This is a problematic process that has been marked as deprecated for a very long time and will be removed in 2.20 or later
+* [#884](../../jackson-module-kotlin/pull/884): The base class for `MissingKotlinParameterException` has been changed to `InvalidNullException`.
+* [#885](../../jackson-module-kotlin/pull/885): A new `StrictNullChecks` option(KotlinFeature.NewStrictNullChecks) has been added which greatly improves thr
+oughput.
+* [#889](../../jackson-module-kotlin/pull/889): Kotlin has been upgraded to 1.9.25
+* [#910](../../jackson-module-kotlin/pull/910): A default `KeyDeserializer` for `value class` has been added.
+ This eliminates the need to have a custom `KeyDeserializer` for each `value class` when using it as a key in a `M
+ap`, if only simple boxing is needed.
+* [#](../../jackson-module-kotlin/pull/):
+* [#](../../jackson-module-kotlin/pull/):
 
 #### [Scala](../../jackson-module-scala)
 
