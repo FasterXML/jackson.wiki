@@ -198,8 +198,9 @@ oughput.
 * [#910](../../jackson-module-kotlin/pull/910): A default `KeyDeserializer` for `value class` has been added.
  This eliminates the need to have a custom `KeyDeserializer` for each `value class` when using it as a key in a `M
 ap`, if only simple boxing is needed.
-* [#](../../jackson-module-kotlin/pull/):
-* [#](../../jackson-module-kotlin/pull/):
+* [#929](../../jackson-module-kotlin/pull/929): Fixed a problem with the `NullToEmptyCollection` and `NullToEmptyMap` options being applied to non-parameters in the `hasRequiredMarker` process.
+* [#937](../../jackson-module-kotlin/pull/937): For `readValue` and other shorthands for `ObjectMapper` deserialization methods, type consistency checks have been added. A `RuntimeJsonMappingException` will be thrown in case of inconsistency.
+* [#944](../../jackson-module-kotlin/pull/944): Common util is now used for member accessibility overrides.
 
 #### [Scala](../../jackson-module-scala)
 
