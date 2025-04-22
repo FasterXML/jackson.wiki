@@ -201,6 +201,8 @@ ap`, if only simple boxing is needed.
 * [#929](../../jackson-module-kotlin/pull/929): Fixed a problem with the `NullToEmptyCollection` and `NullToEmptyMap` options being applied to non-parameters in the `hasRequiredMarker` process.
 * [#937](../../jackson-module-kotlin/pull/937): For `readValue` and other shorthands for `ObjectMapper` deserialization methods, type consistency checks have been added. A `RuntimeJsonMappingException` will be thrown in case of inconsistency.
 * [#944](../../jackson-module-kotlin/pull/944): Common util is now used for member accessibility overrides.
+* [#954](../../jackson-module-kotlin/pull/954): Replaced `OptBoolean` of internal caching with a common implementation.
+* [#959](../../jackson-module-kotlin/pull/959): Extension functions has been added to simplify `configOverride` calls to `ObjectMapper` and `Module.SetupContext`.
 
 #### [Scala](../../jackson-module-scala)
 
