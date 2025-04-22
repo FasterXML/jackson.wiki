@@ -151,6 +151,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)?
 #### [XML](../../jackson-dataformat-xml)
 
 * [#508](../../jackson-dataformat-xml/issues/508): `XmlMapper` is unable to deserialise into an empty record
+* [#714](../../jackson-dataformat-xml/issues/714): Root-level `null` handling (via `xsi:nil`) leaves trailing token in `JsonParser`-exposed token stream
 * [#745](../../jackson-dataformat-xml/pull/745): Add feature to include `standalone='yes'` in xml declaration
 
 #### YAML
