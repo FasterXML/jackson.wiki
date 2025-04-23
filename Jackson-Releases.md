@@ -2,8 +2,8 @@
 
 ### Under development
 
-* [3.0](Jackson-Release-3.0): under development; not expected to be released before Q4 of 2024
-* [2.19](Jackson-Release-2.19): about to be started in September 2024
+* [3.0](Jackson-Release-3.0): under development; not expected to be released before Q3 of 2025
+* [2.19](Jackson-Release-2.19): close to release (April 2025)
 
 ### Open branches
 
