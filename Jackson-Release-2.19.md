@@ -1,10 +1,11 @@
-[Jackson Version](Jackson-Releases) 2.19 development is on-going in April, 2025.
+[Jackson Version](Jackson-Releases) 2.19 was released on April 24, 2025.
+One release candidate (2.19.0-rc2) was released prior to final 2.19.0.
 
-This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
+This wiki page gives a list of links to all changes (with brief descriptions) that were included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
 ## Status
 
-Development closing to release: 2.19.0-rc2 was released on 07-Apr-2025 (rc1 release got into broken state; some components released but not usable as a version set)
+Branch is open for patch releases.
 
 ## Patches
 
