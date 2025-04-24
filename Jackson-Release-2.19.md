@@ -93,6 +93,7 @@ Same as [Jackson 2.18](Jackson-Release-2.18)?
 * [#2951](../../jackson-databind/issues/2951): Allow inverting `@JsonProperty(access=)` with `MapperFeature.INVERSE_READ_WRITE_ACCESS` to work differently on server and client side
 * [#3343](../../jackson-databind/issues/3343): Allow BeanPropertyWriter Sub-classes to Override `get()` (remove `final`)
 * [#4388](../../jackson-databind/issues/4388): Allow using `@JsonPropertyOrder` with "any" (`@JsonAnyGetter`)  properties
+* [#4533](../../jackson-databind/issues/4533): Add `MapperFeature.REQUIRE_HANDLERS_FOR_JAVA8_TIMES` to disable the "Java 8 date/time XYZ not supported by default" error
 * [#4650](../../jackson-databind/issues/4650): `PrimitiveArrayDeserializers` should deal with single String value if `DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY` enabled
 * [#4674](../../jackson-databind/issues/4674): Allow setting global enum naming strategy similar to property naming strategy
 * [#4676](../../jackson-databind/issues/4676): Support other enum naming strategies than camelCase
