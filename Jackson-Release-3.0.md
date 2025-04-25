@@ -219,6 +219,8 @@ Changes:
 
 #### New features (3.0.0-rc4)
 
+* [#5110](../../jackson-databind/issues/5110): Add missing `ObjectMapper#createNonBlockingByteBufferParser()` method
+
 ## Changes, dataformats
 
 ### Avro
