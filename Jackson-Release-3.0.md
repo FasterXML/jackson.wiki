@@ -220,6 +220,7 @@ Changes:
 #### New features (3.0.0-rc4)
 
 * [#5110](../../jackson-databind/issues/5110): Add missing `ObjectMapper#createNonBlockingByteBufferParser()` method
+* [#5111](../../jackson-databind/issues/5111): Improve support for deserializing from `TokenBuffer` (f.ex for content buffered for non-blocking parsing)
 * [#5112](../../jackson-databind/issues/5112): Add a `MapperBuilder#findAndAddModules(ClassLoader)` variant
 
 ## Changes, dataformats
