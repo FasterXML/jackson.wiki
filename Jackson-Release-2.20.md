@@ -58,7 +58,7 @@ None
 
 #### [Databind](../../jackson-databind)
 
--
+* [#4136](../../jackson-databind/issues/4136): Drop deprecated (in 2.12) `PropertyNamingStrategy` implementations from 2.20
 
 ### Changes, other
 
