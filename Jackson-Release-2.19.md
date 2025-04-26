@@ -15,6 +15,8 @@ No release yet
 
 ### Articles, Blog posts
 
+* [Waiting for Jackson 2.19.0](https://medium.com/p/e2af6bbad369)
+
 ## New Modules
 
 ### Javax.money datatype support
