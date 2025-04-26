@@ -10,10 +10,11 @@
 These are branches for which new releases are planned.
 
 * [2.19](Jackson-Release-2.19): open branch (2.19.0 was released in April 2025)
+    * Backports accepted for fixes
 * [2.18](Jackson-Release-2.18): open branch (2.18.0 was released in September 2024)
     * Backports accepted for fixes
 * [2.17](Jackson-Release-2.17): open branch (2.17.0 was released in March 2024)
-    * Backports accepted for fixes
+    * Only critical fixes backported
 
 ### Closed branches
 
