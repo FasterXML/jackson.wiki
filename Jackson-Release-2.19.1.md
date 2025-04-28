@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
--
+* [#1425](../../jackson-core/issues/1425): `JsonPointer.head()` throws `StringIndexOutOfBoundsException` for valid JSON Pointers
 
 #### [Databind](../../jackson-databind)
 
