@@ -29,3 +29,9 @@ Following fixes will be included in this patch release.
 
 * [#160](../../jackson-datatype-joda/issues/160): Cannot serialize `org.joda.time.Days`
 * [#162](../../jackson-datatype-joda/issues/162): Cannot serialize `org.joda.time.Hours`/`Minutes`/`Seconds`/`Months`/`Years`/`Weeks`
+
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#923](../../jackson-module-kotlin/pull/923): Fixed a problem where the result of processing `hasRequiredMarker ` by a `KotlinModule` would also apply to classes defined in `Java` when `NullToEmptyCollection` or `NullToEmptyMap` was enabled.
