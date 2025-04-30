@@ -60,6 +60,7 @@ to 3.0 baseline of:
     * `JsonParseException`/`JsonGenerationException` (streaming) will become `StreamReadException`/`StreamWriteException`
     * `JsonMappingException` (root for databind exceptions) becomes `DatabindException`
     * While new exceptions will be added by Jackson 2.13, their use is limited: they CAN be caught but NOT thrown (sort of "read-only" upgrade) while retaining compatibility across minor versions
+8. Many changes to "Feature" defaults (see [JSTEP-2](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-2))
 
 ## Accumulated changes
 
@@ -214,6 +215,7 @@ Changes:
 
 #### Functionality changes (3.0.0-rc4)
 
+* [#1484](../../jackson-databind/issues/1484): Change default of `MapperFeature.DEFAULT_VIEW_INCLUSION` to `false` in 3.0
 * [#5078](../../jackson-databind/issues/5078): Create proper `MonthDeserializer` and `MonthSerializer` (don't rely on `EnumDeserializer`/`EnumSerializer`)
 * [#5093](../../jackson-databind/issues/5093): Change the way `BeanDescription` passed during serializer construction to use `Supplier`
 * [#5094](../../jackson-databind/issues/5094): Change the way `BeanDescription` passed during deserializer construction to use `Supplier`
