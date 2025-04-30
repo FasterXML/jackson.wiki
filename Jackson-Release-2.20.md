@@ -61,6 +61,12 @@ None
 * [#4136](../../jackson-databind/issues/4136): Drop deprecated (in 2.12) `PropertyNamingStrategy` implementations from 2.20
 * [#5103](../../jackson-databind/issues/5103): Use `writeStartObject(Object forValue, int size)` for `ObjectNode` serialization
 
+### Changes, data formats
+
+#### CBOR
+
+* [#431](../../jackson-dataformats-binary/issues/431): Negative `BigInteger` values not encoded/decoded correctly
+
 ### Changes, other
 
 -
