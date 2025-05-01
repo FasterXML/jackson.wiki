@@ -19,6 +19,10 @@ Following fixes will be included in this patch release.
 
 * `ion-java` dependency to `1.11.10` (from `1.11.9`)
 
+#### Protobuf
+
+* [#584](../../jackson-dataformats-binary/issues/584): Missing `JsonToken.END_OBJECT` for nested Protobuf Objects
+
 ### Changes, datatypes
 
 #### [Java 8 Date/Time](../../jackson-modules-java8)
