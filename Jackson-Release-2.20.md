@@ -50,7 +50,7 @@ None
 
 #### [Annotations](../../jackson-annotations)
 
--
+* [#291](../../jackson-annotations/pull/291): Add `optional` property for `@JacksonInject` to allow optionally injected values
 
 #### [Streaming](../../jackson-core)
 
