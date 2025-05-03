@@ -10,4 +10,4 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
--
+* [#5139](../../jackson-databind/issues/5139): In `CollectionDeserializer`, `JsonSetter.contentNulls` is sometimes ignored
