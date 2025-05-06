@@ -68,6 +68,13 @@ None
 * [#137](../../jackson-dataformats-binary/issues/137): Allow exposing CBOR "undefined" value as `JsonToken.VALUE_EMBEDDED_OBJECT` (with embedded value of `null`)
 * [#431](../../jackson-dataformats-binary/issues/431): Negative `BigInteger` values not encoded/decoded correctly
 
+### Changes, data types:
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#92](../../jackson-datatype-joda/issues/92): `DateTime` serialization result is not same as Java 8 `ZonedDateTime`
+* [#146](../../jackson-datatype-joda/issues/146): `DateTime` can't be serialized with its own zone (`WRITE_DATES_WITH_CONTEXT_TIME_ZONE` not respected)
+
 ### Changes, other
 
 -
