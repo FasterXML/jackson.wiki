@@ -11,3 +11,9 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#5139](../../jackson-databind/issues/5139): In `CollectionDeserializer`, `JsonSetter.contentNulls` is sometimes ignored
+
+### Changes, data types:
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#98](../../jackson-datatype-joda/issues/98): `JsonFormat` timezone attribute effect overwritten if pattern attribute present
