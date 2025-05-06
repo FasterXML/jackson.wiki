@@ -4,10 +4,6 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
-#### [Streaming](../../jackson-core)
-
--
-
 #### [Databind](../../jackson-databind)
 
 * [#5049](../../jackson-databind/issues/5049): Duplicate creator property "b" (index 0 vs 1) on simple java record
@@ -23,7 +19,7 @@ Following fixes will be included in this patch release.
 
 * [#584](../../jackson-dataformats-binary/issues/584): Missing `JsonToken.END_OBJECT` for nested Protobuf Objects
 
-### Changes, datatypes
+### Changes, data types
 
 #### [Java 8 Date/Time](../../jackson-modules-java8)
 
@@ -39,3 +35,4 @@ Following fixes will be included in this patch release.
 #### [Kotlin](../../jackson-module-kotlin)
 
 * [#923](../../jackson-module-kotlin/pull/923): Fixed a problem where the result of processing `hasRequiredMarker ` by a `KotlinModule` would also apply to classes defined in `Java` when `NullToEmptyCollection` or `NullToEmptyMap` was enabled.
+ed
