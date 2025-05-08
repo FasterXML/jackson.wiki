@@ -219,6 +219,7 @@ Changes:
 * [#5078](../../jackson-databind/issues/5078): Create proper `MonthDeserializer` and `MonthSerializer` (don't rely on `EnumDeserializer`/`EnumSerializer`)
 * [#5093](../../jackson-databind/issues/5093): Change the way `BeanDescription` passed during serializer construction to use `Supplier`
 * [#5094](../../jackson-databind/issues/5094): Change the way `BeanDescription` passed during deserializer construction to use `Supplier`
+* [#5138](../../jackson-databind/pull/5138): add asShort(), asFloat() conversion methods
 
 #### New features (3.0.0-rc4)
 
