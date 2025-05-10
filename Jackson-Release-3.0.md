@@ -220,6 +220,7 @@ Changes:
 * [#5093](../../jackson-databind/issues/5093): Change the way `BeanDescription` passed during serializer construction to use `Supplier`
 * [#5094](../../jackson-databind/issues/5094): Change the way `BeanDescription` passed during deserializer construction to use `Supplier`
 * [#5138](../../jackson-databind/pull/5138): add asShort(), asFloat() conversion methods
+* [#5153](../../jackson-databind/pull/5153): Improve error handling for numeric values in `POJONode`
 
 #### New features (3.0.0-rc4)
 
