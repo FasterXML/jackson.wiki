@@ -68,6 +68,7 @@ None
 
 * [#137](../../jackson-dataformats-binary/issues/137): Allow exposing CBOR "undefined" value as `JsonToken.VALUE_EMBEDDED_OBJECT` (with embedded value of `null`)
 * [#431](../../jackson-dataformats-binary/issues/431): Negative `BigInteger` values not encoded/decoded correctly
+* [#587](../../jackson-dataformats-binary/issues/587): Allow exposing CBOR Simple values as `JsonToken.VALUE_EMBEDDED_OBJECT` with a feature flag
 
 ### Changes, data types:
 
