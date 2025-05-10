@@ -14,6 +14,7 @@ So far, following pre-release versions have been released:
 * `3.0.0-rc2` (28-Mar-2025)
     * note: still problems with Gradle metadata (some fixed, not all)
 * `3.0.0-rc3` (13-Apr-2025)
+* `3.0.0-rc4` (10-May-2025)
 
 ## Changes, compatibility
 
@@ -67,7 +68,7 @@ to 3.0 baseline of:
 Changes:
 
 * Regular entries included in `3.0.0-rc3`
-* Separate entries to be included `3.0.0-rc4`
+* Separate entries included in `3.0.0-rc4`
 
 ## Changes, core
 
