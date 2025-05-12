@@ -239,6 +239,8 @@ Changes:
 ### CBOR
 
 * [#524](../../jackson-dataformats-binary/issues/524): JSTEP-8: rename `CBORGenerator.Feature` as `CBORWriteFeature`
+* [#582](../../jackson-dataformats-binary/issues/582): Change defaults for `CBORReadFeature.DECODE_USING_STANDARD_NEGATIVE_BIGINT_ENCODING` and `CBORWriteFeature.ENCODE_USING_STANDARD_NEGATIVE_BIGINT_ENCODING` to `true` (enabled) in 3.0 (3.0.0-rc5)
+* [#591](../../jackson-dataformats-binary/pull/591): Change `CBOR` Features defaults for 3.0 (3.0.0-rc5)
 
 ### CSV
 
