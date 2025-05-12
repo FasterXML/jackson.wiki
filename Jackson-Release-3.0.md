@@ -67,8 +67,8 @@ to 3.0 baseline of:
 
 Changes:
 
-* Regular entries included in `3.0.0-rc3`
-* Separate entries included in `3.0.0-rc4`
+* Regular entries included in `3.0.0-rc4`
+* Separate entries included in `3.0.0-rc5`
 
 ## Changes, core
 
@@ -117,7 +117,7 @@ Changes:
 
 ### [Databind](../../jackson-databind)
 
-#### Functionality removal (3.0.0-rc3)
+#### Functionality removal (3.0.0-rc4)
 
 * [#1772](../../jackson-databind/issues/1772): Remove `MapperFeature. USE_STD_BEAN_NAMING`
 * [#1773](../../jackson-databind/issues/1773): Remove `MapperFeature.AUTO_DETECT_xxx` features
@@ -130,9 +130,11 @@ Changes:
 * [#4659](../../jackson-databind/issues/4659): Remove use of global static `TypeFactory` singleton from 3.0
 * [#4875](../../jackson-databind/issues/4875): Remove `JsonNode.fields()` from 3.0
 
-#### Functionality changes (3.0.0-rc3)
+#### Functionality changes (3.0.0-rc4)
 
 * [#493](../../jackson-databind/issues/493): Change `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default to `false`
+* [#1484](../../jackson-databind/issues/1484): Change default of `MapperFeature.DEFAULT_VIEW_INCLUSION` to `false` in 3.0
+* [#2083](../../jackson-databind/issues/2083):  Replace Reflection usage with `MethodHandle` (3.0)
 * [#1600](../../jackson-databind/issues/1600): Serializing locale with underscore, not standard hyphen
 * [#1762](../../jackson-databind/issues/1762): `StdDateFormat`: serialize time offset using colon
 * [#1774](../../jackson-databind/issues/1774): Merge Java8 datatype (`Optional`, `Stream`) support in core databind
@@ -175,10 +177,16 @@ Changes:
 * [#5065](../../jackson-databind/issues/5065): Change default for `DateTimeFeature.ONE_BASED_MONTHS` to `true` in 3.0
 * [#5066](../../jackson-databind/issues/5066): Move date/time `SerializationFeature`s into `DateTimeFeature` (3.0)
 * [#5067](../../jackson-databind/issues/5067): Move date/time `DeserializationFeature`s into `DateTimeFeature` (3.0)
+* [#5078](../../jackson-databind/issues/5078): Create proper `MonthDeserializer` and `MonthSerializer` (don't rely on `EnumDeserializer`/`EnumSerializer`)
 * [#5079](../../jackson-databind/issues/5079): Move Enum-related `DeserializationFeature`s into `EnumFeature` (3.0)
 * [#5080](../../jackson-databind/issues/5080): Move Enum-related `SerializationFeature`s into `EnumFeature` (3.0)
+* [#5093](../../jackson-databind/issues/5093): Change the way `BeanDescription` passed during serializer construction to use `Supplier`
+* [#5094](../../jackson-databind/issues/5094): Change the way `BeanDescription` passed during deserializer construction to use `Supplier`
+* [#5138](../../jackson-databind/pull/5138): add asShort(), asFloat() conversion methods
+* [#5153](../../jackson-databind/pull/5153): Improve error handling for numeric values in `POJONode`
 
-#### Naming changes (3.0.0-rc3)
+
+#### Naming changes (3.0.0-rc4)
 
 * [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
 * [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
@@ -191,7 +199,7 @@ Changes:
 * [#4956](../../jackson-databind/issues/4956): Rename `JsonNode.isContainerNode()` as `isContainerNode()`
 * [#4992](../../jackson-databind/issues/4992): Rename `JsonNodeFactory.textNode()` as `JsonNodeFactory.stringNode()` [JSTEP-3]
 
-#### New features (3.0.0-rc3)
+#### New features (3.0.0-rc4)
 
 * [#1058](../../jackson-databind/issues/1058): Add a way to pass standard and format-specific parser/generator flags during parser/generation construction
 * [#1789](../../jackson-databind/issues/1789): Add `createGenerator` methods in `ObjectMapper`, `ObjectWriter`
@@ -211,26 +219,17 @@ Changes:
 * [#5004](../../jackson-databind/pull/5004): Add `JsonMapper.builderWithJackson2Defaults()`
 * [#5025](../../jackson-databind/pull/5025): Add support for automatic detection of subtypes (like `@JsonSubTypes`) from Java 17 sealed types
 * [#5032](../../jackson-databind/pull/5032): Move `jackson-datatype-jsr310` into jackson-databind
-
-#### For `3.0.0-rc4`
-
-#### Functionality changes (3.0.0-rc4)
-
-* [#1484](../../jackson-databind/issues/1484): Change default of `MapperFeature.DEFAULT_VIEW_INCLUSION` to `false` in 3.0
-* [#2083](../../jackson-databind/issues/2083):  Replace Reflection usage with `MethodHandle` (3.0)
-* [#5078](../../jackson-databind/issues/5078): Create proper `MonthDeserializer` and `MonthSerializer` (don't rely on `EnumDeserializer`/`EnumSerializer`)
-* [#5093](../../jackson-databind/issues/5093): Change the way `BeanDescription` passed during serializer construction to use `Supplier`
-* [#5094](../../jackson-databind/issues/5094): Change the way `BeanDescription` passed during deserializer construction to use `Supplier`
-* [#5138](../../jackson-databind/pull/5138): add asShort(), asFloat() conversion methods
-* [#5153](../../jackson-databind/pull/5153): Improve error handling for numeric values in `POJONode`
-
-#### New features (3.0.0-rc4)
-
 * [#5110](../../jackson-databind/issues/5110): Add missing `ObjectMapper#createNonBlockingByteBufferParser()` method
 * [#5111](../../jackson-databind/issues/5111): Improve support for deserializing from `TokenBuffer` (f.ex for content buffered for non-blocking parsing)
 * [#5112](../../jackson-databind/issues/5112): Add a `MapperBuilder#findAndAddModules(ClassLoader)` variant
 
-## Changes, dataformats
+#### For `3.0.0-rc5`
+
+#### Functionality changes (3.0.0-rc5)
+
+#### New features (3.0.0-rc5)
+
+## Changes, data formats
 
 ### Avro
 
@@ -267,7 +266,7 @@ Changes:
 
 * [#512](../../jackson-dataformats-text/issues/512): JSTEP-8: rename `YAMLParser.Feature` as `YAMLReadFeature`, `YAMLGenerator.Feature` as `YAMLWriteFeature`
 
-## Changes, datatypes
+## Changes, data types
 
 ### Guava
 
