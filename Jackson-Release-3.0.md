@@ -185,7 +185,6 @@ Changes:
 * [#5138](../../jackson-databind/pull/5138): add asShort(), asFloat() conversion methods
 * [#5153](../../jackson-databind/pull/5153): Improve error handling for numeric values in `POJONode`
 
-
 #### Naming changes (3.0.0-rc4)
 
 * [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
@@ -226,6 +225,8 @@ Changes:
 #### For `3.0.0-rc5`
 
 #### Functionality changes (3.0.0-rc5)
+
+* [#5158](../../jackson-databind/pull/5158): Add "optional" variants -- shortValueOpt(), floatValueOpt(), asShortOpt(), asFloatOpt()
 
 #### New features (3.0.0-rc5)
 
