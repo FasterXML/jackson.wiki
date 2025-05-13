@@ -14,7 +14,7 @@ Following fixes are included in this patch release.
 
 * [#4444](../../jackson-databind/issues/4444): The `KeyDeserializer` specified in the class with `@JsonDeserialize(keyUsing = ...)` is overwritten by the `KeyDeserializer` specified in the `ObjectMapper`.
 * [#4827](../../jackson-databind/issues/4827): Subclassed Throwable deserialization fails since v2.18.0 - no creator index for property 'cause'
-* [#4844](../../jackson-databind/pull/4844): Fix wrapped array hanlding wrt `null` by `StdDeserializer`
+* [#4844](../../jackson-databind/pull/4844): Fix wrapped array handling wrt `null` by `StdDeserializer`
 * [#4848](../../jackson-databind/pull/4848): Avoid type pollution in `StringCollectionDeserializer`
 * [#4860](../../jackson-databind/issues/4860): `ConstructorDetector.USE_PROPERTIES_BASED` does not work with multiple constructors since 2.18
 * [#4878](../../jackson-databind/issues/4878): When serializing a Map via Converter(StdDelegatingSerializer), a NullPointerException is thrown due to missing key serializer
