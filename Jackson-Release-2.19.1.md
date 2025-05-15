@@ -4,6 +4,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
+#### [BOM](../../jackson/bom)
+
+* [#99](../../jackson/bom/issues/99): Jackson BOM should not have managed dependency for third-party libraries (woodstox, stax-api)
+
 #### [Streaming](../../jackson-core)
 
 * [#1425](../../jackson-core/issues/1425): `JsonPointer.head()` throws `StringIndexOutOfBoundsException` for valid JSON Pointers
