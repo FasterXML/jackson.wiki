@@ -37,31 +37,32 @@ to 3.0 baseline of:
 ## Major changes/features in 3.0
 
 1. Removal of all deprecated methods, functionality, as of 2.x
-    * Remove format-auto-detection (interesting idea but not widely used and few formats beyond JSON, XML, Smile, Avro support detection)
+    * Removed format-auto-detection (interesting idea but not widely used and few formats beyond JSON, XML, Smile, Avro support detection)
 2. Renaming of artifacts (as per [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1))
     * Maven group-ids: from "com.fasterxml.jackson" to "tools.jackson"
     * Java packages: from "com.fasterxml.jackson" to "tools.jackson"
-3. Native use of `module-info.java`, instead of baking in via Moditect module (as per [JSTEP-11](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-11))
-4. All 3 "Java 8 modules", that were separate in Jackson 2.x, are now built-in to `jackson-databind` (no need to register separately)
+3. Changes to many "Feature" defaults (see [JSTEP-2](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-2))
+4. Major renaming of core entities (see [JSTEP-6](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-6))
+5. Native use of `module-info.java`, instead of baking in via Moditect module (as per [JSTEP-11](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-11))
+6. All 3 "Java 8 modules", that were separate in Jackson 2.x, are now built-in to `jackson-databind` (no need to register separately)
     * `jackson-module-parameter-names`: auto-detection of Constructor parameter names
     * `jackson-datatype-jdk8`: support for `java.util.Optional` and other optional types (`OptionalDouble`, ...)
     * `jackson-datatype-jsr310`: support `java.time` types (added in 3.0.0-rc3)
-5. Full immutability of core entities, via Builder-style construction
+7. Full immutability of core entities, via Builder-style construction
     * `TokenStreamFactory` (old `JsonFactory`)
     * `ObjectMapper` (addition of format-specific sub-classes, from `JsonMapper` to `XmlMapper`)
     * Note Jackson 2.10 and later will also support most of Builder-style construction but without strict guarantees of immutability of underlying entities (due to backwards-compatibility reasons)
     * See [Jackson 3 immutability with builders](https://cowtowncoder.medium.com/jackson-3-0-immutability-w-builders-d9c532860d88)
-6. Tighter integration between Streaming and Databinding to allow improved support of non-JSON formats
+8. Tighter integration between Streaming and Databinding to allow improved support of non-JSON formats
     * `ObjectMapper` remains shared API, but every format will have its own mapper subtype, including `JsonMapper` for JSON
         * Partly implemented in 2.x since 2.10, to support Builder-style construction (albeit without immutability)
     * Format-specific mapper will (have to) use format-specific `TokenStreamFactory`
-7. Unchecked exceptions (see [JSTEP-4](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-4))
+9. Unchecked exceptions (see [JSTEP-4](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-4))
     * Base 2.x exceptions will be replaced with new counterparts as follows (counterparts will be added in 2.x but mostly used in 3.0)
     * `JsonProcessingException` (root exception) becomes `JacksonException`
     * `JsonParseException`/`JsonGenerationException` (streaming) will become `StreamReadException`/`StreamWriteException`
     * `JsonMappingException` (root for databind exceptions) becomes `DatabindException`
     * While new exceptions will be added by Jackson 2.13, their use is limited: they CAN be caught but NOT thrown (sort of "read-only" upgrade) while retaining compatibility across minor versions
-8. Many changes to "Feature" defaults (see [JSTEP-2](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-2))
 
 ## Accumulated changes
 
