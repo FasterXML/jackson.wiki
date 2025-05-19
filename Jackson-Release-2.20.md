@@ -1,6 +1,6 @@
 ## Status
 
-Branch is under development.
+Branch is under development as of May 2025.
 
 ## Patches
 
