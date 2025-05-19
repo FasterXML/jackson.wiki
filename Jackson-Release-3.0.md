@@ -277,6 +277,12 @@ Changes:
 * [#24](../../jackson-datatypes-collections/issues/24): Support for Guava's `Immutable{Double,Int,Long}Array`
 * [#69](../../jackson-datatypes-collections/issues/69): Add support for Guava primitives during deserialization
 
+### JSR-353
+
+In (3.0.0-rc5):
+
+* [#65](../../jackson-datatypes-misc/issues/65): `jackson-datatype-jsr353` SPI class package name wrong
+
 ### Changes, Providers
 
 #### [JAX-RS Providers](../../jackson-jaxrs-providers)
