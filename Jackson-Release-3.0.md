@@ -227,8 +227,9 @@ Changes:
 
 #### Functionality changes (3.0.0-rc5)
 
+* [#4907](../../jackson-databind/issues/4907): Reduce/eliminate introspection on `java.*` classes
 * [#5158](../../jackson-databind/pull/5158): Add "optional" variants -- shortValueOpt(), floatValueOpt(), asShortOpt(), asFloatOpt()
-* [#5169](../../jackson-databind/pull/5169): Add missing methods in `Serializers` for Enum and TreeNode types (3.0)
+* [#5169](../../jackson-databind/issues/5169): Add missing methods in `Serializers` for Enum and TreeNode types (3.0)
 
 #### New features (3.0.0-rc5)
 
