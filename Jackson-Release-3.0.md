@@ -15,6 +15,7 @@ So far, following pre-release versions have been released:
     * note: still problems with Gradle metadata (some fixed, not all)
 * `3.0.0-rc3` (13-Apr-2025)
 * `3.0.0-rc4` (10-May-2025)
+* `3.0.0-rc5` (22-May-2025) -- in-progress
 
 ## Changes, compatibility
 
