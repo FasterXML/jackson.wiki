@@ -16,7 +16,13 @@ Following fixes will be included in this patch release.
 
 * [#5139](../../jackson-databind/issues/5139): In `CollectionDeserializer`, `JsonSetter.contentNulls` is sometimes ignored
 
-### Changes, data types:
+### Changes, data formats
+
+#### Avro
+
+* [#589](../../jackson-dataformats-binary/issues/589): AvroSchema: Does not include base class for records with subclasses
+
+### Changes, data types
 
 #### [Joda](../../jackson-datatype-joda)
 
