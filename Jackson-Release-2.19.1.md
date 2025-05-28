@@ -24,6 +24,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, data types
 
+#### Guava
+
+* [#185](../../jackson-datatypes-collections/issues/185): `ACCEPT_SINGLE_VALUE_AS_ARRAY` doesn't work on Guava `ImmutableList`
+
 #### [Joda](../../jackson-datatype-joda)
 
 * [#98](../../jackson-datatype-joda/issues/98): `JsonFormat` timezone attribute effect overwritten if pattern attribute present
