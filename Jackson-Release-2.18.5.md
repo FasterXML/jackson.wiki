@@ -12,8 +12,8 @@ Following fixes will be included in this patch release.
 
 -
 
-## Changes, data types
+### Changes, data types
 
-### Guava
+#### Guava
 
 * [#185](../../jackson-datatypes-collections/issues/185): `ACCEPT_SINGLE_VALUE_AS_ARRAY` doesn't work on Guava `ImmutableList`
