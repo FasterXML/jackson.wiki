@@ -55,6 +55,7 @@ None
 #### [Streaming](../../jackson-core)
 
 * [1438](../../jackson-core/issues/1438): `ParserBase.close()` does not clear `_currToken`
+* [1441](../../jackson-core/issues/1441): Add `StreamReadFeature.CLEAR_CURRENT_TOKEN_ON_CLOSE` (default: true)
 
 #### [Databind](../../jackson-databind)
 
