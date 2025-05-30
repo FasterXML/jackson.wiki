@@ -69,8 +69,8 @@ to 3.0 baseline of:
 
 Changes:
 
-* Regular entries included in `3.0.0-rc4`
-* Separate entries included in `3.0.0-rc5`
+* Regular entries included in `3.0.0-rc5`
+* Separate entries included in `3.0.0-rc6`
 
 ## Changes, core
 
@@ -112,6 +112,7 @@ Changes:
 * [#1380](../../jackson-core/issues/1380): Change 3.0 to use `module-info.java` directly (and not via Moditect)
 * [#1401](../../jackson-core/issues/1401): Rename `TreeNode.isContainerNode()` as `isContainer()`
 * [#1411](../../jackson-core/pull/1411): Add `JsonFactoryBuilder.configureForJackson2()`, `JsonFactoryBuilder builderWithJackson2Defaults()`
+* [#1434](../../jackson-core/issues/1434): Change `JsonParser.getNumberType()` to return `null` instead of throwing exception in 3.0 (3.0.0-rc6)
 * Rename `JsonGenerator.Feature.AUTO_CLOSE_JSON_CONTENT` as `AUTO_CLOSE_CONTENT`
 * Add `TreeCodec.nullNode()`, `TreeNode.isNull()` methods
 * Change the way `JsonLocation.NA` is included in exception messages
@@ -119,7 +120,7 @@ Changes:
 
 ### [Databind](../../jackson-databind)
 
-#### Functionality removal (3.0.0-rc4)
+#### Functionality removal (3.0.0-rc5)
 
 * [#1772](../../jackson-databind/issues/1772): Remove `MapperFeature. USE_STD_BEAN_NAMING`
 * [#1773](../../jackson-databind/issues/1773): Remove `MapperFeature.AUTO_DETECT_xxx` features
@@ -132,7 +133,7 @@ Changes:
 * [#4659](../../jackson-databind/issues/4659): Remove use of global static `TypeFactory` singleton from 3.0
 * [#4875](../../jackson-databind/issues/4875): Remove `JsonNode.fields()` from 3.0
 
-#### Functionality changes (3.0.0-rc4)
+#### Functionality changes (3.0.0-rc5)
 
 * [#493](../../jackson-databind/issues/493): Change `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default to `false`
 * [#1484](../../jackson-databind/issues/1484): Change default of `MapperFeature.DEFAULT_VIEW_INCLUSION` to `false` in 3.0
@@ -172,6 +173,7 @@ Changes:
 * [#4846](../../jackson-databind/issues/4846): Change default of `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` to `false` in 3.0
 * [#4858](../../jackson-databind/issues/4858): Change default of `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` to `true` for 3.0
 * [#4891](../../jackson-databind/issues/4891): Change 3.0 to use `module-info.java` directly for build (instead of via Moditect)
+* [#4907](../../jackson-databind/issues/4907): Reduce/eliminate introspection on `java.*` classes
 * [#4958](../../jackson-databind/issues/4958): Extend, improve set of number value accessors for `JsonNode` (`JsonNode.intValue()` etc) [JSTEP-3]
 * [#4991](../../jackson-databind/issues/4991): Extend, improve set of non-number scalar value accessors for `JsonNode` (`JsonNode.booleanValue()` etc) [JSTEP-3]
 * [#5003](../../jackson-databind/issues/5003): Extend, improve set of `JsonNode.asXxx()` methods for number types
@@ -186,8 +188,10 @@ Changes:
 * [#5094](../../jackson-databind/issues/5094): Change the way `BeanDescription` passed during deserializer construction to use `Supplier`
 * [#5138](../../jackson-databind/pull/5138): add asShort(), asFloat() conversion methods
 * [#5153](../../jackson-databind/pull/5153): Improve error handling for numeric values in `POJONode`
+* [#5158](../../jackson-databind/pull/5158): Add "optional" variants -- shortValueOpt(), floatValueOpt(), asShortOpt(), asFloatOpt()
+* [#5169](../../jackson-databind/issues/5169): Add missing methods in `Serializers` for Enum and TreeNode types (3.0)
 
-#### Naming changes (3.0.0-rc4)
+#### Naming changes (3.0.0-rc5)
 
 * [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
 * [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
@@ -200,7 +204,7 @@ Changes:
 * [#4956](../../jackson-databind/issues/4956): Rename `JsonNode.isContainerNode()` as `isContainerNode()`
 * [#4992](../../jackson-databind/issues/4992): Rename `JsonNodeFactory.textNode()` as `JsonNodeFactory.stringNode()` [JSTEP-3]
 
-#### New features (3.0.0-rc4)
+#### New features (3.0.0-rc5)
 
 * [#1058](../../jackson-databind/issues/1058): Add a way to pass standard and format-specific parser/generator flags during parser/generation construction
 * [#1789](../../jackson-databind/issues/1789): Add `createGenerator` methods in `ObjectMapper`, `ObjectWriter`
@@ -224,15 +228,13 @@ Changes:
 * [#5111](../../jackson-databind/issues/5111): Improve support for deserializing from `TokenBuffer` (f.ex for content buffered for non-blocking parsing)
 * [#5112](../../jackson-databind/issues/5112): Add a `MapperBuilder#findAndAddModules(ClassLoader)` variant
 
-#### For `3.0.0-rc5`
+#### For `3.0.0-rc6`
 
-#### Functionality changes (3.0.0-rc5)
+#### Functionality changes (3.0.0-rc6)
 
-* [#4907](../../jackson-databind/issues/4907): Reduce/eliminate introspection on `java.*` classes
-* [#5158](../../jackson-databind/pull/5158): Add "optional" variants -- shortValueOpt(), floatValueOpt(), asShortOpt(), asFloatOpt()
-* [#5169](../../jackson-databind/issues/5169): Add missing methods in `Serializers` for Enum and TreeNode types (3.0)
+None
 
-#### New features (3.0.0-rc5)
+#### New features (3.0.0-rc6)
 
 None
 
@@ -245,8 +247,8 @@ None
 ### CBOR
 
 * [#524](../../jackson-dataformats-binary/issues/524): JSTEP-8: rename `CBORGenerator.Feature` as `CBORWriteFeature`
-* [#582](../../jackson-dataformats-binary/issues/582): Change defaults for `CBORReadFeature.DECODE_USING_STANDARD_NEGATIVE_BIGINT_ENCODING` and `CBORWriteFeature.ENCODE_USING_STANDARD_NEGATIVE_BIGINT_ENCODING` to `true` (enabled) in 3.0 (3.0.0-rc5)
-* [#591](../../jackson-dataformats-binary/pull/591): Change `CBOR` Features defaults for 3.0 (3.0.0-rc5)
+* [#582](../../jackson-dataformats-binary/issues/582): Change defaults for `CBORReadFeature.DECODE_USING_STANDARD_NEGATIVE_BIGINT_ENCODING` and `CBORWriteFeature.ENCODE_USING_STANDARD_NEGATIVE_BIGINT_ENCODING` to `true` (enabled) in 3.0
+* [#591](../../jackson-dataformats-binary/pull/591): Change `CBOR` Features defaults for 3.0
 
 ### CSV
 
