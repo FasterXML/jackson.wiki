@@ -15,7 +15,7 @@ So far, following pre-release versions have been released:
     * note: still problems with Gradle metadata (some fixed, not all)
 * `3.0.0-rc3` (13-Apr-2025)
 * `3.0.0-rc4` (10-May-2025)
-* `3.0.0-rc5` (22-May-2025) -- in-progress
+* `3.0.0-rc5` (22-May-2025)
 
 ## Changes, compatibility
 
@@ -233,6 +233,8 @@ Changes:
 * [#5169](../../jackson-databind/issues/5169): Add missing methods in `Serializers` for Enum and TreeNode types (3.0)
 
 #### New features (3.0.0-rc5)
+
+None
 
 ## Changes, data formats
 
