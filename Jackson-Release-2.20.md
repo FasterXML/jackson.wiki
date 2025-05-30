@@ -54,7 +54,7 @@ None
 
 #### [Streaming](../../jackson-core)
 
--
+* [1438](../../jackson-core/issues/1438): `ParserBase.close()` does not clear `_currToken`
 
 #### [Databind](../../jackson-databind)
 
