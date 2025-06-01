@@ -73,6 +73,10 @@ None
 * [#431](../../jackson-dataformats-binary/issues/431): Negative `BigInteger` values not encoded/decoded correctly
 * [#587](../../jackson-dataformats-binary/issues/587): Allow exposing CBOR Simple values as `JsonToken.VALUE_EMBEDDED_OBJECT` with a feature flag
 
+#### CSV
+
+* [#564](../../jackson-dataformats-text/issues/564): `CsvParser.getNumberValue()`, related, do not throw exception for non-numeric tokens
+
 ### Changes, data types:
 
 #### [Joda](../../jackson-datatype-joda)
