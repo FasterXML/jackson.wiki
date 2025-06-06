@@ -196,7 +196,7 @@ No changes since 2.12
 #### [Streaming](../../jackson-core)
 
 * [#652](../../jackson-core/issues/652): Misleading exception for input source when processing byte buffer
-with start offset
+with start offset [CVE-2025-49128]
 * [#658](../../jackson-core/issues/658): Escape contents of source document snippet for `JsonLocation._appendSourceDesc()`
 * [#664](../../jackson-core/issues/664): Add `StreamWriteException` type to eventually replace `JsonGenerationException`
 * [#671](../../jackson-core/issues/671): Replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()` in `JsonParser`
