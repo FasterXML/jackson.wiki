@@ -213,6 +213,8 @@ ap`, if only simple boxing is needed.
 
 #### [Scala](../../jackson-module-scala)
 
+None?
+
 ### Changes, Providers
 
 #### [JAX-RS Providers](../../jackson-jaxrs-providers)
