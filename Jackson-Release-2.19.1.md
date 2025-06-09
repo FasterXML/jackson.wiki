@@ -31,3 +31,13 @@ Following fixes will be included in this patch release.
 #### [Joda](../../jackson-datatype-joda)
 
 * [#98](../../jackson-datatype-joda/issues/98): `JsonFormat` timezone attribute effect overwritten if pattern attribute present
+
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+-
+
+#### [Scala](../../jackson-module-scala)
+
+-
