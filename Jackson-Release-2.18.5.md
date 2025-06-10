@@ -4,6 +4,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#1446](../../jackson-core/issues/1446): Invalid package reference to "java.lang.foreign" from `com.fasterxml.jackson.core:jackson-core` (from `FastDoubleParser`) [Android]
+
 #### [Databind](../../jackson-databind)
 
 -
