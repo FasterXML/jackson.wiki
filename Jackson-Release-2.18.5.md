@@ -6,6 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#1433](../../jackson-core/issues/1433): `JsonParser#getNumberType()` throws `JsonParseException` when the current token is non-numeric instead of returning null
 * [#1446](../../jackson-core/issues/1446): Invalid package reference to "java.lang.foreign" from `com.fasterxml.jackson.core:jackson-core` (from `FastDoubleParser`) [Android]
 
 #### [Databind](../../jackson-databind)
