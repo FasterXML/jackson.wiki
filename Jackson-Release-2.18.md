@@ -12,6 +12,7 @@ Branch is open for patch releases.
 * [2.18.2](Jackson-Release-2.18.2) (27-Nov-2024)
 * [2.18.3](Jackson-Release-2.18.3) (28-Feb-2025)
 * [2.18.4](Jackson-Release-2.18.4) (06-May-2025)
+    * [2.18.4.1](Jackson-Release-2.18.4.1) -- Micro-patch of `jackson-core`
 * [2.18.5](Jackson-Release-2.18.5) (not yet released)
 
 ## Documentation
