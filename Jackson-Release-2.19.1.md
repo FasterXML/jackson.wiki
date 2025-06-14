@@ -41,4 +41,5 @@ Following fixes are included in this patch release.
 
 #### [Scala](../../jackson-module-scala)
 
--
+* [#732](../../jackson-module-scala/issues/732): if config has DeserializationFeature.FAIL_ON_NULL_CREATOR_PROPERTIES then try to fail on null again (collections)
+* [#745](../../jackson-module-scala/pull/745): add config to allow override of deserializeNullCollectionsAsEmpty
