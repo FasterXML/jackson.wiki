@@ -107,9 +107,8 @@ Implementation of [jackson-core#863](../../jackson-core/issues/863) sets upper l
 
 #### Maximum Input nesting depth
 
-Implementation of [jackson-core#943](../../jackson-core/pull/943) sets upper limit on maximum input nesting (Objects, Arrays) read from input. Default limit is:
-
-* 1000 levels
+Implementation of [jackson-core#943](../../jackson-core/pull/943) sets upper limit on maximum input nesting (Objects, Arrays) read from input. * Default limit is 1000 levels
+* [CVE-2025-52999](https://github.com/FasterXML/jackson-core/security/advisories/GHSA-h46c-h94j-95f3) has been raised to highlight the security issue that this fixes. Without this limit, you can run into a StackoverflowError if you parse JSON that is very deeply nested.
 
 ### Changes, behavior, other
 
