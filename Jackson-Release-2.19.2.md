@@ -11,3 +11,9 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 -
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#198](../../jackson-jr/issues/198): No deserializer for `long[]` type
