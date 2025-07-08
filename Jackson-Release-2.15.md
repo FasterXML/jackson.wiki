@@ -170,7 +170,7 @@ Postponed already since at least 2.13, needs to become priority for 2.16
 * [#898](../../jackson-core/issues/898): Possible flaw in `TokenFilterContext#skipParentChecks()`
 * [#902](../../jackson-core/issues/902): Add `Object JsonParser.getNumberValueDeferred()` method to allow for deferred decoding in some cases
 * [#921](../../jackson-core/issues/921): Add `JsonFactory.Feature.CHARSET_DETECTION` to disable charset detection 
-* [#943](../../jackson-core/pull/943): Add `StreamReadConstraints.maxNestingDepth()` to constraint max nesting depth (default: 1000)
+* [#943](../../jackson-core/pull/943): Add `StreamReadConstraints.maxNestingDepth()` to constraint max nesting depth (default: 1000) [CVE-2025-52999]
 * [#948](../../jackson-core/issues/948): Use `StreamConstraintsException` in name canonicalizers
 * [#962](../../jackson-core/issues/962): Offer a way to directly set `StreamReadConstraints` via `JsonFactory` (not just Builder)
 * [#968](../../jackson-core/issues/968): Prevent inefficient internal conversion from `BigDecimal` to `BigInteger` wrt ultra-large scale
