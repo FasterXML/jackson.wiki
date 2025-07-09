@@ -82,10 +82,15 @@ None
 
 ### Changes, data types:
 
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#186](../../jackson-datatype-hibernate/pull/186): Update hibernate 6 code to avoid deprecated code
+
 #### [Joda](../../jackson-datatype-joda)
 
 * [#92](../../jackson-datatype-joda/issues/92): `DateTime` serialization result is not same as Java 8 `ZonedDateTime`
 * [#146](../../jackson-datatype-joda/issues/146): `DateTime` can't be serialized with its own zone (`WRITE_DATES_WITH_CONTEXT_TIME_ZONE` not respected)
+
 
 ### Changes, other
 
