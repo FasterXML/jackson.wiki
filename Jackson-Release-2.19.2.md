@@ -10,7 +10,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
--
+* [#5215](../../jackson-databind/issues/5215): `@JsonAnyGetter` serialization order change from 2.18.4 to 2.19.0
 
 ### Changes, other
 
