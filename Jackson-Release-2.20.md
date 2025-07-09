@@ -92,6 +92,7 @@ None
 
 #### [Hibernate](../../jackson-datatype-hibernate)
 
+* [#184](../../jackson-datatype-hibernate/issues/184): Add `jackson-datatype-hibernate7` module for Hibernate version 7
 * [#186](../../jackson-datatype-hibernate/pull/186): Update hibernate 6 code to avoid deprecated code
 
 #### [Joda](../../jackson-datatype-joda)
