@@ -30,11 +30,17 @@ Same as [Jackson 2.19](Jackson-Release-2.19), SDK 26
 
 #### JDK
 
-Same as [Jackson 2.19](Jackson-Release-2.19) -- mostly Java 8
+Same as [Jackson 2.19](Jackson-Release-2.19) (mostly Java 8) except:
+
+* `jackson-annotations` now requires Java 8 (no more Java 6 baseline)
 
 #### Kotlin
 
 Same as [Jackson 2.19](Jackson-Release-2.19)?
+
+### Compatibility: versioning
+
+* `jackson-annotations` no longer uses patch number: so we have version `2.20` (instead of `2.19.0` and so on)
 
 ## Changes, behavior
 
