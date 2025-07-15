@@ -65,6 +65,7 @@ None
 #### [Annotations](../../jackson-annotations)
 
 * [#291](../../jackson-annotations/pull/291): Add `optional` property for `@JacksonInject` to allow optionally injected values
+* [#293](../../jackson-annotations/issues/293): Improve duplicate Id with different associated object error message
 * [#294](../../jackson-annotations/issues/294): Drop patch number from version for 2.20 and later (no more 2.20.0)
 * [#296](../../jackson-annotations/issues/296): Drop Java 6 compatibility for 2.20 (Java 8 baseline)
 
