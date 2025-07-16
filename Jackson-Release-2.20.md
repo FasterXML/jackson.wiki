@@ -99,6 +99,10 @@ None
 
 * [#564](../../jackson-dataformats-text/issues/564): `CsvParser.getNumberValue()`, related, do not throw exception for non-numeric tokens
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [768](../../jackson-dataformat-xml/issues/768): `FromXmlParser` lacks extension point for passing custom `XmlTokenStream`
+
 ### Changes, data types:
 
 #### [Hibernate](../../jackson-datatype-hibernate)
