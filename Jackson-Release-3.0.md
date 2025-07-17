@@ -16,6 +16,7 @@ So far, following pre-release versions have been released:
 * `3.0.0-rc3` (13-Apr-2025)
 * `3.0.0-rc4` (10-May-2025)
 * `3.0.0-rc5` (22-May-2025)
+* `3.0.0-rc6` (TODO)
 
 ## Changes, compatibility
 
@@ -229,6 +230,10 @@ Changes:
 * [#5112](../../jackson-databind/issues/5112): Add a `MapperBuilder#findAndAddModules(ClassLoader)` variant
 
 #### For `3.0.0-rc6`
+
+#### Fixes
+
+* [#5225](../../jackson-databind/issues/5225): `NullPointerException` in `ObjectMapper.valueToTree(UUID)`
 
 #### Functionality changes (3.0.0-rc6)
 
