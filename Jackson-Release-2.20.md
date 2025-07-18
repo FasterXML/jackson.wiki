@@ -42,6 +42,12 @@ Same as [Jackson 2.19](Jackson-Release-2.19)?
 
 * `jackson-annotations` no longer uses patch number: so we have version `2.20` (instead of `2.19.0` and so on)
 
+### Compatibility: datatype modules
+
+#### Guava
+
+Minimum supported Guava version now 22.0 (from 20.0 with 2.19 and prior) -- see [guava#158](https://github.com/FasterXML/jackson-datatypes-collections/issues/158)
+
 ## Changes, behavior
 
 None
