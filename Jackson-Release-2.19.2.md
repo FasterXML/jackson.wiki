@@ -1,6 +1,6 @@
-Patch version of [2.19](Jackson-Release-2.19), under development.
+Patch version of [2.19](Jackson-Release-2.19), released 18-Jul-2025.
 
-Following fixes will be included in this patch release.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
