@@ -105,6 +105,10 @@ None
 
 ### Changes, data types:
 
+#### Guava
+
+* [#158](../../jackson-datatypes-collections/issues/158): Increase minimum supported Guava from 20.x to 22.x for Jackson 2.20
+
 #### [Hibernate](../../jackson-datatype-hibernate)
 
 * [#184](../../jackson-datatype-hibernate/issues/184): Add `jackson-datatype-hibernate7` module for Hibernate version 7
