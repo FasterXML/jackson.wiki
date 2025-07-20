@@ -16,7 +16,7 @@ No release yet
 
 ### Hibernate 7 support
 
-New datatype modules added in [jackson-datatype-hibernate](../../jackson-datatype-hibernate):
+New datatype module added in [jackson-datatype-hibernate](../../jackson-datatype-hibernate):
 
 * [jackson-datatype-hibernate7](../../jackson-datatype-hibernate7)
 
