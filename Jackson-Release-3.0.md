@@ -103,7 +103,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#793](../../jackson-core/issues/793): Rename "com.fasterxml.jackson" -> "tools.jackson"
 * [#1090](../../jackson-core/issues/1090): Remove `BufferRecyclers.SYSTEM_PROPERTY_TRACK_REUSABLE_BUFFERS`
 * [#1125](../../jackson-core/issues/1125): Remove `TokenStreamFactory.Feature.USE_THREAD_LOCAL_FOR_BUFFER_RECYCLING`
-* [#1200](../../jackson-core/issues/1200): Change `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` default to `true` for 3.0
+* (REVERTED in 3.0.0-rc7) [#1200](../../jackson-core/issues/1200): Change `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` default to `true` for 3.0
 * [#1231](../../jackson-core/issues/1231): Enable Fast Floating-Point reading/writing by default in 3.0
 * [#1233](../../jackson-core/issues/1233): Lower default `maxNestingDepth` of `StreamReadConstraints` / `StreamWriteConstraints` to 500 in 3.0
 * [#1269](../../jackson-core/issues/1269): Change `JsonFactory.builder()` configuration of `RecyclerPool` to avoid allocation default implementation (in 3.0)
