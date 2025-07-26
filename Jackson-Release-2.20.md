@@ -56,11 +56,9 @@ None
 
 ## Major focus area(s)
 
-### Most wanted Features to implement
-
 ### Most wanted Features implemented
 
-### Most wanted Features considered but not implemented
+* [databind#5152](../../jackson-databind/issues/5152): Support "iPhone" style capitalized properties (add `MapperFeature.FIX_FIELD_NAME_UPPER_CASE_PREFIX`)
 
 -----
 
@@ -88,6 +86,7 @@ None
 * [#4656](../../jackson-databind/issues/4656): `DeserializationProblemHandler.handleUnexpectedToken()` cast Object to String
 * [#5103](../../jackson-databind/issues/5103): Use `writeStartObject(Object forValue, int size)` for `ObjectNode` serialization
 * [#5151](../../jackson-databind/issues/5151): Add new exception type, `MissingInjectValueException`, to be used for failed `@JacksonInject`
+* [#5152](../../jackson-databind/issues/5152): Support "iPhone" style capitalized properties (add `MapperFeature.FIX_FIELD_NAME_UPPER_CASE_PREFIX`)
 * [#5192](../../jackson-databind/issues/5192): Record types are broken on Android when using R8
 * [#5194](../../jackson-databind/issues/5194): Custom `Throwable` not serializable if using `JsonAutoDetect` settings that only detect Fields
 * [#5197](../../jackson-databind/pull/5197): Add more informative exception for back-references with `record` type
