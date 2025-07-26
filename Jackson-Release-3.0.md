@@ -233,6 +233,10 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 
 * [#5225](../../jackson-databind/issues/5225): `NullPointerException` in `ObjectMapper.valueToTree(UUID)`
 
+#### Fixes (3.0.0-rc7)
+
+* [#5231](../../jackson-databind/issues/5231): Deserialization through setter with `vararg` parameter fails `ClassCastException`
+
 ## Changes, data formats
 
 ### Avro
