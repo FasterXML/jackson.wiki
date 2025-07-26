@@ -24,3 +24,7 @@ Following fixes will be included in this patch release.
 #### Guava
 
 * [#185](../../jackson-datatypes-collections/issues/185): `ACCEPT_SINGLE_VALUE_AS_ARRAY` doesn't work on Guava `ImmutableList`
+
+#### Java 8 (Optional etc)
+
+* [#372](../../jackson-modules-java8/issues/372): `java.util.Optional` deserialisation fails when using `TypeFactory.defaultInstance` for creating `JavaType` for `Optional<?>`
