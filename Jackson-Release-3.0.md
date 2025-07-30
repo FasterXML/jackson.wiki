@@ -18,7 +18,7 @@ So far, following pre-release versions have been released:
 * `3.0.0-rc5` (22-May-2025)
 * `3.0.0-rc6` (18-Jul-2025)
     * note: switch to `jackson-annotations` v2.x (specifically, `2.19.2` for this RC) -- no more 3.0 variant released
-* `3.0.0-rc7` (TODO, maybe?)
+* `3.0.0-rc7` (not yet released)
 
 ## Changes, compatibility
 
