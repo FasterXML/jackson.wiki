@@ -67,6 +67,7 @@ to 3.0 baseline of:
     * `JsonParseException`/`JsonGenerationException` (streaming) will become `StreamReadException`/`StreamWriteException`
     * `JsonMappingException` (root for databind exceptions) becomes `DatabindException`
     * While new exceptions will be added by Jackson 2.13, their use is limited: they CAN be caught but NOT thrown (sort of "read-only" upgrade) while retaining compatibility across minor versions
+10. YAML module uses `snakeyaml-engine` over "classic" `snakeyaml`
 
 ## Accumulated changes
 
@@ -274,6 +275,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 
 #### YAML
 
+* [#106](../../jackson-dataformats-text/issues/106): Upgrade to `snakeyaml-engine` (from classic `snakeyaml`)
 * [#512](../../jackson-dataformats-text/issues/512): JSTEP-8: rename `YAMLParser.Feature` as `YAMLReadFeature`, `YAMLGenerator.Feature` as `YAMLWriteFeature`
 
 ## Changes, data types
