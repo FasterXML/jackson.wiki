@@ -1,6 +1,8 @@
 ## Status
 
-Branch is under development as of May 2025.
+Branch is being prepared for release as of August 2025.
+
+One release candidate (2.20.0-rc1) has been released prior to final 2.20.0.
 
 ## Patches
 
