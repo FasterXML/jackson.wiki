@@ -105,13 +105,20 @@ None
 
 #### CSV
 
+* [#497](../../jackson-dataformats-text/issues/497): `UTF8Reader` throws "Need to move partially decoded character; buffer not modifiable" when read only one chinese char
+    * NOTE: actual fix already merged in 2.19.0, marked as fixed in 2.20.0
 * [#564](../../jackson-dataformats-text/issues/564): `CsvParser.getNumberValue()`, related, do not throw exception for non-numeric tokens
 
 #### [XML](../../jackson-dataformat-xml)
 
 * [768](../../jackson-dataformat-xml/issues/768): `FromXmlParser` lacks extension point for passing custom `XmlTokenStream`
 
-### Changes, data types:
+#### YAML
+
+* [#497](../../jackson-dataformats-text/issues/497): `UTF8Reader` throws "Need to move partially decoded character; buffer not modifiable" when read only one chinese char
+    * NOTE: YAML part fixed in 2.20, CSV part earlier (in 2.19.0)
+
+### Changes, data types
 
 #### Guava
 
