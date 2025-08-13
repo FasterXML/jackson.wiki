@@ -92,6 +92,7 @@ None
 * [#5192](../../jackson-databind/issues/5192): Record types are broken on Android when using R8
 * [#5194](../../jackson-databind/issues/5194): Custom `Throwable` not serializable if using `JsonAutoDetect` settings that only detect Fields
 * [#5197](../../jackson-databind/pull/5197): Add more informative exception for back-references with `record` type
+* [#5237](../../jackson-databind/issues/5237): Failing `@JsonMerge` with a custom Map with a `@JsonCreator` constructor
 * [#5242](../../jackson-databind/issues/5242): Support "binary vectors": `@JsonFormat(shape = Shape.BINARY)` for `float[]`, `double[]`
 
 ### Changes, data formats
