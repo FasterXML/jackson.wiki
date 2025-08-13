@@ -83,6 +83,7 @@ None
 
 #### [Databind](../../jackson-databind)
 
+* [#2692](../../jackson-databind/issues/2692): Should never call `set()` on setterless property during deserialization
 * [#3072](../../jackson-databind/issues/3072): Allow specifying `@JacksonInject` does not fail when there's no corresponding value
 * [#4136](../../jackson-databind/issues/4136): Drop deprecated (in 2.12) `PropertyNamingStrategy` implementations from 2.20
 * [#4656](../../jackson-databind/issues/4656): `DeserializationProblemHandler.handleUnexpectedToken()` cast Object to String
