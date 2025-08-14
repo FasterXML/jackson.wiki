@@ -80,6 +80,7 @@ None
 * [#1438](../../jackson-core/issues/1438): `ParserBase.close()` does not clear `_currToken`
 * [#1441](../../jackson-core/issues/1441): Add `StreamReadFeature.CLEAR_CURRENT_TOKEN_ON_CLOSE` (default: true)
 * [#1448](../../jackson-core/pull/1448): Upgrade `FastDoubleParser` to 2.0.1
+* [#1462](../../jackson-core/issues/1462): Deprecate `URL`-taking factory method of `JsonFactory`
 
 #### [Databind](../../jackson-databind)
 
