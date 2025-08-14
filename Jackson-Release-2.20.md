@@ -96,6 +96,7 @@ None
 * [#5197](../../jackson-databind/pull/5197): Add more informative exception for back-references with `record` type
 * [#5237](../../jackson-databind/issues/5237): Failing `@JsonMerge` with a custom Map with a `@JsonCreator` constructor
 * [#5242](../../jackson-databind/issues/5242): Support "binary vectors": `@JsonFormat(shape = Shape.BINARY)` for `float[]`, `double[]`
+* [#5257](../../jackson-databind/issues/5257): Deprecate `URL`-taking `readValue()` methods in `ObjectMapper`, `ObjectReader`
 
 ### Changes, data formats
 
