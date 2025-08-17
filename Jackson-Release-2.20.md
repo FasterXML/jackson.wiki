@@ -143,7 +143,8 @@ None
 * [#92](../../jackson-datatype-joda/issues/92): `DateTime` serialization result is not same as Java 8 `ZonedDateTime`
 * [#146](../../jackson-datatype-joda/issues/146): `DateTime` can't be serialized with its own zone (`WRITE_DATES_WITH_CONTEXT_TIME_ZONE` not respected)
 
-
 ### Changes, other
 
--
+#### [Jackson-jr](../../jackson-jr)
+
+* [#196](../../jackson-jr/issues/196): `float[]` and `double[]` are serialized to JSON as `{ }`
