@@ -75,8 +75,8 @@ to 3.0 baseline of:
 
 Changes:
 
-* Regular entries included in `3.0.0-rc7`
-* Separate entries included in `3.0.0-rc8`
+* Regular entries included in `3.0.0-rc8`
+* Separate entries included in `3.0.0-rc9`
 
 ## Changes, core
 
@@ -125,7 +125,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 
 ### [Databind](../../jackson-databind)
 
-#### Functionality removal (3.0.0-rc7)
+#### Functionality removal (3.0.0-rc8)
 
 * [#1772](../../jackson-databind/issues/1772): Remove `MapperFeature. USE_STD_BEAN_NAMING`
 * [#1773](../../jackson-databind/issues/1773): Remove `MapperFeature.AUTO_DETECT_xxx` features
@@ -138,7 +138,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#4659](../../jackson-databind/issues/4659): Remove use of global static `TypeFactory` singleton from 3.0
 * [#4875](../../jackson-databind/issues/4875): Remove `JsonNode.fields()` from 3.0
 
-#### Functionality changes (3.0.0-rc7)
+#### Functionality changes (3.0.0-rc8
 
 * [#493](../../jackson-databind/issues/493): Change `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default to `false`
 * [#1484](../../jackson-databind/issues/1484): Change default of `MapperFeature.DEFAULT_VIEW_INCLUSION` to `false` in 3.0
@@ -196,7 +196,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#5158](../../jackson-databind/pull/5158): Add "optional" variants -- shortValueOpt(), floatValueOpt(), asShortOpt(), asFloatOpt()
 * [#5169](../../jackson-databind/issues/5169): Add missing methods in `Serializers` for Enum and TreeNode types (3.0)
 
-#### Naming changes (3.0.0-rc7)
+#### Naming changes (3.0.0-rc8)
 
 * [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
 * [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
@@ -209,7 +209,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#4956](../../jackson-databind/issues/4956): Rename `JsonNode.isContainerNode()` as `isContainerNode()`
 * [#4992](../../jackson-databind/issues/4992): Rename `JsonNodeFactory.textNode()` as `JsonNodeFactory.stringNode()` [JSTEP-3]
 
-#### New features (3.0.0-rc7)
+#### New features (3.0.0-rc8)
 
 * [#1058](../../jackson-databind/issues/1058): Add a way to pass standard and format-specific parser/generator flags during parser/generation construction
 * [#1789](../../jackson-databind/issues/1789): Add `createGenerator` methods in `ObjectMapper`, `ObjectWriter`
@@ -233,12 +233,16 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#5111](../../jackson-databind/issues/5111): Improve support for deserializing from `TokenBuffer` (f.ex for content buffered for non-blocking parsing)
 * [#5112](../../jackson-databind/issues/5112): Add a `MapperBuilder#findAndAddModules(ClassLoader)` variant
 
-#### Fixes (3.0.0-rc7)
+#### Fixes (3.0.0-rc8)
 
 * [#5225](../../jackson-databind/issues/5225): `NullPointerException` in `ObjectMapper.valueToTree(UUID)`
 * [#5231](../../jackson-databind/issues/5231): Deserialization through setter with `vararg` parameter fails `ClassCastException`
 
-#### Fixes (3.0.0-rc8)
+#### Functionality removal (3.0.0-rc9)
+
+* [#5263](../../jackson-databind/issues/5263): Remove deprecated `URL`-taking `readValue()` methods in `ObjectMapper`, `ObjectReader` from 3.0
+
+#### Fixes (3.0.0-rc9)
 
 N/A
 
