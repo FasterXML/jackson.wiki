@@ -149,4 +149,5 @@ None
 #### [Jackson-jr](../../jackson-jr)
 
 * [#196](../../jackson-jr/issues/196): `float[]` and `double[]` are serialized to JSON as `{ }`
+* [#200](../../jackson-jr/issues/200): Odd errors when attempting to read `byte[]` from regular JSON array
 * [#201](../../jackson-jr/pull/201): Support for `OffsetDateTime` and `ZonedDateTime` in `jackson-jr-extension-javatime`
