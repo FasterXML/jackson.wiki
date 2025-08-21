@@ -249,7 +249,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 
 #### Fixes (3.0.0-rc9)
 
-N/A
+* [#4210](../../jackson-databind/issues/4210): `ParameterNamesModule` causes `@ConstructorProperties` to be ignored, constructor called with null value
 
 ## Changes, data formats
 
