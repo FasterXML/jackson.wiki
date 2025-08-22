@@ -84,9 +84,11 @@ None
 
 #### [Databind](../../jackson-databind)
 
+* [#2678](../../jackson-databind/issues/2678): `@JacksonInject` added to property overrides value from the JSON even if `useInput` is `OptBoolean.TRUE`
 * [#2692](../../jackson-databind/issues/2692): Should never call `set()` on setterless property during deserialization
 * [#3072](../../jackson-databind/issues/3072): Allow specifying `@JacksonInject` does not fail when there's no corresponding value
 * [#4136](../../jackson-databind/issues/4136): Drop deprecated (in 2.12) `PropertyNamingStrategy` implementations from 2.20
+* [#4218](../../jackson-databind/issues/4218): If `@JacksonInject` is specified for field and deserialized by the Creator, the inject process will be executed twice
 * [#4656](../../jackson-databind/issues/4656): `DeserializationProblemHandler.handleUnexpectedToken()` cast Object to String
 * [#5103](../../jackson-databind/issues/5103): Use `writeStartObject(Object forValue, int size)` for `ObjectNode` serialization
 * [#5151](../../jackson-databind/issues/5151): Add new exception type, `MissingInjectValueException`, to be used for failed `@JacksonInject`
