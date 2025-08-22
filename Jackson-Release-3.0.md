@@ -243,6 +243,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 #### Functionality changes (3.0.0-rc9)
 
 * [#5244](../../jackson-databind/issues/5244): Support accessing annotations via `AnnotatedMember.annotations()`
+* [#5272](../../jackson-databind/issues/5272): Replace `ObjectMapper.getRegisteredModuleIds()` (2.x) with `ObjectMapper.getRegisteredModules()` (3.0)
 
 #### Functionality removal (3.0.0-rc9)
 
