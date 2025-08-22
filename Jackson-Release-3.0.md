@@ -138,6 +138,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * Remove `MappingJsonFactory`
 * [#4659](../../jackson-databind/issues/4659): Remove use of global static `TypeFactory` singleton from 3.0
 * [#4875](../../jackson-databind/issues/4875): Remove `JsonNode.fields()` from 3.0
+* [#5270](../../jackson-databind/issues/5270): Remove `ObjectMapper.setSerializationInclusion()` from 3.0 (deprecate in 2.20)
 
 #### Functionality changes (3.0.0-rc8)
 
