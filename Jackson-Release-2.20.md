@@ -100,6 +100,7 @@ None
 * [#5238](../../jackson-databind/issues/5238): Immutable classes with `@JsonIdentityInfo` can be deserialized; records cannot
 * [#5242](../../jackson-databind/issues/5242): Support "binary vectors": `@JsonFormat(shape = Shape.BINARY)` for `float[]`, `double[]`
 * [#5257](../../jackson-databind/issues/5257): Deprecate `URL`-taking `readValue()` methods in `ObjectMapper`, `ObjectReader`
+* [#5271](../../jackson-databind/issues/5271): `EnumDeserializer` fails to deserialize Enums with @JsonValue - uses table with name() key instead of @JsonValue key
 
 ### Changes, data formats
 
