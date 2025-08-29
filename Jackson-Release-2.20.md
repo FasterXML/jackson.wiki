@@ -154,7 +154,11 @@ None
 
 #### [Kotlin](../../jackson-module-kotlin)
 
--
+* [#967](../../jackson-module-kotlin/pull/967): Kotlin has been upgraded to 2.0.21.
+* [#969](../../jackson-module-kotlin/pull/969): Deprecated content has been cleaned up with the version upgrade.
+* [#1018](../../jackson-module-kotlin/pull/1018): Improved handling of `value class` has improved performance for both serialization and deserialization.
+* [#1020](../../jackson-module-kotlin/pull/1020): Exceptions thrown by the old StrictNullChecks are now the similar to the new StrictNullChecks.This means that the old StrictNullChecks will no longer throw MissingKotlinParameterException.
+* [#1025](../../jackson-module-kotlin/pull/1025): When a null is entered for a non-null parameter, the `KotlinInvalidNullException` is now thrown instead of the deprecated `MissingKotlinParameterException`. The new exception is a subclass of `InvalidNullException`. See [#617](https://github.com/FasterXML/jackson-module-kotlin/issues/617) for information contained in this exception
 
 #### [Scala](../../jackson-module-scala)
 
