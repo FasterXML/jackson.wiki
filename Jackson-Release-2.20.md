@@ -162,7 +162,7 @@ None
 
 #### [Scala](../../jackson-module-scala)
 
--
+* [#758](../../jackson-module-scala/pull/758): Deprecate methods that take URL inputs
 
 ### Changes, other
 
