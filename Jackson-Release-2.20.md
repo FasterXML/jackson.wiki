@@ -1,12 +1,15 @@
+[Jackson Version](Jackson-Releases) 2.20 was released on August 28, 2025.
+One release candidate (2.20.0-rc1) was released prior to final 2.20.0.
+
+This wiki page gives a list of links to all changes (with brief descriptions) that were included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
+
 ## Status
 
-Branch is being prepared for release as of August 2025.
-
-One release candidate (2.20.0-rc1) has been released prior to final 2.20.0.
+Branch is open for patch releases.
 
 ## Patches
 
-No release yet
+* [2.20.1](Jackson-Release-2.20.1) (not yet released)
 
 ## Documentation
 
