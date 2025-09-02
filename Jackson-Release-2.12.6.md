@@ -13,7 +13,7 @@ Following fixes are included.
   `@JsonCreator`
 * [#3305](../../jackson-databind/issues/3305): ObjectMapper serializes `CharSequence` subtypes as POJO instead of
   as String (JDK 15+)
-* [#3328](../../jackson-databind/issues/3328): Possible DoS if using JDK serialization to serialize `JsonNode`
+* [#3328](../../jackson-databind/issues/3328): Possible DoS if using JDK serialization to serialize `JsonNode` [CVE-2021-46877]
 
 ### Changes, data formats
 
