@@ -62,6 +62,7 @@ but there is no currently working mechanism for making new releases (original so
 ## General
 
 Jackson follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](http://semver.org/) from external user perspective.
+
 That is:
 
 1. Major version upgrades (only one so far, 1.x -> 2.x) can include all kinds of changes. However, we do this so that:
@@ -70,6 +71,14 @@ That is:
     * Our goal is to support all existing **public** functionality (public methods, constants) with minor versions
     * We do reserve the right to remove deprecated public methods as long as they have existed in deprecated form for at least two minor versions. We try to minimize such removals, but they are nonetheless made in cases where deprecated methods are problematic for future development (can not be supported, or prevent fixing other issues)
 3. Patch releases need to fully replaceable and have no changes to source or binary compatibility
+
+#### 2.20.0 (most) vs 2.20 (jackson-annotations)
+
+Starting with Jackson 2.20, one of components -- `jackson-annotations` -- is versioned with just "major.minor" version, with NO PATCH version (in normal cases).
+See [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1) for explanation of this difference.
+
+NOTE: before 2.20, `jackson-annotations` versions did use patch level as well -- but all variations were identical (no changes in patch releases).
+
 
 ### Public vs Internal APIs
 
