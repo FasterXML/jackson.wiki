@@ -2,12 +2,14 @@
 
 ### Under development
 
+Following versions are under development without official .0 release (but possibly with Release Candidates)
+
 * [3.0](Jackson-Release-3.0): under development; expected to be released in September of 2025
 * [2.21](Jackson-Release-2.21): starting development (September 2025)
 
 ### Open branches
 
-These are branches for which new releases are planned.
+Following versions have public releases, and are considered "Open" with possible new patch releases in future.
 
 * [2.20](Jackson-Release-2.20): open branch (2.20.0 was released in August 2025)
     * Backports accepted for fixes
@@ -19,7 +21,7 @@ These are branches for which new releases are planned.
 
 ### Closed branches
 
-These are branches for which new releases are no longer planned: it is possible that in some rare cases micro-patches of components might get released.
+These are branches for which new patch releases are no longer planned: it is possible that in some rare cases micro-patches of components might get released.
 
 * [2.17](Jackson-Release-2.17): closed branch (2.17.0 was released in March 2024)
     * Closed in August 2025 with release of 2.20.0
@@ -53,7 +55,7 @@ These are branches for which new releases are no longer planned: it is possible 
 
 ### Legacy
 
-Jackson 1.x branches are not supported: source code can be found from
+Jackson 1.x branches are not supported; source code can be found from:
 
 https://github.com/FasterXML/jackson-1
 
@@ -78,7 +80,6 @@ Starting with Jackson 2.20, one of components -- `jackson-annotations` -- is ver
 See [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1) for explanation of this difference.
 
 NOTE: before 2.20, `jackson-annotations` versions did use patch level as well -- but all variations were identical (no changes in patch releases).
-
 
 ### Public vs Internal APIs
 
