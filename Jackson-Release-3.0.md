@@ -244,6 +244,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 
 * [#5244](../../jackson-databind/issues/5244): Support accessing annotations via `AnnotatedMember.annotations()`
 * [#5272](../../jackson-databind/issues/5272): Replace `ObjectMapper.getRegisteredModuleIds()` (2.x) with `ObjectMapper.getRegisteredModules()` (3.0)
+* [#5287](../../jackson-databind/issues/5287): Change `JsonNode.stringValue()` of `NullNode` to return `null`, not fail (3.0)
 
 #### Functionality removal (3.0.0-rc9)
 
