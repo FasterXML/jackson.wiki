@@ -104,6 +104,7 @@ None
 * [#5242](../../jackson-databind/issues/5242): Support "binary vectors": `@JsonFormat(shape = Shape.BINARY)` for `float[]`, `double[]`
 * [#5257](../../jackson-databind/issues/5257): Deprecate `URL`-taking `readValue()` methods in `ObjectMapper`, `ObjectReader`
 * [#5271](../../jackson-databind/issues/5271): `EnumDeserializer` fails to deserialize Enums with @JsonValue - uses table with name() key instead of @JsonValue key
+* [#5297](../../jackson-databind/issues/5297): Deprecate `MapperBuilder.serializationInclusion()` (to align with `ObjectMapper`, prep for 3.0)
 
 ### Changes, data formats
 
