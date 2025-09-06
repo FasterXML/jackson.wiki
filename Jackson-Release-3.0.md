@@ -15,7 +15,10 @@ So far, following pre-release versions have been released:
     * note: still problems with Gradle metadata (some fixed, not all)
 * `3.0.0-rc3` (13-Apr-2025)
 * `3.0.0-rc4` (10-May-2025)
+    * SBOM publishing!
 * `3.0.0-rc5` (22-May-2025)
+    * Publishing via new Sonatype Central
+    * SBOM publishing broke for some reason, wrt ^^^
 * `3.0.0-rc6` (18-Jul-2025)
     * note: switch to `jackson-annotations` v2.x (specifically, `2.19.2` for this RC) -- no more 3.0 variant released
 * `3.0.0-rc7` (08-Aug-2025)
@@ -32,7 +35,7 @@ Java 17 is now required for all components (even `jackson-annotations` that does
 
 ### Android
 
-From 2.18 baseline of:
+From 2.20 baseline of:
 
 * SDK / API Level 26
 
@@ -48,7 +51,9 @@ to 3.0 baseline of:
     * Removed format-auto-detection (interesting idea but not widely used and few formats beyond JSON, XML, Smile, Avro support detection)
 2. Renaming of artifacts (as per [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1))
     * Maven group-ids: from "com.fasterxml.jackson" to "tools.jackson"
+        * except for `jackson-annotations` (since 2.x version used by 3.x components)
     * Java packages: from "com.fasterxml.jackson" to "tools.jackson"
+        * except for `jackson-annotations` (since 2.x version used by 3.x components)
 3. Changes to many "Feature" defaults (see [JSTEP-2](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-2))
 4. Major renaming of core entities (see [JSTEP-6](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-6))
 5. Native use of `module-info.java`, instead of baking in via Moditect module (as per [JSTEP-11](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-11))
@@ -77,8 +82,8 @@ to 3.0 baseline of:
 
 Changes:
 
-* Regular entries included in `3.0.0-rc8`
-* Separate entries included in `3.0.0-rc9`
+* Regular entries included in `3.0.0-rc9`
+* Separate entries included in `3.0.0-rc10` section
 
 ## Changes, core
 
@@ -128,7 +133,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 
 ### [Databind](../../jackson-databind)
 
-#### Functionality removal (3.0.0-rc8)
+#### Functionality removal (3.0.0-rc9)
 
 * [#1772](../../jackson-databind/issues/1772): Remove `MapperFeature. USE_STD_BEAN_NAMING`
 * [#1773](../../jackson-databind/issues/1773): Remove `MapperFeature.AUTO_DETECT_xxx` features
@@ -140,9 +145,10 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * Remove `MappingJsonFactory`
 * [#4659](../../jackson-databind/issues/4659): Remove use of global static `TypeFactory` singleton from 3.0
 * [#4875](../../jackson-databind/issues/4875): Remove `JsonNode.fields()` from 3.0
+* [#5263](../../jackson-databind/issues/5263): Remove deprecated `URL`-taking `readValue()` methods in `ObjectMapper`, `ObjectReader` from 3.0
 * [#5270](../../jackson-databind/issues/5270): Remove `ObjectMapper.setSerializationInclusion()` from 3.0 (deprecate in 2.20)
 
-#### Functionality changes (3.0.0-rc8)
+#### Functionality changes (3.0.0-rc9)
 
 * [#493](../../jackson-databind/issues/493): Change `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default to `false`
 * [#1484](../../jackson-databind/issues/1484): Change default of `MapperFeature.DEFAULT_VIEW_INCLUSION` to `false` in 3.0
@@ -199,8 +205,11 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#5153](../../jackson-databind/pull/5153): Improve error handling for numeric values in `POJONode`
 * [#5158](../../jackson-databind/pull/5158): Add "optional" variants -- shortValueOpt(), floatValueOpt(), asShortOpt(), asFloatOpt()
 * [#5169](../../jackson-databind/issues/5169): Add missing methods in `Serializers` for Enum and TreeNode types (3.0)
+* [#5244](../../jackson-databind/issues/5244): Support accessing annotations via `AnnotatedMember.annotations()`
+* [#5272](../../jackson-databind/issues/5272): Replace `ObjectMapper.getRegisteredModuleIds()` (2.x) with `ObjectMapper.getRegisteredModules()` (3.0)
+* [#5287](../../jackson-databind/issues/5287): Change `JsonNode.stringValue()` of `NullNode` to return `null`, not fail (3.0)
 
-#### Naming changes (3.0.0-rc8)
+#### Naming changes (3.0.0-rc9)
 
 * [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
 * [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
@@ -213,7 +222,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#4956](../../jackson-databind/issues/4956): Rename `JsonNode.isContainerNode()` as `isContainerNode()`
 * [#4992](../../jackson-databind/issues/4992): Rename `JsonNodeFactory.textNode()` as `JsonNodeFactory.stringNode()` [JSTEP-3]
 
-#### New features (3.0.0-rc8)
+#### New features (3.0.0-rc9)
 
 * [#1058](../../jackson-databind/issues/1058): Add a way to pass standard and format-specific parser/generator flags during parser/generation construction
 * [#1789](../../jackson-databind/issues/1789): Add `createGenerator` methods in `ObjectMapper`, `ObjectWriter`
@@ -237,24 +246,17 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#5111](../../jackson-databind/issues/5111): Improve support for deserializing from `TokenBuffer` (f.ex for content buffered for non-blocking parsing)
 * [#5112](../../jackson-databind/issues/5112): Add a `MapperBuilder#findAndAddModules(ClassLoader)` variant
 
-#### Fixes (3.0.0-rc8)
-
-* [#5225](../../jackson-databind/issues/5225): `NullPointerException` in `ObjectMapper.valueToTree(UUID)`
-* [#5231](../../jackson-databind/issues/5231): Deserialization through setter with `vararg` parameter fails `ClassCastException`
-
-#### Functionality changes (3.0.0-rc9)
-
-* [#5244](../../jackson-databind/issues/5244): Support accessing annotations via `AnnotatedMember.annotations()`
-* [#5272](../../jackson-databind/issues/5272): Replace `ObjectMapper.getRegisteredModuleIds()` (2.x) with `ObjectMapper.getRegisteredModules()` (3.0)
-* [#5287](../../jackson-databind/issues/5287): Change `JsonNode.stringValue()` of `NullNode` to return `null`, not fail (3.0)
-
-#### Functionality removal (3.0.0-rc9)
-
-* [#5263](../../jackson-databind/issues/5263): Remove deprecated `URL`-taking `readValue()` methods in `ObjectMapper`, `ObjectReader` from 3.0
-
 #### Fixes (3.0.0-rc9)
 
 * [#4210](../../jackson-databind/issues/4210): `ParameterNamesModule` causes `@ConstructorProperties` to be ignored, constructor called with null value
+* [#5225](../../jackson-databind/issues/5225): `NullPointerException` in `ObjectMapper.valueToTree(UUID)`
+* [#5231](../../jackson-databind/issues/5231): Deserialization through setter with `vararg` parameter fails `ClassCastException`
+
+#### Functionality changes (3.0.0-rc10)
+
+#### Functionality removal (3.0.0-rc10)
+
+#### Fixes (3.0.0-rc20)
 
 ## Changes, data formats
 
@@ -304,8 +306,6 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#69](../../jackson-datatypes-collections/issues/69): Add support for Guava primitives during deserialization
 
 ### JSR-353
-
-In (3.0.0-rc5):
 
 * [#65](../../jackson-datatypes-misc/issues/65): `jackson-datatype-jsr353` SPI class package name wrong
 
