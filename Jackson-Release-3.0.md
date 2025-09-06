@@ -19,8 +19,10 @@ So far, following pre-release versions have been released:
 * `3.0.0-rc6` (18-Jul-2025)
     * note: switch to `jackson-annotations` v2.x (specifically, `2.19.2` for this RC) -- no more 3.0 variant released
 * `3.0.0-rc7` (08-Aug-2025)
-    * `jackson-annotations` `2.20.0-rc1`
+    * `jackson-annotations` `2.20-rc1`
 * `3.0.0-rc8` (13-Aug-2025)
+* `3.0.0-rc9` (05-Sep-2025)
+    * `jackson-annotations` `2.20`
 
 ## Changes, compatibility
 
