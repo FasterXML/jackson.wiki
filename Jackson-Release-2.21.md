@@ -68,5 +68,5 @@ None
 
 #### [Databind](../../jackson-databind)
 
-* [#](../../jackson-databind/issues/): 
+* [#5045](../../jackson-databind/issues/5045): #5045: If there is a no-parameter constructor marked as `JsonCreator` and a constructor reported as `DefaultCreator`, latter is incorrectly used
 
