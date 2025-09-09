@@ -45,7 +45,8 @@ Same as [Jackson 2.19](Jackson-Release-2.19)?
 
 ### Compatibility: versioning
 
-* `jackson-annotations` no longer uses patch number: so we have version `2.20` (instead of `2.19.0` and so on)
+* [jackson-annotations](../../../jackson-annotations) no longer uses patch number: so we have version `2.20` (instead of `2.19.0` and so on)
+   * See [jackson-annotations#294](https://github.com/FasterXML/jackson-annotations/issues/294) and [jackson-annotations#307](https://github.com/FasterXML/jackson-annotations/issues/307) for details
 
 ### Compatibility: datatype modules
 
