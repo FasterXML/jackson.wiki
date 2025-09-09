@@ -206,7 +206,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#5158](../../jackson-databind/pull/5158): Add "optional" variants -- shortValueOpt(), floatValueOpt(), asShortOpt(), asFloatOpt()
 * [#5169](../../jackson-databind/issues/5169): Add missing methods in `Serializers` for Enum and TreeNode types (3.0)
 * [#5244](../../jackson-databind/issues/5244): Support accessing annotations via `AnnotatedMember.annotations()`
-* [#5272](../../jackson-databind/issues/5272): Replace `ObjectMapper.getRegisteredModuleIds()` (2.x) with `ObjectMapper.getRegisteredModules()` (3.0)
+* [#5272](../../jackson-databind/issues/5272): Replace `ObjectMapper.getRegisteredModuleIds()` (2.x) with `ObjectMapper.registeredModules()` (3.0)
 * [#5287](../../jackson-databind/issues/5287): Change `JsonNode.stringValue()` of `NullNode` to return `null`, not fail (3.0)
 
 #### Naming changes (3.0.0-rc9)
