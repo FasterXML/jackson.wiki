@@ -60,7 +60,7 @@ None
 
 #### [Annotations](../../jackson-annotations)
 
-* [#](../../jackson-annotations/pull/): 
+* [#314](../../jackson-annotations/pull/314): Add `JsonInclude.Value` convenience constants
 
 #### [Streaming](../../jackson-core)
 
