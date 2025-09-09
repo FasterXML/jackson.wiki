@@ -1,0 +1,72 @@
+[Jackson Version](Jackson-Releases) 2.21 is being developed, as of September 2025.
+
+This wiki page gives a list of links to all changes (with brief descriptions) that will eventually be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
+
+## Status
+
+Version is under development (under branch `2.x`)
+
+## Patches
+
+No release yet.
+
+## Documentation
+
+### Articles, Blog posts
+
+-
+
+## New Modules
+
+-
+
+## Changes, compatibility
+
+#### Android
+
+Same as [Jackson 2.20](Jackson-Release-2.20), SDK 26
+
+#### JDK
+
+Same as [Jackson 2.20](Jackson-Release-2.20); mostly Java 8, with some modules requiring later JDKs:
+
+* `jackson-datatype-hibernate`: JDK 11 for some modules
+* `jackson-jakarta-providers`: JDK 11
+
+#### Kotlin
+
+Same as [Jackson 2.20](Jackson-Release-2.20)?
+
+### Compatibility: datatype modules
+-
+
+## Changes, behavior
+
+None
+
+-----
+
+## Major focus area(s)
+
+### Most wanted Features implemented
+
+-
+
+-----
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+* [#](../../jackson-annotations/pull/): 
+
+#### [Streaming](../../jackson-core)
+
+* [#](../../jackson-core/issues/): 
+
+#### [Databind](../../jackson-databind)
+
+* [#](../../jackson-databind/issues/): 
+
