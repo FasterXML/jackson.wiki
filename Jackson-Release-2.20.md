@@ -15,7 +15,7 @@ Branch is open for patch releases.
 
 ### Articles, Blog posts
 
--
+* [Jackson 2.20.0 Released](https://medium.com/@cowtowncoder/jackson-2-20-0-released-0cc58ed1ea9f)
 
 ## New Modules
 
