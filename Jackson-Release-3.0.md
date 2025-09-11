@@ -256,7 +256,9 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 
 #### Functionality removal (3.0.0-rc10)
 
-#### Fixes (3.0.0-rc20)
+#### Fixes (3.0.0-rc10)
+
+* [#5309](../../jackson-databind/issues/5309): Confusing exception for `DoubleNode` to `Integer` conversion in Jackson 3
 
 ## Changes, data formats
 
