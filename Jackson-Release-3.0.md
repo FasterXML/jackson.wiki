@@ -252,7 +252,13 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#5225](../../jackson-databind/issues/5225): `NullPointerException` in `ObjectMapper.valueToTree(UUID)`
 * [#5231](../../jackson-databind/issues/5231): Deserialization through setter with `vararg` parameter fails `ClassCastException`
 
+#### New Features (3.0.0-rc10)
+
+* [#5314](../../jackson-databind/issues/5314): Add `MapperFeature.DETECT_PARAMETER_NAMES` to allow disabling `parameter-names` functionality
+
 #### Functionality changes (3.0.0-rc10)
+
+* [#5302](../../jackson-databind/issues/5302): Add one more parameter for `AnnotationIntrospector.findPreferredCreator()` method
 
 #### Functionality removal (3.0.0-rc10)
 
