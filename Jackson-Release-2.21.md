@@ -64,7 +64,7 @@ None
 
 #### [Streaming](../../jackson-core)
 
-* [#](../../jackson-core/issues/): 
+* [#1470](../../jackson-core/pull/1470): Add method `copyCurrentStructureExact()` to `JsonGenerator`
 
 #### [Databind](../../jackson-databind)
 
