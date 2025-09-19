@@ -31,7 +31,9 @@ So far, following pre-release versions have been released:
 
 ### JDK
 
-Java 17 is now required for all components (even `jackson-annotations` that does not use post-JDK-8 features but has `module-info.java` to process)
+Java 17 is now required for all 3.x components.
+
+NOTE: `jackson-annotations` not affected as Jackson 3.x uses 2.x variant of `jackson-annotations`.
 
 ### Android
 
