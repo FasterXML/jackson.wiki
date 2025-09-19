@@ -255,6 +255,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 #### New Features (3.0.0-rc10)
 
 * [#5314](../../jackson-databind/issues/5314): Add `MapperFeature.DETECT_PARAMETER_NAMES` to allow disabling `parameter-names` functionality
+* [#5318](../../jackson-databind/issues/5318): Allow auto-detection of Properties-based Constructor even if class has no-parameters (default) Constructor
 
 #### Functionality changes (3.0.0-rc10)
 
