@@ -26,6 +26,7 @@ So far, following pre-release versions have been released:
 * `3.0.0-rc8` (13-Aug-2025)
 * `3.0.0-rc9` (05-Sep-2025)
     * `jackson-annotations` `2.20`
+* `3.0.0-rc10` (19-Sep-2025)
 
 ## Changes, compatibility
 
