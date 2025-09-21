@@ -11,3 +11,9 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#5292](../../jackson-databind/issues/5292): `MapperFeature.FIX_FIELD_NAME_UPPER_CASE_PREFIX` does not work with Constructor parameters
+
+### Changes, data formats
+
+#### Avro
+
+* [#601](../../jackson-dataformats-binary/issues/601): Jackson subtype Avro schema unions are non-deterministic and therefore incompatible with each other
