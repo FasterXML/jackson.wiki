@@ -70,3 +70,9 @@ None
 
 * [#5045](../../jackson-databind/issues/5045): If there is a no-parameter constructor marked as `JsonCreator` and a constructor reported as `DefaultCreator`, latter is incorrectly used
 * [#5313](../../jackson-databind/issues/5313): Expose `getConverter()` in `StdDelegatingSerializer` for improved customizability
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#208](../../jackson-jr/issues/208): Support reading of `double[]`
