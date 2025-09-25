@@ -268,6 +268,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 #### Fixes (3.0.0-rc11)
 
 * [#5319](../../jackson-databind/issues/5319): `TreeTraversingParser` does not respect `DeserializationFeature.ACCEPT_FLOAT_AS_INT`
+* [#5323](../../jackson-databind/issues/5323): `UUID` serialization is broken in v3.0.0-rc9
 
 ## Changes, data formats
 
