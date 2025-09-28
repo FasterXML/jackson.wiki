@@ -73,6 +73,12 @@ None
 * [#5045](../../jackson-databind/issues/5045): If there is a no-parameter constructor marked as `JsonCreator` and a constructor reported as `DefaultCreator`, latter is incorrectly used
 * [#5313](../../jackson-databind/issues/5313): Expose `getConverter()` in `StdDelegatingSerializer` for improved customizability
 
+### Changes, datatypes
+
+#### Eclipse Collections
+
+* [#198](../../jackson-datatypes-collections/issues/198): Add support for `MutableSortedMap`/`ImmutableSortedMap` deserialization
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
