@@ -10,9 +10,7 @@ Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-fut
 So far, following pre-release versions have been released:
 
 * `3.0.0-rc1` (07-Mar-2025)
-    * note: problems with Gradle metadata
 * `3.0.0-rc2` (28-Mar-2025)
-    * note: still problems with Gradle metadata (some fixed, not all)
 * `3.0.0-rc3` (13-Apr-2025)
 * `3.0.0-rc4` (10-May-2025)
     * SBOM publishing!
@@ -27,6 +25,17 @@ So far, following pre-release versions have been released:
 * `3.0.0-rc9` (05-Sep-2025)
     * `jackson-annotations` `2.20`
 * `3.0.0-rc10` (19-Sep-2025)
+
+## Documentation
+
+### How-Tos
+
+* [Jackson 3 Migration Guide](https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md) -- Work-in-Progress
+
+### Articles, Blog posts
+
+* [Taking Jackson 3.0.0-rc1 for a spin](https://medium.com/@cowtowncoder/taking-jackson-3-0-0-rc1-for-a-spin-17282161a6b2) 
+* [Towards Jackson 3: on 3.0.0-rc9](https://medium.com/@cowtowncoder/towards-jackson-3-on-3-0-0-rc9-54c02cee2704)
 
 ## Changes, compatibility
 
