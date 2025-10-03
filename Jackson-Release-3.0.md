@@ -1,19 +1,21 @@
-Version 3.0 is under development, as of March 2025 (and since late 2017).
+[Jackson Version](Jackson-Releases) 3.0 is a Major New version, released on October 3, 2025.
+It had been in development since late 2017.
+Multiple Release Candidates were published before official 3.0.0.
 
-It is a major version update and thereby not API compatible with 2.x; however, since 2.10
+3.0 is a major version update and thereby not API compatible with 2.x; however, since 2.10
 new methods have been added in 2.x line to reduce incompatibilities.
 
 Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1)
 
 ## Pre-releases
 
-So far, following pre-release versions have been released:
+Following pre-release versions were released:
 
 * `3.0.0-rc1` (07-Mar-2025)
 * `3.0.0-rc2` (28-Mar-2025)
 * `3.0.0-rc3` (13-Apr-2025)
 * `3.0.0-rc4` (10-May-2025)
-    * SBOM publishing!
+    * SBOM publishing
 * `3.0.0-rc5` (22-May-2025)
     * Publishing via new Sonatype Central
     * SBOM publishing broke for some reason, wrt ^^^
