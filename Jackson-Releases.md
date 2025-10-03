@@ -4,7 +4,7 @@
 
 Following versions are under development without official .0 release (but possibly with Release Candidates)
 
-* [3.0](Jackson-Release-3.0): under development; expected to be released in September of 2025
+* [3.0](Jackson-Release-3.0): about to be released on October 3, 2025
 * [2.21](Jackson-Release-2.21): starting development (September 2025)
 
 ### Open branches
