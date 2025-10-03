@@ -138,6 +138,7 @@ Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
 * [#1411](../../jackson-core/pull/1411): Add `JsonFactoryBuilder.configureForJackson2()`, `JsonFactoryBuilder builderWithJackson2Defaults()`
 * [#1434](../../jackson-core/issues/1434): Change `JsonParser.getNumberType()` to return `null` instead of throwing exception in 3.0 (3.0.0-rc6)
 * [#1463](../../jackson-core/issues/1463): Remove `URL` taking factory methods of `JsonFactory` (3.0) (3.0.0-rc9)
+* [#1480](../../jackson-core/issues/1480): Add `JsonGenerator.getPrettyPrinter()` 
 * Rename `JsonGenerator.Feature.AUTO_CLOSE_JSON_CONTENT` as `AUTO_CLOSE_CONTENT`
 * Add `TreeCodec.nullNode()`, `TreeNode.isNull()` methods
 * Change the way `JsonLocation.NA` is included in exception messages
