@@ -68,7 +68,8 @@ to 3.0 baseline of:
         * except for `jackson-annotations` (since 2.x version used by 3.x components)
     * Java packages: from "com.fasterxml.jackson" to "tools.jackson"
         * except for `jackson-annotations` (since 2.x version used by 3.x components)
-3. Changes to many "Feature" defaults (see [JSTEP-2](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-2))
+            * but note that annotations in other packages (`jackson-databind`, `jackson-dataformat-xml`) do get renamed as part of package
+3. Changes to many Configuration defaults, esp. "XxxFeature"s (see [JSTEP-2](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-2))
 4. Major renaming of core entities (see [JSTEP-6](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-6))
 5. Native use of `module-info.java`, instead of baking in via Moditect module (as per [JSTEP-11](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-11))
 6. All 3 "Java 8 modules", that were separate in Jackson 2.x, are now built-in to `jackson-databind` (no need to register separately)
