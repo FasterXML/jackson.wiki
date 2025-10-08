@@ -1,0 +1,57 @@
+[Jackson Version](Jackson-Releases) 3.1 is being developed, as of October 2025.
+
+This wiki page gives a list of links to all changes (with brief descriptions) that will eventually be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
+
+## Status
+
+Version is under development (under branch `3.x`)
+
+## Patches
+
+No release yet.
+
+## Documentation
+
+### Articles, Blog posts
+
+-
+
+## New Modules
+
+-
+
+## Changes, compatibility
+
+#### Android
+
+Same as [Jackson 3.0](Jackson-Release-3.0), SDK 34
+
+#### JDK
+
+Same as [Jackson 3.0](Jackson-Release-3.0): JDK 17
+
+#### Kotlin
+
+Same as [Jackson 3.0](Jackson-Release-3.0)?
+
+## Changes, behavior
+
+None
+
+-----
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+#### [Streaming](../../jackson-core)
+
+#### [Databind](../../jackson-databind)
+
+### Changes, data formats
+
+### Changes, datatypes
+
+### Changes, other
