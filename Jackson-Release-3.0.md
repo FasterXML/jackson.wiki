@@ -38,6 +38,7 @@ Following pre-release versions were released:
 
 * [Taking Jackson 3.0.0-rc1 for a spin](https://medium.com/@cowtowncoder/taking-jackson-3-0-0-rc1-for-a-spin-17282161a6b2) 
 * [Towards Jackson 3: on 3.0.0-rc9](https://medium.com/@cowtowncoder/towards-jackson-3-on-3-0-0-rc9-54c02cee2704)
+* [Introducing Jackson 3 support in Spring](https://spring.io/blog/2025/10/07/introducing-jackson-3-support-in-spring)
 
 ## Changes, compatibility
 
@@ -45,7 +46,7 @@ Following pre-release versions were released:
 
 Java 17 is now required for all 3.x components.
 
-NOTE: `jackson-annotations` not affected as Jackson 3.x uses 2.x variant of `jackson-annotations`.
+NOTE: `jackson-annotations` not affected as Jackson 3.x uses 2.x variant (2.20) of `jackson-annotations`.
 
 ### Android
 
