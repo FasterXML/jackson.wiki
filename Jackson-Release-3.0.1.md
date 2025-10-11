@@ -8,6 +8,8 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#5340](../../jackson-databind/issues/5340): `DeserializationFeature.ACCEPT_FLOAT_AS_INT` not respected for byte/short when deserializing from JsonNode
+
 ### Changes, data formats
 
 ### Changes, Providers
