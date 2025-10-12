@@ -42,6 +42,7 @@ Following pre-release versions were released:
 
 * [Taking Jackson 3.0.0-rc1 for a spin](https://medium.com/@cowtowncoder/taking-jackson-3-0-0-rc1-for-a-spin-17282161a6b2) 
 * [Towards Jackson 3: on 3.0.0-rc9](https://medium.com/@cowtowncoder/towards-jackson-3-on-3-0-0-rc9-54c02cee2704)
+* [Jackson 3.0.0 GA Released](https://cowtowncoder.medium.com/jackson-3-0-0-ga-released-1f669cda529a)
 * [Introducing Jackson 3 support in Spring](https://spring.io/blog/2025/10/07/introducing-jackson-3-support-in-spring)
 
 ## Changes, compatibility
