@@ -105,7 +105,7 @@ to 3.0 baseline of:
 
 ### [Annotations](../../jackson-annotations)
 
-Separate 3.x no longer maintained or released (as of `3.0.0-rc6`).
+Separate 3.x no longer maintained or released (since `3.0.0-rc6`).
 
 Jackson 3.0 depends on `jackson-annotations` 2.20.
 
@@ -152,7 +152,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 
 ### [Databind](../../jackson-databind)
 
-#### Functionality removal (3.0.0-rc10)
+#### Functionality removal
 
 * [#1772](../../jackson-databind/issues/1772): Remove `MapperFeature. USE_STD_BEAN_NAMING`
 * [#1773](../../jackson-databind/issues/1773): Remove `MapperFeature.AUTO_DETECT_xxx` features
@@ -167,7 +167,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#5263](../../jackson-databind/issues/5263): Remove deprecated `URL`-taking `readValue()` methods in `ObjectMapper`, `ObjectReader` from 3.0
 * [#5270](../../jackson-databind/issues/5270): Remove `ObjectMapper.setSerializationInclusion()` from 3.0 (deprecate in 2.20)
 
-#### Functionality changes (3.0.0-rc10)
+#### Functionality changes
 
 * [#493](../../jackson-databind/issues/493): Change `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default to `false`
 * [#1484](../../jackson-databind/issues/1484): Change default of `MapperFeature.DEFAULT_VIEW_INCLUSION` to `false` in 3.0
@@ -229,7 +229,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#5287](../../jackson-databind/issues/5287): Change `JsonNode.stringValue()` of `NullNode` to return `null`, not fail (3.0)
 * [#5302](../../jackson-databind/issues/5302): Add one more parameter for `AnnotationIntrospector.findPreferredCreator()` method
 
-#### Naming changes (3.0.0-rc10)
+#### Naming changes
 
 * [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
 * [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
@@ -242,7 +242,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#4956](../../jackson-databind/issues/4956): Rename `JsonNode.isContainerNode()` as `isContainerNode()`
 * [#4992](../../jackson-databind/issues/4992): Rename `JsonNodeFactory.textNode()` as `JsonNodeFactory.stringNode()` [JSTEP-3]
 
-#### New features (3.0.0-rc10)
+#### New features
 
 * [#1058](../../jackson-databind/issues/1058): Add a way to pass standard and format-specific parser/generator flags during parser/generation construction
 * [#1789](../../jackson-databind/issues/1789): Add `createGenerator` methods in `ObjectMapper`, `ObjectWriter`
@@ -268,21 +268,12 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#5314](../../jackson-databind/issues/5314): Add `MapperFeature.DETECT_PARAMETER_NAMES` to allow disabling `parameter-names` functionality
 * [#5318](../../jackson-databind/issues/5318): Allow auto-detection of Properties-based Constructor even if class has no-parameters (default) Constructor
 
-#### Fixes (3.0.0-rc10)
+#### Fixes
 
 * [#4210](../../jackson-databind/issues/4210): `ParameterNamesModule` causes `@ConstructorProperties` to be ignored, constructor called with null value
 * [#5225](../../jackson-databind/issues/5225): `NullPointerException` in `ObjectMapper.valueToTree(UUID)`
 * [#5231](../../jackson-databind/issues/5231): Deserialization through setter with `vararg` parameter fails `ClassCastException`
 * [#5309](../../jackson-databind/issues/5309): Confusing exception for `DoubleNode` to `Integer` conversion in Jackson 3
-
-#### New Features (3.0.0-rc11)
-
-#### Functionality changes (3.0.0-rc11)
-
-#### Functionality removal (3.0.0-rc11)
-
-#### Fixes (3.0.0-rc11)
-
 * [#5319](../../jackson-databind/issues/5319): `TreeTraversingParser` does not respect `DeserializationFeature.ACCEPT_FLOAT_AS_INT`
 * [#5323](../../jackson-databind/issues/5323): `UUID` serialization is broken in v3.0.0-rc9
 
