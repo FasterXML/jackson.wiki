@@ -67,16 +67,16 @@ to 3.0 baseline of:
 
 ## Major changes/features in 3.0
 
-1. Removal of all deprecated methods, functionality, as of 2.x
-    * Removed format-auto-detection (interesting idea but not widely used and few formats beyond JSON, XML, Smile, Avro support detection)
-2. Renaming of artifacts (as per [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1))
+1. Renaming of artifacts (as per [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1))
     * Maven group-ids: from "com.fasterxml.jackson" to "tools.jackson"
         * except for `jackson-annotations` (since 2.x version used by 3.x components)
     * Java packages: from "com.fasterxml.jackson" to "tools.jackson"
         * except for `jackson-annotations` (since 2.x version used by 3.x components)
             * but note that annotations in other packages (`jackson-databind`, `jackson-dataformat-xml`) do get renamed as part of package
-3. Changes to many Configuration defaults, esp. "XxxFeature"s (see [JSTEP-2](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-2))
-4. Major renaming of core entities (see [JSTEP-6](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-6))
+2. Removal of all deprecated methods, functionality, as of 2.x
+    * Removed format-auto-detection (interesting idea but not widely used and few formats beyond JSON, XML, Smile, Avro support detection)
+3. Major renaming of core entities (see [JSTEP-6](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-6))
+4. Changes to many Configuration defaults, esp. "XxxFeature"s (see [JSTEP-2](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-2))
 5. Native use of `module-info.java`, instead of baking in via Moditect module (as per [JSTEP-11](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-11))
 6. All 3 "Java 8 modules", that were separate in Jackson 2.x, are now built-in to `jackson-databind` (no need to register separately)
     * `jackson-module-parameter-names`: auto-detection of Constructor parameter names
@@ -85,7 +85,7 @@ to 3.0 baseline of:
 7. Full immutability of core entities, via Builder-style construction
     * `TokenStreamFactory` (old `JsonFactory`)
     * `ObjectMapper` (addition of format-specific sub-classes, from `JsonMapper` to `XmlMapper`)
-    * Note Jackson 2.10 and later will also support most of Builder-style construction but without strict guarantees of immutability of underlying entities (due to backwards-compatibility reasons)
+    * Note Jackson 2.10 and later also support most of Builder-style construction but without strict guarantees of immutability of underlying entities (due to backwards-compatibility reasons)
     * See [Jackson 3 immutability with builders](https://cowtowncoder.medium.com/jackson-3-0-immutability-w-builders-d9c532860d88)
 8. Tighter integration between Streaming and Databinding to allow improved support of non-JSON formats
     * `ObjectMapper` remains shared API, but every format will have its own mapper subtype, including `JsonMapper` for JSON
@@ -101,16 +101,13 @@ to 3.0 baseline of:
 
 ## Accumulated changes
 
-Changes:
-
-* Regular entries included in `3.0.0-rc10`
-* Separate entries included in `3.0.0-rc11` section
-
 ## Changes, core
 
 ### [Annotations](../../jackson-annotations)
 
-Separate 3.x no longer maintained or released (as of `3.0.0-rc6`)
+Separate 3.x no longer maintained or released (as of `3.0.0-rc6`).
+
+Jackson 3.0 depends on `jackson-annotations` 2.20.
 
 ### [Streaming](../../jackson-core)
 
