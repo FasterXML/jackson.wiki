@@ -120,6 +120,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#456](../../jackson-core/issues/456): Add `JsonParser.readAsValue(ResolvedType)`
 * [#492](../../jackson-core/issues/492): Ensure primitive type names in error message enclosed in backticks
 * [#551](../../jackson-core/issues/551): Remove `JsonGenerator.setPrettyPrinter()` from 3.0
+* [#661](../../jackson-core/issues/661): Replace checked `JsonProcessingException` with unchecked `JacksonException`
 * [#663](../../jackson-core/issues/663): Rename `JsonEOFException` as `UnexpectedEndOfInputException`
 * [#668](../../jackson-core/issues/668): Add `JacksonException.Reference` (demote from `JsonMappingException`/`DatabindException`)
 * [#670](../../jackson-core/issues/670): Replace references to "field" in `JsonGenerator`, `JsonParser` method names with "property"
