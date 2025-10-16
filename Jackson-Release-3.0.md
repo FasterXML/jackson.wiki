@@ -144,7 +144,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#1231](../../jackson-core/issues/1231): Enable Fast Floating-Point reading/writing by default in 3.0
 * [#1233](../../jackson-core/issues/1233): Lower default `maxNestingDepth` of `StreamReadConstraints` / `StreamWriteConstraints` to 500 in 3.0
 
-#### Other changes
+#### New/Improved functionality
 
 * [#432](../../jackson-core/issues/432): Add new `TreeNode` subtypes: `ArrayTreeNode`, `ObjectTreeNode`
 * [#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories
@@ -168,16 +168,18 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 
 * [#1772](../../jackson-databind/issues/1772): Remove `MapperFeature. USE_STD_BEAN_NAMING`
 * [#1773](../../jackson-databind/issues/1773): Remove `MapperFeature.AUTO_DETECT_xxx` features
-* [#1917](../../jackson-databind/issues/1917): Remove `canSerialize` and `canDeserialize` methods from `ObjectMapper`
+* [#1917](../../jackson-databind/issues/1917): Remove `canSerialize()` and `canDeserialize()` methods from `ObjectMapper`
 * [#1973](../../jackson-databind/issues/1973): Remove support for "default [Map] key serializer" configuration from
 `SerializerProvider`
 * [#2040](../../jackson-databind/issues/2040): Remove `JsonSerializer.isEmpty()`
 * [#4160](../../jackson-databind/issues/4160): Deprecate `DefaultTyping.EVERYTHING` in `2.x` and remove in `3.0`
-* Remove `MappingJsonFactory`
 * [#4659](../../jackson-databind/issues/4659): Remove use of global static `TypeFactory` singleton from 3.0
 * [#4875](../../jackson-databind/issues/4875): Remove `JsonNode.fields()` from 3.0
 * [#5263](../../jackson-databind/issues/5263): Remove deprecated `URL`-taking `readValue()` methods in `ObjectMapper`, `ObjectReader` from 3.0
 * [#5270](../../jackson-databind/issues/5270): Remove `ObjectMapper.setSerializationInclusion()` from 3.0 (deprecate in 2.20)
+* Remove `MappingJsonFactory`
+* [#4589](../../jackson-databind/pull/4589): Remove `MapperFeature.SORT_CREATOR_PROPERTIES_BY_DECLARATION_ORDER` from 3.0; make logic default
+* [#4835](../../jackson-databind/issues/4835): Remove dynamic work-arounds wrt accessing `Record` definition
 
 #### Naming changes
 
@@ -191,12 +193,31 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#4879](../../jackson-databind/issues/4879): Rename `TextNode` as `StringNode`; `JsonNode.xxxTextYyy()` (mostly) as `JsonNode.xxxStringYyy()` [JSTEP-3]
 * [#4956](../../jackson-databind/issues/4956): Rename `JsonNode.isContainerNode()` as `isContainerNode()`
 * [#4992](../../jackson-databind/issues/4992): Rename `JsonNodeFactory.textNode()` as `JsonNodeFactory.stringNode()` [JSTEP-3]
+* [#5066](../../jackson-databind/issues/5066): Move date/time `SerializationFeature`s into `DateTimeFeature` (3.0)
+* [#5067](../../jackson-databind/issues/5067): Move date/time `DeserializationFeature`s into `DateTimeFeature` (3.0)
+* [#5079](../../jackson-databind/issues/5079): Move Enum-related `DeserializationFeature`s into `EnumFeature` (3.0)
+* [#5080](../../jackson-databind/issues/5080): Move Enum-related `SerializationFeature`s into `EnumFeature` (3.0)
+* [#5272](../../jackson-databind/issues/5272): Replace `ObjectMapper.getRegisteredModuleIds()` (2.x) with `ObjectMapper.registeredModules()` (3.0)
 
-#### Functionality changes
+#### Config default changes
 
 * [#493](../../jackson-databind/issues/493): Change `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default to `false`
 * [#1484](../../jackson-databind/issues/1484): Change default of `MapperFeature.DEFAULT_VIEW_INCLUSION` to `false` in 3.0
-* [#2083](../../jackson-databind/issues/2083):  Replace Reflection usage with `MethodHandle` (3.0)
+* [#1916](../../jackson-databind/issues/1916): Change `MapperFeature.USE_GETTERS_AS_SETTERS)` default to `false`
+* [#3070](../../jackson-databind/issues/3070): Disable `SerializationFeature.FAIL_ON_EMPTY_BEANS` by default
+* [#3406](../../jackson-databind/issues/3406): Change default of `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` to `true` for 3.0
+* [#4552](../../jackson-databind/issues/4552): Change `MapperFeature.ALLOW_FINAL_FIELDS_AS_MUTATORS` default to `false`
+* [#4566](../../jackson-databind/pull/4566): Enable `DeserializationFeature.READ_ENUMS_USING_TO_STRING` by default
+* [#4567](../../jackson-databind/pull/4567): Enable `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` by default
+* [#4572](../../jackson-databind/pull/4572): Change `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY` default to true (3.x)
+* [#4845](../../jackson-databind/issues/4845): Change default of `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` to `false` in 3.0
+* [#4846](../../jackson-databind/issues/4846): Change default of `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` to `false` in 3.0
+* [#4858](../../jackson-databind/issues/4858): Change default of `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` to `true` for 3.0
+* [#5065](../../jackson-databind/issues/5065): Change default for `DateTimeFeature.ONE_BASED_MONTHS` to `true` in 3.0
+
+#### Functionality changes
+
+* [#2083](../../jackson-databind/issues/2083): Replace Reflection usage with `MethodHandle` (3.0)
 * [#1600](../../jackson-databind/issues/1600): Serializing locale with underscore, not standard hyphen
 * [#1762](../../jackson-databind/issues/1762): `StdDateFormat`: serialize time offset using colon
 * [#1774](../../jackson-databind/issues/1774): Merge Java8 datatype (`Optional`, `Stream`) support in core databind
@@ -205,7 +226,6 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#1829](../../jackson-databind/issues/1829): `JsonNode.deepCopy() `ClassCastException`s
 * [#1888](../../jackson-databind/issues/1888): Merge `ResolvableSerializer` into `JsonSerializer`, `ResolvableDeserializer` into `JsonDeserializer`
 * [#1889](../../jackson-databind/issues/1889): Merge `ContextualSerializer` into `JsonSerializer`, `ContextualDeserializer` into `JsonDeserializer`
-* [#1916](../../jackson-databind/issues/1916): Change `MapperFeature.USE_GETTERS_AS_SETTERS)` default to `false`
 * [#1994](../../jackson-databind/issues/1994): Limit size of `SerializerCache`, auto-flush on exceeding
 * [#1995](../../jackson-databind/issues/1995): Limit size of `DeserializerCache`, auto-flush on exceeding
 * [#2177](../../jackson-databind/issues/2177): Change parent type of `JsonProcessingException` to be `RuntimeException`
@@ -214,35 +234,19 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#2882](../../jackson-databind/issues/2882): Tighten accessor naming rules to not allow leading lower-case or non-letter character for getters/setters
 * [#3028](../../jackson-databind/issues/3028): Change `UUIDSerializer` to use `StreamWriteCapability` check instead of
   `JsonGenerator.canWriteBinaryNatively()`
-* [#3070](../../jackson-databind/issues/3070): Disable `SerializationFeature.FAIL_ON_EMPTY_BEANS` by default
-* [#3406](../../jackson-databind/issues/3406): Change default of `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` to `true` for 3.0
 * [#3561](../../jackson-databind/issues/3561): Add `DeserializationContext` as an argument for `SettableBeanProperty.set(...)`
 * [#3601](../../jackson-databind/issues/3601): Change `Optional` deserialization from "absent" value into `null`, from "empty"
 * [#4381](../../jackson-databind/issues/4381): Prevent construction of `null`-valued `JsonNode`s (like `TextNode`)
-* [#4552](../../jackson-databind/issues/4552): Change `MapperFeature.ALLOW_FINAL_FIELDS_AS_MUTATORS` default to `false`
-* [#4566](../../jackson-databind/pull/4566): Enable `DeserializationFeature.READ_ENUMS_USING_TO_STRING` by default
-* [#4567](../../jackson-databind/pull/4567): Enable `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` by default
-* [#4572](../../jackson-databind/pull/4572): Change `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY` default to true (3.x)
-* [#4589](../../jackson-databind/pull/4589): Remove `MapperFeature.SORT_CREATOR_PROPERTIES_BY_DECLARATION_ORDER` from 3.0; make logic default
 * [#4603](../../jackson-databind/issues/4603): Keep full stacktrace when re-throwing exception with `DatabindException` during deserialization
 * [#4664](../../jackson-databind/issues/4664): Change `EnumNamingStrategy.convertEnumToExternalName()` to take `MapperConfig` argument
-* [#4835](../../jackson-databind/issues/4835): Remove dynamic work-arounds wrt accessing `Record` definition
 * [#4840](../../jackson-databind/issues/4840): Increase minimum Android SDK required to 34 for Jackson 3.0
-* [#4845](../../jackson-databind/issues/4845): Change default of `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` to `false` in 3.0
-* [#4846](../../jackson-databind/issues/4846): Change default of `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` to `false` in 3.0
-* [#4858](../../jackson-databind/issues/4858): Change default of `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` to `true` for 3.0
 * [#4891](../../jackson-databind/issues/4891): Change 3.0 to use `module-info.java` directly for build (instead of via Moditect)
 * [#4907](../../jackson-databind/issues/4907): Reduce/eliminate introspection on `java.*` classes
 * [#4958](../../jackson-databind/issues/4958): Extend, improve set of number value accessors for `JsonNode` (`JsonNode.intValue()` etc) [JSTEP-3]
 * [#4991](../../jackson-databind/issues/4991): Extend, improve set of non-number scalar value accessors for `JsonNode` (`JsonNode.booleanValue()` etc) [JSTEP-3]
 * [#5003](../../jackson-databind/issues/5003): Extend, improve set of `JsonNode.asXxx()` methods for number types
 * [#5034](../../jackson-databind/issues/5034): Extend, improve set of `JsonNode.asXxx()` methods for non-number types (Boolean, String)
-* [#5065](../../jackson-databind/issues/5065): Change default for `DateTimeFeature.ONE_BASED_MONTHS` to `true` in 3.0
-* [#5066](../../jackson-databind/issues/5066): Move date/time `SerializationFeature`s into `DateTimeFeature` (3.0)
-* [#5067](../../jackson-databind/issues/5067): Move date/time `DeserializationFeature`s into `DateTimeFeature` (3.0)
 * [#5078](../../jackson-databind/issues/5078): Create proper `MonthDeserializer` and `MonthSerializer` (don't rely on `EnumDeserializer`/`EnumSerializer`)
-* [#5079](../../jackson-databind/issues/5079): Move Enum-related `DeserializationFeature`s into `EnumFeature` (3.0)
-* [#5080](../../jackson-databind/issues/5080): Move Enum-related `SerializationFeature`s into `EnumFeature` (3.0)
 * [#5093](../../jackson-databind/issues/5093): Change the way `BeanDescription` passed during serializer construction to use `Supplier`
 * [#5094](../../jackson-databind/issues/5094): Change the way `BeanDescription` passed during deserializer construction to use `Supplier`
 * [#5138](../../jackson-databind/pull/5138): add asShort(), asFloat() conversion methods
@@ -250,7 +254,6 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#5158](../../jackson-databind/pull/5158): Add "optional" variants -- shortValueOpt(), floatValueOpt(), asShortOpt(), asFloatOpt()
 * [#5169](../../jackson-databind/issues/5169): Add missing methods in `Serializers` for Enum and TreeNode types (3.0)
 * [#5244](../../jackson-databind/issues/5244): Support accessing annotations via `AnnotatedMember.annotations()`
-* [#5272](../../jackson-databind/issues/5272): Replace `ObjectMapper.getRegisteredModuleIds()` (2.x) with `ObjectMapper.registeredModules()` (3.0)
 * [#5287](../../jackson-databind/issues/5287): Change `JsonNode.stringValue()` of `NullNode` to return `null`, not fail (3.0)
 * [#5302](../../jackson-databind/issues/5302): Add one more parameter for `AnnotationIntrospector.findPreferredCreator()` method
 
@@ -272,7 +275,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#3536](../../jackson-databind/issues/3536): Create new exception type `JsonNodeException` for use by `JsonNode`-related problems
 * [#5004](../../jackson-databind/pull/5004): Add `JsonMapper.builderWithJackson2Defaults()`
 * [#5025](../../jackson-databind/pull/5025): Add support for automatic detection of subtypes (like `@JsonSubTypes`) from Java 17 sealed types
-* [#5032](../../jackson-databind/pull/5032): Move `jackson-datatype-jsr310` into jackson-databind
+* [#5032](../../jackson-databind/pull/5032): Merge `jackson-datatype-jsr310` functionality into jackson-databind
 * [#5110](../../jackson-databind/issues/5110): Add missing `ObjectMapper#createNonBlockingByteBufferParser()` method
 * [#5111](../../jackson-databind/issues/5111): Improve support for deserializing from `TokenBuffer` (f.ex for content buffered for non-blocking parsing)
 * [#5112](../../jackson-databind/issues/5112): Add a `MapperBuilder#findAndAddModules(ClassLoader)` variant
@@ -282,11 +285,9 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 #### Fixes
 
 * [#4310](../../jackson-databind/issues/4310): `ParameterNamesModule` causes `@ConstructorProperties` to be ignored, constructor called with null value
-* [#5225](../../jackson-databind/issues/5225): `NullPointerException` in `ObjectMapper.valueToTree(UUID)`
 * [#5231](../../jackson-databind/issues/5231): Deserialization through setter with `vararg` parameter fails `ClassCastException`
 * [#5309](../../jackson-databind/issues/5309): Confusing exception for `DoubleNode` to `Integer` conversion in Jackson 3
 * [#5319](../../jackson-databind/issues/5319): `TreeTraversingParser` does not respect `DeserializationFeature.ACCEPT_FLOAT_AS_INT`
-* [#5323](../../jackson-databind/issues/5323): `UUID` serialization is broken in v3.0.0-rc9
 
 ## Changes, data formats
 
