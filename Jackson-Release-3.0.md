@@ -356,6 +356,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 
 * [#887](../../jackson-module-kotlin/issues/887): Change 3.0 to use `module-info.java` directly [JSTEP-11]
 * [#936](../../jackson-module-kotlin/pull/936): `StrictNullChecks` and `SingletonSupport` are now enabled by default
+* [#952](../../jackson-module-kotlin/pull/952): The `isRequired` result from `kotlin-module` no longer overrides the result from `JacksonAnnotationIntrospector` or other `AnnotationIntrospector`s. Tests have confirmed that `@JsonProperty(required = true)` for nullable parameters has been changed to be determined as `required`.
 
 ### Scala
 
@@ -366,4 +367,9 @@ The main compatibility issues, other than the `tool.jackson` package names are
 * Dropped Scala 2.11 support
 * Dropped paranamer dependency
 
-## Changes, Other modules
+## Changes, other components
+
+### [jackson-jr](../../jackson-jr)
+
+* [96](../../jackson-jr/issues/96): Rename "com.fasterxml.jackson" -> "tools.jackson"
+* [185](../../jackson-jr/issues/185): Change 3.0 to use `module-info.java` directly [JSTEP-11]
