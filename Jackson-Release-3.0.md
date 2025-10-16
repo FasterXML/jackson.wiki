@@ -274,7 +274,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 
 #### Fixes
 
-* [#4210](../../jackson-databind/issues/4210): `ParameterNamesModule` causes `@ConstructorProperties` to be ignored, constructor called with null value
+* [#4310](../../jackson-databind/issues/4310): `ParameterNamesModule` causes `@ConstructorProperties` to be ignored, constructor called with null value
 * [#5225](../../jackson-databind/issues/5225): `NullPointerException` in `ObjectMapper.valueToTree(UUID)`
 * [#5231](../../jackson-databind/issues/5231): Deserialization through setter with `vararg` parameter fails `ClassCastException`
 * [#5309](../../jackson-databind/issues/5309): Confusing exception for `DoubleNode` to `Integer` conversion in Jackson 3
