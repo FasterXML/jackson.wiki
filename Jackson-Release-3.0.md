@@ -97,7 +97,10 @@ to 3.0 baseline of:
     * `JsonParseException`/`JsonGenerationException` (streaming) will become `StreamReadException`/`StreamWriteException`
     * `JsonMappingException` (root for databind exceptions) becomes `DatabindException`
     * While new exceptions will be added by Jackson 2.13, their use is limited: they CAN be caught but NOT thrown (sort of "read-only" upgrade) while retaining compatibility across minor versions
-10. YAML module uses `snakeyaml-engine` over "classic" `snakeyaml`
+10. Deprecation of unmaintained modules: as per [JSTEP-9](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-9), 2 modules without maintainer are deprecated and not migrated (at least yet):
+    * [JSON Schema](https://github.com/FasterXML/jackson-module-jsonSchema) module (`jackson-module-jsonSchema`) -- Obsolete, no plans to migrate
+    * [Hibernate Datatype](https://github.com/FasterXML/jackson-datatype-hibernate) module(s) (`jackson-datatype-hibernateX`) -- unmaintained, but if new maintainer(s) found, could be migrated to 3.x
+11. YAML module uses `snakeyaml-engine` over "classic" `snakeyaml`
 
 ## Accumulated changes
 
