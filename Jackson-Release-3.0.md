@@ -114,45 +114,53 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 
 ### [Streaming](../../jackson-core)
 
-* [#378](../../jackson-core/issues/378): Change default for `TokenStreamFactory.Feature.INTERN_FIELD_NAMES` to `false`
+#### Functionality removal
+
 * [#402](../../jackson-core/issues/402): Remove dataformat-auto-detection functionality
-* [#411](../../jackson-core/issues/411): Rename `JsonStreamContext` as `TokenStreamContext` 
 * [#413](../../jackson-core/issues/413): Remove `ObjectCodec`: replace with `ObjectWriteContext` / `ObjectReadContext`
+* [#551](../../jackson-core/issues/551): Remove `JsonGenerator.setPrettyPrinter()` from 3.0
+* [#676](../../jackson-core/issues/676): Remove `JsonGenerator.canWriteBinaryNatively()`, `canWriteFormattedNumbers()` (replaced by `StreamWriteCapability` equivalents)
+* [#689](../../jackson-core/issues/689): Remove existing "request payload" functionality
+* [#1090](../../jackson-core/issues/1090): Remove `BufferRecyclers.SYSTEM_PROPERTY_TRACK_REUSABLE_BUFFERS`
+* [#1125](../../jackson-core/issues/1125): Remove `TokenStreamFactory.Feature.USE_THREAD_LOCAL_FOR_BUFFER_RECYCLING`
+* [#1463](../../jackson-core/issues/1463): Remove `URL` taking factory methods of `JsonFactory` (3.0)
+
+#### Naming/signature changes
+
+* [#411](../../jackson-core/issues/411): Rename `JsonStreamContext` as `TokenStreamContext` 
+* [#663](../../jackson-core/issues/663): Rename `JsonEOFException` as `UnexpectedEndOfInputException`
+* [#670](../../jackson-core/issues/670): Replace references to "field" in `JsonGenerator`, `JsonParser` method names with "property"
+* [#671](../../jackson-core/issues/671): Rename `getCurrentLocation()`/`getTokenLocation()` as `currentLocation()`/`currentTokenLocation()`
+* [#793](../../jackson-core/issues/793): Rename "com.fasterxml.jackson" -> "tools.jackson"
+* [#1364](../../jackson-core/issues/1364): Rename `JsonLocation` as `TokenStreamLocation` [JSTEP-6]
+* [#1373](../../jackson-core/issues/1373): Change `TreeNode.propertyNames()` return type from `Iterator<JsonNode>` to `Collection<JsonNode>` (3.0)
+* [#1378](../../jackson-core/issues/1378): Rename `JsonParser.getText()` as `.getString()` [JSTEP-6]
+* [#1401](../../jackson-core/issues/1401): Rename `TreeNode.isContainerNode()` as `isContainer()`
+* Rename `JsonGenerator.Feature.AUTO_CLOSE_JSON_CONTENT` as `AUTO_CLOSE_CONTENT`
+
+#### Config default changes
+
+* [#378](../../jackson-core/issues/378): Change default for `TokenStreamFactory.Feature.INTERN_FIELD_NAMES` to `false`
+* [#1231](../../jackson-core/issues/1231): Enable Fast Floating-Point reading/writing by default in 3.0
+* [#1233](../../jackson-core/issues/1233): Lower default `maxNestingDepth` of `StreamReadConstraints` / `StreamWriteConstraints` to 500 in 3.0
+
+#### Other changes
+
 * [#432](../../jackson-core/issues/432): Add new `TreeNode` subtypes: `ArrayTreeNode`, `ObjectTreeNode`
 * [#433](../../jackson-core/issues/433): Add Builder pattern for creating configured Stream factories
 * [#456](../../jackson-core/issues/456): Add `JsonParser.readAsValue(ResolvedType)`
 * [#492](../../jackson-core/issues/492): Ensure primitive type names in error message enclosed in backticks
-* [#551](../../jackson-core/issues/551): Remove `JsonGenerator.setPrettyPrinter()` from 3.0
 * [#661](../../jackson-core/issues/661): Replace checked `JsonProcessingException` with unchecked `JacksonException`
-* [#663](../../jackson-core/issues/663): Rename `JsonEOFException` as `UnexpectedEndOfInputException`
 * [#668](../../jackson-core/issues/668): Add `JacksonException.Reference` (demote from `JsonMappingException`/`DatabindException`)
-* [#670](../../jackson-core/issues/670): Replace references to "field" in `JsonGenerator`, `JsonParser` method names with "property"
-* [#671](../../jackson-core/issues/671): Replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()`
-* [#676](../../jackson-core/issues/676): Remove `JsonGenerator.canWriteBinaryNatively()`, `canWriteFormattedNumbers()` (replaced by `StreamWriteCapability` equivalents)
 * [#680](../../jackson-core/issues/680): Allow use of `java.nio.file.Path` as parser source, generator target
-* [#689](../../jackson-core/issues/689): Remove existing "request payload" functionality
 * [#785](../../jackson-core/issues/785): Make `JsonGenerator.writeXxx()` methods chainable
-* [#793](../../jackson-core/issues/793): Rename "com.fasterxml.jackson" -> "tools.jackson"
-* [#1090](../../jackson-core/issues/1090): Remove `BufferRecyclers.SYSTEM_PROPERTY_TRACK_REUSABLE_BUFFERS`
-* [#1125](../../jackson-core/issues/1125): Remove `TokenStreamFactory.Feature.USE_THREAD_LOCAL_FOR_BUFFER_RECYCLING`
-* (REVERTED in 3.0.0-rc8) [#1200](../../jackson-core/issues/1200): Change `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` default to `true` for 3.0
-    * NOTE: was supposed to be reverted in `3.0.0-rc7` but change incomplete: is in `3.0.0-rc8`
-* [#1231](../../jackson-core/issues/1231): Enable Fast Floating-Point reading/writing by default in 3.0
-* [#1233](../../jackson-core/issues/1233): Lower default `maxNestingDepth` of `StreamReadConstraints` / `StreamWriteConstraints` to 500 in 3.0
-* [#1269](../../jackson-core/issues/1269): Change `JsonFactory.builder()` configuration of `RecyclerPool` to avoid allocation default implementation (in 3.0)
-* [#1364](../../jackson-core/issues/1364): rename `JsonLocation` as `TokenStreamLocation` [JSTEP-6]
-* [#1373](../../jackson-core/issues/1373): Change `TreeNode.propertyName()` return type from `Iterator<JsonNode>` to `Collection<JsonNode>` (3.0)
-* [#1378](../../jackson-core/issues/1378): Rename `JsonParser.getText()` as `.getString()` [JSTEP-6]
+* [#1269](../../jackson-core/issues/1269): Change `JsonFactory.builder()` configuration of `RecyclerPool` to avoid allocating default implementation (in 3.0)
 * [#1380](../../jackson-core/issues/1380): Change 3.0 to use `module-info.java` directly (and not via Moditect)
-* [#1401](../../jackson-core/issues/1401): Rename `TreeNode.isContainerNode()` as `isContainer()`
 * [#1411](../../jackson-core/pull/1411): Add `JsonFactoryBuilder.configureForJackson2()`, `JsonFactoryBuilder builderWithJackson2Defaults()`
-* [#1434](../../jackson-core/issues/1434): Change `JsonParser.getNumberType()` to return `null` instead of throwing exception in 3.0 (3.0.0-rc6)
-* [#1463](../../jackson-core/issues/1463): Remove `URL` taking factory methods of `JsonFactory` (3.0) (3.0.0-rc9)
+* [#1434](../../jackson-core/issues/1434): Change `JsonParser.getNumberType()` to return `null` instead of throwing exception in 3.0
 * [#1480](../../jackson-core/issues/1480): Add `JsonGenerator.getPrettyPrinter()` 
-* Rename `JsonGenerator.Feature.AUTO_CLOSE_JSON_CONTENT` as `AUTO_CLOSE_CONTENT`
 * Add `TreeCodec.nullNode()`, `TreeNode.isNull()` methods
 * Change the way `JsonLocation.NA` is included in exception messages
-* Minimum Java baseline: Java 17
 
 ### [Databind](../../jackson-databind)
 
@@ -170,6 +178,19 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#4875](../../jackson-databind/issues/4875): Remove `JsonNode.fields()` from 3.0
 * [#5263](../../jackson-databind/issues/5263): Remove deprecated `URL`-taking `readValue()` methods in `ObjectMapper`, `ObjectReader` from 3.0
 * [#5270](../../jackson-databind/issues/5270): Remove `ObjectMapper.setSerializationInclusion()` from 3.0 (deprecate in 2.20)
+
+#### Naming changes
+
+* [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
+* [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
+* [#3043](../../jackson-databind/issues/3043): Rename `SerializerProvider` as `SerializationContext` 
+* [#3044](../../jackson-databind/issues/3044): Rename `JsonDeserializer`/`JsonSerializer` as `ValueDeserializer`/`ValueSerializer`
+* [#3046](../../jackson-databind/issues/3046): Rename `JsonSerializable` as `JacksonSerializable`
+* [#3047](../../jackson-databind/issues/3047): Rename `Bean[De]SerializerModifier` as `Value[De]SerializerModifier`
+* [#4818](../../jackson-databind/issues/4818): Rename `AnnotationIntrospector.findDefaultCreator()` as `findPreferredCreator()`
+* [#4879](../../jackson-databind/issues/4879): Rename `TextNode` as `StringNode`; `JsonNode.xxxTextYyy()` (mostly) as `JsonNode.xxxStringYyy()` [JSTEP-3]
+* [#4956](../../jackson-databind/issues/4956): Rename `JsonNode.isContainerNode()` as `isContainerNode()`
+* [#4992](../../jackson-databind/issues/4992): Rename `JsonNodeFactory.textNode()` as `JsonNodeFactory.stringNode()` [JSTEP-3]
 
 #### Functionality changes
 
@@ -232,19 +253,6 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#5272](../../jackson-databind/issues/5272): Replace `ObjectMapper.getRegisteredModuleIds()` (2.x) with `ObjectMapper.registeredModules()` (3.0)
 * [#5287](../../jackson-databind/issues/5287): Change `JsonNode.stringValue()` of `NullNode` to return `null`, not fail (3.0)
 * [#5302](../../jackson-databind/issues/5302): Add one more parameter for `AnnotationIntrospector.findPreferredCreator()` method
-
-#### Naming changes
-
-* [#2713](../../jackson-databind/issues/2713): Change wording of `UnrecognizedPropertyException` to refer to "property" not "field"
-* [#3037](../../jackson-databind/issues/3037): Rename `Module` as `JacksonModule` in 3.0 (to avoid overlap with `java.lang.Module`)
-* [#3043](../../jackson-databind/issues/3043): Rename `SerializerProvider` as `SerializationContext` 
-* [#3044](../../jackson-databind/issues/3044): Rename `JsonDeserializer`/`JsonSerializer` as `ValueDeserializer`/`ValueSerializer`
-* [#3046](../../jackson-databind/issues/3046): Rename `JsonSerializable` as `JacksonSerializable`
-* [#3047](../../jackson-databind/issues/3047): Rename `Bean[De]SerializerModifier` as `Value[De]SerializerModifier`
-* [#4818](../../jackson-databind/issues/4818): Rename `AnnotationIntrospector.findDefaultCreator()` as `findPreferredCreator()`
-* [#4879](../../jackson-databind/issues/4879): Rename `TextNode` as `StringNode`; `JsonNode.xxxTextYyy()` (mostly) as `JsonNode.xxxStringYyy()` [JSTEP-3]
-* [#4956](../../jackson-databind/issues/4956): Rename `JsonNode.isContainerNode()` as `isContainerNode()`
-* [#4992](../../jackson-databind/issues/4992): Rename `JsonNodeFactory.textNode()` as `JsonNodeFactory.stringNode()` [JSTEP-3]
 
 #### New features
 
