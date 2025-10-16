@@ -217,7 +217,6 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 
 #### Functionality changes
 
-* [#2083](../../jackson-databind/issues/2083): Replace Reflection usage with `MethodHandle` (3.0)
 * [#1600](../../jackson-databind/issues/1600): Serializing locale with underscore, not standard hyphen
 * [#1762](../../jackson-databind/issues/1762): `StdDateFormat`: serialize time offset using colon
 * [#1774](../../jackson-databind/issues/1774): Merge Java8 datatype (`Optional`, `Stream`) support in core databind
@@ -228,6 +227,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#1889](../../jackson-databind/issues/1889): Merge `ContextualSerializer` into `JsonSerializer`, `ContextualDeserializer` into `JsonDeserializer`
 * [#1994](../../jackson-databind/issues/1994): Limit size of `SerializerCache`, auto-flush on exceeding
 * [#1995](../../jackson-databind/issues/1995): Limit size of `DeserializerCache`, auto-flush on exceeding
+* [#2083](../../jackson-databind/issues/2083): Replace Reflection usage with `MethodHandle` (3.0)
 * [#2177](../../jackson-databind/issues/2177): Change parent type of `JsonProcessingException` to be `RuntimeException`
 * [#2405](../../jackson-databind/issues/2405): Make `java.sql.Date` serializer default to same output as `java.util.Date`
 * [#2593](../../jackson-databind/issues/2593): StackTraceElement w/ >= Java 9 doesn't deserialize properly
