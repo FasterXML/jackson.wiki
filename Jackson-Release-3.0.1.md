@@ -14,6 +14,14 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
+-
+
+## Changes, data types
+
+### Guava
+
+* [#195](../../jackson-datatypes-collections/issues/195): Add support for `RangeMap` class
+
 ### Changes, Providers
 
 #### [JAX-RS Providers](../../jackson-jaxrs-providers)
