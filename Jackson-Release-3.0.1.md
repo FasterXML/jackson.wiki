@@ -14,7 +14,7 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
--
+None
 
 ## Changes, data types
 
