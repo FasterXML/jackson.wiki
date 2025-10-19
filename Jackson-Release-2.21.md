@@ -81,6 +81,10 @@ None
 
 * [#198](../../jackson-datatypes-collections/issues/198): Add support for `MutableSortedMap`/`ImmutableSortedMap` deserialization
 
+### Guava
+
+* [#195](../../jackson-datatypes-collections/issues/195): Add support for `RangeMap` class
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
