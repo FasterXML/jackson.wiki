@@ -7,11 +7,11 @@ new methods have been added in 2.x line to reduce incompatibilities.
 
 Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1)
 
-## Patches
+### Patches
 
 * [3.0.1](Jackson-Release-3.0.1) (not yet released)
 
-## Pre-releases
+### Pre-releases
 
 Following pre-release versions were released:
 
@@ -31,6 +31,8 @@ Following pre-release versions were released:
 * `3.0.0-rc9` (05-Sep-2025)
     * `jackson-annotations` `2.20`
 * `3.0.0-rc10` (19-Sep-2025)
+
+-----
 
 ## Documentation
 
@@ -64,6 +66,14 @@ to 3.0 baseline of:
 * SDK / API Level 34 (for Records)
 
 (see https://apilevels.com/ for details on levels)
+
+### Behavioral changes
+
+#### jackson-databind
+
+* [databind#2882](../jackson-databind/issues/2882): Tighten accessor naming rules to not allow leading lower-case or non-letter character for getters/setters
+
+------
 
 ## Major changes/features in 3.0
 
