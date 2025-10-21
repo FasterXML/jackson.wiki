@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 * [#5335](../../jackson-databind/issues/5335): JsonMapper to deserialize `Optional.empty()` instead of `null` in case of missing property (2.x compatibility)
 * [#5340](../../jackson-databind/issues/5340): `DeserializationFeature.ACCEPT_FLOAT_AS_INT` not respected for byte/short when deserializing from JsonNode
 * [#5344](../../jackson-databind/issues/5344): "Unexpected end-of-input" for `JsonParser.readValueAs()`
+* [#5354](../../jackson-databind/issues/5354): jackson-databind 3.0.0 renders `callbacks` property from Spring CGLIB Proxy
 
 ### Changes, data formats
 
