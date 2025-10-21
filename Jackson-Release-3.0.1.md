@@ -31,3 +31,9 @@ None
 #### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
 * [#57](../../jackson-jakarta-rs-providers/issues/57): Fix ServiceLoader manifests due to 3.0 package changes
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#176](../../jackson-jr/issues/176): Cannot Deserialize JSON with `@JsonProperty`-annotated Record fields
