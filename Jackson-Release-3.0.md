@@ -71,7 +71,7 @@ to 3.0 baseline of:
 
 #### jackson-databind
 
-* [databind#2882](../jackson-databind/issues/2882): Tighten accessor naming rules to not allow leading lower-case or non-letter character for getters/setters
+* [databind#2882](../../jackson-databind/issues/2882): Tighten accessor naming rules to not allow leading lower-case or non-letter character for getters/setters
 
 ------
 
