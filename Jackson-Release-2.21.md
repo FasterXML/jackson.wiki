@@ -90,3 +90,4 @@ None
 #### [Jackson-jr](../../jackson-jr)
 
 * [#208](../../jackson-jr/issues/208): Support reading of `double[]`
+* [#176](../../jackson-jr/issues/176): Cannot Deserialize JSON with `@JsonProperty`-annotated Record fields
