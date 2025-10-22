@@ -9,8 +9,7 @@ Branch is open for patch releases.
 
 ## Patches
 
-* [2.20.1](Jackson-Release-2.20.1) (21-Oct-2025)
-* [2.20.2](Jackson-Release-2.20.2) (not yet released)
+* [2.20.1](Jackson-Release-2.20.1) (not yet released)
 
 ## Documentation
 
