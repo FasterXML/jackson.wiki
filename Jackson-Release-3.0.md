@@ -9,7 +9,8 @@ Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-fut
 
 ### Patches
 
-* [3.0.1](Jackson-Release-3.0.1) (not yet released)
+* [3.0.1](Jackson-Release-3.0.1) (21-Oct-2025)
+* [3.0.2](Jackson-Release-3.0.2) (not yet released)
 
 ### Pre-releases
 
