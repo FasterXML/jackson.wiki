@@ -1,4 +1,4 @@
-Patch version of [2.20](Jackson-Release-2.20), under development.
+Patch version of [2.20](Jackson-Release-2.20), under development (October 2025).
 
 Following fixes will be included in this patch release.
 
