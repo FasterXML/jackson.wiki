@@ -52,6 +52,22 @@ None
 
 ### Changes, data formats
 
+#### Avro
+
+* [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
+
+#### CBOR
+
+* [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
+
+#### Ion
+
+* [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
+
+#### Smile
+
+* [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
+
 ### Changes, datatypes
 
 ### Changes, other
