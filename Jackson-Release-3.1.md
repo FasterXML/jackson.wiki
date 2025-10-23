@@ -54,27 +54,28 @@ None
 
 #### Avro
 
-* [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
+* [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
 
 #### CBOR
 
-* [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
+* [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
 
 #### CSV
 
-* [#581](../../jackson-dataformats-text/581): Add `isEnabled()` methods for format-specific features to mappers
+* [#581](../../jackson-dataformats-text/issues/581): Add `isEnabled()` methods for format-specific features to mappers
 
 #### Ion
 
-* [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
+* [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
+* [#623](../../jackson-dataformats-binary/pull/623): (ion) Upgrade `ion-java` dep to 1.11.11 (from 1.11.10)
 
 #### Smile
 
-* [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
+* [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
 
 #### TOML
 
-* [#581](../../jackson-dataformats-text/581): Add `isEnabled()` methods for format-specific features to mappers
+* [#581](../../jackson-dataformats-text/issues/581): Add `isEnabled()` methods for format-specific features to mappers
 
 #### [XML](../../jackson-dataformat-xml)
 
@@ -82,7 +83,7 @@ None
 
 #### YAML
 
-* [#581](../../jackson-dataformats-text/581): Add `isEnabled()` methods for format-specific features to mappers
+* [#581](../../jackson-dataformats-text/issues/581): Add `isEnabled()` methods for format-specific features to mappers
 
 ### Changes, data types
 
