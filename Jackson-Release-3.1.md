@@ -68,6 +68,10 @@ None
 
 * [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#780](../../jackson-dataformat-xml/issues/780): Add `isEnabled()` methods for format-specific features to mappers
+
 ### Changes, datatypes
 
 ### Changes, other
