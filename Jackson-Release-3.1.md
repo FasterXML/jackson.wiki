@@ -60,6 +60,10 @@ None
 
 * [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
 
+#### CSV
+
+* [#581](../../jackson-dataformats-text/581): Add `isEnabled()` methods for format-specific features to mappers
+
 #### Ion
 
 * [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
@@ -68,10 +72,22 @@ None
 
 * [#619](../../jackson-dataformats-binary/619): Add `isEnabled()` methods for format-specific features to mappers
 
+#### TOML
+
+* [#581](../../jackson-dataformats-text/581): Add `isEnabled()` methods for format-specific features to mappers
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#780](../../jackson-dataformat-xml/issues/780): Add `isEnabled()` methods for format-specific features to mappers
 
-### Changes, datatypes
+#### YAML
+
+* [#581](../../jackson-dataformats-text/581): Add `isEnabled()` methods for format-specific features to mappers
+
+### Changes, data types
+
+N/A
 
 ### Changes, other
+
+N/A
