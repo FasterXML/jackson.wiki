@@ -75,7 +75,13 @@ None
 * [#5293](../../jackson-databind/issues/5293): Fix minor typo in `PropertyBindingException.getMessageSuffix()`
 * [#5313](../../jackson-databind/issues/5313): Expose `getConverter()` in `StdDelegatingSerializer` for improved customizability
 
-### Changes, datatypes
+### Changes, data formats
+
+#### Ion
+
+* [#623](../../jackson-dataformats-binary/pull/623): (ion) Upgrade `ion-java` dep to 1.11.11 (from 1.11.10)
+
+### Changes, data types
 
 #### Eclipse Collections
 
