@@ -17,3 +17,7 @@ Following fixes will be included in this patch release.
 #### CBOR
 
 * [#616](../../jackson-dataformats-binary/issues/616): CBOR text gets truncated on decoding
+
+#### Ion
+
+* [#623](../../jackson-dataformats-binary/pull/623): (ion) Upgrade `ion-java` dep to 1.11.11 (from 1.11.10)
