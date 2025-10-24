@@ -17,7 +17,9 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
--
+#### Ion
+
+* [#623](../../jackson-dataformats-binary/pull/623): (ion) Upgrade `ion-java` dep to 1.11.11 (from 1.11.10)
 
 ### Changes, data types
 
