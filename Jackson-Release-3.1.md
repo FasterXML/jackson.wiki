@@ -87,7 +87,10 @@ None
 
 ### Changes, data types
 
-N/A
+#### Joda Money
+
+* * [#581](../../jackson-datatypes-misc/pull/76): Add field-level amount representation for Joda-Money (`@JodaMoney`
+  annotation)
 
 ### Changes, other
 
