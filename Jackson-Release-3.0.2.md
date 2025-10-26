@@ -7,3 +7,9 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 #### [Databind](../../jackson-databind)
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#210](../../jackson-jr/issues/210): Support reading `boolean[]`/`short[]`/`float[]` values
