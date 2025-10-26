@@ -36,7 +36,12 @@ Same as [Jackson 3.0](Jackson-Release-3.0)?
 
 ## Changes, behavior
 
-None
+### Missing/absent AtomicReference deserialization
+
+With [databind#5350](../../jackson-databind/issues/5350) -- addition of `DeserializationFeature.USE_NULL_FOR_MISSING_REFERENCE_VALUES` -- the default deserialization behavior of `AtomicReference<T>` changes to same as that of `Optional<T>`:
+
+* If value is missing (absent) from incoming JSON AND `AtomicReference` is passed through Constructor, "empty" value (`new AtomicReference<>(null)`) will be deserialized instead of `null` (as previously).
+* Change necessary to add configurability, improves consistency.
 
 -----
 
