@@ -50,6 +50,8 @@ None
 
 #### [Databind](../../jackson-databind)
 
+* [#5350](../../jackson-databind/issues/5350): Add `DeserializationFeature.USE_NULL_FOR_MISSING_REFERENCE_VALUES` for selecting `null` vs "empty/absent" value when deserializing missing `Optional` value
+
 ### Changes, data formats
 
 #### Avro
