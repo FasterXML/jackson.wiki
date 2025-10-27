@@ -16,6 +16,7 @@ Following fixes will be included in this patch release.
 
 #### CBOR
 
+* [#599](../../jackson-dataformats-binary/pull/599): (cbor) Unable to deserialize stringref-enabled CBOR with ignored properties
 * [#616](../../jackson-dataformats-binary/issues/616): CBOR text gets truncated on decoding
 
 #### Ion
