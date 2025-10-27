@@ -15,7 +15,9 @@ Following fixes are included in this patch release.
 
 ### Changes, data formats
 
-None
+#### CBOR
+
+* [#599](../../jackson-dataformats-binary/issues/599): Unable to deserialize stringref-enabled CBOR with ignored properties
 
 ## Changes, data types
 
