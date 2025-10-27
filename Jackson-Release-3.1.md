@@ -103,6 +103,16 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 * * [#581](../../jackson-datatypes-misc/pull/76): Add field-level amount representation for Joda-Money (`@JodaMoney`
   annotation)
 
+### Changes, Other modules
+
+#### Afterburner
+
+* [#317](../../jackson-modules-base/issues/317): Update byte-buddy to latest (1.17.8) from 1.15.1
+
+#### Mr Bean
+
+* [#317](../../jackson-modules-base/issues/317): Update byte-buddy to latest (1.17.8) from 1.15.1
+
 ### Changes, other
 
 N/A
