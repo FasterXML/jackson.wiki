@@ -76,6 +76,10 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 * [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
 * [#623](../../jackson-dataformats-binary/pull/623): (ion) Upgrade `ion-java` dep to 1.11.11 (from 1.11.10)
 
+#### Protobuf
+
+* [#598](../../jackson-dataformats-binary/issues/598): Protobuf parser state handling wrong for implicit close (END_OBJECT)
+
 #### Smile
 
 * [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
