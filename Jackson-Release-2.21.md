@@ -77,6 +77,10 @@ None
 
 ### Changes, data formats
 
+#### CBOR
+
+* [#599](../../jackson-dataformats-binary/issues/599): Unable to deserialize stringref-enabled CBOR with ignored properties
+
 #### Ion
 
 * [#623](../../jackson-dataformats-binary/pull/623): (ion) Upgrade `ion-java` dep to 1.11.11 (from 1.11.10)
