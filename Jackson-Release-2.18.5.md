@@ -1,6 +1,6 @@
 Patch version of [2.18](Jackson-Release-2.18), released October 27, 2025.
 
-Following fixes will be included in this patch release.
+Following fixes are included in this patch release.
 
 (note: entries from [2.18.4.1](Jackson-Release-2.18.4.1) micro-patch are included here too)
 
