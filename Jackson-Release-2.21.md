@@ -85,6 +85,10 @@ None
 
 * [#623](../../jackson-dataformats-binary/pull/623): (ion) Upgrade `ion-java` dep to 1.11.11 (from 1.11.10)
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#114](../../jackson-dataformat-xml/issues/114): `XmlMapper` does not support `StreamReadFeature.STRICT_DUPLICATE_DETECTION`
+
 ### Changes, data types
 
 #### Eclipse Collections
