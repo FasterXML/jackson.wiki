@@ -7,6 +7,8 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 Branch is open for patch releases.
 
+It is not designated a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version.
+
 ## Patches
 
 * [2.20.1](Jackson-Release-2.20.1) (not yet released)
