@@ -4,7 +4,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open for patch releases.
+2.18 is a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version and is open for patch releases.
 
 ## Patches
 
@@ -13,7 +13,8 @@ Branch is open for patch releases.
 * [2.18.3](Jackson-Release-2.18.3) (28-Feb-2025)
 * [2.18.4](Jackson-Release-2.18.4) (06-May-2025)
     * [2.18.4.1](Jackson-Release-2.18.4.1) -- Micro-patch of `jackson-core`
-* [2.18.5](Jackson-Release-2.18.5) (not yet released)
+* [2.18.5](Jackson-Release-2.18.5) (27-Oct-2025)
+* [2.18.6](Jackson-Release-2.18.6) (not yet released)
 
 ## Documentation
 
