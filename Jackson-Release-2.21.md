@@ -4,7 +4,9 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Version is under development (under branch `2.x`)
+Version is under development (under branch `2.x`).
+
+It will likely be designated a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version once 2.21.0 is released.
 
 ## Patches
 
