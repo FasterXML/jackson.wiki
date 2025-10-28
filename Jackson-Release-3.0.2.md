@@ -8,6 +8,12 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+### Changes, data formats
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#114](../../jackson-dataformat-xml/issues/114): `XmlMapper` does not support `StreamReadFeature.STRICT_DUPLICATE_DETECTION`
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
