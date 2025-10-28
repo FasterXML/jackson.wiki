@@ -7,6 +7,12 @@ new methods have been added in 2.x line to reduce incompatibilities.
 
 Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-1)
 
+## Status
+
+Branch is open for patch releases.
+
+It is not designated a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version.
+
 ### Patches
 
 * [3.0.1](Jackson-Release-3.0.1) (21-Oct-2025)
