@@ -5,7 +5,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open for patch releases.
+Branch is open for patch releases but will likely close once 2.19.3 is released.
 
 ## Patches
 
