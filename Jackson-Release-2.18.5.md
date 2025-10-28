@@ -1,4 +1,4 @@
-Patch version of [2.18](Jackson-Release-2.18), under development as of October, 2025.
+Patch version of [2.18](Jackson-Release-2.18), released October 27, 2025.
 
 Following fixes will be included in this patch release.
 
@@ -13,7 +13,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
--
+No changes
 
 ### Changes, data formats
 
@@ -33,4 +33,4 @@ Following fixes will be included in this patch release.
 
 #### Java 8 (Optional etc)
 
-* [#372](../../jackson-modules-java8/issues/372): `java.util.Optional` deserialisation fails when using `TypeFactory.defaultInstance` for creating `JavaType` for `Optional<?>`
+* [#372](../../jackson-modules-java8/issues/372): `java.util.Optional` deserialization fails when using `TypeFactory.defaultInstance` for creating `JavaType` for `Optional<?>`
