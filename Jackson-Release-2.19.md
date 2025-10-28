@@ -5,7 +5,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open for patch releases but will likely close once 2.19.3 is released.
+Branch is open for patch releases but since it is not a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version, it will likely be closed once 2.19.3 is released.
 
 ## Patches
 
