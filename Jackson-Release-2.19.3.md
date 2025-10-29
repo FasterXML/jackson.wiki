@@ -4,9 +4,7 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
-#### [Databind](../../jackson-databind)
-
--
+None
 
 ### Changes, data formats
 
