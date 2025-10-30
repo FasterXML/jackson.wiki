@@ -1,4 +1,5 @@
 Patch version of [2.19](Jackson-Release-2.19), released on October 29, 2025.
+NOTE: immediate replacement of [2.19.3](Jackson-Release-2.19.3) released earlier in the day (with issues rendering it not working on JDK 8).
 
 Following fixes are included in this patch release.
 
