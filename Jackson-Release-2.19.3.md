@@ -1,22 +1,5 @@
-Patch version of [2.19](Jackson-Release-2.19), under development.
+BROKEN patch version of [2.19](Jackson-Release-2.19).
 
-Following fixes will be included in this patch release.
+This version had a problem with its release and SHOULD NOT BE USED: `jackson-databind` was accidentally built with JDK 11 resulting in bytecode not compatible with JDK 8.
 
-### Changes, core
-
-None
-
-### Changes, data formats
-
-#### Avro
-
-* [#601](../../jackson-dataformats-binary/issues/601): Jackson subtype Avro schema unions are non-deterministic and therefore incompatible with each other
-
-#### CBOR
-
-* [#599](../../jackson-dataformats-binary/issues/599): Unable to deserialize stringref-enabled CBOR with ignored properties
-* [#616](../../jackson-dataformats-binary/issues/616): CBOR text gets truncated on decoding
-
-#### Ion
-
-* [#623](../../jackson-dataformats-binary/pull/623): (ion) Upgrade `ion-java` dep to 1.11.11 (from 1.11.10)
+[2.19.4](Jackson-Release-2.19.4), released later on same day, should be used instead: it contains all fixes this version does.
