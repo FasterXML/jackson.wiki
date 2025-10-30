@@ -5,13 +5,14 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open for patch releases but since it is not a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version, it will likely be closed once 2.19.3 is released.
+Branch is closed since it is not a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version: no more patch releases planned (but as usual, micro-patches possible)
 
 ## Patches
 
 * [2.19.1](Jackson-Release-2.19.1) (13-Jun-2025)
 * [2.19.2](Jackson-Release-2.19.2) (18-Jul-2025)
-* [2.19.3](Jackson-Release-2.19.3) (not yet released)
+* [2.19.3](Jackson-Release-2.19.3) (BROKEN, do not use)
+* [2.19.4](Jackson-Release-2.19.4) (29-Oct-2025)
 
 ## Documentation
 
