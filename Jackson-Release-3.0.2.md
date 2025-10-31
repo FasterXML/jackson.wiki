@@ -2,22 +2,28 @@ Patch version of [3.0](Jackson-Release-3.0), under development (October 2025)
 
 Following fixes will be included in this patch release.
 
-### Changes, core
+## Changes, core
 
-#### [Streaming](../../jackson-core)
+### [Streaming](../../jackson-core)
 
 * [#1491](../../jackson-core/issues/1491): Mismatched property name for byte-backed `JsonParser.nextNameMatch(PropertyNameMatcher)`
 
-#### [Databind](../../jackson-databind)
+### [Databind](../../jackson-databind)
 
-### Changes, data formats
+## Changes, data formats
 
-#### [XML](../../jackson-dataformat-xml)
+### [XML](../../jackson-dataformat-xml)
 
 * [#114](../../jackson-dataformat-xml/issues/114): `XmlMapper` does not support `StreamReadFeature.STRICT_DUPLICATE_DETECTION`
 
-### Changes, other
+## Changes, other Modules
 
-#### [Jackson-jr](../../jackson-jr)
+### Mr Bean
+
+* [#316](../../jackson-modules-base/issues/316): Partially shaded Bytebuddy classes found under META-INF/versions/9 in jackson-module-mrbean-3.0.0.jar
+
+## Changes, other
+
+### [Jackson-jr](../../jackson-jr)
 
 * [#210](../../jackson-jr/issues/210): Support reading `boolean[]`/`short[]`/`float[]` values
