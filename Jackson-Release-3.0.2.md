@@ -6,6 +6,8 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#1491](../../jackson-core/issues/1491): Mismatched property name for byte-backed `JsonParser.nextNameMatch(PropertyNameMatcher)`
+
 #### [Databind](../../jackson-databind)
 
 ### Changes, data formats
