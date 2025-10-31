@@ -67,6 +67,7 @@ None
 
 #### [Streaming](../../jackson-core)
 
+* [#1180](../../jackson-core/pull/1180): `JsonLocation` off for unrecognized tokens
 * [#1470](../../jackson-core/pull/1470): Add method `copyCurrentStructureExact()` to `JsonGenerator`
 * [#1477](../../jackson-core/pull/1477): Add `JsonGenerator.has(StreamWriteCapability)` convenience method
 
