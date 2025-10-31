@@ -349,7 +349,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#731](../../jackson-dataformat-xml/pull/731): Support `configureForJackson2()` with `XmlMapper`
 * [#732](../../jackson-dataformat-xml/issues/732): Change `XmlReadFeature.AUTO_DETECT_XSI_TYPE` default to `true`
 
-#### YAML
+### YAML
 
 * [#106](../../jackson-dataformats-text/issues/106): Upgrade to `snakeyaml-engine` (from classic `snakeyaml`)
 * [#512](../../jackson-dataformats-text/issues/512): JSTEP-8: rename `YAMLParser.Feature` as `YAMLReadFeature`, `YAMLGenerator.Feature` as `YAMLWriteFeature`
@@ -365,13 +365,26 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 
 * [#65](../../jackson-datatypes-misc/issues/65): `jackson-datatype-jsr353` SPI class package name wrong
 
-### Changes, Providers
+## Changes, other Modules
 
-#### [JAX-RS Providers](../../jackson-jaxrs-providers)
+### Afterburner
+
+* [#26](../../jackson-modules-base/issues/26): Improve handling of parent class loader for generated classes
+* [#29](../../jackson-modules-base/issues/29): Use ByteBuddy (instead of "raw" ASM) for Afterburner
+* [#225](../../jackson-modules-base/issues/225): Afterburner 3.0 fails to handle interface "default" methods
+* [#284](../../jackson-modules-base/issues/284): Remove shade plugin from 3.0 Afterburner
+
+### Mr Bean
+
+* [#28](../../jackson-modules-base/issues/28): Use ByteBuddy (instead of "raw" ASM) for Mr Bean
+
+## Changes, Providers
+
+### [JAX-RS Providers](../../jackson-jaxrs-providers)
 
 * [#123](../../jackson-jaxrs-providers/issues/123): Change `jackson-module-jaxb-annotations` dependency to `optional` in `pom.xml`s
 
-#### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
+### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
 * Change `jackson-module-jakarta-xmlbind-annotations` dependency to `optional` in `pom.xml`s
 
