@@ -113,7 +113,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 #### Mr Bean
 
 * [#317](../../jackson-modules-base/issues/317): Update byte-buddy to latest (1.17.8) from 1.15.1
-* [#320](../../jackson-modules-base/issues/320): Remove shading from 3.1 MrBean
+* [#320](../../jackson-modules-base/issues/320): Remove `byte-buddy` shading from 3.1 MrBean
 
 ### Changes, other
 
