@@ -227,6 +227,7 @@ Postponed already since at least 2.13, needs to become priority for 2.16
 #### TOML
 
 * [#387](../../jackson-dataformats-text/issues/387): Stack overflow (50083) found by OSS-Fuzz
+* [#398](../../jackson-dataformats-text/pull/398): TOML: check nesting depth (CVE-2023-3894)
 * [#411](../../jackson-dataformats-text/issues/411): Fuzzer-found issue #57237 (buffer boundary condition)
 
 #### [XML](../../jackson-dataformat-xml)
