@@ -22,15 +22,15 @@ No release yet.
 
 ## Changes, compatibility
 
-#### Android
+### Android
 
 Same as [Jackson 3.0](Jackson-Release-3.0), SDK 34
 
-#### JDK
+### JDK
 
 Same as [Jackson 3.0](Jackson-Release-3.0): JDK 17
 
-#### Kotlin
+### Kotlin
 
 Same as [Jackson 3.0](Jackson-Release-3.0)?
 
@@ -113,6 +113,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 #### Mr Bean
 
 * [#317](../../jackson-modules-base/issues/317): Update byte-buddy to latest (1.17.8) from 1.15.1
+* [#320](../../jackson-modules-base/issues/320): Remove shading from 3.1 MrBean
 
 ### Changes, other
 
