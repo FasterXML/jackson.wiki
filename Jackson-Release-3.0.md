@@ -352,6 +352,8 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 ### YAML
 
 * [#106](../../jackson-dataformats-text/issues/106): Upgrade to `snakeyaml-engine` (from classic `snakeyaml`)
+* [#215](../../jackson-dataformats-text/issues/215): `.without(YAMLGenerator.Feature.WRITE_DOC_START_MARKER)`
+  seems to be ignored
 * [#512](../../jackson-dataformats-text/issues/512): JSTEP-8: rename `YAMLParser.Feature` as `YAMLReadFeature`, `YAMLGenerator.Feature` as `YAMLWriteFeature`
 
 ## Changes, data types
