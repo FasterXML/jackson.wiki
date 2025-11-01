@@ -62,10 +62,12 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 #### Avro
 
 * [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
+* [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
 
 #### CBOR
 
 * [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
+* [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
 
 #### CSV
 
@@ -75,15 +77,18 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 
 * [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
 * [#623](../../jackson-dataformats-binary/pull/623): Upgrade `ion-java` dep to 1.11.11 (from 1.11.10)
+* [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
 * [#629](../../jackson-dataformats-binary/issues/629): Unnecessary `IOException` in `IonObjectMapper` method signatures
 
 #### Protobuf
 
 * [#598](../../jackson-dataformats-binary/issues/598): Protobuf parser state handling wrong for implicit close (END_OBJECT)
+* [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
 
 #### Smile
 
 * [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
+* [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
 
 #### TOML
 
