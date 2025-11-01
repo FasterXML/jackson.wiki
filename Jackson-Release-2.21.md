@@ -80,13 +80,27 @@ None
 
 ### Changes, data formats
 
+#### Avro
+
+* [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
+
 #### CBOR
 
 * [#599](../../jackson-dataformats-binary/issues/599): Unable to deserialize stringref-enabled CBOR with ignored properties
+* [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
 
 #### Ion
 
 * [#623](../../jackson-dataformats-binary/pull/623): (ion) Upgrade `ion-java` dep to 1.11.11 (from 1.11.10)
+* [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
+
+#### Protobuf
+
+* [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
+
+#### Smile
+
+* [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
 
 #### [XML](../../jackson-dataformat-xml)
 
