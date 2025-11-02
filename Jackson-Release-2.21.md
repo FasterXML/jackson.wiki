@@ -67,7 +67,8 @@ None
 
 #### [Streaming](../../jackson-core)
 
-* [#1180](../../jackson-core/pull/1180): `JsonLocation` off for unrecognized tokens
+* [#363](../../jackson-core/issues/363): UTF-8 decoding should fail on Surrogate characters (0xD800 - 0xDFFF)
+* [#1180](../../jackson-core/issues/1180): `JsonLocation` off for unrecognized tokens
 * [#1470](../../jackson-core/pull/1470): Add method `copyCurrentStructureExact()` to `JsonGenerator`
 * [#1477](../../jackson-core/pull/1477): Add `JsonGenerator.has(StreamWriteCapability)` convenience method
 
