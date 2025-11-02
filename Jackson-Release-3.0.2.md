@@ -6,6 +6,7 @@ Following fixes will be included in this patch release.
 
 ### [Streaming](../../jackson-core)
 
+* [#363](../../jackson-core/issues/363): UTF-8 decoding should fail on Surrogate characters (0xD800 - 0xDFFF)
 * [#1491](../../jackson-core/issues/1491): Mismatched property name for byte-backed `JsonParser.nextNameMatch(PropertyNameMatcher)`
 
 ### [Databind](../../jackson-databind)
