@@ -10,6 +10,7 @@ Following fixes will be included in this patch release.
 * [#708](../../jackson-core/issues/708): `FilteringParserDelegate` cannot deserialize empty list
 * [#1180](../../jackson-core/issues/1180): `JsonLocation` off for unrecognized tokens
 * [#1491](../../jackson-core/issues/1491): Mismatched property name for byte-backed `JsonParser.nextNameMatch(PropertyNameMatcher)`
+* [#1500](../../jackson-core/pull/1500): Add checks for surrogate pairing for UTF-8 generation
 
 ### [Databind](../../jackson-databind)
 
