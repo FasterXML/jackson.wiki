@@ -20,6 +20,8 @@ Following fixes will be included in this patch release.
 ### [Databind](../../jackson-databind)
 
 * [#5203](../../jackson-databind/issues/5203): Fix `null` handling of `EnumSetDeserializer`
+* [#5373](../../jackson-databind/issues/5372): Wrong setter is used when deserializing from `InputStream` (or `byte[]`)
+    * NOTE: actual fix via [jackson-core#1491]
 
 ## Changes, data formats
 
