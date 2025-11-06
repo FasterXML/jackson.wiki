@@ -19,6 +19,8 @@ Following fixes will be included in this patch release.
 
 ### [Databind](../../jackson-databind)
 
+* [#5203](../../jackson-databind/issues/5203): Fix `null` handling of `EnumSetDeserializer`
+
 ## Changes, data formats
 
 ### [XML](../../jackson-dataformat-xml)
