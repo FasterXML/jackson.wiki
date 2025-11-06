@@ -4,6 +4,10 @@ Following fixes will be included in this patch release.
 
 ## Changes, core
 
+### [BOM](../../jackson-bom)
+
+* [#114](../../jackson-bom/issues/114): Add `jackson-datatype-hibernate` 3.x versions
+
 ### [Streaming](../../jackson-core)
 
 * [#363](../../jackson-core/issues/363): UTF-8 decoding should fail on Surrogate characters (0xD800 - 0xDFFF)
@@ -20,6 +24,12 @@ Following fixes will be included in this patch release.
 ### [XML](../../jackson-dataformat-xml)
 
 * [#114](../../jackson-dataformat-xml/issues/114): `XmlMapper` does not support `StreamReadFeature.STRICT_DUPLICATE_DETECTION`
+
+## Changes, data types
+
+### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#191](../../jackson-datatype-hibernate/pull/190): Add 3.x versions
 
 ## Changes, other Modules
 
