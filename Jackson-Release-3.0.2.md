@@ -33,7 +33,8 @@ Following fixes will be included in this patch release.
 
 ### [Hibernate](../../jackson-datatype-hibernate)
 
-* [#191](../../jackson-datatype-hibernate/pull/190): Add 3.x versions
+* [#190](../../jackson-datatype-hibernate/pull/190): Add 3.x versions
+* [#196](../../jackson-datatype-hibernate/pull/196): Fix names of `META-INF/services` module files
 
 ## Changes, other Modules
 
