@@ -87,6 +87,7 @@ None
 #### Avro
 
 * [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
+* Upgrade `avro` lib dep to 1.11.5 (from 1.11.4)
 
 #### CBOR
 
