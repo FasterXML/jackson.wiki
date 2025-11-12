@@ -94,7 +94,7 @@ None
 * [#599](../../jackson-dataformats-binary/issues/599): Unable to deserialize stringref-enabled CBOR with ignored properties
 * [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
 
-#### [CSV]
+#### CSV
 
 * [#10](../../jackson-dataformats-text/issues/10): Missing `null` writes when writing `Object[]` values
 
@@ -115,7 +115,7 @@ None
 
 * [#114](../../jackson-dataformat-xml/issues/114): `XmlMapper` does not support `StreamReadFeature.STRICT_DUPLICATE_DETECTION`
 
-#### [YAML]
+#### YAML
 
 * [#154](../../jackson-dataformats-text/issues/154): YAML file with no content throws `MismatchedInputException` when binding to Object type (POJO etc)
 
