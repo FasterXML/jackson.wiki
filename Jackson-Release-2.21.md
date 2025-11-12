@@ -64,6 +64,7 @@ None
 
 * [#314](../../jackson-annotations/pull/314): Add `JsonInclude.Value` convenience constants
 * [#316](../../jackson-annotations/issues/316): Make `JsonFormat.Features` java.io.Serializable
+* [#320](../../jackson-annotations/issues/320): Add `radix` property to `@JsonFormat` annotation
 
 #### [Streaming](../../jackson-core)
 
