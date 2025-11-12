@@ -14,6 +14,8 @@ None
 
 ## Changes, data formats
 
-None
+### [CSV]
+
+* [#10](../../jackson-dataformats-text/issues/10): Missing `null` writes when writing `Object[]` values
 
 ## Changes, data types
