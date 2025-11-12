@@ -115,6 +115,10 @@ None
 
 * [#114](../../jackson-dataformat-xml/issues/114): `XmlMapper` does not support `StreamReadFeature.STRICT_DUPLICATE_DETECTION`
 
+#### [YAML]
+
+* [#154](../../jackson-dataformats-text/issues/154): YAML file with no content throws `MismatchedInputException` when binding to Object type (POJO etc)
+
 ### Changes, data types
 
 #### Eclipse Collections
