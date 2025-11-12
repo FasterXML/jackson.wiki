@@ -94,6 +94,10 @@ None
 * [#599](../../jackson-dataformats-binary/issues/599): Unable to deserialize stringref-enabled CBOR with ignored properties
 * [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
 
+#### [CSV]
+
+* [#10](../../jackson-dataformats-text/issues/10): Missing `null` writes when writing `Object[]` values
+
 #### Ion
 
 * [#623](../../jackson-dataformats-binary/pull/623): (ion) Upgrade `ion-java` dep to 1.11.11 (from 1.11.10)
