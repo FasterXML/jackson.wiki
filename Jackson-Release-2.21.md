@@ -77,6 +77,7 @@ None
 
 #### [Databind](../../jackson-databind)
 
+* [#1381](../../jackson-databind/issues/1381): Add a way to specify "inject-only" with `@JacksonInject`
 * [#1547](../../jackson-databind/issues/1547): Un-deprecate `SerializationFeature.WRITE_EMPTY_JSON_ARRAYS`
 * [#5045](../../jackson-databind/issues/5045): If there is a no-parameter constructor marked as `JsonCreator` and a constructor reported as `DefaultCreator`, latter is incorrectly used
 * [#5203](../../jackson-databind/issues/5203): Fix `null` handling of `EnumSetDeserializer`
