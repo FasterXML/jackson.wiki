@@ -71,6 +71,7 @@ None
 * [#363](../../jackson-core/issues/363): UTF-8 decoding should fail on Surrogate characters (0xD800 - 0xDFFF)
 * [#708](../../jackson-core/issues/708): `FilteringParserDelegate` cannot deserialize empty list
 * [#1180](../../jackson-core/issues/1180): `JsonLocation` off for unrecognized tokens
+* [#1418](../../jackson-core/issues/1418): `TokenFilter#includeEmptyArray()` causes an error in some cases where an object element is filtered
 * [#1470](../../jackson-core/pull/1470): Add method `copyCurrentStructureExact()` to `JsonGenerator`
 * [#1477](../../jackson-core/pull/1477): Add `JsonGenerator.has(StreamWriteCapability)` convenience method
 * [#1500](../../jackson-core/pull/1500): Add checks for surrogate pairing for UTF-8 generation
