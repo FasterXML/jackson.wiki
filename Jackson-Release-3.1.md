@@ -20,6 +20,10 @@ No release yet.
 
 -
 
+## Changes, packaging
+
+* With [databind#5361](../../jackson-databind/issues/5361): CycloneDX SBOM publishing works again
+
 ## Changes, compatibility
 
 ### Android
@@ -59,6 +63,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 #### [Databind](../../jackson-databind)
 
 * [#5350](../../jackson-databind/issues/5350): Add `DeserializationFeature.USE_NULL_FOR_MISSING_REFERENCE_VALUES` for selecting `null` vs "empty/absent" value when deserializing missing `Optional` value
+* [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing (worked in 3.0.0-rc4 but not in rc5 or later)
 
 ### Changes, data formats
 
