@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 ### [Streaming](../../jackson-core)
 
-None
+* [#1418](../../jackson-core/issues/1418): `TokenFilter#includeEmptyArray()` causes an error in some cases where an object element is filtered
 
 ### [Databind](../../jackson-databind)
 
