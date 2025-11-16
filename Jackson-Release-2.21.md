@@ -22,6 +22,10 @@ No release yet.
 
 -
 
+## Changes, packaging
+
+* With [databind#5361](../../jackson-databind/issues/5361): CycloneDX SBOM publishing works
+
 ## Changes, compatibility
 
 #### Android
@@ -84,6 +88,7 @@ None
 * [#5203](../../jackson-databind/issues/5203): Fix `null` handling of `EnumSetDeserializer`
 * [#5293](../../jackson-databind/issues/5293): Fix minor typo in `PropertyBindingException.getMessageSuffix()`
 * [#5313](../../jackson-databind/issues/5313): Expose `getConverter()` in `StdDelegatingSerializer` for improved customizability
+* [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing
 
 ### Changes, data formats
 
