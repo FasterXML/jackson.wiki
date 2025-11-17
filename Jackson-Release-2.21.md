@@ -140,6 +140,7 @@ None
 #### [Java 8 date/time](../../jackson-modules-java8/datetime)
 
 * [#359](../../jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly: `-1.000000001` deserializes to `1969-12-31T23:59:59.000000001Z` instead of `1969-12-31T23:59:58.999999999Z`
+* [#376](../../jackson-modules-java8/issues/376): Allow specifying custom `DateTimeFormatter` for `OffsetDateTime` ser/deser (new constructors?)
 
 ### Changes, other
 
