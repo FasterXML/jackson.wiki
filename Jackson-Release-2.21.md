@@ -137,6 +137,10 @@ None
 
 * [#195](../../jackson-datatypes-collections/issues/195): Add support for `RangeMap` class
 
+#### [Java 8 date/time](../../jackson-modules-java8/datetime)
+
+* [#359](../../jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly: `-1.000000001` deserializes to `1969-12-31T23:59:59.000000001Z` instead of `1969-12-31T23:59:58.999999999Z`
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
