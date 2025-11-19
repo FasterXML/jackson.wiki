@@ -10,7 +10,7 @@ Following fixes will be included in this patch release.
 
 ### [Databind](../../jackson-databind)
 
-None
+* [#5393](../../jackson-databind/issues/5393): `@JsonAnyGetter` property gets included in generated schema
 
 ## Changes, data formats
 
