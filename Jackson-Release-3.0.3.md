@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 ### [Databind](../../jackson-databind)
 
 * [#5393](../../jackson-databind/issues/5393): `@JsonAnyGetter` property gets included in generated schema
+* [#5398](../../jackson-databind/issues/5398): `@JsonProperty.value` + `@JsonIgnore` on setter does not work anymore since 2.18.4
 * [#5401](../../jackson-databind/issues/5401): Regression with `@JsonCreator` that returns `null` for empty strings
 * [#5407](../../jackson-databind/issues/5407): Jackson 3 `JsonNode#required(java.lang.String)` throws `JsonNodeException` different from JavaDoc
 
