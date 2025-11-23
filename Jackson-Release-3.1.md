@@ -64,6 +64,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 
 * [#5350](../../jackson-databind/issues/5350): Add `DeserializationFeature.USE_NULL_FOR_MISSING_REFERENCE_VALUES` for selecting `null` vs "empty/absent" value when deserializing missing `Optional` value
 * [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing (worked in 3.0.0-rc4 but not in rc5 or later)
+* [#5413](../../jackson-databind/issues/5413): Add/support forward reference resolution for array values
 * [date-time#359](https://github.com/FasterXML/jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly
     * NOTE: ported over to embedded Java 8 Date/Time functionality
 
