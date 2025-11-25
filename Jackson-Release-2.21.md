@@ -90,6 +90,7 @@ None
 * [#5313](../../jackson-databind/issues/5313): Expose `getConverter()` in `StdDelegatingSerializer` for improved customizability
 * [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing
 * [#5398](../../jackson-databind/issues/5398): `@JsonProperty.value` + `@JsonIgnore` on setter does not work anymore since 2.18.4
+* [#5413](../../jackson-databind/issues/5413): Add/support forward reference resolution for array values
 
 ### Changes, data formats
 
