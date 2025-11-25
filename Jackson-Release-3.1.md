@@ -49,6 +49,14 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 
 -----
 
+## Major focus area(s)
+
+### Most wanted Features implemented
+
+* [databind#1196](../../jackson-databind/issues/1196): Add support for collecting multiple deserialization failures during processing, not just the first one.
+
+-----
+
 ## Full Change list
 
 ### Changes, core
@@ -62,6 +70,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 
 #### [Databind](../../jackson-databind)
 
+* [#1196](../../jackson-databind/issues/1196): Add support for collecting multiple deserialization failures during processing, not just first one
 * [#5350](../../jackson-databind/issues/5350): Add `DeserializationFeature.USE_NULL_FOR_MISSING_REFERENCE_VALUES` for selecting `null` vs "empty/absent" value when deserializing missing `Optional` value
 * [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing (worked in 3.0.0-rc4 but not in rc5 or later)
 * [#5413](../../jackson-databind/issues/5413): Add/support forward reference resolution for array values
