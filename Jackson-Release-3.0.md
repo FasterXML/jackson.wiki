@@ -69,7 +69,7 @@ External:
 
 Java 17 is now required for all 3.x components.
 
-NOTE: `jackson-annotations` not affected as Jackson 3.x uses 2.x variant (2.20) of `jackson-annotations`.
+NOTE: `jackson-annotations` not affected as Jackson 3.0 uses 2.x variant (2.20) of `jackson-annotations`.
 
 ### Android
 
