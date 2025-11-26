@@ -297,6 +297,8 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#2411](../../jackson-databind/issues/2411): Allow `valueToTree()` via `SerializationContext`, add to `ObjectWriter`
 * [#2539](../../jackson-databind/issues/2539): Add `Deserializers.hasDeserializerFor()` (and something for `DeserializerFactory`) to allow detection of explicitly supported types
 * [#2828](../../jackson-databind/issues/2828): Add `DatabindException` as intermediate subtype of `JsonMappingException`
+* [#3281](../../jackson-databind/issues/3281): Auto-detect Java 17 sealed classes without manually specifying
+  them in `@JsonSubTypes`
 * [#3522](../../jackson-databind/issues/3522): Support serializing `ByteArrayOutputStream` as "simple" Binary value
 * [#3536](../../jackson-databind/issues/3536): Create new exception type `JsonNodeException` for use by `JsonNode`-related problems
 * [#5004](../../jackson-databind/pull/5004): Add `JsonMapper.builderWithJackson2Defaults()`
