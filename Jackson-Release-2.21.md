@@ -89,6 +89,7 @@ None
 * [#5293](../../jackson-databind/issues/5293): Fix minor typo in `PropertyBindingException.getMessageSuffix()`
 * [#5313](../../jackson-databind/issues/5313): Expose `getConverter()` in `StdDelegatingSerializer` for improved customizability
 * [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing
+* [#5368](../../jackson-databind/issues/5368): Optimize performance of `ObjectMapper.convertValue()` when `TokenBuffer` passed as `fromValue` 
 * [#5398](../../jackson-databind/issues/5398): `@JsonProperty.value` + `@JsonIgnore` on setter does not work anymore since 2.18.4
 * [#5413](../../jackson-databind/issues/5413): Add/support forward reference resolution for array values
 
