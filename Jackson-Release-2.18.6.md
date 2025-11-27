@@ -6,4 +6,4 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-None
+* [#1512](../../jackson-core/issues/1512): Number-parsing fix for `UTF8DataInputJsonParser`
