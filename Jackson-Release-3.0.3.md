@@ -17,6 +17,7 @@ Following fixes will be included in this patch release.
 * [#5407](../../jackson-databind/issues/5407): Jackson 3 `JsonNode#required(java.lang.String)` throws `JsonNodeException` different from JavaDoc
 * [#5414](../../jackson-databind/issues/5414): `NullPointerException` in `AnnotatedMember.annotations()` when no annotations are present
 * [#5416](../../jackson-databind/issues/5416): Annotations on an interface that's part of a JDK proxy are not honored with Jackson 3
+* [#5432](../../jackson-databind/issues/5432): Jackson 3 ignores `@JsonProperty` when Enum value is used as Map key
 
 ## Changes, data formats
 
