@@ -73,6 +73,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 
 * [#1196](../../jackson-databind/issues/1196): Add support for collecting multiple deserialization failures during processing, not just first one
 * [#1981](../../jackson-databind/issues/1981): Add method `remove(JsonPointer)` in `ContainerNode`
+* [#4629](../../jackson-databind/issues/4629): `@JsonIncludeProperties` and `@JsonIgnoreProperties` ignored when deserializing Records
 * [#5350](../../jackson-databind/issues/5350): Add `DeserializationFeature.USE_NULL_FOR_MISSING_REFERENCE_VALUES` for selecting `null` vs "empty/absent" value when deserializing missing `Optional` value
 * [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing (worked in 3.0.0-rc4 but not in rc5 or later)
 * [#5413](../../jackson-databind/issues/5413): Add/support forward reference resolution for array values
