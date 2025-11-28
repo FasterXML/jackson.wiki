@@ -92,6 +92,7 @@ None
 * [#5368](../../jackson-databind/issues/5368): Optimize performance of `ObjectMapper.convertValue()` when `TokenBuffer` passed as `fromValue` 
 * [#5398](../../jackson-databind/issues/5398): `@JsonProperty.value` + `@JsonIgnore` on setter does not work anymore since 2.18.4
 * [#5413](../../jackson-databind/issues/5413): Add/support forward reference resolution for array values
+* [#5429](../../jackson-databind/issues/5429): Formatting and Parsing of Large ISO-8601 Dates is inconsistent
 
 ### Changes, data formats
 
