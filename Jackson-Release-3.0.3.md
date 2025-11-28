@@ -29,11 +29,16 @@ Following fixes will be included in this patch release.
 
 * [#154](../../jackson-dataformats-text/issues/154): YAML file with no content throws `MismatchedInputException` when binding to Object type (POJO etc)
 
-## Changes, data formats
+## Changes, data types
 
 ### Collections (Eclipse-collections, Guava, ...)
 
 * [#205](../../jackson-datatypes-collections/issues/205): Restore SPI metadata for non-module apps
+
+### Misc (org.json, joda-money, ...)
+
+* [#78](../../jackson-datatypes-misc/issues/78): Restore SPI metadata for non-module apps
+
 
 ## Changes, other modules
 
