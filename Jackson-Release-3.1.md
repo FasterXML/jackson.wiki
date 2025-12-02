@@ -80,6 +80,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 * [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing (worked in 3.0.0-rc4 but not in rc5 or later)
 * [#5413](../../jackson-databind/issues/5413): Add/support forward reference resolution for array values
 * [#5442](../../jackson-databind/issues/5442): Make `JsonMapper/ObjectMapper` fully proxyable by CGLIB
+* [#5456](../../jackson-databind/pull/5456): Additional configuration (`JsonNodeFeature.STRIP_TRAILING_BIGDECIMAL_ZEROES`: true) to `MapperBuilder#configureForJackson2` to closer match Jackson 2 behavior
 * [date-time#359](https://github.com/FasterXML/jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly
     * NOTE: ported over to embedded Java 8 Date/Time functionality
 
