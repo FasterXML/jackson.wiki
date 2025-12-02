@@ -68,6 +68,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 
 * [#784](../../jackson-core/issues/784): Optional leading plus sign not included in textual value of any integral nor all floating-point numbers
 * [#1506](../../jackson-core/issues/1506): Non-blocking parser parses numbers eagerly; does not report error with missing space
+* [#1514](../../jackson-core/pull/1514): Additional configuration to closer match Jackson 2 behavior
 
 #### [Databind](../../jackson-databind)
 
