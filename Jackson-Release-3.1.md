@@ -77,6 +77,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 * [#3964](../../jackson-databind/issues/3964): Deserialization issue: MismatchedInputException, Bean not yet resolved
 * [#4629](../../jackson-databind/issues/4629): `@JsonIncludeProperties` and `@JsonIgnoreProperties` ignored when deserializing Records
 * [#4690](../../jackson-databind/issues/4690): InvalidDefinitionException "No fallback setter/field defined for creator property" when deserializing JSON with dup property to single-property Record
+* [#5115](../../jackson-databind/issues/5115): `@JsonUnwrapped` Record deserialization can't handle name collision
 * [#5184](../../jackson-databind/issues/5184): `@JsonIgnore` on record method applied to record matching field at deserialization
 * [#5350](../../jackson-databind/issues/5350): Add `DeserializationFeature.USE_NULL_FOR_MISSING_REFERENCE_VALUES` for selecting `null` vs "empty/absent" value when deserializing missing `Optional` value
 * [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing (worked in 3.0.0-rc4 but not in rc5 or later)
