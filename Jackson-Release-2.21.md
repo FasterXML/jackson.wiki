@@ -71,6 +71,7 @@ None
 * [#316](../../jackson-annotations/issues/316): Make `JsonFormat.Features` java.io.Serializable
 * [#320](../../jackson-annotations/issues/320): Add `radix` property to `@JsonFormat` annotation
 * [#324](../../jackson-annotations/issues/324): Add `@JsonSerializeAs`
+* [#326](../../jackson-annotations/issues/326): Add `JsonTypeInfo.As.NOTHING` value
 
 #### [Streaming](../../jackson-core)
 
