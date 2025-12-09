@@ -86,6 +86,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 * [#5442](../../jackson-databind/issues/5442): Make `JsonMapper/ObjectMapper` fully proxyable by CGLIB
 * [#5456](../../jackson-databind/pull/5456): Additional configuration (`JsonNodeFeature.STRIP_TRAILING_BIGDECIMAL_ZEROES`: true) to `MapperBuilder#configureForJackson2` to closer match Jackson 2 behavior
 * [#5475](../../jackson-databind/issues/5475): Support `@JsonDeserializeAs` annotation
+* [#5476](../../jackson-databind/issues/5476): Support `@JsonSerializeAs` annotation
 * [date-time#359](https://github.com/FasterXML/jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly
     * NOTE: ported over to embedded Java 8 Date/Time functionality
 
