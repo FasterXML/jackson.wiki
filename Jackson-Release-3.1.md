@@ -83,6 +83,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 * [#5184](../../jackson-databind/issues/5184): `@JsonIgnore` on record method applied to record matching field at deserialization
 * [#5350](../../jackson-databind/issues/5350): Add `DeserializationFeature.USE_NULL_FOR_MISSING_REFERENCE_VALUES` for selecting `null` vs "empty/absent" value when deserializing missing `Optional` value
 * [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing (worked in 3.0.0-rc4 but not in rc5 or later)
+* [#5405](../../jackson-databind/issues/5405): `@JsonFormat(shape = Shape.POJO)` does not work for `java.util.Map` serialization via property annotation
 * [#5413](../../jackson-databind/issues/5413): Add/support forward reference resolution for array values
 * [#5442](../../jackson-databind/issues/5442): Make `JsonMapper/ObjectMapper` fully proxyable by CGLIB
 * [#5456](../../jackson-databind/pull/5456): Additional configuration (`JsonNodeFeature.STRIP_TRAILING_BIGDECIMAL_ZEROES`: true) to `MapperBuilder#configureForJackson2` to closer match Jackson 2 behavior
