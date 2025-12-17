@@ -53,7 +53,8 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 
 ### Most wanted Features implemented
 
-* [databind#1196](../../jackson-databind/issues/1196): Add support for collecting multiple deserialization failures during processing, not just the first one.
+* [databind#1196](../../jackson-databind/issues/1196): Add support for collecting multiple deserialization failures during processing, not just the first one
+* [databind#1516](../../jackson-databind/issues/1516): Problem with multi-argument Creator with `@JsonBackReference` property
 * [databind#1981](../../jackson-databind/issues/1981): Add method `remove(JsonPointer)` in `ContainerNode`
 
 -----
