@@ -11,3 +11,9 @@ None so far
 ### [Databind](../../jackson-databind)
 
 * [#5481](../../jackson-databind/issues/5481): `JsonMapper.Builder.modules(...)` ignores changes after `build()` due to internal saveState
+
+## Changes, data formats
+
+### [XML](../../jackson-dataformat-xml)
+
+* [#793](../../jackson-dataformat-xml/issues/793): `XmlSerializationContext`: NPE _writeCapabilities not set for `SerializationContext`
