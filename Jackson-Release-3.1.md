@@ -108,6 +108,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 
 #### CSV
 
+* [#479](../../jackson-dataformats-text/issues/479): `STRICT_CHECK_FOR_QUOTING` does not quote value that contains newline character
 * [#581](../../jackson-dataformats-text/issues/581): Add `isEnabled()` methods for format-specific features to mappers
 
 #### Ion
