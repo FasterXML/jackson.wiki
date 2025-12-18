@@ -114,6 +114,7 @@ None
 #### CSV
 
 * [#10](../../jackson-dataformats-text/issues/10): Missing `null` writes when writing `Object[]` values
+* [#479](../../jackson-dataformats-text/issues/479): `STRICT_CHECK_FOR_QUOTING` does not quote value that contains newline character
 
 #### Ion
 
