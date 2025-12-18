@@ -78,6 +78,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 * [#1516](../../jackson-databind/issues/1516): Problem with multi-argument Creator with `@JsonBackReference` property
 * [#1654](../../jackson-databind/issues/1654): `@JsonTypeInfo(use = JsonTypeInfo.Id.NONE)` override on property is ignored
 * [#1981](../../jackson-databind/issues/1981): Add method `remove(JsonPointer)` in `ContainerNode`
+* [#2686](../../jackson-databind/issues/2686): `@JsonBackReference` does not work with a builder
 * [#3964](../../jackson-databind/issues/3964): Deserialization issue: MismatchedInputException, Bean not yet resolved
 * [#4629](../../jackson-databind/issues/4629): `@JsonIncludeProperties` and `@JsonIgnoreProperties` ignored when deserializing Records
 * [#4690](../../jackson-databind/issues/4690): InvalidDefinitionException "No fallback setter/field defined for creator property" when deserializing JSON with dup property to single-property Record
