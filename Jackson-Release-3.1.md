@@ -140,6 +140,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 * [#568](../../jackson-dataformats-text/issues/568): YAML - ScannerException on block scalar "\n"
 * [#581](../../jackson-dataformats-text/issues/581): Add `isEnabled()` methods for format-specific features to mappers
 * [#590](../../jackson-dataformats-text/issues/590): Upgrade to the latest version of SnakeYAML Engine (3.0.1)
+* [#596](../../jackson-dataformats-text/pull/596): Port `YAMLAnchorReplayingFactory` from 2.x and improve it to handle nested anchors
 
 ### Changes, data types
 
