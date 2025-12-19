@@ -14,6 +14,10 @@ None so far
 
 ## Changes, data formats
 
+### CBOR
+
+* [#640](../../jackson-dataformats-binary/issues/640): CBOR throws ArrayIndexOutOfBoundsException with long ASCII text
+
 ### [XML](../../jackson-dataformat-xml)
 
 * [#793](../../jackson-dataformat-xml/issues/793): `XmlSerializationContext`: NPE _writeCapabilities not set for `SerializationContext`
