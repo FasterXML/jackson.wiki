@@ -74,6 +74,8 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 
 #### [Databind](../../jackson-databind)
 
+* [#221](../../jackson-databind/issues/221): Support alternate radixes when writing numeric values as strings
+* [#650](../../jackson-databind/issues/650): `@JsonUnwrapped` prevents checks for `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES`
 * [#1196](../../jackson-databind/issues/1196): Add support for collecting multiple deserialization failures during processing, not just first one
 * [#1516](../../jackson-databind/issues/1516): Problem with multi-argument Creator with `@JsonBackReference` property
 * [#1654](../../jackson-databind/issues/1654): `@JsonTypeInfo(use = JsonTypeInfo.Id.NONE)` override on property is ignored
