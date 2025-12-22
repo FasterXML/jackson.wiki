@@ -65,6 +65,8 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 
 #### [Annotations](../../jackson-annotations)
 
+No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Release-2.21).
+
 #### [Streaming](../../jackson-core)
 
 * [#784](../../jackson-core/issues/784): Optional leading plus sign not included in textual value of any integral nor all floating-point numbers
