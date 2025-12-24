@@ -98,6 +98,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#5475](../../jackson-databind/issues/5475): Support `@JsonDeserializeAs` annotation
 * [#5476](../../jackson-databind/issues/5476): Support `@JsonSerializeAs` annotation
 * [#5519](../../jackson-databind/issues/5519): Add 2 new `JavaTimeFeature`s: (`TRUNCATE_TO_MSECS_ON_WRITE`, `TRUNCATE_TO_MSECS_ON_READ`) for truncating `java.time` values before serialization, after deserialization
+* [#5528](../../jackson-databind/issues/5528): `TreeBuildingGenerator#writeNumber(String)` writes Number as String
 * [date-time#359](https://github.com/FasterXML/jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly
     * NOTE: ported over to embedded Java 8 Date/Time functionality
 
