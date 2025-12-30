@@ -56,7 +56,7 @@ None
 
 ### Most wanted Features implemented
 
--
+* [#1381](../../jackson-databind/issues/1381): Add a way to specify "inject-only" with `@JacksonInject`
 
 -----
 
