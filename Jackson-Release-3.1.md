@@ -54,6 +54,7 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 ### Most wanted Features implemented
 
 * [databind#1196](../../jackson-databind/issues/1196): Add support for collecting multiple deserialization failures during processing, not just the first one
+* [#1497](../../jackson-databind/issues/1497): Allow skipping `@JsonUnwrapped` values if no properties matched, `DeserializationFeature.USE_NULL_FOR_EMPTY_UNWRAPPED` enabled
 * [databind#1516](../../jackson-databind/issues/1516): Problem with multi-argument Creator with `@JsonBackReference` property
 * [databind#1981](../../jackson-databind/issues/1981): Add method `remove(JsonPointer)` in `ContainerNode`
 
@@ -79,6 +80,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#221](../../jackson-databind/issues/221): Support alternate radixes when writing numeric values as strings
 * [#650](../../jackson-databind/issues/650): `@JsonUnwrapped` prevents checks for `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES`
 * [#1196](../../jackson-databind/issues/1196): Add support for collecting multiple deserialization failures during processing, not just first one
+* [#1497](../../jackson-databind/issues/1497): Allow skipping `@JsonUnwrapped` values if no properties matched, `DeserializationFeature.USE_NULL_FOR_EMPTY_UNWRAPPED` enabled
 * [#1516](../../jackson-databind/issues/1516): Problem with multi-argument Creator with `@JsonBackReference` property
 * [#1654](../../jackson-databind/issues/1654): `@JsonTypeInfo(use = JsonTypeInfo.Id.NONE)` override on property is ignored
 * [#1981](../../jackson-databind/issues/1981): Add method `remove(JsonPointer)` in `ContainerNode`
