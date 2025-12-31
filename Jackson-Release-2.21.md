@@ -1,4 +1,4 @@
-[Jackson Version](Jackson-Releases) 2.21 is being developed, as of September 2025.
+[Jackson Version](Jackson-Releases) 2.21 is being developed, as of December 2025.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will eventually be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
@@ -151,6 +151,7 @@ None
 
 * [#359](../../jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly: `-1.000000001` deserializes to `1969-12-31T23:59:59.000000001Z` instead of `1969-12-31T23:59:58.999999999Z`
 * [#376](../../jackson-modules-java8/issues/376): Allow specifying custom `DateTimeFormatter` for `OffsetDateTime` ser/deser (new constructors?)
+* [#381](../../jackson-modules-java8/pull/381): Fix a potential problem in `JavaTimeModule._findFactory()`
 
 ### Changes, other
 
