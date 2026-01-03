@@ -9,6 +9,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#5393](../../jackson-databind/issues/5393): `@JsonAnyGetter` property gets included in generated schema since 2.19.0`
+* [#5537](../../jackson-databind/pull/5537): Add missing `@JsonIdentityInfo` handling for implicit `Collection`s with `DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY`
 
 ### Changes, data formats
 
