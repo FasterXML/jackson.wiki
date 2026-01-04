@@ -98,6 +98,7 @@ None
 * [#5429](../../jackson-databind/issues/5429): Formatting and Parsing of Large ISO-8601 Dates is inconsistent
 * [#5475](../../jackson-databind/issues/5475): Support `@JsonDeserializeAs` annotation
 * [#5476](../../jackson-databind/issues/5476): Support `@JsonSerializeAs` annotation
+* [#5541](../../jackson-databind/pull/5541): Add missing `@JsonIdentityInfo` handling for implicit arrays with `DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY`
 
 ### Changes, data formats
 
