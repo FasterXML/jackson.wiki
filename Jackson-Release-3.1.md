@@ -93,7 +93,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#5184](../../jackson-databind/issues/5184): `@JsonIgnore` on record method applied to record matching field at deserialization
 * [#5350](../../jackson-databind/issues/5350): Add `DeserializationFeature.USE_NULL_FOR_MISSING_REFERENCE_VALUES` for selecting `null` vs "empty/absent" value when deserializing missing `Optional` value
 * [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing (worked in 3.0.0-rc4 but not in rc5 or later)
-* [#5369](../../jackson-databind/issues/5369): Support `@JsonInclude` for `Collection`s (with `SerializationFeature.APPLY_JSON_INCLUDE_FOR_COLLECTIONS`)
+* [#5369](../../jackson-databind/issues/5369): Support `@JsonInclude` for `Collection`s (with `SerializationFeature.APPLY_JSON_INCLUDE_FOR_CONTAINERS`)
 * [#5405](../../jackson-databind/issues/5405): `@JsonFormat(shape = Shape.POJO)` does not work for `java.util.Map` serialization via property annotation
 * [#5413](../../jackson-databind/issues/5413): Add/support forward reference resolution for array values
 * [#5442](../../jackson-databind/issues/5442): Make `JsonMapper/ObjectMapper` fully proxyable by CGLIB
