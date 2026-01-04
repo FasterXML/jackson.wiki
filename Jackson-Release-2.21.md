@@ -99,6 +99,7 @@ None
 * [#5475](../../jackson-databind/issues/5475): Support `@JsonDeserializeAs` annotation
 * [#5476](../../jackson-databind/issues/5476): Support `@JsonSerializeAs` annotation
 * [#5541](../../jackson-databind/pull/5541): Add missing `@JsonIdentityInfo` handling for implicit arrays with `DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY`
+* [#5542](../../jackson-databind/issues/5542): `ObjectReader.readValue()` does not fail when `DeserializationFeature.FAIL_ON_UNRESOLVED_OBJECT_IDS` enabled
 
 ### Changes, data formats
 
