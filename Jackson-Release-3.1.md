@@ -179,6 +179,16 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#317](../../jackson-modules-base/issues/317): Update byte-buddy to latest (1.17.8) from 1.15.1
 * [#320](../../jackson-modules-base/issues/320): Remove `byte-buddy` shading from 3.1 MrBean
 
+## Changes, Providers
+
+### [JAX-RS Providers](../../jackson-jaxrs-providers)
+
+* [#226](../../jackson-jaxrs-providers/issues/226): Add constructor accepting `JsonMapperConfigurator` to `Jackson(Jaxb)JsonProvider`
+
+### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
+
+
+
 ### Changes, other
 
 N/A
