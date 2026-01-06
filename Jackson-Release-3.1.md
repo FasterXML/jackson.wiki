@@ -187,7 +187,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 
 ### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
-
+* [#63](../../jackson-jakarta-rs-providers/pull/63): Add constructors accepting `[Format]MapperConfigurator` to providers
 
 ### Changes, other
 
