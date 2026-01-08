@@ -83,6 +83,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#1419](../../jackson-databind/issues/1419): `JsonFormat.Shape.POJO`  does not work for `Map.Entry` via property annotation
 * [#1497](../../jackson-databind/issues/1497): Allow skipping `@JsonUnwrapped` values if no properties matched, `DeserializationFeature.USE_NULL_FOR_EMPTY_UNWRAPPED` enabled
 * [#1516](../../jackson-databind/issues/1516): Problem with multi-argument Creator with `@JsonBackReference` property
+* [#1649](../../jackson-databind/issues/1649): `@JsonInclude(content=)` not working for `Map`-valued properties via POJO class annotation
 * [#1654](../../jackson-databind/issues/1654): `@JsonTypeInfo(use = JsonTypeInfo.Id.NONE)` override on property is ignored
 * [#1981](../../jackson-databind/issues/1981): Add method `remove(JsonPointer)` in `ContainerNode`
 * [#2438](../../jackson-databind/issues/2438): Prevent use of setter/field in case Creator property already exists, duplicate value seen
