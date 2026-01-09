@@ -91,6 +91,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#3964](../../jackson-databind/issues/3964): Deserialization issue: MismatchedInputException, Bean not yet resolved
 * [#4629](../../jackson-databind/issues/4629): `@JsonIncludeProperties` and `@JsonIgnoreProperties` ignored when deserializing Records
 * [#4690](../../jackson-databind/issues/4690): InvalidDefinitionException "No fallback setter/field defined for creator property" when deserializing JSON with dup property to single-property Record
+* [#4708](../../jackson-databind/issues/4708): `JsonTypeInfo.Id.DEDUCTION` should blocks signatures for non-instantiable types (abstract classes, interfaces)
 * [#5115](../../jackson-databind/issues/5115): `@JsonUnwrapped` Record deserialization can't handle name collision
 * [#5184](../../jackson-databind/issues/5184): `@JsonIgnore` on record method applied to record matching field at deserialization
 * [#5188](../../jackson-databind/pull/5188): Prevent use of unsupported `@JsonManagedReference`/`@JsonBackReference` for Record-valued properties
