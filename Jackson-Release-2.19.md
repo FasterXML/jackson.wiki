@@ -59,11 +59,11 @@ Same as [Jackson 2.18](Jackson-Release-2.18)?
 
 ## Major focus area(s)
 
-### Most wanted Features to implement
-
 ### Most wanted Features implemented
 
 * [#1467](../../jackson-databind/issues/1467): Support `@JsonUnwrapped` with `@JsonCreator`
+* [#2287](../../jackson-databind/issues/2287): Allow overriding of FAIL_ON_MISSING_CREATOR_PROPERTIES / honor `@JsonProperty(required = false)`
+    * actual fix via [#5020](../../jackson-databind/issues/5020) see below
 
 ### Most wanted Features considered but not implemented
 
