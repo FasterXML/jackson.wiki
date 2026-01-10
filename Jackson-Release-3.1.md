@@ -90,6 +90,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#2686](../../jackson-databind/issues/2686): `@JsonBackReference` does not work with a builder
 * [#3964](../../jackson-databind/issues/3964): Deserialization issue: MismatchedInputException, Bean not yet resolved
 * [#4118](../../jackson-databind/issues/4118): Deserialization of a certain kinds of parametrized properties fail to resolve `?` into expected bounds, resulting in `LinkedHashMap`
+* [#4157](../../jackson-databind/issues/4157): Add `MapperFeature.INFER_RECORD_GETTERS_FROM_COMPONENTS_ONLY` to ignore getter method auto-detection for Records
 * [#4277](../../jackson-databind/issues/4277): Deserialization `@JsonFormat(shape = JsonFormat.Shape.ARRAY)` POJO with `JsonTypeInfo.As.EXTERNAL_PROPERTY` does not work
 * [#4629](../../jackson-databind/issues/4629): `@JsonIncludeProperties` and `@JsonIgnoreProperties` ignored when deserializing Records
 * [#4690](../../jackson-databind/issues/4690): InvalidDefinitionException "No fallback setter/field defined for creator property" when deserializing JSON with dup property to single-property Record
