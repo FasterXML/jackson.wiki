@@ -86,6 +86,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#1649](../../jackson-databind/issues/1649): `@JsonInclude(content=)` not working for `Map`-valued properties via POJO class annotation
 * [#1654](../../jackson-databind/issues/1654): `@JsonTypeInfo(use = JsonTypeInfo.Id.NONE)` override on property is ignored
 * [#1981](../../jackson-databind/issues/1981): Add method `remove(JsonPointer)` in `ContainerNode`
+* [#2124](../../jackson-databind/issues/2124): Allow coercion of '[ ]' into empty/null String with `ACCEPT_EMPTY_ARRAY_AS_NULL_OBJECT`
 * [#2438](../../jackson-databind/issues/2438): Prevent use of setter/field in case Creator property already exists, duplicate value seen
 * [#2686](../../jackson-databind/issues/2686): `@JsonBackReference` does not work with a builder
 * [#3964](../../jackson-databind/issues/3964): Deserialization issue: MismatchedInputException, Bean not yet resolved
