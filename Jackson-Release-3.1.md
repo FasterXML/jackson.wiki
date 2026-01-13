@@ -116,6 +116,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#5541](../../jackson-databind/issues/5541): Add missing `@JsonIdentityInfo` handling for implicit arrays with `DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY`
 * [#5542](../../jackson-databind/issues/5542): `ObjectReader.readValue()` does not fail when `DeserializationFeature.FAIL_ON_UNRESOLVED_OBJECT_IDS` enabled
 * [#5570](../../jackson-databind/issues/5570): Add `MapperFeature.WRAPPERS_DEFAULT_TO_NULL` to allow configuring `JsonInclude.Include.NON_DEFAULT` default for primitive wrapper types to be `null`, not wrapped default of primitive
+* [#5575](../../jackson-databind/issues/5575): Allow configuring a default serialization and deserialization view (3.x)
 * [date-time#359](https://github.com/FasterXML/jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly
     * NOTE: ported over to embedded Java 8 Date/Time functionality
 
