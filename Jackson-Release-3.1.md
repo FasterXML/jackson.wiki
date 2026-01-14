@@ -47,6 +47,11 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 * If value is missing (absent) from incoming JSON AND `AtomicReference` is passed through Constructor, "empty" value (`new AtomicReference<>(null)`) will be deserialized instead of `null` (as previously).
 * Change necessary to add configurability, improves consistency.
 
+### Changes to `JsonNode` logic
+
+[databind#5558](../../jackson-databind/issues/5558): Changes defaulting of `JsonNode.asXxx(defaultValue)`/`JsonNode.asXxxOpt()` methods for `NullNode` (JSON `null` values):
+    * `null`s will work more like "missing node" and return 'default value' when one given
+
 -----
 
 ## Major focus area(s)
@@ -114,7 +119,9 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#5528](../../jackson-databind/issues/5528): `TreeBuildingGenerator#writeNumber(String)` writes Number as String
 * [#5537](../../jackson-databind/pull/5537): Add missing `@JsonIdentityInfo` handling for implicit `Collection`s with `DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY`
 * [#5541](../../jackson-databind/issues/5541): Add missing `@JsonIdentityInfo` handling for implicit arrays with `DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY`
-* [#5542](../../jackson-databind/issues/5542): `ObjectReader.readValue()` does not fail when `DeserializationFeature.FAIL_ON_UNRESOLVED_OBJECT_IDS` enabled
+* [#5542](../../jackson-databind/issues/5542): `ObjectReader.readValue()` does not fail when 
+`DeserializationFeature.FAIL_ON_UNRESOLVED_OBJECT_IDS` enabled
+* [#5558](../../jackson-databind/issues/5558): Change defaulting of `JsonNode.asXxx(defaultValue)`/`JsonNode.asXxxOpt()` for `NullNode`
 * [#5570](../../jackson-databind/issues/5570): Add `MapperFeature.WRAPPERS_DEFAULT_TO_NULL` to allow configuring `JsonInclude.Include.NON_DEFAULT` default for primitive wrapper types to be `null`, not wrapped default of primitive
 * [#5575](../../jackson-databind/issues/5575): Allow configuring a default serialization and deserialization view (3.x)
 * [date-time#359](https://github.com/FasterXML/jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly
