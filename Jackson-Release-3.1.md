@@ -79,6 +79,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#1506](../../jackson-core/issues/1506): Non-blocking parser parses numbers eagerly; does not report error with missing space
 * [#1514](../../jackson-core/pull/1514): Additional configuration to closer match Jackson 2 behavior
 * [#1527](../../jackson-core/issues/1527): `TokenStreamFactory.createNonBlockingByteBufferParser()` return type wrong
+* [#1534](../../jackson-core/issues/1534): Change `TreeCodec` to take type parameter `T extends TreeNode`
 
 #### [Databind](../../jackson-databind)
 
