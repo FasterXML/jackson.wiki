@@ -127,6 +127,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#5579](../../jackson-databind/issues/5579): Add `JsonNode.map()` method
 * [#5581](../../jackson-databind/issues/5581): Add functional conversion methods `JsonNode.nullAs()`, `JsonNode.missingAs()`
 * [#5583](../../jackson-databind/issues/5583): Improve `asXxx()` method impls of `MissingNode`, `POJONode(null)`, to work like `NullNode`
+* [#5586](../../jackson-databind/issues/5586): Change `IndexOutOfBoundsException` that `ArrayNode.set()`/`replace()` throw to `JsonNodeException`
 * [date-time#359](https://github.com/FasterXML/jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly
     * NOTE: ported over to embedded Java 8 Date/Time functionality
 
