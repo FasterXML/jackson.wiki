@@ -1,4 +1,4 @@
-[Jackson Version](Jackson-Releases) 2.21 is being developed, as of December 2025.
+[Jackson Version](Jackson-Releases) 2.21 is being developed, as of January 2026.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will eventually be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
