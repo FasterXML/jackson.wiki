@@ -26,7 +26,7 @@ It is not designated a [Long-Term-Support (LTS)](https://github.com/FasterXML/ja
 
 New datatype module added in [jackson-datatype-hibernate](../../jackson-datatype-hibernate):
 
-* [jackson-datatype-hibernate7](../../jackson-datatype-hibernate7)
+* [jackson-datatype-hibernate7](../../jackson-datatype-hibernate/hibernate7)
 
 ## Changes, compatibility
 
