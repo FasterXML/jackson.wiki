@@ -20,7 +20,11 @@ No release yet.
 
 ## New Modules
 
--
+### Hibernate 7 support
+
+New datatype module added in [jackson-modules-base](../../jackson-modules-base):
+
+* [SPI subtypes module](../../jackson-modules-base/tree/2.x/spi-subtypes)
 
 ## Changes, packaging
 
@@ -154,6 +158,12 @@ None
 * [#359](../../jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly: `-1.000000001` deserializes to `1969-12-31T23:59:59.000000001Z` instead of `1969-12-31T23:59:58.999999999Z`
 * [#376](../../jackson-modules-java8/issues/376): Allow specifying custom `DateTimeFormatter` for `OffsetDateTime` ser/deser (new constructors?)
 * [#381](../../jackson-modules-java8/pull/381): Fix a potential problem in `JavaTimeModule._findFactory()`
+
+### Changes, other modules
+
+#### Base modules
+
+* [#229](../../jackson-modules-base/pull/229): Add `jackson-module-spi-subtypes` module
 
 ### Changes, other
 
