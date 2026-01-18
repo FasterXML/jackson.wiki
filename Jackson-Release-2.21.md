@@ -28,7 +28,7 @@ New datatype module added in [jackson-modules-base](../../jackson-modules-base):
 
 ## Changes, packaging
 
-* With [databind#5361](../../jackson-databind/issues/5361): CycloneDX SBOM publishing works
+* With [databind#5361](../../jackson-databind/issues/5361): CycloneDX SBOM publishing now finally works.
 
 ## Changes, compatibility
 
@@ -48,11 +48,12 @@ Same as [Jackson 2.20](Jackson-Release-2.20); mostly Java 8, with some modules r
 Same as [Jackson 2.20](Jackson-Release-2.20)?
 
 ### Compatibility: datatype modules
--
+
+No changes.
 
 ## Changes, behavior
 
-None
+None.
 
 -----
 
