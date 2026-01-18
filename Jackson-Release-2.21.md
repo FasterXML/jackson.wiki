@@ -87,6 +87,7 @@ None.
 * [#1470](../../jackson-core/pull/1470): Add method `copyCurrentStructureExact()` to `JsonGenerator`
 * [#1477](../../jackson-core/pull/1477): Add `JsonGenerator.has(StreamWriteCapability)` convenience method
 * [#1500](../../jackson-core/pull/1500): Add checks for surrogate pairing for UTF-8 generation
+* [#1512](../../jackson-core/issues/1512): Number-parsing fix for `UTF8DataInputJsonParser`
 
 #### [Databind](../../jackson-databind)
 
