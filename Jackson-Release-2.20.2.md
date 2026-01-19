@@ -1,7 +1,7 @@
-Patch version of [2.20](Jackson-Release-2.20), under development (January 2026).
-Almost certainly the last patch for 2.20 branch.
+Patch version of [2.20](Jackson-Release-2.20), released January 19, 2026.
+Planned to be the last patch for 2.20 branch (branch closing).
 
-Following fixes will be included in this patch release.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
