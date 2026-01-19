@@ -167,6 +167,16 @@ None.
 
 * [#229](../../jackson-modules-base/pull/229): Add `jackson-module-spi-subtypes` module
 
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#1039](../../jackson-module-kotlin/pull/1039): Kotlin has been upgraded to 2.1.x.
+* [#1041](../../jackson-module-kotlin/pull/1041): The deprecated MissingKotlinParameterException has been removed.
+* [#1042](../../jackson-module-kotlin/pull/1042): The old StrictNullChecks backend has been removed. This improves the throughput of deserialization slightly.
+* [#1043](../../jackson-module-kotlin/pull/1043): Deprecated content has been cleaned up with the version upgrade.
+* [#1085](../../jackson-module-kotlin/pull/1085): The addMixIn extension function is now available in the generic MapperBuilder.
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
