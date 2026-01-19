@@ -1,0 +1,70 @@
+[Jackson Version](Jackson-Releases) 2.22 is under development as of January 18, 2026.
+
+This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
+
+## Status
+
+Version is under development (under branch `2.x`).
+
+It will likely NOT be designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) since 2.21 is a LTS.
+
+## Patches
+
+No release yet.
+
+## Documentation
+
+### Articles, Blog posts
+
+-
+
+## Changes, compatibility
+
+#### Android
+
+Same as [Jackson 2.20](Jackson-Release-2.20), SDK 26
+
+#### JDK
+
+Same as [Jackson 2.21](Jackson-Release-2.21); mostly Java 8, with some modules requiring later JDKs:
+
+* `jackson-datatype-hibernate`: JDK 17 for some modules (Hibernate 7)
+* `jackson-jakarta-providers`: JDK 11
+
+#### Kotlin
+
+Same as [Jackson 2.21](Jackson-Release-2.21)?
+
+### Compatibility: datatype modules
+
+No changes.
+
+## Changes, behavior
+
+None.
+
+-----
+
+## Major focus area(s)
+
+Maintenance (bug fixes).
+
+-----
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+N/A
+
+#### [Streaming](../../jackson-core)
+
+...
+
+#### [Databind](../../jackson-databind)
+
+...
+
+### Changes, data formats
