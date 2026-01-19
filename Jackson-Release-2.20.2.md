@@ -1,4 +1,5 @@
 Patch version of [2.20](Jackson-Release-2.20), under development (January 2026).
+Almost certainly the last patch for 2.20 branch.
 
 Following fixes will be included in this patch release.
 
