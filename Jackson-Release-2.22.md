@@ -67,4 +67,10 @@ N/A
 
 ...
 
-### Changes, data formats
+### Changes, dataformats
+
+...
+
+### Changes, datatypes
+
+...
