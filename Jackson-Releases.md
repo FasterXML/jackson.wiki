@@ -4,8 +4,8 @@
 
 Following versions are under development without official .0 release (but possibly with Release Candidates)
 
-* [3.1](Jackson-Release-3.1): starting development (October 2025)
-* [2.21](Jackson-Release-2.21): starting development (September 2025)
+* [3.1](Jackson-Release-3.1): completing development (January 2026)
+* [2.22](Jackson-Release-2.22): starting development (January 2026)
 
 ### Open branches
 
@@ -13,11 +13,15 @@ Following versions have public releases, and are considered "Open" with possible
 
 * [3.0](Jackson-Release-3.0): open branch (3.0.0 was released in October 3, 2025)
     * Backports accepted for fixes
+* [2.21](Jackson-Release-2.21): open branch (2.21.0 was released in January 2026)
+    * Long-Term Support (LTS) version -- will be open longer than 2.19 and 2.20.
+    * Backports accepted for fixes
 * [2.20](Jackson-Release-2.20): open branch (2.20.0 was released in August 2025)
     * Backports accepted for fixes
+    * Expected to be closed after 2.20.2 release
 * [2.18](Jackson-Release-2.18): open branch (2.18.0 was released in September 2024)
-    * Backports accepted for fixes
     * Long-Term Support (LTS) version -- will be open longer than 2.19 and 2.20.
+    * Backports accepted for fixes
 
 ### Closed branches
 
