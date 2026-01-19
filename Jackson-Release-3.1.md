@@ -4,7 +4,9 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Version is under development (under branch `3.x`)
+Version is under development (under branch `3.x`).
+
+It will likely become the first Long-Term Support (LTS) version for Jackson 3.
 
 ## Patches
 
