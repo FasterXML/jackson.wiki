@@ -1,10 +1,11 @@
-[Jackson Version](Jackson-Releases) 2.21 was released on January 18, 2026. No release candidates were released prior to final 2.21.0.
+[Jackson Version](Jackson-Releases) 2.21 was released on January 18, 2026.
+No release candidates were released prior to final 2.21.0.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that are included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
 ## Status
 
-Version is under development (under branch `2.x`).
+Branch is open for new patch releases.
 
 It is designated a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version once 2.21.0 is released.
 
@@ -40,12 +41,12 @@ Same as [Jackson 2.20](Jackson-Release-2.20), SDK 26
 
 Same as [Jackson 2.20](Jackson-Release-2.20); mostly Java 8, with some modules requiring later JDKs:
 
-* `jackson-datatype-hibernate`: JDK 11 for some modules
+* `jackson-datatype-hibernate`: JDK 17 to build due to Hibernate7
 * `jackson-jakarta-providers`: JDK 11
 
 #### Kotlin
 
-Same as [Jackson 2.20](Jackson-Release-2.20)?
+Same as [Jackson 2.20](Jackson-Release-2.20)
 
 ### Compatibility: datatype modules
 
