@@ -152,7 +152,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#479](../../jackson-dataformats-text/issues/479): `STRICT_CHECK_FOR_QUOTING` does not quote value that contains newline character
 * [#581](../../jackson-dataformats-text/issues/581): Add `isEnabled()` methods for format-specific features to mappers
 * [#601](../../jackson-dataformats-text/issues/601): Reader should allow separating plain `nullValue` and quoted value `"nullValue"`
-
+* [#604](../../jackson-dataformats-text/issues/604): Remove `CsvParser.enable()`/`.disable()`/`.configure()` (reduce mutability)
 
 #### Ion
 
