@@ -139,6 +139,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 
 #### Avro
 
+* [#514](../../jackson-dataformats-binary/issues/514): Update to Avro 1.12.1 (Jackson 3.x only)
 * [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
 * [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
 
