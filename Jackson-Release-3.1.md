@@ -20,7 +20,8 @@ No release yet.
 
 ## New Modules
 
--
+* `jackson-module-jsonSchema` upgraded to also have 3.1 variant
+    * See: [jsonSchema#166](../../jackson-module-jsonSchema/issues/166)
 
 ## Changes, packaging
 
@@ -200,6 +201,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 #### Afterburner
 
 * [#317](../../jackson-modules-base/issues/317): Update byte-buddy to latest (1.17.8) from 1.15.1
+
+#### [JSON Schema](../../jackson-module-jsonSchema/)
+
+* [#166](../../jackson-module-jsonSchema/issues/166): Support Jackson 3
 
 #### Mr Bean
 
