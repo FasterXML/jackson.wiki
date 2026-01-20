@@ -69,7 +69,9 @@ N/A
 
 ### Changes, dataformats
 
-...
+#### CSV
+
+* [#601](../../jackson-dataformats-text/issues/601): Reader should allow separating plain `nullValue` and quoted value `"nullValue"`
 
 ### Changes, datatypes
 
