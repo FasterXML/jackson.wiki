@@ -9,7 +9,7 @@ Overall plans are outlined in [JSTEP-1](https://github.com/FasterXML/jackson-fut
 
 ## Status
 
-Branch is open for patch releases.
+Branch is open for patch releases until 3.0.4 release, after which it will likely be closed.
 
 It is not designated a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version.
 
@@ -18,7 +18,7 @@ It is not designated a [Long-Term-Support (LTS)](https://github.com/FasterXML/ja
 * [3.0.1](Jackson-Release-3.0.1) (21-Oct-2025)
 * [3.0.2](Jackson-Release-3.0.2) (07-Nov-2025)
 * [3.0.3](Jackson-Release-3.0.3) (28-Nov-2025)
-* [3.0.4](Jackson-Release-3.0.4) (not yet released)
+* [3.0.4](Jackson-Release-3.0.4) (21-Jan-2026)
 
 ### Pre-releases
 
