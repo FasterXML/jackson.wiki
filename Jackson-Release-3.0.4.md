@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 ### [Streaming](../../jackson-core)
 
-None so far
+* [#1516](../../jackson-core/issues/1516): `UTF8StreamJsonParser` sometimes may cause `ArrayIndexOutOfBoundsException`
 
 ### [Databind](../../jackson-databind)
 
