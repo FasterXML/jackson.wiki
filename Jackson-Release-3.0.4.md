@@ -1,4 +1,4 @@
-Patch version of [3.0](Jackson-Release-3.0), being released on January 21, 2026.
+Patch version of [3.0](Jackson-Release-3.0), released on January 21, 2026.
 
 This will likely be the last patch release from `3.0` branch.
 
