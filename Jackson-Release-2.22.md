@@ -75,4 +75,6 @@ N/A
 
 ### Changes, datatypes
 
-...
+#### Guava
+
+* [#157](../../jackson-datatypes-collections/issues/157): Add support for Guava `ImmutableIntArray` / `ImmutableDoubleArray`
