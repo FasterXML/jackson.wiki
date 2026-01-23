@@ -139,7 +139,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [date-time#359](https://github.com/FasterXML/jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly
     * NOTE: ported over to embedded Java 8 Date/Time functionality
 
-### Changes, data formats
+### Changes, dataformats
 
 #### Avro
 
@@ -193,6 +193,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#596](../../jackson-dataformats-text/pull/596): Port `YAMLAnchorReplayingFactory` from 2.x and improve it to handle nested anchors
 
 ### Changes, data types
+
+### Guava
+
+* [#211](../../jackson-datatypes-collections/issues/211): `GuavaMultimapDeserializer` does not respect `JsonFormat.Feature.ACCEPT_SINGLE_VALUE_AS_ARRAY`
 
 #### Joda Money
 
