@@ -55,6 +55,25 @@ With [databind#5350](../../jackson-databind/issues/5350) -- addition of `Deseria
 [databind#5558](../../jackson-databind/issues/5558): Changes defaulting of `JsonNode.asXxx(defaultValue)`/`JsonNode.asXxxOpt()` methods for `NullNode` (JSON `null` values):
     * `null`s will work more like "missing node" and return 'default value' when one given
 
+### JAX-RS / Jakarta-RS Providers
+
+#### Matching of missing Media-Type
+
+* [JAX-RS-providers#162](../../jackson-jaxrs-providers/pull/162): Fix errant “accept anything” handling of providers
+* [Jakarta-RS-providers#64](../../jackson-jakarta-rs-providers/issues/64): Fix errant “accept anything” handling of providers
+
+Change to by default NOT match empty/missing Media-Type header. Blind matching can be re-enabled with:
+
+```
+// JAX-RS
+JacksonJsonProvider prov = new JacksonJsonProvider();
+prov.enable(JaxRSFeature.MATCH_ALL_IF_NO_MEDIA_TYPE);
+
+// Jakarta-RS
+JacksonJsonProvider prov = new JacksonJsonProvider();
+prov.enable(JakartaRSFeature.MATCH_ALL_IF_NO_MEDIA_TYPE);
+```
+
 -----
 
 ## Major focus area(s)
@@ -222,11 +241,13 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 
 ### [JAX-RS Providers](../../jackson-jaxrs-providers)
 
+* [#162](../../jackson-jaxrs-providers/pull/162): Fix errant “accept anything” handling of providers
 * [#226](../../jackson-jaxrs-providers/issues/226): Add constructor accepting `JsonMapperConfigurator` to `Jackson(Jaxb)JsonProvider`
 
 ### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
 * [#63](../../jackson-jakarta-rs-providers/pull/63): Add constructors accepting `[Format]MapperConfigurator` to providers
+* [#64](../../jackson-jakarta-rs-providers/issues/64): Fix errant “accept anything” handling of providers
 
 ### Changes, other
 
