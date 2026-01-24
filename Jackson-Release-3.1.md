@@ -117,6 +117,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#2124](../../jackson-databind/issues/2124): Allow coercion of '[ ]' into empty/null String with `ACCEPT_EMPTY_ARRAY_AS_NULL_OBJECT`
 * [#2438](../../jackson-databind/issues/2438): Prevent use of setter/field in case Creator property already exists, duplicate value seen
 * [#2617](../../jackson-databind/issues/2617): `@JsonDeserialize.converter` from an interface doesn't work
+* [#2624](../../jackson-databind/issues/2624): Allow overriding builder's "withPrefix" with new `@JsonDeserialize.builderPrefix` property
 * [#2686](../../jackson-databind/issues/2686): `@JsonBackReference` does not work with a builder
 * [#3964](../../jackson-databind/issues/3964): Deserialization issue: MismatchedInputException, Bean not yet resolved
 * [#4118](../../jackson-databind/issues/4118): Deserialization of a certain kinds of parametrized properties fail to resolve `?` into expected bounds, resulting in `LinkedHashMap`
