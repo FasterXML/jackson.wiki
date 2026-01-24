@@ -21,7 +21,7 @@ It is designated as a [Long-Term-Support (LTS)](https://github.com/FasterXML/jac
 
 ## New Modules
 
-### Hibernate 7 support
+### SPI Subtypes module
 
 New datatype module added in [jackson-modules-base](../../jackson-modules-base):
 
