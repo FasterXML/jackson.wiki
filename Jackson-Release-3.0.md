@@ -313,6 +313,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 
 #### Fixes
 
+* [#2156](../../jackson-databind/issues/2156): JsonTypeId-only class is not serialized properly
 * [#2465](../../jackson-databind/issues/2465): `@JacksonInject` will try to fetch deserializer for injected creator property if there is visible field
 * [#4310](../../jackson-databind/issues/4310): `ParameterNamesModule` causes `@ConstructorProperties` to be ignored, constructor called with null value
 * [#5231](../../jackson-databind/issues/5231): Deserialization through setter with `vararg` parameter fails `ClassCastException`
