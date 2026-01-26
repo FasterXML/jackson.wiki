@@ -65,7 +65,7 @@ N/A
 
 #### [Databind](../../jackson-databind)
 
-...
+* [#3884](../../jackson-databind/issues/3884): Add `ObjectNode.put(JsonPointer, JsonNode)` method
 
 ### Changes, dataformats
 
