@@ -120,6 +120,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#2617](../../jackson-databind/issues/2617): `@JsonDeserialize.converter` from an interface doesn't work
 * [#2624](../../jackson-databind/issues/2624): Allow overriding builder's "withPrefix" with new `@JsonDeserialize.builderPrefix` property
 * [#2686](../../jackson-databind/issues/2686): `@JsonBackReference` does not work with a builder
+* [#3884](../../jackson-databind/issues/3884): Add `ObjectNode.put(JsonPointe, JsonNode)` method
 * [#3964](../../jackson-databind/issues/3964): Deserialization issue: MismatchedInputException, Bean not yet resolved
 * [#4118](../../jackson-databind/issues/4118): Deserialization of a certain kinds of parametrized properties fail to resolve `?` into expected bounds, resulting in `LinkedHashMap`
 * [#4157](../../jackson-databind/issues/4157): Add `MapperFeature.INFER_RECORD_GETTERS_FROM_COMPONENTS_ONLY` to ignore getter method auto-detection for Records
