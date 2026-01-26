@@ -115,6 +115,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#1654](../../jackson-databind/issues/1654): `@JsonTypeInfo(use = JsonTypeInfo.Id.NONE)` override on property is ignored
 * [#1981](../../jackson-databind/issues/1981): Add method `remove(JsonPointer)` in `ContainerNode`
 * [#2124](../../jackson-databind/issues/2124): Allow coercion of '[ ]' into empty/null String with `ACCEPT_EMPTY_ARRAY_AS_NULL_OBJECT`
+* [#2343](../../jackson-databind/issues/2343): Add `JsonNode.asArray()` and `JsonNode.asObject()`
 * [#2438](../../jackson-databind/issues/2438): Prevent use of setter/field in case Creator property already exists, duplicate value seen
 * [#2617](../../jackson-databind/issues/2617): `@JsonDeserialize.converter` from an interface doesn't work
 * [#2624](../../jackson-databind/issues/2624): Allow overriding builder's "withPrefix" with new `@JsonDeserialize.builderPrefix` property
