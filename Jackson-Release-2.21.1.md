@@ -8,6 +8,8 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#5616](../../jackson-databind/issues/5616): `ObjectWriter` serializes reference types (like `AtomicReference`, `Optional`) with subtypes incompletely
+
 ### Changes, data formats
 
 #### Avro
