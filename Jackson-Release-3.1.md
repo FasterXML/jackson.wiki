@@ -43,12 +43,16 @@ Same as [Jackson 3.0](Jackson-Release-3.0)?
 
 ## Changes, behavior
 
-### Missing/absent AtomicReference deserialization
+### Missing/absent `AtomicReference` deserialization
 
 With [databind#5350](../../jackson-databind/issues/5350) -- addition of `DeserializationFeature.USE_NULL_FOR_MISSING_REFERENCE_VALUES` -- the default deserialization behavior of `AtomicReference<T>` changes to same as that of `Optional<T>`:
 
 * If value is missing (absent) from incoming JSON AND `AtomicReference` is passed through Constructor, "empty" value (`new AtomicReference<>(null)`) will be deserialized instead of `null` (as previously).
 * Change necessary to add configurability, improves consistency.
+
+### Processing limits
+
+With [#1538](../../jackson-core/issues/1538) default `StreamReadConstraints.maxStringLength` increases from 20M to 100M.
 
 ### Changes to `JsonNode` logic
 
@@ -102,6 +106,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#1514](../../jackson-core/pull/1514): Additional configuration to closer match Jackson 2 behavior
 * [#1527](../../jackson-core/issues/1527): `TokenStreamFactory.createNonBlockingByteBufferParser()` return type wrong
 * [#1534](../../jackson-core/issues/1534): Change `TreeCodec` to take type parameter `T extends TreeNode`
+* [#1538](../../jackson-core/issues/1538): Increase default `StreamReadConstraints.maxStringLength` to 100M (from 20M)
 
 #### [Databind](../../jackson-databind)
 
