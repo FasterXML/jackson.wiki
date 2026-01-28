@@ -1,4 +1,5 @@
-[Jackson Version](Jackson-Releases) 3.1 is being developed, as of October 2025.
+[Jackson Version](Jackson-Releases) 3.1 is being readied for release, as of January 2026.
+One release candidate (`3.1.0-rc1`) has been released so far.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will eventually be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
