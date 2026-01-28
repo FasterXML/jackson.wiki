@@ -270,7 +270,7 @@ N/A
 
 ### Scala
 
-N/A
+* [#787](https://github.com/FasterXML/jackson-module-scala/issues/787) support JsonInclude filter for Scala collections
 
 ### Changes, other
 
