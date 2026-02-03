@@ -29,7 +29,7 @@ New datatype module added in [jackson-modules-base](../../jackson-modules-base):
 
 ## Changes, packaging
 
-* With [databind#5361](../../jackson-databind/issues/5361): CycloneDX SBOM publishing now finally works.
+* [databind#5361](../../jackson-databind/issues/5361) fixes CycloneDX SBOM publishing so it finally works.
 
 ## Changes, compatibility
 
@@ -41,7 +41,7 @@ Same as [Jackson 2.20](Jackson-Release-2.20), SDK 26
 
 Same as [Jackson 2.20](Jackson-Release-2.20); mostly Java 8, with some modules requiring later JDKs:
 
-* `jackson-datatype-hibernate`: JDK 17 to build due to Hibernate7
+* `jackson-datatype-hibernate`: JDK 17 to build due to Hibernate7 requiring it
 * `jackson-jakarta-providers`: JDK 11
 
 #### Kotlin
