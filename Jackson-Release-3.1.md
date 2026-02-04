@@ -140,6 +140,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#5115](../../jackson-databind/issues/5115): `@JsonUnwrapped` Record deserialization can't handle name collision
 * [#5184](../../jackson-databind/issues/5184): `@JsonIgnore` on record method applied to record matching field at deserialization
 * [#5188](../../jackson-databind/pull/5188): Prevent use of unsupported `@JsonManagedReference`/`@JsonBackReference` for Record-valued properties
+* [#5285](../../jackson-databind/issues/5285): Generics using wildcard not correctly resolved
 * [#5350](../../jackson-databind/issues/5350): Add `DeserializationFeature.USE_NULL_FOR_MISSING_REFERENCE_VALUES` for selecting `null` vs "empty/absent" value when deserializing missing `Optional` value
 * [#5361](../../jackson-databind/issues/5361): Fix Maven SBOM publishing (worked in 3.0.0-rc4 but not in rc5 or later)
 * [#5369](../../jackson-databind/issues/5369): Support `@JsonInclude.content` for `Collection`s (with `SerializationFeature.APPLY_JSON_INCLUDE_FOR_CONTAINERS`)
