@@ -8,6 +8,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#5184](../../jackson-databind/issues/5184): `@JsonIgnore` on record method applied to record matching field at deserialization
 * [#5616](../../jackson-databind/issues/5616): `ObjectWriter` serializes reference types (like `AtomicReference`, `Optional`) with subtypes incompletely
 
 ### Changes, data formats
