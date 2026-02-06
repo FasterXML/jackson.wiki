@@ -173,6 +173,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#5621](../../jackson-databind/pull/5621): Fix typo: MissingInjectableValueExcepion → MissingInjectableValueException
 * [#5630](../../jackson-databind/pull/5630): Add `DelegatingSerializer`
 * [#5642](../../jackson-databind/pull/5642): Wrap `DateTimeException` and `ArithmeticException` in new `DateTimeParseException` during java.time deserialization
+* [#5646](../../jackson-databind/pull/5646): `ObjectArrayDeserializer` may throw `ArrayStoreException` for some special cases
 * [date-time#359](https://github.com/FasterXML/jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly
     * NOTE: ported over to embedded Java 8 Date/Time functionality
 
