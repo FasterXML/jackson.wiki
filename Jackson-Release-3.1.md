@@ -108,6 +108,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#1527](../../jackson-core/issues/1527): `TokenStreamFactory.createNonBlockingByteBufferParser()` return type wrong
 * [#1534](../../jackson-core/issues/1534): Change `TreeCodec` to take type parameter `T extends TreeNode`
 * [#1538](../../jackson-core/issues/1538): Increase default `StreamReadConstraints.maxStringLength` to 100M (from 20M)
+* [#1541](../../jackson-core/issues/1541): Unexpected Illegal surrogate character when parsing field names
 
 #### [Databind](../../jackson-databind)
 
