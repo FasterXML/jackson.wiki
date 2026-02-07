@@ -17,7 +17,7 @@ It is designated as a [Long-Term-Support (LTS)](https://github.com/FasterXML/jac
 
 ### Articles, Blog posts
 
--
+* [Jackson 2.21 released](https://cowtowncoder.medium.com/jackson-2-21-released-ce0b6582ae67)
 
 ## New Modules
 
