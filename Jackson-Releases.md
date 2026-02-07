@@ -16,10 +16,10 @@ Following versions have public releases, and are considered "Open" with possible
 * [3.0](Jackson-Release-3.0): open branch (3.0.0 was released in October 3, 2025)
     * Backports accepted for fixes
 * [2.21](Jackson-Release-2.21): open branch (2.21.0 was released in January 18, 2026)
-    * **Long-Term Support (LTS)** version -- will be open longer than 2.19 and 2.20.
+    * **Long-Term Support (LTS)** version
     * Backports accepted for fixes
 * [2.18](Jackson-Release-2.18): open branch (2.18.0 was released in September 2024)
-    * **LTS** version -- will be open longer than 2.19 and 2.20.
+    * **LTS** version
     * Backports accepted for fixes
 
 ### Closed branches
