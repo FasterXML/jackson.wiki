@@ -129,6 +129,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#2617](../../jackson-databind/issues/2617): `@JsonDeserialize.converter` from an interface doesn't work
 * [#2624](../../jackson-databind/issues/2624): Allow overriding builder's "withPrefix" with new `@JsonDeserialize.builderPrefix` property
 * [#2686](../../jackson-databind/issues/2686): `@JsonBackReference` does not work with a builder
+* [#3079](../../jackson-databind/issues/3079): Support `ObjectMapper.updateValue()` for Record classes
 * [#3188](../../jackson-databind/issues/3188): Skip unknown `Enum` keys in `Map` deserialization
 * [#3284](../../jackson-databind/issues/3284): Backward compatibility for timezone formats of UTC Date serialization
 * [#3786](../../jackson-databind/issues/3786): Deserialization of generic container (of Record type) using `EXTERNAL_PROPERTY` fails for "natural" types (`boolean`/`long`/`String`/`double`) because type information is missing
