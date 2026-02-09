@@ -113,6 +113,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 #### [Databind](../../jackson-databind)
 
 * [#221](../../jackson-databind/issues/221): Support alternate radixes when writing numeric values as strings
+* [#429](../../jackson-databind/issues/429): Cannot use property annotations on `StackTraceElement` to configure deserialization
 * [#650](../../jackson-databind/issues/650): `@JsonUnwrapped` prevents checks for `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES`
 * [#1196](../../jackson-databind/issues/1196): Add support for collecting multiple deserialization failures during processing, not just first one
 * [#1391](../../jackson-databind/issues/1391): Default typing adds typing info to collections even with `@JsonTypeInfo(use = Id.NONE)` override
