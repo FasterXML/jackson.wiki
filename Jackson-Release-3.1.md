@@ -242,6 +242,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 ### Guava
 
 * [#211](../../jackson-datatypes-collections/issues/211): `GuavaMultimapDeserializer` does not respect `JsonFormat.Feature.ACCEPT_SINGLE_VALUE_AS_ARRAY`
+* [#215](../../jackson-datatypes-collections/pull/215): Add special handling for 0 and 1 size Guava immutable collections
 
 #### Joda Money
 
