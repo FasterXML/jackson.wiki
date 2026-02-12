@@ -246,6 +246,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#215](../../jackson-datatypes-collections/pull/215): Add special handling for 0 and 1 size Guava immutable collections
 * [#218](../../jackson-datatypes-collections/pull/218): Fix input mismatch error message in `RangeDeserializer`
 
+### Eclipse-collections
+
+* [#219](../../jackson-datatypes-collections/pull/219): Improve error handling for number parsing
+
 #### Joda Money
 
 * * [#581](../../jackson-datatypes-misc/pull/76): Add field-level amount representation for Joda-Money (`@JodaMoney`
