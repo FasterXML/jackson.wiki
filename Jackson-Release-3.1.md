@@ -184,6 +184,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#5646](../../jackson-databind/pull/5646): `ObjectArrayDeserializer` may throw `ArrayStoreException` for some special cases
 * [#5649](../../jackson-databind/pull/5649): Wrap `LocalDate.ofEpochDay()` and `Instant.ofEpochSecond()` to throw `DateTimeParseException` on invalid values
 * [#5674](../../jackson-databind/pull/5674): Fix NPE when deserializing `Throwable` with `null` "stackTrace"
+* [#5685](../../jackson-databind/pull/5685): Fix issue where `_findSerializer()` was called with incorrect argument in `StdDelegatingSerializer::isEmpty()`
 * [date-time#359](https://github.com/FasterXML/jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly
     * NOTE: ported over to embedded Java 8 Date/Time functionality
 
