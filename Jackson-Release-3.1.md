@@ -264,6 +264,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 
 * [#317](../../jackson-modules-base/issues/317): Update byte-buddy to latest (1.17.8) from 1.15.1
 
+#### Blackbird
+
+* [#334](../../jackson-modules-base/issues/334): `BlackbirdModule` does not implement `java.io.Serializable`
+
 #### [JSON Schema](../../jackson-module-jsonSchema/)
 
 * [#166](../../jackson-module-jsonSchema/issues/166): Support Jackson 3
