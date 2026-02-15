@@ -18,3 +18,7 @@ Following fixes will be included in this patch release.
 #### Avro
 
 * [#645](../../jackson-dataformats-binary/issues/645): Remove use of Avro `Schema.Parser().setValidate()` to allow use of Avro core 1.12.1 (2.x)
+
+#### YAML
+
+* [#610](../../jackson-dataformats-text/pull/610): Update to SnakeYAML 2.5
