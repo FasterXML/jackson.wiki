@@ -211,6 +211,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#581](../../jackson-dataformats-text/issues/581): Add `isEnabled()` methods for format-specific features to mappers
 * [#601](../../jackson-dataformats-text/issues/601): Reader should allow separating plain `nullValue` and quoted value `"nullValue"`
 * [#604](../../jackson-dataformats-text/issues/604): Remove `CsvParser.enable()`/`.disable()`/`.configure()` (reduce mutability)
+* [#608](../../jackson-dataformats-text/pull/608): Fix issue with UTF-8 surrogate pair decoding
 
 #### Ion
 
@@ -232,6 +233,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 #### TOML
 
 * [#581](../../jackson-dataformats-text/issues/581): Add `isEnabled()` methods for format-specific features to mappers
+* [#608](../../jackson-dataformats-text/pull/608): Fix issue with UTF-8 surrogate pair decoding
 
 #### [XML](../../jackson-dataformat-xml)
 
@@ -243,6 +245,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#581](../../jackson-dataformats-text/issues/581): Add `isEnabled()` methods for format-specific features to mappers
 * [#590](../../jackson-dataformats-text/issues/590): Upgrade to the latest version of SnakeYAML Engine (3.0.1)
 * [#596](../../jackson-dataformats-text/pull/596): Port `YAMLAnchorReplayingFactory` from 2.x and improve it to handle nested anchors
+* [#608](../../jackson-dataformats-text/pull/608): Fix issue with UTF-8 surrogate pair decoding
 * [#609](../../jackson-dataformats-text/pull/609): Catch and rethrow yaml engine internal exception on generation
 
 ### Changes, data types
