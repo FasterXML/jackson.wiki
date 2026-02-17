@@ -243,6 +243,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#581](../../jackson-dataformats-text/issues/581): Add `isEnabled()` methods for format-specific features to mappers
 * [#590](../../jackson-dataformats-text/issues/590): Upgrade to the latest version of SnakeYAML Engine (3.0.1)
 * [#596](../../jackson-dataformats-text/pull/596): Port `YAMLAnchorReplayingFactory` from 2.x and improve it to handle nested anchors
+* [#609](../../jackson-dataformats-text/pull/609): Catch and rethrow yaml engine internal exception on generation
 
 ### Changes, data types
 
