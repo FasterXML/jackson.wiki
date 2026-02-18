@@ -9,9 +9,15 @@ Version is under development (under branch `3.x`).
 
 It will likely become the first Long-Term Support (LTS) version for Jackson 3.
 
-## Patches
+### Patches
 
 No release yet.
+
+### Pre-releases
+
+Following pre-release versions were released:
+
+* `3.1.0-rc1` (27-Jan-2026)
 
 ## Documentation
 
