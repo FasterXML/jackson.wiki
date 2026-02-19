@@ -7,3 +7,4 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1512](../../jackson-core/issues/1512): Number-parsing fix for `UTF8DataInputJsonParser`
+* [#1548](../../jackson-core/issues/1548): `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
