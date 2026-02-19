@@ -115,6 +115,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#1534](../../jackson-core/issues/1534): Change `TreeCodec` to take type parameter `T extends TreeNode`
 * [#1538](../../jackson-core/issues/1538): Increase default `StreamReadConstraints.maxStringLength` to 100M (from 20M)
 * [#1541](../../jackson-core/issues/1541): Unexpected Illegal surrogate character when parsing field names
+* [#1553](../../jackson-core/issues/1553): Max Depth validation not working for `DataInput`-backed `JsonParser`s in 3.0
 
 #### [Databind](../../jackson-databind)
 
