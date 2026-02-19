@@ -210,6 +210,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 
 * [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
 * [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
+* [#649](./../jackson-dataformats-binary/issues/649): `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
 
 #### CSV
 
@@ -236,6 +237,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 
 * [#619](../../jackson-dataformats-binary/issues/619): Add `isEnabled()` methods for format-specific features to mappers
 * [#628](../../jackson-dataformats-binary/issues/628): Uncommon parent pom dependency configuration in Jackson 2.20/3.0
+* [#649](./../jackson-dataformats-binary/issues/649): `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
 
 #### TOML
 
