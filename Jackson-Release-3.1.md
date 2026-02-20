@@ -92,7 +92,6 @@ prov.enable(JakartaRSFeature.MATCH_ALL_IF_NO_MEDIA_TYPE);
 ### Most wanted Features implemented
 
 * [databind#1196](../../jackson-databind/issues/1196): Add support for collecting multiple deserialization failures during processing, not just the first one
-* [databind#1288](../../jackson-databind/issues/1288): Add new method like `JsonParser.readText(Writer)` (and implementation) for truly non-buffering reads
 * [databind#1497](../../jackson-databind/issues/1497): Allow skipping `@JsonUnwrapped` values if no properties matched, `DeserializationFeature.USE_NULL_FOR_EMPTY_UNWRAPPED` enabled
 * [databind#1516](../../jackson-databind/issues/1516): Problem with multi-argument Creator with `@JsonBackReference` property
 * [databind#1981](../../jackson-databind/issues/1981): Add method `remove(JsonPointer)` in `ContainerNode`
@@ -110,12 +109,14 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 #### [Streaming](../../jackson-core)
 
 * [#784](../../jackson-core/issues/784): Optional leading plus sign not included in textual value of any integral nor all floating-point numbers
+* [#1288](../../jackson-core/issues/1288): Add new method like `JsonParser.readText(Writer)` (and implementation) for truly non-buffering reads
 * [#1506](../../jackson-core/issues/1506): Non-blocking parser parses numbers eagerly; does not report error with missing space
 * [#1514](../../jackson-core/pull/1514): Additional configuration to closer match Jackson 2 behavior
 * [#1527](../../jackson-core/issues/1527): `TokenStreamFactory.createNonBlockingByteBufferParser()` return type wrong
 * [#1534](../../jackson-core/issues/1534): Change `TreeCodec` to take type parameter `T extends TreeNode`
 * [#1538](../../jackson-core/issues/1538): Increase default `StreamReadConstraints.maxStringLength` to 100M (from 20M)
 * [#1541](../../jackson-core/issues/1541): Unexpected Illegal surrogate character when parsing field names
+* [#1548](../../jackson-core/issues/1548): `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
 * [#1553](../../jackson-core/issues/1553): Max Depth validation not working for `DataInput`-backed `JsonParser`s in 3.0
 
 #### [Databind](../../jackson-databind)
