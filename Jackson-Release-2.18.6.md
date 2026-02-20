@@ -19,6 +19,10 @@ Following fixes will be included in this patch release.
 
 * [#649](./../jackson-dataformats-binary/issues/649): `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
 
+#### CBOR
+
+* [#613](./../jackson-dataformats-text/issues/613): Support `StreamReadConstraints.maxDocumentLength()` validation for CSV module
+
 #### Smile
 
 * [#649](./../jackson-dataformats-binary/issues/649): `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
