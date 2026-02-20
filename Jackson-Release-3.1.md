@@ -221,6 +221,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#601](../../jackson-dataformats-text/issues/601): Reader should allow separating plain `nullValue` and quoted value `"nullValue"`
 * [#604](../../jackson-dataformats-text/issues/604): Remove `CsvParser.enable()`/`.disable()`/`.configure()` (reduce mutability)
 * [#608](../../jackson-dataformats-text/pull/608): Fix issue with UTF-8 surrogate pair decoding
+* [#613](./../jackson-dataformats-text/issues/613): Support `StreamReadConstraints.maxDocumentLength()` validation for CSV module
 
 #### Ion
 
