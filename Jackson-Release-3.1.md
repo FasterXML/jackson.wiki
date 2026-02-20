@@ -138,6 +138,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#2686](../../jackson-databind/issues/2686): `@JsonBackReference` does not work with a builder
 * [#3079](../../jackson-databind/issues/3079): Support `ObjectMapper.updateValue()` for Record classes
 * [#3084](../../jackson-databind/issues/3084): `Nulls.AS_EMPTY` doesn't work for collections containing values without default constructor (like Records)
+* [#3163](../../jackson-databind/issues/3163): Huge performance problem deserializing `java.nio.file.Path` with existing Windows Samba/CIFS mounts
 * [#3188](../../jackson-databind/issues/3188): Skip unknown `Enum` keys in `Map` deserialization
 * [#3284](../../jackson-databind/issues/3284): Backward compatibility for timezone formats of UTC Date serialization
 * [#3304](../../jackson-databind/issues/3304): Cannot deserialize back references for abstract types with `@JsonBackReference` only in sub-type
