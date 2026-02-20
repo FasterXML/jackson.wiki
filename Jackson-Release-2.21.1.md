@@ -24,10 +24,12 @@ Following fixes will be included in this patch release.
 #### CBOR
 
 * [#649](./../jackson-dataformats-binary/issues/649): `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
+* [#652](./../jackson-dataformats-binary/issues/652): Ensure CBOR backend supports `StreamReadConstraints.maxTokenCount`
 
 #### Smile
 
 * [#649](./../jackson-dataformats-binary/issues/649): `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
+* [#651](./../jackson-dataformats-binary/issues/651): Ensure Smile backend supports `StreamReadConstraints.maxTokenCount`
 
 #### YAML
 
