@@ -199,6 +199,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#5685](../../jackson-databind/pull/5685): Fix issue where `_findSerializer()` was called with incorrect argument in `StdDelegatingSerializer::isEmpty()`
 * [#5686](../../jackson-databind/pull/5686): Fix NPE where code can look for an objectId when no `_objectIdReader` is set
 * [#5691](../../jackson-databind/pull/5691): Validate `ByteBufferBackedInputStream.read()` parameters per `InputStream` contract
+* [#5706](../../jackson-databind/issues/5706): `TokenBuffer` serialization fails when buffer contains integer encoded as String
 * [date-time#359](https://github.com/FasterXML/jackson-modules-java8/issues/359): `InstantDeserializer` deserializes the nanosecond portion of fractional negative timestamps incorrectly
     * NOTE: ported over to embedded Java 8 Date/Time functionality
 
