@@ -14,6 +14,7 @@ Following fixes will be included in this patch release.
     * Also fixed duplicate issue [#5624](../../jackson-databind/issues/562)
 * [#5616](../../jackson-databind/issues/5616): `ObjectWriter` serializes reference types (like `AtomicReference`, `Optional`) with subtypes incompletely
 * [#5674](../../jackson-databind/pull/5674): Fix NPE when deserializing `Throwable` with `null` "stackTrace"
+* [#5706](../../jackson-databind/issues/5706): `TokenBuffer` serialization fails when buffer contains integer encoded as String
 
 ### Changes, data formats
 
