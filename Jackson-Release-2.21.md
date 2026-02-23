@@ -11,7 +11,8 @@ It is designated as a [Long-Term-Support (LTS)](https://github.com/FasterXML/jac
 
 ## Patches
 
-* [2.21.1](Jackson-Release-2.21.1) (not yet released)
+* [2.21.1](Jackson-Release-2.21.1) (22-Feb-2026)
+* [2.21.2](Jackson-Release-2.21.2) (not yet released)
 
 ## Documentation
 
