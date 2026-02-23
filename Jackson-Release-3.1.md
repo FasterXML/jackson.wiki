@@ -268,7 +268,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 
 ### Changes, data types
 
-### Guava
+#### Guava
 
 * [#211](../../jackson-datatypes-collections/issues/211): `GuavaMultimapDeserializer` does not respect `JsonFormat.Feature.ACCEPT_SINGLE_VALUE_AS_ARRAY`
 * [#215](../../jackson-datatypes-collections/pull/215): Add special handling for 0 and 1 size Guava immutable collections
@@ -276,9 +276,13 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#221](../../jackson-datatypes-collections/pull/221): Add try catch for guava deserializers
 * [#223](../../jackson-datatypes-collections/pull/223): Catch and re-throw `IllegalArgumentException` for `Range` construction
 
-### Eclipse-collections
+#### Eclipse-collections
 
 * [#219](../../jackson-datatypes-collections/pull/219): Improve error handling for number parsing
+
+#### Hibernate
+
+* [#199](../../jackson-datatype-hibernate/issues/199): Switch to reload4j in tests
 
 #### Joda Money
 
