@@ -319,7 +319,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 
 ### Kotlin
 
-N/A
+* [#1077](../../jackson-module-kotlin/pull/1077): Increase deprecation level of NewStrictNullChecks due to version upgrade
 
 ### Scala
 
