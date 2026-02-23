@@ -4,7 +4,7 @@
 
 Following versions are under development without official .0 release (but possibly with Release Candidates)
 
-* [3.1](Jackson-Release-3.1): open branch (3.1.0 was released in February 23, 2026)
+* [3.1](Jackson-Release-3.1): open branch (3.1.0 was released on February 23, 2026)
     * **Long-Term Support (LTS)** version
 * [2.22](Jackson-Release-2.22): starting development (January 2026)
     * Not planned to become LTS since 2.21 is.
@@ -13,12 +13,12 @@ Following versions are under development without official .0 release (but possib
 
 Following versions have public releases, and are considered "Open" with possible new patch releases in future.
 
-* [3.0](Jackson-Release-3.0): open branch (3.0.0 was released in October 3, 2025)
+* [3.0](Jackson-Release-3.0): open branch (3.0.0 was released on October 3, 2025)
     * Backports accepted for fixes
-* [2.21](Jackson-Release-2.21): open branch (2.21.0 was released in January 18, 2026)
+* [2.21](Jackson-Release-2.21): open branch (2.21.0 was released on January 18, 2026)
     * **Long-Term Support (LTS)** version
     * Backports accepted for fixes
-* [2.18](Jackson-Release-2.18): open branch (2.18.0 was released in September 2024)
+* [2.18](Jackson-Release-2.18): open branch (2.18.0 was released on September 2024)
     * **LTS** version
     * Backports accepted for fixes
 
@@ -27,10 +27,10 @@ Following versions have public releases, and are considered "Open" with possible
 These are branches for which new patch releases are no longer planned: it is possible that in some rare cases micro-patches of components might get released.
 
 * [2.20](Jackson-Release-2.20): closed in January 2026 with release of 2.20.2
-    * 2.20.0 was released in August 2025)
+    * 2.20.0 was released on August 2025)
 * [2.19](Jackson-Release-2.19): closed in October 2025 with release of 2.19.4
-    * 2.19.0 was released in April 2025
-* [2.17](Jackson-Release-2.17): closed branch (2.17.0 was released in March 2024)
+    * 2.19.0 was released on April 2025
+* [2.17](Jackson-Release-2.17): closed branch (2.17.0 was released on March 2024)
     * Closed in August 2025 with release of 2.20.0
 * [2.16](Jackson-Release-2.16)
     * Closed in April 2025 with release of 2.19.0
