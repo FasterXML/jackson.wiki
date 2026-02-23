@@ -4,8 +4,8 @@
 
 Following versions are under development without official .0 release (but possibly with Release Candidates)
 
-* [3.1](Jackson-Release-3.1): completing development (January 2026)
-    * Likely to become Long-Term Support (LTS) version
+* [3.1](Jackson-Release-3.1): open branch (3.1.0 was released in February 23, 2026)
+    * **Long-Term Support (LTS)** version
 * [2.22](Jackson-Release-2.22): starting development (January 2026)
     * Not planned to become LTS since 2.21 is.
 
