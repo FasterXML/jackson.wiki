@@ -14,7 +14,8 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 * [2.18.4](Jackson-Release-2.18.4) (06-May-2025)
     * [2.18.4.1](Jackson-Release-2.18.4.1) -- Micro-patch of `jackson-core`
 * [2.18.5](Jackson-Release-2.18.5) (27-Oct-2025)
-* [2.18.6](Jackson-Release-2.18.6) (not yet released)
+* [2.18.6](Jackson-Release-2.18.6) (22-Feb-2026)
+* [2.18.7](Jackson-Release-2.18.7) (not yet released)
 
 ## Documentation
 
