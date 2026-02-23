@@ -1,17 +1,17 @@
-[Jackson Version](Jackson-Releases) 3.1 is being readied for release, as of February 2026.
-One release candidate (`3.1.0-rc1`) has been released so far.
+[Jackson Version](Jackson-Releases) 3.1 is a Major New version, released on February 23, 2026.
+One release candidate (`3.1.0-rc1`) was released prior to officil 3.1.0.
 
-This wiki page gives a list of links to all changes (with brief descriptions) that will eventually be included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
+This wiki page gives a list of links to all changes (with brief descriptions) that are included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
 ## Status
 
-Version is under development (under branch `3.x`).
+Branch is open for patch releases..
 
-It will likely become the first Long-Term Support (LTS) version for Jackson 3.
+Branch is designated a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version and is thereby expected to remain open for at least 2 years after 3.1.0 release.
 
 ### Patches
 
-No release yet.
+* [3.1.1](Jackson-Release-3.1.1) (Not yet released)
 
 ### Pre-releases
 
