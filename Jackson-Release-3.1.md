@@ -282,8 +282,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 
 #### Joda Money
 
-* * [#581](../../jackson-datatypes-misc/pull/76): Add field-level amount representation for Joda-Money (`@JodaMoney`
-  annotation)
+* [#581](../../jackson-datatypes-misc/pull/76): Add field-level amount representation for Joda-Money (`@JodaMoney` annotation)
 
 ### Changes, Other modules
 
