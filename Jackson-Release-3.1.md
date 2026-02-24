@@ -38,7 +38,10 @@ Following pre-release versions were released:
 
 ### Android
 
-Same as [Jackson 3.0](Jackson-Release-3.0), SDK 34
+Same as [Jackson 3.0](Jackson-Release-3.0):
+
+* SDK 26 for `jackson-core`
+* SDK 34 for other components
 
 ### JDK
 
