@@ -15,3 +15,5 @@ None
 ### Changes, data formats
 
 #### Avro
+
+* [#387](../../jackson-dataformats-binary/issues/387): Avro generator should enforce `StreamWriteConstraints.maxNestingDepth`
