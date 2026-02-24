@@ -6,6 +6,8 @@ Following fixes are included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+No changes.
+
 #### [Databind](../../jackson-databind)
 
 * [#5335](../../jackson-databind/issues/5335): JsonMapper to deserialize `Optional.empty()` instead of `null` in case of missing property (2.x compatibility)
