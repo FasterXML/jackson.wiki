@@ -1,5 +1,5 @@
 [Jackson Version](Jackson-Releases) 3.1 is a Major New version, released on February 23, 2026.
-One release candidate (`3.1.0-rc1`) was released prior to officil 3.1.0.
+One release candidate (`3.1.0-rc1`) was released prior to official 3.1.0.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that are included, as well as about original plans for bigger changes (and in some cases changes to plans, postponing).
 
