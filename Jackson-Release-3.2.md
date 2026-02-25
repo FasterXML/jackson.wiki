@@ -22,7 +22,8 @@ No release yet.
 
 #### Android
 
-Possibly up to SDK 34 for all components ([Jackson 3.1](Jackson-Release-3.1) had SDK 26 for `jackson-core`, 34 for `jackson-databind`)
+Up to SDK 34 for all components ([Jackson 3.1](Jackson-Release-3.1) had SDK 26 for `jackson-core`, 34 for `jackson-databind`).
+Verified by "Animal Sniffer" plug-in.
 
 #### JDK
 
@@ -60,7 +61,9 @@ N/A
 
 #### [Streaming](../../jackson-core)
 
-N/A
+* [#679](../../jackson-core/issues/679): Number parsing should fail for trailing dot (period)
+* [#1544](../../jackson-core/pull/1544): Validate `read()` parameters in `MergedStream` and `UTF32Reader`
+* [#1545](../../jackson-core/issues/1545): Increase Android baseline from 26 to 34 in Jackson 3.2
 
 #### [Databind](../../jackson-databind)
 
