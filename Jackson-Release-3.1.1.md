@@ -10,7 +10,7 @@ None
 
 #### [Databind](../../jackson-databind)
 
-None
+* [#5710](../../jackson-databind/issues/5710): `ObjectWriter` transforms polymorphic types into a tree incompletely
 
 ### Changes, data formats
 
