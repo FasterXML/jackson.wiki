@@ -112,7 +112,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 #### [Streaming](../../jackson-core)
 
 * [#784](../../jackson-core/issues/784): Optional leading plus sign not included in textual value of any integral nor all floating-point numbers
-* [#1288](../../jackson-core/issues/1288): Add new method like `JsonParser.readText(Writer)` (and implementation) for truly non-buffering reads
+* [#1288](../../jackson-core/issues/1288): Add new method like `JsonParser.readString(Writer)` (and implementation) for truly non-buffering reads
 * [#1506](../../jackson-core/issues/1506): Non-blocking parser parses numbers eagerly; does not report error with missing space
 * [#1514](../../jackson-core/pull/1514): Additional configuration to closer match Jackson 2 behavior
 * [#1527](../../jackson-core/issues/1527): `TokenStreamFactory.createNonBlockingByteBufferParser()` return type wrong
