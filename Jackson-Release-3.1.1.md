@@ -17,3 +17,7 @@ None
 #### Avro
 
 * [#387](../../jackson-dataformats-binary/issues/387): Avro generator should enforce `StreamWriteConstraints.maxNestingDepth`
+
+#### CBOR
+
+* [#669](../../jackson-dataformats-binary/issues/669): STRINGREF String reference outside of a namespace
