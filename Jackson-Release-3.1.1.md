@@ -11,6 +11,7 @@ None
 #### [Databind](../../jackson-databind)
 
 * [#5710](../../jackson-databind/issues/5710): `ObjectWriter` transforms polymorphic types into a tree incompletely
+* [#5716](../../jackson-databind/issues/5716): `@JsonUnwrapped` properties moved to end in 3.1.0
 
 ### Changes, data formats
 
