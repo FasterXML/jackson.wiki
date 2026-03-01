@@ -4,10 +4,12 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
-#### [Streaming](../../jackson-core)
-
-None
-
 #### [Databind](../../jackson-databind)
 
 None
+
+### Changes, data formats
+
+#### CSV
+
+* [#615](../../jackson-dataformats-text/issues/615): Feature `CsvReadFeature.EMPTY_UNQUOTED_STRING_AS_NULL` ignored
