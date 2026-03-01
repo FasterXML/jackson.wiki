@@ -7,3 +7,9 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 None yet.
+
+### Changes, data formats
+
+#### CSV
+
+* [#615](../../jackson-dataformats-text/issues/615): Feature `CsvReadFeature.EMPTY_UNQUOTED_STRING_AS_NULL` ignored
