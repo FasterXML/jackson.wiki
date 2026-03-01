@@ -22,3 +22,7 @@ None
 #### CBOR
 
 * [#669](../../jackson-dataformats-binary/issues/669): STRINGREF String reference outside of a namespace
+
+#### CSV
+
+* [#615](../../jackson-dataformats-text/issues/615): Feature `CsvReadFeature.EMPTY_UNQUOTED_STRING_AS_NULL` ignored
