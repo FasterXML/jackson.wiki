@@ -67,4 +67,4 @@ N/A
 
 #### [Databind](../../jackson-databind)
 
-N/A
+* [#3216](../../jackson-databind/issues/3216): Delegating `@JsonCreator` does not prevent unnecessary introspection of properties, leading to bogus failure
