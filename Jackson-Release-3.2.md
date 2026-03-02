@@ -68,3 +68,9 @@ N/A
 #### [Databind](../../jackson-databind)
 
 * [#3216](../../jackson-databind/issues/3216): Delegating `@JsonCreator` does not prevent unnecessary introspection of properties, leading to bogus failure
+
+### Changes, data formats
+
+#### Avro
+
+* [#611](../../jackson-dataformats-binary/issues/611): Remove `IOException` from `AvroMapper.schemaFrom()` method signatures
