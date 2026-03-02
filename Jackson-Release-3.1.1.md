@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-None
+* [#1562](../../jackson-core/issues/1562): Move `module-info.class` to jar root level (`/module-info.class`) from under `META-INF/versions/17`
 
 #### [Databind](../../jackson-databind)
 
