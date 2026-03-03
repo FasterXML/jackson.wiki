@@ -64,6 +64,7 @@ N/A
 * [#679](../../jackson-core/issues/679): Number parsing should fail for trailing dot (period)
 * [#1544](../../jackson-core/pull/1544): Validate `read()` parameters in `MergedStream` and `UTF32Reader`
 * [#1545](../../jackson-core/issues/1545): Increase Android baseline from 26 to 34 in Jackson 3.2
+* [#1564](../../jackson-core/issues/1564): Add `SimpleStreamReadContext.rollbackValueRead()` method
 
 #### [Databind](../../jackson-databind)
 
