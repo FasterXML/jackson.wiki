@@ -26,3 +26,9 @@ Following fixes will be included in this patch release.
 #### CSV
 
 * [#615](../../jackson-dataformats-text/issues/615): Feature `CsvReadFeature.EMPTY_UNQUOTED_STRING_AS_NULL` ignored
+
+### Changes, data types
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#175](../../jackson-datatype-joda/issues/175): `JodaModule` SPI metadata removed in 3.0.0-rc6
