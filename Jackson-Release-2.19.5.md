@@ -1,8 +1,8 @@
-Patch version of [2.19](Jackson-Release-2.19), not yet released as of 03 March, 2026.
+Potential patch version of [2.19](Jackson-Release-2.19), not released as of 03 March, 2026.
 
-Following fixes will be included in this patch release.
+Following fixes would be included in this patch if released.
 
-This is planned to be the very last patch release from `2.19` branch (beyond last "regular" patch, 2.19.4), syncing with changes from [2.18.6](Jackson-Release-2.18.6).
+This is a potential "extra" patch release from `2.19` branch (beyond last "regular" patch, 2.19.4), syncing with changes from [2.18.6](Jackson-Release-2.18.6). No decision made to release, yet.
 
 ### Changes, core
 
@@ -20,6 +20,7 @@ This is planned to be the very last patch release from `2.19` branch (beyond las
 
 #### CBOR
 
+* [#640](./../jackson-dataformats-binary/issues/640): CBOR throws ArrayIndexOutOfBoundsException with long ASCII text
 * [#649](./../jackson-dataformats-binary/issues/649): `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
 * [#652](./../jackson-dataformats-binary/issues/652): Ensure CBOR backend supports `StreamReadConstraints.maxTokenCount`
 
