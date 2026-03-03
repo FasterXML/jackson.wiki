@@ -120,7 +120,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#1538](../../jackson-core/issues/1538): Increase default `StreamReadConstraints.maxStringLength` to 100M (from 20M)
 * [#1541](../../jackson-core/issues/1541): Unexpected Illegal surrogate character when parsing field names
 * [#1548](../../jackson-core/issues/1548): `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
-* [#1553](../../jackson-core/issues/1553): Max Depth validation not working for `DataInput`-backed `JsonParser`s in 3.0
+* [#1553](../../jackson-core/issues/1553): Max Depth validation not working for `DataInput`-backed `JsonParser`s in 3.0 [CVE-2026-29062]
 * [#1555](../../jackson-core/pull/1555): Enforce `StreamReadConstraints.maxNumberLength` for non-blocking (async) parser
 
 #### [Databind](../../jackson-databind)
