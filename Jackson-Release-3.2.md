@@ -75,3 +75,7 @@ N/A
 #### Avro
 
 * [#611](../../jackson-dataformats-binary/issues/611): Remove `IOException` from `AvroMapper.schemaFrom()` method signatures
+
+#### Smile
+
+* [#674](../../jackson-dataformats-binary/issues/674): Smile parser does not update `StreamReadContext` index or entry count
