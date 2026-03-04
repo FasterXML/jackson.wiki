@@ -4,6 +4,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#1541](../../jackson-core/issues/1541): Unexpected Illegal surrogate character when parsing field names
+
 #### [Databind](../../jackson-databind)
 
 None
