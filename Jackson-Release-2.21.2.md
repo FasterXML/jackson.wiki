@@ -10,7 +10,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
-None
+* [#5729](../../jackson-databind/issues/5729): ISO-8601 change prevents parsing negative timestamps (dates before 1970)
 
 ### Changes, data formats
 
