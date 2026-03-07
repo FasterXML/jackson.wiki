@@ -72,7 +72,7 @@ but there is no currently working mechanism for making new releases (original so
 
 ## General
 
-Jackson follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](http://semver.org/) from external user perspective.
+Jackson follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](http://semver.org/) from external user perspective (but not strictly following SemVer specification).
 
 That is:
 
