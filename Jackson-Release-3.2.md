@@ -39,9 +39,9 @@ No changes.
 
 ## Changes, behavior
 
-None.
+### Databind, default changes
 
------
+With [#3591](../../jackson-databind/issues/3591) new setting (`DeserializationFeature.FAIL_ON_ABSENT_FOR_PRIMITIVES`) added, with default state of "disabled" -- this is different from behavior in 3.1 and before where "absent" values passed to Creator (constructor, factory methods) method were handled same as explicit JSON `null`s: meaning that 3.2 defaults allow defaulting of `int`s as `0`s`, `boolean`s as `false` if no explicit value passed -- even if explicit `null`s fail.
 
 -----
 
@@ -70,6 +70,7 @@ N/A
 
 * [#3216](../../jackson-databind/issues/3216): Delegating `@JsonCreator` does not prevent unnecessary introspection of properties, leading to bogus failure
 * [#3591](../../jackson-databind/issues/3591): Ignored fields not consistently exposed via `BeanDescription.getIgnoredPropertyNames()`
+* [#3591](../../jackson-databind/issues/3591): Add `DeserializationFeature.FAIL_ON_ABSENT_FOR_PRIMITIVES` to allow preventing absent-primitive failure
 
 ### Changes, data formats
 
