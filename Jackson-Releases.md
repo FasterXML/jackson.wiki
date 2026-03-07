@@ -122,6 +122,17 @@ Having said that, what Jackson team tries to do with regard to Internal APIs is 
 So, if you encounter a case where this looser invariant is violated (upgrading of core components to the next minor version breaks extension modules of current minor version), you should report this.
 We can not guarantee it can be fixed -- there have been cases where unfortunately it is very difficult to make this happen -- but in most cases it is possible.
 
+### Long-Term Support (LTS) versions
+
+As defined by [JSTEP-13](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13), Jackson versioning adopted LTS concept similar to how JDK handles versions.
+Basically:
+
+* Non-LTS version branches are kept open at most until there is new LTS version:
+    * Since 2.18 was designated LTS, branches 2.19 and 2.20 (non-LTS) were open only until 2.21.0 (LTS) was released
+* LTS (or non-LTS) designation is determined at time of initial .0 (like, 2.21.0) release.
+* Typically every 3rd minor version is designated as LTS, but this is not a rule; is based on timing and general contents of releases (more experimental changes ideally going in NON-LTS versions.
+* LTS versions are kept open for minimum of 2 years.
+
 ## Older releases (from Old Jackson Wiki)
 
 For full listing of all old releases, check out [Old Jackson Wiki](http://wiki.fasterxml.com/JacksonDocumentation). Here are quick links for convenience (note -- for notes on patch versions, go to major version notes, follow links from there)
