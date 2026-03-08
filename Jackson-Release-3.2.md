@@ -41,7 +41,7 @@ No changes.
 
 ### Databind, default changes
 
-With [#3591](../../jackson-databind/issues/3591) new setting (`DeserializationFeature.FAIL_ON_ABSENT_FOR_PRIMITIVES`) added, with default state of "disabled" -- this is different from behavior in 3.1 and before where "absent" values passed to Creator (constructor, factory methods) method were handled same as explicit JSON `null`s: meaning that 3.2 defaults allow defaulting of `int`s as `0`s`, `boolean`s as `false` if no explicit value passed -- even if explicit `null`s fail.
+* [#5734](../../jackson-databind/issues/3591) -- "`DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` treats absent field same as explicit `null`" -- changed handling so missing primitive values no longer fail unless `DeserializationFeature.FAIL_ON_MISSING_CREATOR_PROPERTIES` is enabled
 
 -----
 
