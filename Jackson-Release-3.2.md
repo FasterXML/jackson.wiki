@@ -47,7 +47,11 @@ No changes.
 
 ## Major focus area(s)
 
-...
+### Most wanted Issues resolved
+
+Issues with at least 5 thumbs-ups that were resolved in this version:
+
+    None yet.
 
 -----
 
