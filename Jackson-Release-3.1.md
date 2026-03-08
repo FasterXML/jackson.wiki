@@ -92,7 +92,17 @@ prov.enable(JakartaRSFeature.MATCH_ALL_IF_NO_MEDIA_TYPE);
 
 ## Major focus area(s)
 
-### Most wanted Features implemented
+### Finalize default configuration, behavior, for 3.x series
+
+Although we tried to establish stable baseline for default settings, behavior, for 3.0.0 GA, some things were missed. Goal for 3.1 is to make last changes we need to minimize disruptions with later 3.x minor versions.
+
+### Bug fix, bug fixes, bug fixes
+
+With 3.0.0 out of the way, issue backlog for components -- and especially `jackson-databind` -- had grown quite a bit. So major focus was on fixing things, at expense of adding new features.
+
+### Most wanted Issues resolved
+
+Issues with at least 5 thumbs-ups that were resolved in this version
 
 * [databind#1196](../../jackson-databind/issues/1196): Add support for collecting multiple deserialization failures during processing, not just the first one
 * [databind#1497](../../jackson-databind/issues/1497): Allow skipping `@JsonUnwrapped` values if no properties matched, `DeserializationFeature.USE_NULL_FOR_EMPTY_UNWRAPPED` enabled
