@@ -77,7 +77,6 @@ N/A
 * [#3216](../../jackson-databind/issues/3216): Delegating `@JsonCreator` does not prevent unnecessary introspection of properties, leading to bogus failure
 * [#3355](../../jackson-databind/issues/3355): Deserialization fails depending on the order of deserialized objects with "Cannot construct instance (although at least one Creator exists)"
 * [#3591](../../jackson-databind/issues/3591): Ignored fields not consistently exposed via `BeanDescription.getIgnoredPropertyNames()`
-* [#5615](../../jackson-databind/issues/5615): JsonMapper seems to be not thread-safe when using the polymorphic `JsonTypeInfo.As.PROPERTY` definition (and `@JsonIgnoreProperties`)
 * [#5734](../../jackson-databind/issues/5734): `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` treats absent field same as explicit `null`
 
 ### Changes, data formats
