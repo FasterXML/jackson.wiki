@@ -69,6 +69,7 @@ N/A
 * [#1544](../../jackson-core/pull/1544): Validate `read()` parameters in `MergedStream` and `UTF32Reader`
 * [#1545](../../jackson-core/issues/1545): Increase Android baseline from 26 to 34 in Jackson 3.2
 * [#1564](../../jackson-core/issues/1564): Add `SimpleStreamReadContext.rollbackValueRead()` method
+* [#1570](../../jackson-core/issues/1570): https://github.com/FasterXML/jackson-core/issues/1570
 
 #### [Databind](../../jackson-databind)
 
