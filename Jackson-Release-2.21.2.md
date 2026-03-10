@@ -22,4 +22,4 @@ Following fixes will be included in this patch release.
 
 #### [Kotlin](../../jackson-module-kotlin)
 
-* [#1135](../../jackson-module-kotlin/pull/1135): Compatibility with Kotlin 1.9 is provided
+* [#1135](../../jackson-module-kotlin/pull/1135): Compatibility with Kotlin 1.9 is provided (see [kotlin#1129](../../jackson-module-kotlin/issues/1129))
