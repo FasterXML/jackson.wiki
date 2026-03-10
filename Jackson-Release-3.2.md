@@ -51,7 +51,7 @@ No changes.
 
 Issues with at least 5 thumbs-ups that were resolved in this version:
 
-    None yet.
+* [#1757](../../jackson-databind/issues/1757): Regression in `JsonInclude.Include.NON_DEFAULT` set as global default serialization inclusion (add new `MapperFeature.USE_REAL_INCLUDE_NON_DEFAULT`)
 
 -----
 
@@ -77,6 +77,7 @@ N/A
 * [#1515](../../jackson-databind/issues/1515): `@JsonSerialize(Typing.DYNAMIC)` in some cases does not override `MapperFeature.USE_STATIC_TYPING`
 * [#1622](../../jackson-databind/issues/1622): Failure to deserialize child object when using `@JsonIgnoreProperties` to break cycle
 * [#1755](../../jackson-databind/issues/1755): Get NPE on deserializing values with recursive `@JsonIgnoreProperties`
+* [#1757](../../jackson-databind/issues/1757): Regression in `JsonInclude.Include.NON_DEFAULT` set as global default serialization inclusion (add new `MapperFeature.USE_REAL_INCLUDE_NON_DEFAULT`)
 * [#3194](../../jackson-databind/issues/3194): Deserialization of 2-dimensional arrays of final types fails when using `DefaultTyping.NON_FINAL`
 * [#3216](../../jackson-databind/issues/3216): Delegating `@JsonCreator` does not prevent unnecessary introspection of properties, leading to bogus failure
 * [#3355](../../jackson-databind/issues/3355): Deserialization fails depending on the order of deserialized objects with "Cannot construct instance (although at least one Creator exists)"
