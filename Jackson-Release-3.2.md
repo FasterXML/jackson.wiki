@@ -81,6 +81,7 @@ N/A
 * [#3194](../../jackson-databind/issues/3194): Deserialization of 2-dimensional arrays of final types fails when using `DefaultTyping.NON_FINAL`
 * [#3216](../../jackson-databind/issues/3216): Delegating `@JsonCreator` does not prevent unnecessary introspection of properties, leading to bogus failure
 * [#3355](../../jackson-databind/issues/3355): Deserialization fails depending on the order of deserialized objects with "Cannot construct instance (although at least one Creator exists)"
+* [#3573](../../jackson-databind/issues/3573): Inconsistent handling of nil `UUID` in property inclusion
 * [#3591](../../jackson-databind/issues/3591): Ignored fields not consistently exposed via `BeanDescription.getIgnoredPropertyNames()`
 * [#5615](../../jackson-databind/issues/5615): JsonMapper seems to be not thread-safe when using the polymorphic `JsonTypeInfo.As.PROPERTY` definition (and `@JsonIgnoreProperties`)
 * [#5727](../../jackson-databind/issues/5727): `VisibilityChecker` overrides `equals()` without overriding `hashCode()`
