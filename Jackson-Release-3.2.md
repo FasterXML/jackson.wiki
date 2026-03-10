@@ -73,6 +73,7 @@ N/A
 
 #### [Databind](../../jackson-databind)
 
+* [#1515](../../jackson-databind/issues/1515): `@JsonSerialize(Typing.DYNAMIC)` in some cases does not override `MapperFeature.USE_STATIC_TYPING`
 * [#1622](../../jackson-databind/issues/1622): Failure to deserialize child object when using `@JsonIgnoreProperties` to break cycle
 * [#1755](../../jackson-databind/issues/1755): Get NPE on deserializing values with recursive `@JsonIgnoreProperties`
 * [#3194](../../jackson-databind/issues/3194): Deserialization of 2-dimensional arrays of final types fails when using `DefaultTyping.NON_FINAL`
