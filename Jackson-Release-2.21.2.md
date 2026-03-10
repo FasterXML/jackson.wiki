@@ -17,3 +17,9 @@ Following fixes will be included in this patch release.
 #### CSV
 
 * [#615](../../jackson-dataformats-text/issues/615): Feature `CsvReadFeature.EMPTY_UNQUOTED_STRING_AS_NULL` ignored
+
+### Changes, JVM Languages
+
+#### [Kotlin](../../jackson-module-kotlin)
+
+* [#1135](../../jackson-module-kotlin/pull/1135): Compatibility with Kotlin 1.9 is provided
