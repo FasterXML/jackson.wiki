@@ -145,6 +145,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.21](Jackson-Relea
 * [#1516](../../jackson-databind/issues/1516): Problem with multi-argument Creator with `@JsonBackReference` property
 * [#1649](../../jackson-databind/issues/1649): `@JsonInclude(content=)` not working for `Map`-valued properties via POJO class annotation
 * [#1654](../../jackson-databind/issues/1654): `@JsonTypeInfo(use = JsonTypeInfo.Id.NONE)` override on property is ignored
+* [#1811](../../jackson-databind/issues/1811): `@JsonAnySetter` and `@JsonUnwrapped` deserialize property twice
 * [#1981](../../jackson-databind/issues/1981): Add method `remove(JsonPointer)` in `ContainerNode`
 * [#2124](../../jackson-databind/issues/2124): Allow coercion of '[ ]' into empty/null String with `ACCEPT_EMPTY_ARRAY_AS_NULL_OBJECT`
 * [#2343](../../jackson-databind/issues/2343): Add `JsonNode.asArray()` and `JsonNode.asObject()`
