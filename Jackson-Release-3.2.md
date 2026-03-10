@@ -74,6 +74,7 @@ N/A
 #### [Databind](../../jackson-databind)
 
 * [#1075](../../jackson-databind/issues/1075): `@JsonUnwrapped` fields with matching `@JsonIgnore`d getter in outer class are ignored
+* [#1281](../../jackson-databind/issues/1281): `@JsonIgnoreProperties` should work for "any getter" (for serialization)
 * [#1515](../../jackson-databind/issues/1515): `@JsonSerialize(Typing.DYNAMIC)` in some cases does not override `MapperFeature.USE_STATIC_TYPING`
 * [#1622](../../jackson-databind/issues/1622): Failure to deserialize child object when using `@JsonIgnoreProperties` to break cycle
 * [#1755](../../jackson-databind/issues/1755): Get NPE on deserializing values with recursive `@JsonIgnoreProperties`
