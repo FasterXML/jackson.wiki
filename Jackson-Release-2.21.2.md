@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1541](../../jackson-core/issues/1541): Unexpected Illegal surrogate character when parsing field names
+* [#1570](../../jackson-core/issues/1570): Fail parsing from `DataInput` if `StreamReadConstraints.getMaxDocumentLength()` set [GHSA-2m67-wjpj-xhg9]
 
 #### [Databind](../../jackson-databind)
 
