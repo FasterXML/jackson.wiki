@@ -39,9 +39,13 @@ No changes.
 
 ## Changes, behavior
 
-### Databind, default changes
+### Databind
 
-* [#5734](../../jackson-databind/issues/3591) -- "`DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` treats absent field same as explicit `null`" -- changed handling so missing primitive values no longer fail unless `DeserializationFeature.FAIL_ON_MISSING_CREATOR_PROPERTIES` is enabled
+#### Default changes
+
+* [#1329](../../jackson-databind/issues/1329) -- External type property (`@JsonTypeInfo(include = As.EXTERNAL_PROPERTY`)) deserialized even if `visible = false` -- fixed to now properly consider visibility
+    * Fixes behavior but since wrong behavior has been in for a long time (since Jackson 2.7), a new `MapperFeature.EXTERNAL_TYPE_ID_ALWAYS_VISIBLE` (default: `false`) was added: it can be enabled to change behavior back to pre-3.2. (i.e. External Type Id property always visible)
+* [#5734](../../jackson-databind/issues/5734) -- "`DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` treats absent field same as explicit `null`" -- changed handling so missing primitive values no longer fail unless `DeserializationFeature.FAIL_ON_MISSING_CREATOR_PROPERTIES` is enabled
 
 -----
 
@@ -76,6 +80,7 @@ N/A
 * [#639](../../jackson-databind/issues/639): `@JacksonInject` with `@JsonIdentityInfo` causes deserialization failure (unresolved forward reference)
 * [#1075](../../jackson-databind/issues/1075): `@JsonUnwrapped` fields with matching `@JsonIgnore`d getter in outer class are ignored
 * [#1281](../../jackson-databind/issues/1281): `@JsonIgnoreProperties` should work for "any getter" (for serialization)
+* [#1329](../../jackson-databind/issues/1329): External type property (`@JsonTypeInfo(include = As.EXTERNAL_PROPERTY`)) deserialized even if `visible = false`
 * [#1515](../../jackson-databind/issues/1515): `@JsonSerialize(Typing.DYNAMIC)` in some cases does not override `MapperFeature.USE_STATIC_TYPING`
 * [#1622](../../jackson-databind/issues/1622): Failure to deserialize child object when using `@JsonIgnoreProperties` to break cycle
 * [#1706](../../jackson-databind/issues/1706): `@JsonCreator` not working properly with `@JsonIdentityInfo` when deserializing a collection of interfaces (immutables.io compatibility) 
