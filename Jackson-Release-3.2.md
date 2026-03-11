@@ -73,6 +73,7 @@ N/A
 
 #### [Databind](../../jackson-databind)
 
+* [#639](../../jackson-databind/issues/639): `@JacksonInject` with `@JsonIdentityInfo` causes deserialization failure (unresolved forward reference)
 * [#1075](../../jackson-databind/issues/1075): `@JsonUnwrapped` fields with matching `@JsonIgnore`d getter in outer class are ignored
 * [#1281](../../jackson-databind/issues/1281): `@JsonIgnoreProperties` should work for "any getter" (for serialization)
 * [#1515](../../jackson-databind/issues/1515): `@JsonSerialize(Typing.DYNAMIC)` in some cases does not override `MapperFeature.USE_STATIC_TYPING`
