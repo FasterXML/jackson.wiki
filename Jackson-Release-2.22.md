@@ -65,6 +65,7 @@ N/A
 
 #### [Databind](../../jackson-databind)
 
+* [#3064](../../jackson-databind/issues/3064): `@JsonPropertyOrder(alphabetic=true)` is ignored in case indices are defined for `@JsonProperty` -- add `MapperFeature.SORT_PROPERTIES_BY_INDEX`
 * [#3884](../../jackson-databind/issues/3884): Add `ObjectNode.put(JsonPointer, JsonNode)` method
 
 ### Changes, dataformats
