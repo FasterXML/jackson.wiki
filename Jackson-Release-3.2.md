@@ -89,6 +89,7 @@ N/A
 * [#1755](../../jackson-databind/issues/1755): Get NPE on deserializing values with recursive `@JsonIgnoreProperties`
 * [#1757](../../jackson-databind/issues/1757): Regression in `JsonInclude.Include.NON_DEFAULT` set as global default serialization inclusion (add new `MapperFeature.USE_REAL_INCLUDE_NON_DEFAULT`)
 * [#3030](../../jackson-databind/issues/3030): Correctly deserialize forward `@JsonIdentityInfo` references when using `@JsonCreator`
+* [#3064](../../jackson-databind/issues/3064): `@JsonPropertyOrder(alphabetic=true)` is ignored in case indices are defined for `@JsonProperty` -- add `MapperFeature.SORT_PROPERTIES_BY_INDEX`
 * [#3194](../../jackson-databind/issues/3194): Deserialization of 2-dimensional arrays of final types fails when using `DefaultTyping.NON_FINAL`
 * [#3216](../../jackson-databind/issues/3216): Delegating `@JsonCreator` does not prevent unnecessary introspection of properties, leading to bogus failure
 * [#3355](../../jackson-databind/issues/3355): Deserialization fails depending on the order of deserialized objects with "Cannot construct instance (although at least one Creator exists)"
