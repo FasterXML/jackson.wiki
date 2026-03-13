@@ -88,6 +88,7 @@ N/A
 * [#1706](../../jackson-databind/issues/1706): `@JsonCreator` not working properly with `@JsonIdentityInfo` when deserializing a collection of interfaces (immutables.io compatibility) 
 * [#1755](../../jackson-databind/issues/1755): Get NPE on deserializing values with recursive `@JsonIgnoreProperties`
 * [#1757](../../jackson-databind/issues/1757): Regression in `JsonInclude.Include.NON_DEFAULT` set as global default serialization inclusion (add new `MapperFeature.USE_REAL_INCLUDE_NON_DEFAULT`)
+* [#2039](../../jackson-databind/issues/2039): `@JsonUnwrapped` and `JsonTypeInfo.As.EXTERNAL_PROPERTY` in the same bean doesn't work
 * [#2780](../../jackson-databind/issues/2780): Deserialization with Default Typing and `@JsonIdentityInfo` in untyped collections fails
 * [#3030](../../jackson-databind/issues/3030): Correctly deserialize forward `@JsonIdentityInfo` references when using `@JsonCreator`
 * [#3064](../../jackson-databind/issues/3064): `@JsonPropertyOrder(alphabetic=true)` is ignored in case indices are defined for `@JsonProperty` -- add `MapperFeature.SORT_PROPERTIES_BY_INDEX`
