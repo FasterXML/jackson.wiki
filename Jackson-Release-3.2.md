@@ -112,3 +112,7 @@ N/A
 #### Smile
 
 * [#674](../../jackson-dataformats-binary/issues/674): Smile parser does not update `StreamReadContext` index or entry count
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#802](../../jackson-dataformat-xml/issues/802): Serialization with Polymorphisme and `EXTERNAL_PROPERTY` = duplicate property
