@@ -115,4 +115,5 @@ N/A
 
 #### [XML](../../jackson-dataformat-xml)
 
+* [#8](../../jackson-dataformat-xml/issues/8): Serialization of `List` incorrect if property declared as plain `java.lang.Object`
 * [#802](../../jackson-dataformat-xml/issues/802): Serialization with Polymorphisme and `EXTERNAL_PROPERTY` = duplicate property
