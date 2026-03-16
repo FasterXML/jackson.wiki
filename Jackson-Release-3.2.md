@@ -116,4 +116,9 @@ N/A
 #### [XML](../../jackson-dataformat-xml)
 
 * [#8](../../jackson-dataformat-xml/issues/8): Serialization of `List` incorrect if property declared as plain `java.lang.Object`
+* [#149](../../jackson-dataformat-xml/issues/149): `@JacksonXmlElementWrapper` as a `@JsonCreator parameter` not working
+* [#517](../../jackson-dataformat-xml/issues/517): XML wrapper doesn't work with java records
+* [#615](../../jackson-dataformat-xml/issues/615): Deserialization of Xml with `@JacksonXmlText` using `@JsonCreator` (into `java.util.Map`) fails
+* [#735](../../jackson-dataformat-xml/issues/735): Java Record with `@JacksonXmlText` stopped working with 2.18
+* [#795](../../jackson-dataformat-xml/issues/795): `HttpHeader` object (= <httpHeaders>) is not wrapped by the XML `<property>` tag
 * [#802](../../jackson-dataformat-xml/issues/802): Serialization with Polymorphisme and `EXTERNAL_PROPERTY` = duplicate property
