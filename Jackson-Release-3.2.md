@@ -117,6 +117,7 @@ N/A
 
 * [#8](../../jackson-dataformat-xml/issues/8): Serialization of `List` incorrect if property declared as plain `java.lang.Object`
 * [#149](../../jackson-dataformat-xml/issues/149): `@JacksonXmlElementWrapper` as a `@JsonCreator parameter` not working
+* [#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
 * [#517](../../jackson-dataformat-xml/issues/517): XML wrapper doesn't work with java records
 * [#615](../../jackson-dataformat-xml/issues/615): Deserialization of Xml with `@JacksonXmlText` using `@JsonCreator` (into `java.util.Map`) fails
 * [#735](../../jackson-dataformat-xml/issues/735): Java Record with `@JacksonXmlText` stopped working with 2.18
