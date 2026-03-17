@@ -66,7 +66,7 @@ Issues with at least 5 thumbs-ups that were resolved in this version:
 
 #### [Annotations](../../jackson-annotations)
 
-N/A
+No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Release-2.22).
 
 #### [Streaming](../../jackson-core)
 
