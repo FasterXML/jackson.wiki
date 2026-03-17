@@ -57,7 +57,7 @@ Maintenance (bug fixes).
 
 #### [Annotations](../../jackson-annotations)
 
-N/A
+* [#339](../../jackson-annotations/issues/339): Add `OptBoolean` valued property "order" in `@JsonIncludeProperties`
 
 #### [Streaming](../../jackson-core)
 
