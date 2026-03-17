@@ -95,6 +95,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#2780](../../jackson-databind/issues/2780): Deserialization with Default Typing and `@JsonIdentityInfo` in untyped collections fails
 * [#3030](../../jackson-databind/issues/3030): Correctly deserialize forward `@JsonIdentityInfo` references when using `@JsonCreator`
 * [#3064](../../jackson-databind/issues/3064): `@JsonPropertyOrder(alphabetic=true)` is ignored in case indices are defined for `@JsonProperty` -- add `MapperFeature.SORT_PROPERTIES_BY_INDEX`
+* [#3083](../../jackson-databind/issues/3083): `@JsonIncludeProperties` could be used like `@JsonPropertyOrder`
 * [#3194](../../jackson-databind/issues/3194): Deserialization of 2-dimensional arrays of final types fails when using `DefaultTyping.NON_FINAL`
 * [#3216](../../jackson-databind/issues/3216): Delegating `@JsonCreator` does not prevent unnecessary introspection of properties, leading to bogus failure
 * [#3355](../../jackson-databind/issues/3355): Deserialization fails depending on the order of deserialized objects with "Cannot construct instance (although at least one Creator exists)"
