@@ -122,9 +122,11 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#299](../../jackson-dataformat-xml/issues/299): `@JsonUnwrapped` with a `@JacksonXmlElementWrapper(useWrapping=false)` on a collection fails reading from XML
 * [#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
 * [#426](../../jackson-dataformat-xml/issues/426): `InvalidTypeIdException` when parsing XML to POJO containing nested `List<>` , custom `TypeIdResolver`
+* [#449](../../jackson-dataformat-xml/issues/449): Trouble dealing with JacksonXMLText if properties are present or if element is in a collection
 * [#455](../../jackson-dataformat-xml/issues/455): Can't deserialize list in JsonSubtype when type property is visible
 * [#517](../../jackson-dataformat-xml/issues/517): XML wrapper doesn't work with java records
 * [#525](../../jackson-dataformat-xml/issues/525):  Order of XML Properties trigger different behaviors with polymorphic nested objects 
+* [#565](../../jackson-dataformat-xml/issues/565): Blank text is ignored in `@JacksonXmlText`
 * [#567](../../jackson-dataformat-xml/issues/567): First element in unwrapped XML array is ignored during deserialization to base class
 * [#615](../../jackson-dataformat-xml/issues/615): Deserialization of Xml with `@JacksonXmlText` using `@JsonCreator` (into `java.util.Map`) fails
 * [#735](../../jackson-dataformat-xml/issues/735): Java Record with `@JacksonXmlText` stopped working with 2.18
