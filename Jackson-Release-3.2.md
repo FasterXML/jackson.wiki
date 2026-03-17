@@ -75,6 +75,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1545](../../jackson-core/issues/1545): Increase Android baseline from 26 to 34 in Jackson 3.2
 * [#1564](../../jackson-core/issues/1564): Add `SimpleStreamReadContext.rollbackValueRead()` method
 * [#1570](../../jackson-core/issues/1570): Fail parsing from `DataInput` if `StreamReadConstraints.getMaxDocumentLength()` set
+* [#1576](../../jackson-core/issues/1576): Use Java 17 intrinstics for long multiplication
 
 #### [Databind](../../jackson-databind)
 
