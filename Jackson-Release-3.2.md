@@ -119,6 +119,7 @@ N/A
 
 * [#8](../../jackson-dataformat-xml/issues/8): Serialization of `List` incorrect if property declared as plain `java.lang.Object`
 * [#149](../../jackson-dataformat-xml/issues/149): `@JacksonXmlElementWrapper` as a `@JsonCreator parameter` not working
+* [#299](../../jackson-dataformat-xml/issues/299): `@JsonUnwrapped` with a `@JacksonXmlElementWrapper(useWrapping=false)` on a collection fails reading from XML
 * [#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
 * [#426](../../jackson-dataformat-xml/issues/426): `InvalidTypeIdException` when parsing XML to POJO containing nested `List<>` , custom `TypeIdResolver`
 * [#455](../../jackson-dataformat-xml/issues/455): Can't deserialize list in JsonSubtype when type property is visible
@@ -127,5 +128,6 @@ N/A
 * [#567](../../jackson-dataformat-xml/issues/567): First element in unwrapped XML array is ignored during deserialization to base class
 * [#615](../../jackson-dataformat-xml/issues/615): Deserialization of Xml with `@JacksonXmlText` using `@JsonCreator` (into `java.util.Map`) fails
 * [#735](../../jackson-dataformat-xml/issues/735): Java Record with `@JacksonXmlText` stopped working with 2.18
+* [#762](../../jackson-dataformat-xml/issues/762): Unwrapping lists does not work inside `@JsonUnwrapped`
 * [#795](../../jackson-dataformat-xml/issues/795): `HttpHeader` object (= <httpHeaders>) is not wrapped by the XML `<property>` tag
 * [#802](../../jackson-dataformat-xml/issues/802): Serialization with Polymorphisme and `EXTERNAL_PROPERTY` = duplicate property
