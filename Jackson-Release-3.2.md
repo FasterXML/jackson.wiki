@@ -129,5 +129,6 @@ N/A
 * [#615](../../jackson-dataformat-xml/issues/615): Deserialization of Xml with `@JacksonXmlText` using `@JsonCreator` (into `java.util.Map`) fails
 * [#735](../../jackson-dataformat-xml/issues/735): Java Record with `@JacksonXmlText` stopped working with 2.18
 * [#762](../../jackson-dataformat-xml/issues/762): Unwrapping lists does not work inside `@JsonUnwrapped`
+* [#767](../../jackson-dataformat-xml/issues/767): Unwrapped lists cannot be deserialized when using `JsonTypeInfo.As.EXISTING_PROPERTY`
 * [#795](../../jackson-dataformat-xml/issues/795): `HttpHeader` object (= <httpHeaders>) is not wrapped by the XML `<property>` tag
 * [#802](../../jackson-dataformat-xml/issues/802): Serialization with Polymorphisme and `EXTERNAL_PROPERTY` = duplicate property
