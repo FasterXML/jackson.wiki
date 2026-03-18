@@ -23,7 +23,7 @@ Following pre-release versions were released:
 
 ### Articles, Blog posts
 
--
+* [Jackson 3.1 Released](https://medium.com/@cowtowncoder/jackson-3-1-0-released-f3c962e4329d)
 
 ## New Modules
 
