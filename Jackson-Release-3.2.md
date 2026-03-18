@@ -125,6 +125,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#149](../../jackson-dataformat-xml/issues/149): `@JacksonXmlElementWrapper` as a `@JsonCreator parameter` not working
 * [#299](../../jackson-dataformat-xml/issues/299): `@JsonUnwrapped` with a `@JacksonXmlElementWrapper(useWrapping=false)` on a collection fails reading from XML
 * [#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
+* [#334](../../jackson-dataformat-xml/issues/33): `@JacksonXmlElementWrapper(useWrapping=false)` fails when using a `DeserializerModifier` that delegates
 * [#426](../../jackson-dataformat-xml/issues/426): `InvalidTypeIdException` when parsing XML to POJO containing nested `List<>` , custom `TypeIdResolver`
 * [#449](../../jackson-dataformat-xml/issues/449): Trouble dealing with JacksonXMLText if properties are present or if element is in a collection
 * [#455](../../jackson-dataformat-xml/issues/455): Can't deserialize list in JsonSubtype when type property is visible
