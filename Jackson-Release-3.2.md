@@ -124,6 +124,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#27](../../jackson-dataformat-xml/issues/27): `@JacksonXmlElementWrapper` conflicting getter/setter definitions for property
 * [#149](../../jackson-dataformat-xml/issues/149): `@JacksonXmlElementWrapper` as a `@JsonCreator parameter` not working
 * [#192](../../jackson-dataformat-xml/issues/192): Two wrapped lists with items of same name conflict
+* [#248](../../jackson-dataformat-xml/issues/248): `@JacksonXmlProperty` with attributes raises an exception when used with `@JsonIdentityInfo`
 * [#299](../../jackson-dataformat-xml/issues/299): `@JsonUnwrapped` with a `@JacksonXmlElementWrapper(useWrapping=false)` on a collection fails reading from XML
 * [#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
 * [#334](../../jackson-dataformat-xml/issues/33): `@JacksonXmlElementWrapper(useWrapping=false)` fails when using a `DeserializerModifier` that delegates
