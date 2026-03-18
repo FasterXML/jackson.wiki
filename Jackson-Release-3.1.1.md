@@ -14,6 +14,7 @@ Following fixes will be included in this patch release.
 * [#5710](../../jackson-databind/issues/5710): `ObjectWriter` transforms polymorphic types into a tree incompletely
 * [#5716](../../jackson-databind/issues/5716): `@JsonUnwrapped` properties moved to end in 3.1.0
 * [#5728](../../jackson-databind/issues/5728): `@JsonUnwrapped`doesn't work for delegating ValueDeserializer (even one delegating to `BeanDeserializerBase`)
+* [#5786](../../jackson-databind/issues/5786): Regression in `TokenBuffer#forceUseOfBigDecimal`
 
 ### Changes, data formats
 
