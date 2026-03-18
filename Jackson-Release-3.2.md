@@ -134,6 +134,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#565](../../jackson-dataformat-xml/issues/565): Blank text is ignored in `@JacksonXmlText`
 * [#567](../../jackson-dataformat-xml/issues/567): First element in unwrapped XML array is ignored during deserialization to base class
 * [#615](../../jackson-dataformat-xml/issues/615): Deserialization of Xml with `@JacksonXmlText` using `@JsonCreator` (into `java.util.Map`) fails
+* [#629](../../jackson-dataformat-xml/issues/629): `@JsonAnySetter` mangles nested xml Elements and Attributes during serialization
 * [#665](../../jackson-dataformat-xml/issues/665): `@JacksonXmlProperty` appears to behave differently than `@JsonProperty` when used on java records
 * [#735](../../jackson-dataformat-xml/issues/735): Java Record with `@JacksonXmlText` stopped working with 2.18
 * [#762](../../jackson-dataformat-xml/issues/762): Unwrapping lists does not work inside `@JsonUnwrapped`
