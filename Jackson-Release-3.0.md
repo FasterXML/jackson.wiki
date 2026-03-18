@@ -88,7 +88,20 @@ to 3.0 baseline of:
 
 #### jackson-databind
 
-* [databind#2882](../../jackson-databind/issues/2882): Tighten accessor naming rules to not allow leading lower-case or non-letter character for getters/setters
+* [databind#2882](../../jackson-databind/issues/2882): Tighten accessor naming rules to not auto-detect leading lower-case or non-letter character for getters/setters
+    * 2.x accepted cases like:
+        * `public String get$ref();`L `$` not letter, not auto-detected
+        * `public int get_value();`: `_` not letter, not auto-detected
+        * `public String geturl();`: `u` not upper-case letter, not auto-detected
+    * Behavior is configurable; you can use
+
+```
+    // to allow first case, `get$ref()`:
+    JsonMapper mapper = JsonMapper.builder()
+      .accessorNaming(new DefaultAccessorNamingStrategy.Provider()
+        .withFirstCharAcceptance(false, true)) // allowNonLetterFirstChar = true
+      .build();
+```
 
 ------
 
