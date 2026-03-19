@@ -138,6 +138,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#567](../../jackson-dataformat-xml/issues/567): First element in unwrapped XML array is ignored during deserialization to base class
 * [#608](../../jackson-dataformat-xml/issues/608): Jackson fails to instantiate class when only text node is present
 * [#615](../../jackson-dataformat-xml/issues/615): Deserialization of Xml with `@JacksonXmlText` using `@JsonCreator` (into `java.util.Map`) fails
+* [#627](../../jackson-dataformat-xml/issues/627): Disabling wrapper on list (`defaultUseWrapper = false`) does not serialize/deserialize `null` lists as expected
 * [#629](../../jackson-dataformat-xml/issues/629): `@JsonAnySetter` mangles nested xml Elements and Attributes during serialization
 * [#665](../../jackson-dataformat-xml/issues/665): `@JacksonXmlProperty` appears to behave differently than `@JsonProperty` when used on java records
 * [#735](../../jackson-dataformat-xml/issues/735): Java Record with `@JacksonXmlText` stopped working with 2.18
