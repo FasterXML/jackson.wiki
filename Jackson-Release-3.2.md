@@ -136,6 +136,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#565](../../jackson-dataformat-xml/issues/565): Blank text is ignored in `@JacksonXmlText`
 * [#561](../../jackson-dataformat-xml/issues/561): Deserializing empty timestamp fields to `null` value doesn't work (instead becomes "empty", Epoch time)
 * [#567](../../jackson-dataformat-xml/issues/567): First element in unwrapped XML array is ignored during deserialization to base class
+* [#608](../../jackson-dataformat-xml/issues/608): Jackson fails to instantiate class when only text node is present
 * [#615](../../jackson-dataformat-xml/issues/615): Deserialization of Xml with `@JacksonXmlText` using `@JsonCreator` (into `java.util.Map`) fails
 * [#629](../../jackson-dataformat-xml/issues/629): `@JsonAnySetter` mangles nested xml Elements and Attributes during serialization
 * [#665](../../jackson-dataformat-xml/issues/665): `@JacksonXmlProperty` appears to behave differently than `@JsonProperty` when used on java records
