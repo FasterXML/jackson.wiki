@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#5729](../../jackson-databind/issues/5729): ISO-8601 change prevents parsing negative timestamps (dates before 1970)
+* [#5814](../../jackson-databind/issues/5814): Enum deserialization does not respect `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` override
 
 ### Changes, data formats
 
