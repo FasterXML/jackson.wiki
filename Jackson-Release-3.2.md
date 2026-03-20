@@ -127,7 +127,8 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#248](../../jackson-dataformat-xml/issues/248): `@JacksonXmlProperty` with attributes raises an exception when used with `@JsonIdentityInfo`
 * [#299](../../jackson-dataformat-xml/issues/299): `@JsonUnwrapped` with a `@JacksonXmlElementWrapper(useWrapping=false)` on a collection fails reading from XML
 * [#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
-* [#334](../../jackson-dataformat-xml/issues/33): `@JacksonXmlElementWrapper(useWrapping=false)` fails when using a `DeserializerModifier` that delegates
+* [#334](../../jackson-dataformat-xml/issues/334): `@JacksonXmlElementWrapper(useWrapping=false)` fails when using a `DeserializerModifier` that delegates
+* [#344](../../jackson-dataformat-xml/issues/344): Unable to (de)serialize `null` in polymorphic Collection -- may need to use `xsi:nil` handling?
 * [#426](../../jackson-dataformat-xml/issues/426): `InvalidTypeIdException` when parsing XML to POJO containing nested `List<>` , custom `TypeIdResolver`
 * [#449](../../jackson-dataformat-xml/issues/449): Trouble dealing with JacksonXMLText if properties are present or if element is in a collection
 * [#455](../../jackson-dataformat-xml/issues/455): Can't deserialize list in JsonSubtype when type property is visible
