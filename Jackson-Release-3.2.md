@@ -107,6 +107,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#5615](../../jackson-databind/issues/5615): JsonMapper seems to be not thread-safe when using the polymorphic `JsonTypeInfo.As.PROPERTY` definition (and `@JsonIgnoreProperties`)
 * [#5727](../../jackson-databind/issues/5727): `VisibilityChecker` overrides `equals()` without overriding `hashCode()`
 * [#5734](../../jackson-databind/issues/5734): `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` treats absent field same as explicit `null`
+* [#5814](../../jackson-databind/issues/5814): Enum deserialization does not respect `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` override
 
 ### Changes, data formats
 
