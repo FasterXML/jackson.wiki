@@ -17,6 +17,7 @@ Following fixes will be included in this patch release.
 * [#5785](../../jackson-databind/issues/5785): Wrong path in `InvalidFormatException` for nested fields and `BuilderBasedDeserializer`
 * [#5786](../../jackson-databind/issues/5786): Regression in `TokenBuffer#forceUseOfBigDecimal`
 * [#5814](../../jackson-databind/issues/5814): Enum deserialization does not respect `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` override
+* [#5819](../../jackson-databind/issues/5819): `JsonNodeFeature.STRIP_TRAILING_BIGDECIMAL_ZEROES` not working with `ObjectMapper.valueToTree()`
 
 ### Changes, data formats
 
