@@ -16,6 +16,7 @@ Following fixes will be included in this patch release.
 * [#5728](../../jackson-databind/issues/5728): `@JsonUnwrapped`doesn't work for delegating ValueDeserializer (even one delegating to `BeanDeserializerBase`)
 * [#5785](../../jackson-databind/issues/5785): Wrong path in `InvalidFormatException` for nested fields and `BuilderBasedDeserializer`
 * [#5786](../../jackson-databind/issues/5786): Regression in `TokenBuffer#forceUseOfBigDecimal`
+* [#5813](../../jackson-databind/issues/5813): `JsonMapper` not thread-safe when using custom serializers
 * [#5814](../../jackson-databind/issues/5814): Enum deserialization does not respect `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` override
 * [#5819](../../jackson-databind/issues/5819): `JsonNodeFeature.STRIP_TRAILING_BIGDECIMAL_ZEROES` not working with `ObjectMapper.valueToTree()`
 
