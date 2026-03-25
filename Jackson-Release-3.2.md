@@ -104,6 +104,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#3573](../../jackson-databind/issues/3573): Inconsistent handling of nil `UUID` in property inclusion
 * [#3591](../../jackson-databind/issues/3591): Ignored fields not consistently exposed via `BeanDescription.getIgnoredPropertyNames()`
 * [#3604](../../jackson-databind/issues/3604): Allow use of `JsonNode` field for `@JsonAnyGetter`
+* [#4014](../../jackson-databind/issues/4014): No way to combine `@JsonTypeInfo(include = As.PROPERTY)` and `@JsonIdentityInfo(generator = PropertyGenerator.class)`
 * [#4758](../../jackson-databind/issues/4758): `ConfigOverride` using `Nulls.AS_EMPTY` does not work with `@JsonManagedReference`
 * [#5330](../../jackson-databind/issues/5330): `@JsonProperty`on enum values with `@JsonFormat(shape = JsonFormat.Shape.NUMBER)` is ignored
 * [#5353](../../jackson-databind/issues/5353): Preserve order of `@JsonAnySetter` creator property arguments
