@@ -71,6 +71,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### [Streaming](../../jackson-core)
 
 * [#679](../../jackson-core/issues/679): Number parsing should fail for trailing dot (period)
+* [#1211](../../jackson-core/pull/1211): Add `JsonParser.willInternPropertyNames()` to check whether property name interning is enabled
 * [#1544](../../jackson-core/pull/1544): Validate `read()` parameters in `MergedStream` and `UTF32Reader`
 * [#1545](../../jackson-core/issues/1545): Increase Android baseline from 26 to 34 in Jackson 3.2
 * [#1564](../../jackson-core/issues/1564): Add `SimpleStreamReadContext.rollbackValueRead()` method
