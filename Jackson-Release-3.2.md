@@ -140,6 +140,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#449](../../jackson-dataformat-xml/issues/449): Trouble dealing with JacksonXMLText if properties are present or if element is in a collection
 * [#455](../../jackson-dataformat-xml/issues/455): Can't deserialize list in JsonSubtype when type property is visible
 * [#496](../../jackson-dataformat-xml/issues/496): Root name missing when root element has no attributes (add `FromXmlParser.getRootElementName()`)
+* [#514](../../jackson-dataformat-xml/issues/514): Deserialisation to polymorphic class using `JsonTypeInfo.Id.DEDUCTION` and `@JacksonXmlElementWrapper` annotation fails
 * [#517](../../jackson-dataformat-xml/issues/517): XML wrapper doesn't work with java records
 * [#525](../../jackson-dataformat-xml/issues/525):  Order of XML Properties trigger different behaviors with polymorphic nested objects 
 * [#565](../../jackson-dataformat-xml/issues/565): Blank text is ignored in `@JacksonXmlText`
