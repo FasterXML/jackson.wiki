@@ -11,7 +11,8 @@ Branch is designated a [Long-Term-Support (LTS)](https://github.com/FasterXML/ja
 
 ### Patches
 
-* [3.1.1](Jackson-Release-3.1.1) (Not yet released)
+* [3.1.1](Jackson-Release-3.1.1) (27-Mar-2026)
+* [3.1.2](Jackson-Release-3.1.2) (Not yet released)
 
 ### Pre-releases
 
