@@ -19,6 +19,7 @@ Following fixes will be included in this patch release.
 * [#5813](../../jackson-databind/issues/5813): `JsonMapper` not thread-safe when using custom serializers
 * [#5814](../../jackson-databind/issues/5814): Enum deserialization does not respect `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` override
 * [#5819](../../jackson-databind/issues/5819): `JsonNodeFeature.STRIP_TRAILING_BIGDECIMAL_ZEROES` not working with `ObjectMapper.valueToTree()`
+* [#5840](../../jackson-databind/issues/5840): Jackson 2.21 throws Conflicting property-based creators if both default (0-arg) and multi-arg constructor annotated
 
 ### Changes, data formats
 
