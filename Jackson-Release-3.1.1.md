@@ -34,6 +34,10 @@ Following fixes will be included in this patch release.
 
 * [#615](../../jackson-dataformats-text/issues/615): Feature `CsvReadFeature.EMPTY_UNQUOTED_STRING_AS_NULL` ignored
 
+#### YAML
+
+* [#6124](../../jackson-dataformats-text/pull/624): Fix YAML anchor replaying parser producing invalid sequence of events when using the merge operator inside an anchor
+
 ### Changes, data types
 
 #### [Joda](../../jackson-datatype-joda)
