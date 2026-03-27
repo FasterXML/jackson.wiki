@@ -137,6 +137,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
 * [#334](../../jackson-dataformat-xml/issues/334): `@JacksonXmlElementWrapper(useWrapping=false)` fails when using a `DeserializerModifier` that delegates
 * [#344](../../jackson-dataformat-xml/issues/344): Unable to (de)serialize `null` in polymorphic Collection -- may need to use `xsi:nil` handling?
+* [#358](../../jackson-dataformat-xml/issues/358): Allow skipping attributes from the `http://www.w3.org/2001/XMLSchema-instance` namespace (with new `XmlReadFeature.SKIP_UNKNOWN_XSI_ATTRIBUTES`)
 * [#426](../../jackson-dataformat-xml/issues/426): `InvalidTypeIdException` when parsing XML to POJO containing nested `List<>` , custom `TypeIdResolver`
 * [#449](../../jackson-dataformat-xml/issues/449): Trouble dealing with JacksonXMLText if properties are present or if element is in a collection
 * [#455](../../jackson-dataformat-xml/issues/455): Can't deserialize list in JsonSubtype when type property is visible
