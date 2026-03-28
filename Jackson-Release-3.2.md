@@ -122,6 +122,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#611](../../jackson-dataformats-binary/issues/611): Remove `IOException` from `AvroMapper.schemaFrom()` method signatures
 
+#### CSV
+
+* [#9](../../jackson-dataformats-text/issues/9): Incorrect detection of `hasNextValue()` for simple iteration with `String[]`
+
 #### Smile
 
 * [#674](../../jackson-dataformats-binary/issues/674): Smile parser does not update `StreamReadContext` index or entry count
