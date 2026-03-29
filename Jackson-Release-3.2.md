@@ -115,6 +115,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#5734](../../jackson-databind/issues/5734): `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` treats absent field same as explicit `null`
 * [#5814](../../jackson-databind/issues/5814): Enum deserialization does not respect `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` override
 * [#5821](../../jackson-databind/pull/5821): Fix dead code and side-effect bug in `BeanPropertyWriter.toString()`
+* [#5851](../../jackson-databind/issues/5851): Regression of `JsonTypeInfo.Id.MINIMAL_CLASS` in the 3.x branch
 
 ### Changes, data formats
 
