@@ -10,4 +10,4 @@ None
 
 #### [Databind](../../jackson-databind)
 
-None
+* [#5857](../../jackson-databind/issues/5857): `TypeFactory._fromParamType` `StackOverflowError` with mutually recursive generic bounds (regression in 3.1.0)
