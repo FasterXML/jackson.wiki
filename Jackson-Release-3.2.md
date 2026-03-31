@@ -137,6 +137,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#27](../../jackson-dataformat-xml/issues/27): `@JacksonXmlElementWrapper` conflicting getter/setter definitions for property
 * [#149](../../jackson-dataformat-xml/issues/149): `@JacksonXmlElementWrapper` as a `@JsonCreator parameter` not working
 * [#192](../../jackson-dataformat-xml/issues/192): Two wrapped lists with items of same name conflict
+* [#247](../../jackson-dataformat-xml/issues/247): `@JacksonXmlRootElement` does not enforce the local name during deserialization (add `XmlReadFeature.ENFORCE_ROOT_ELEMENT_NAME`)
 * [#248](../../jackson-dataformat-xml/issues/248): `@JacksonXmlProperty` with attributes raises an exception when used with `@JsonIdentityInfo`
 * [#299](../../jackson-dataformat-xml/issues/299): `@JsonUnwrapped` with a `@JacksonXmlElementWrapper(useWrapping=false)` on a collection fails reading from XML
 * [#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
@@ -144,6 +145,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#344](../../jackson-dataformat-xml/issues/344): Unable to (de)serialize `null` in polymorphic Collection -- may need to use `xsi:nil` handling?
 * [#358](../../jackson-dataformat-xml/issues/358): Allow skipping attributes from the `http://www.w3.org/2001/XMLSchema-instance` namespace (with new `XmlReadFeature.SKIP_UNKNOWN_XSI_ATTRIBUTES`)
 * [#426](../../jackson-dataformat-xml/issues/426): `InvalidTypeIdException` when parsing XML to POJO containing nested `List<>` , custom `TypeIdResolver`
+* [#448](../../jackson-dataformat-xml/issues/448): Allow use of `@JsonRawValue` without wrapping element
 * [#449](../../jackson-dataformat-xml/issues/449): Trouble dealing with JacksonXMLText if properties are present or if element is in a collection
 * [#455](../../jackson-dataformat-xml/issues/455): Can't deserialize list in JsonSubtype when type property is visible
 * [#496](../../jackson-dataformat-xml/issues/496): Root name missing when root element has no attributes (add `FromXmlParser.getRootElementName()`)
