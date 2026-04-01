@@ -58,6 +58,7 @@ Maintenance (bug fixes).
 #### [Annotations](../../jackson-annotations)
 
 * [#339](../../jackson-annotations/issues/339): Add `OptBoolean` valued property "order" in `@JsonIncludeProperties`
+* [#342](../../jackson-annotations/issues/342): Add `@JsonTypeInfo.writeTypeIdForDefaultImpl` to allow skipping writing of type id for values of default type
 
 #### [Streaming](../../jackson-core)
 
