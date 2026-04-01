@@ -169,8 +169,12 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#795](../../jackson-dataformat-xml/issues/795): `HttpHeader` object (= <httpHeaders>) is not wrapped by the XML `<property>` tag
 * [#802](../../jackson-dataformat-xml/issues/802): Serialization with Polymorphisme and `EXTERNAL_PROPERTY` = duplicate property
 
+#### YAML
+
+* [#623](../../jackson-dataformats-text/issues/623): Add support for YAML 1.2 non-finite (Infinite, -Infinite, NaN) numbers, Octal notation
+
 ## Changes, other Modules
 
 ### Afterburner
 
-* [#314](../../jackson-modules-base/issues/314): ObjectMapper with "jackson-module-afterburner": `java.lang.IllegalStateException`: Multiple definitions of method getBody found
+* [#314](../../jackson-modules-base/issues/314): `ObjectMapper` with `jackson-module-afterburner`: `java.lang.IllegalStateException`: Multiple definitions of method getBody found
