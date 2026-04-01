@@ -117,6 +117,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#5814](../../jackson-databind/issues/5814): Enum deserialization does not respect `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` override
 * [#5821](../../jackson-databind/pull/5821): Fix dead code and side-effect bug in `BeanPropertyWriter.toString()`
 * [#5851](../../jackson-databind/issues/5851): Regression of `JsonTypeInfo.Id.MINIMAL_CLASS` in the 3.x branch
+* [#5860](../../jackson-databind/issues/5860): Add new extension point for `ObjectMapper`, `ObjectWriter`: handler `GeneratorInitializer` called immediately after `JsonGenerator` created, before used
 * [#5861](../../jackson-databind/issues/5861): Allow injecting `MissingNode` for "absent" `JsonNode` via Creator (with `JsonNodeFeature.MAP_ABSENT_TO_MISSING`)
 
 ### Changes, data formats
