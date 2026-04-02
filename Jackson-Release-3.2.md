@@ -82,6 +82,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### [Databind](../../jackson-databind)
 
 * [#639](../../jackson-databind/issues/639): `@JacksonInject` with `@JsonIdentityInfo` causes deserialization failure (unresolved forward reference)
+* [#644](../../jackson-databind/issues/644): Allow skipping writing of type id if type to serialize is `defaultImpl`
 * [#1075](../../jackson-databind/issues/1075): `@JsonUnwrapped` fields with matching `@JsonIgnore`d getter in outer class are ignored
 * [#1281](../../jackson-databind/issues/1281): `@JsonIgnoreProperties` should work for "any getter" (for serialization)
 * [#1298](../../jackson-databind/issues/1298): Writing ObjectId reference for `@JsonUnwrapped` property fails with obscure error message
