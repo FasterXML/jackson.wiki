@@ -11,3 +11,4 @@ None
 #### [Databind](../../jackson-databind)
 
 * [#5857](../../jackson-databind/issues/5857): `TypeFactory._fromParamType` `StackOverflowError` with mutually recursive generic bounds (regression in 3.1.0)
+* [#5865](../../jackson-databind/issues/5865): `@JsonIgnoreProperties` does not work alongside `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES`
