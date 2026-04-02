@@ -130,6 +130,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### CSV
 
 * [#9](../../jackson-dataformats-text/issues/9): Incorrect detection of `hasNextValue()` for simple iteration with `String[]`
+* [#368](../../jackson-dataformats-text/issues/368): Allow skipping csv rows with only empty values (line of commas)
 * [#631](../../jackson-dataformats-text/issues/631): Add `CsvFactory.builder().maxQuoteCheckChars()` for configuring heuristic quoting check
 
 #### Smile
