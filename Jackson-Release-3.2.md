@@ -181,6 +181,9 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 #### YAML
 
+* [#22](../../jackson-dataformats-text/issues/22): YAML anchors don't seem to work with `@JsonCreator`
+* [#25](../../jackson-dataformats-text/issues/25): YAML anchor error when `@JsonSubTypes` used
+* [#292](../../jackson-dataformats-text/issues/292): YAML anchor `UnresolvedForwardReference` with builder
 * [#623](../../jackson-dataformats-text/issues/623): Add support for YAML 1.2 non-finite (Infinite, -Infinite, NaN) numbers, Octal notation
 * [#636](../../jackson-dataformats-text/issues/636): Support for `StreamReadConstraints.maxNameLength` and `maxStringLength` for YAML parsing
 
