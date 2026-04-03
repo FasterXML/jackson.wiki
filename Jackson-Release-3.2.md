@@ -135,6 +135,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#368](../../jackson-dataformats-text/issues/368): Allow skipping csv rows with only empty values (line of commas)
 * [#631](../../jackson-dataformats-text/issues/631): Add `CsvFactory.builder().maxQuoteCheckChars()` for configuring heuristic quoting check
 * [#634](../../jackson-dataformats-text/issues/634): Support for `StreamReadConstraints.maxNameLength` for CSV parsing
+* [#643](../../jackson-dataformats-text/issues/643): `CsvParser` doesn't handle whitespace outside of quoted values correctly
 
 #### Properties
 
