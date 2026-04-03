@@ -134,6 +134,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#631](../../jackson-dataformats-text/issues/631): Add `CsvFactory.builder().maxQuoteCheckChars()` for configuring heuristic quoting check
 * [#634](../../jackson-dataformats-text/issues/634): Support for `StreamReadConstraints.maxNameLength` for CSV parsing
 
+#### Properties
+
+* [#638](../../jackson-dataformats-text/issues/638): Support for `StreamReadConstraints.maxNameLength` and `maxStringLength` for Properties parsing
+
 #### Smile
 
 * [#674](../../jackson-dataformats-binary/issues/674): Smile parser does not update `StreamReadContext` index or entry count
