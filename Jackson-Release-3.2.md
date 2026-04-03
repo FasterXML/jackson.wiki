@@ -131,7 +131,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### CSV
 
 * [#9](../../jackson-dataformats-text/issues/9): Incorrect detection of `hasNextValue()` for simple iteration with `String[]`
-* [#355](../../jackson-dataformats-text/issues/355): Allow mapping empty cells (columns) as "absent" properties (i.e. skip) by `CsvReadFeature.EMPTY_STRING_AS_MISSING`
+* [#355](../../jackson-dataformats-text/issues/355): Allow mapping empty cells (columns) as "absent" properties (i.e. skip) by `CsvReadFeature.EMPTY_UNQUOTED_STRING_AS_MISSING`
 * [#368](../../jackson-dataformats-text/issues/368): Allow skipping csv rows with only empty values (line of commas)
 * [#631](../../jackson-dataformats-text/issues/631): Add `CsvFactory.builder().maxQuoteCheckChars()` for configuring heuristic quoting check
 * [#634](../../jackson-dataformats-text/issues/634): Support for `StreamReadConstraints.maxNameLength` for CSV parsing
