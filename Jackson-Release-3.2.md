@@ -176,6 +176,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### YAML
 
 * [#623](../../jackson-dataformats-text/issues/623): Add support for YAML 1.2 non-finite (Infinite, -Infinite, NaN) numbers, Octal notation
+* [#636](../../jackson-dataformats-text/issues/636): Support for `StreamReadConstraints.maxNameLength` and `maxStringLength` for YAML parsing
 
 ## Changes, other Modules
 
