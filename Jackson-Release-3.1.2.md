@@ -13,3 +13,4 @@ None
 * [#5857](../../jackson-databind/issues/5857): `TypeFactory._fromParamType` `StackOverflowError` with mutually recursive generic bounds (regression in 3.1.0)
 * [#5865](../../jackson-databind/issues/5865): `@JsonIgnoreProperties` does not work alongside `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES`
 * [#5867](../../jackson-databind/pull/5867): Fix `Map.Entry` deserialization for property-level `Shape.NATURAL` override
+* [#5870](../../jackson-databind/issues/5870): `EnumMap` and `EnumSet` properties ignore `@JsonDeserialize(contentConverter)`
