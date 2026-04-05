@@ -186,6 +186,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#22](../../jackson-dataformats-text/issues/22): YAML anchors don't seem to work with `@JsonCreator`
 * [#25](../../jackson-dataformats-text/issues/25): YAML anchor error when `@JsonSubTypes` used
+* [#109](../../jackson-dataformats-text/issues/109): `YAMLMapper` doesn't close output file if an error occurs
 * [#276](../../jackson-dataformats-text/issues/276): Support opting out of octal number interpretation (like "0444"); add `YAMLReadFeature.PARSE_OCTAL_NUMBERS`
 * [#292](../../jackson-dataformats-text/issues/292): YAML anchor `UnresolvedForwardReference` with builder
 * [#623](../../jackson-dataformats-text/issues/623): Add support for YAML 1.2 non-finite (Infinite, -Infinite, NaN) numbers, Octal notation
