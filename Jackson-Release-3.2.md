@@ -200,8 +200,14 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#623](../../jackson-dataformats-text/issues/623): Add support for YAML 1.2 non-finite (Infinite, -Infinite, NaN) numbers, Octal notation
 * [#636](../../jackson-dataformats-text/issues/636): Support for `StreamReadConstraints.maxNameLength` and `maxStringLength` for YAML parsing
 
-## Changes, other Modules
+### Changes, data types
 
-### Afterburner
+#### Joda
+
+* [#183](../../jackson-datatype-joda/issues/183): Bump `joda-time` dependency to `2.14.1`
+
+### Changes, other Modules
+
+#### Afterburner
 
 * [#314](../../jackson-modules-base/issues/314): `ObjectMapper` with `jackson-module-afterburner`: `java.lang.IllegalStateException`: Multiple definitions of method getBody found
