@@ -192,6 +192,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#25](../../jackson-dataformats-text/issues/25): YAML anchor error when `@JsonSubTypes` used
 * [#36](../../jackson-dataformats-text/issues/36): Allow emitting YAML comments (`YAMLGenerator.writeComment()`) 
 * [#109](../../jackson-dataformats-text/issues/109): `YAMLMapper` doesn't close output file if an error occurs
+* [#214](../../jackson-dataformats-text/issues/214): Expose custom tags via `YAMLParser.getRawTag()`
 * [#276](../../jackson-dataformats-text/issues/276): Support opting out of octal number interpretation (like "0444"); add `YAMLReadFeature.PARSE_OCTAL_NUMBERS`
 * [#292](../../jackson-dataformats-text/issues/292): YAML anchor `UnresolvedForwardReference` with builder
 * [#623](../../jackson-dataformats-text/issues/623): Add support for YAML 1.2 non-finite (Infinite, -Infinite, NaN) numbers, Octal notation
