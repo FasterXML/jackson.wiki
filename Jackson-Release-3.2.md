@@ -184,6 +184,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#767](../../jackson-dataformat-xml/issues/767): Unwrapped lists cannot be deserialized when using `JsonTypeInfo.As.EXISTING_PROPERTY`
 * [#795](../../jackson-dataformat-xml/issues/795): `HttpHeader` object (= <httpHeaders>) is not wrapped by the XML `<property>` tag
 * [#802](../../jackson-dataformat-xml/issues/802): Serialization with Polymorphisme and `EXTERNAL_PROPERTY` = duplicate property
+* [#845](../../jackson-dataformat-xml/issues/845): Implement `JsonGenerator` methods `writeComment()` and `canWriteComments()`
 
 #### YAML
 
