@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-* [#1561]((../../jackson-core/issues/1561): Javadoc for 3.1.0 doesn't work (build with JDK 21)
+* [#1561](../../jackson-core/issues/1561): Javadoc for 3.1.0 doesn't work (build with JDK 21)
 
 #### [Databind](../../jackson-databind)
 
