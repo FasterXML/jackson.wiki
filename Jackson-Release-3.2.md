@@ -135,6 +135,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### CSV
 
 * [#9](../../jackson-dataformats-text/issues/9): Incorrect detection of `hasNextValue()` for simple iteration with `String[]`
+* [#210](../../jackson-dataformats-text/issues/210): Quote strings with leading/trailing spaces in csv (`CsvWriteFeature.QUOTE_STRINGS_WITH_LEADING_TRAILING_WHITESPACE`)
 * [#264](../../jackson-dataformats-text/issues/264): `CsvMapper` applies alphabetic Property Order  for Java Records
 * [#327](../../jackson-dataformats-text/issues/327): Catch and report duplicate column names in header line (add `CsvReadFeature.FAIL_ON_DUPLICATE_HEADER_COLUMNS`)
 * [#355](../../jackson-dataformats-text/issues/355): Allow mapping empty cells (columns) as "absent" properties (i.e. skip) by `CsvReadFeature.EMPTY_UNQUOTED_STRING_AS_MISSING`
