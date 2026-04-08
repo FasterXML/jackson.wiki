@@ -105,6 +105,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#3166](../../jackson-databind/issues/3166): Ability to sort `Set`s before serialization (add `SerializationFeature.ORDER_SET_ELEMENTS`)
 * [#3194](../../jackson-databind/issues/3194): Deserialization of 2-dimensional arrays of final types fails when using `DefaultTyping.NON_FINAL`
 * [#3216](../../jackson-databind/issues/3216): Delegating `@JsonCreator` does not prevent unnecessary introspection of properties, leading to bogus failure
+* [#3205](../../jackson-databind/issues/3205): ConfigOverrides for merging are not applied for items inside containers
 * [#3229](../../jackson-databind/issues/3229): Existing instance of a local/anonymous Class cannot be updated
 * [#3316](../../jackson-databind/issues/3316): Deserialization of a date with `@JsonFormat` specified with locale that is not a language tag
 * [#3355](../../jackson-databind/issues/3355): Deserialization fails depending on the order of deserialized objects with "Cannot construct instance (although at least one Creator exists)"
