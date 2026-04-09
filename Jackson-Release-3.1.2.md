@@ -15,6 +15,7 @@ Following fixes will be included in this patch release.
 * [#5867](../../jackson-databind/pull/5867): Fix `Map.Entry` deserialization for property-level `Shape.NATURAL` override
 * [#5870](../../jackson-databind/issues/5870): `EnumMap` and `EnumSet` properties ignore `@JsonDeserialize(contentConverter)`
 * [#5884](../../jackson-databind/issues/5884): Exception when using `@JsonUnwrapped` alongside with `@JsonAlias` on another property
+* [#5891](../../jackson-databind/issues/5891): `EnumMapDeserializer._deserializeUsingProperties()` corrupts parser state after skipping unknown enum keys
 
 ### Changes, data formats
 
