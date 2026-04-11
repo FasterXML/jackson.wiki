@@ -10,4 +10,4 @@ None yet
 
 #### [Databind](../../jackson-databind)
 
-None yet
+* [#5898](../../jackson-databind/issues/5898): `DoubleDeserializer` rejects "+INF"/"+Infinity" despite accepting "INF"/"Infinity" and "-INF"/"-Infinity"
