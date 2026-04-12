@@ -99,6 +99,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#2039](../../jackson-databind/issues/2039): `@JsonUnwrapped` and `JsonTypeInfo.As.EXTERNAL_PROPERTY` in the same bean doesn't work
 * [#2572](../../jackson-databind/issues/2572): Can't deserialize inner class if default setter is `Nulls.AS_EMPTY`
 * [#2780](../../jackson-databind/issues/2780): Deserialization with Default Typing and `@JsonIdentityInfo` in untyped collections fails
+* [#2955](../../jackson-databind/issues/2955): Handling UnresolvedForwardReference by pre-processing illegal values
 * [#3030](../../jackson-databind/issues/3030): Correctly deserialize forward `@JsonIdentityInfo` references when using `@JsonCreator`
 * [#3064](../../jackson-databind/issues/3064): `@JsonPropertyOrder(alphabetic=true)` is ignored in case indices are defined for `@JsonProperty` -- add `MapperFeature.SORT_PROPERTIES_BY_INDEX`
 * [#3083](../../jackson-databind/issues/3083): `@JsonIncludeProperties` could be used like `@JsonPropertyOrder`
