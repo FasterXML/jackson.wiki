@@ -98,6 +98,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1757](../../jackson-databind/issues/1757): Regression in `JsonInclude.Include.NON_DEFAULT` set as global default serialization inclusion (add new `MapperFeature.USE_REAL_INCLUDE_NON_DEFAULT`)
 * [#2039](../../jackson-databind/issues/2039): `@JsonUnwrapped` and `JsonTypeInfo.As.EXTERNAL_PROPERTY` in the same bean doesn't work
 * [#2572](../../jackson-databind/issues/2572): Can't deserialize inner class if default setter is `Nulls.AS_EMPTY`
+* [#2736](../../jackson-databind/issues/2736): Unable to deserialize `@JsonUnwrapped` `Optional<>` field
 * [#2780](../../jackson-databind/issues/2780): Deserialization with Default Typing and `@JsonIdentityInfo` in untyped collections fails
 * [#2955](../../jackson-databind/issues/2955): Handling UnresolvedForwardReference by pre-processing illegal values
 * [#3030](../../jackson-databind/issues/3030): Correctly deserialize forward `@JsonIdentityInfo` references when using `@JsonCreator`
