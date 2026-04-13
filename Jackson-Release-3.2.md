@@ -93,6 +93,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1410](../../jackson-databind/issues/1410): Overlap between `@JsonTypeInfo.As.PROPERTY` indicated type id and field with same name results in `UnrecognizedPropertyException`
 * [#1515](../../jackson-databind/issues/1515): `@JsonSerialize(Typing.DYNAMIC)` in some cases does not override `MapperFeature.USE_STATIC_TYPING`
 * [#1528](../../jackson-databind/issues/1528): `@JsonTypeInfo` visible property set to `null` in defaultImpl class
+* [#1546](../../jackson-databind/issues/1546): Resolving forward references of collections might result in corrupt behaviour
 * [#1622](../../jackson-databind/issues/1622): Failure to deserialize child object when using `@JsonIgnoreProperties` to break cycle
 * [#1706](../../jackson-databind/issues/1706): `@JsonCreator` not working properly with `@JsonIdentityInfo` when deserializing a collection of interfaces (immutables.io compatibility) 
 * [#1755](../../jackson-databind/issues/1755): Get NPE on deserializing values with recursive `@JsonIgnoreProperties`
