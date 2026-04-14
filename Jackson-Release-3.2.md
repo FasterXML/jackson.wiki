@@ -218,3 +218,4 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#314](../../jackson-modules-base/issues/314): `ObjectMapper` with `jackson-module-afterburner`: `java.lang.IllegalStateException`: Multiple definitions of method getBody found
 * [#345](../../jackson-modules-base/issues/345): Improve Afterburner testing, access checks
+* [#347](../../jackson-modules-base/pull/347): Add "afterburner-tests"; enhanced Afterburner-for-classpath tests
