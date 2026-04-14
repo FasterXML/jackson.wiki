@@ -108,6 +108,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#3064](../../jackson-databind/issues/3064): `@JsonPropertyOrder(alphabetic=true)` is ignored in case indices are defined for `@JsonProperty` -- add `MapperFeature.SORT_PROPERTIES_BY_INDEX`
 * [#3083](../../jackson-databind/issues/3083): `@JsonIncludeProperties` could be used like `@JsonPropertyOrder`
 * [#3166](../../jackson-databind/issues/3166): Ability to sort `Set`s before serialization (add `SerializationFeature.ORDER_SET_ELEMENTS`)
+* [#3169](../../jackson-databind/issues/3169): `@JsonIncludeProperties` does not work together with `@JsonIdentityInfo`
 * [#3194](../../jackson-databind/issues/3194): Deserialization of 2-dimensional arrays of final types fails when using `DefaultTyping.NON_FINAL`
 * [#3216](../../jackson-databind/issues/3216): Delegating `@JsonCreator` does not prevent unnecessary introspection of properties, leading to bogus failure
 * [#3205](../../jackson-databind/issues/3205): ConfigOverrides for merging are not applied for items inside containers
