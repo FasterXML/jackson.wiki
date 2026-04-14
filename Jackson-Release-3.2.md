@@ -91,6 +91,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1298](../../jackson-databind/issues/1298): Writing ObjectId reference for `@JsonUnwrapped` property fails with obscure error message
 * [#1329](../../jackson-databind/issues/1329): External type property (`@JsonTypeInfo(include = As.EXTERNAL_PROPERTY`)) deserialized even if `visible = false`
 * [#1410](../../jackson-databind/issues/1410): Overlap between `@JsonTypeInfo.As.PROPERTY` indicated type id and field with same name results in `UnrecognizedPropertyException`
+* [#1496](../../jackson-databind/issues/1496): Support use of Object IDs with Builders
 * [#1515](../../jackson-databind/issues/1515): `@JsonSerialize(Typing.DYNAMIC)` in some cases does not override `MapperFeature.USE_STATIC_TYPING`
 * [#1528](../../jackson-databind/issues/1528): `@JsonTypeInfo` visible property set to `null` in defaultImpl class
 * [#1546](../../jackson-databind/issues/1546): Resolving forward references of collections might result in corrupt behaviour
