@@ -212,6 +212,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 ### Changes, data types
 
+#### Jakarta-mail
+
+* [#85](../../jackson-datatypes-misc/pull/85): Upgrade `com.sun.mail:jakarta.mail` dependency from 2.0.1 to 2.0.2
+
 #### Joda
 
 * [#183](../../jackson-datatype-joda/issues/183): Bump `joda-time` dependency to `2.14.1`
