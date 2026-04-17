@@ -11,6 +11,7 @@ None yet
 #### [Databind](../../jackson-databind)
 
 * [#5898](../../jackson-databind/issues/5898): `DoubleDeserializer` rejects "+INF"/"+Infinity" despite accepting "INF"/"Infinity" and "-INF"/"-Infinity"
+* [#5918](../../jackson-databind/issues/5918): Creator properties always come first in 3.x
 
 ### Changes, Other modules
 
