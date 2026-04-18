@@ -5,6 +5,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 ## Status
 
 2.18 is a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version and is open for patch releases.
+It is planned to remain open until end of 2026 (minimum of 2 years from .0).
 
 ## Patches
 
