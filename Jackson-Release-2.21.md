@@ -7,7 +7,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 Branch is open for new patch releases.
 
-It is designated as a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version.
+It is designated as a [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) version and should remain open until January 31, 2028 (minimum of 2 years from .0).
 
 ## Patches
 
