@@ -14,6 +14,7 @@ None
 * [#5870](../../jackson-databind/issues/5870): `EnumMap` and `EnumSet` properties ignore `@JsonDeserialize(contentConverter)`
 * [#5891](../../jackson-databind/issues/5891): `EnumMapDeserializer._deserializeUsingProperties()` corrupts parser state after skipping unknown enum keys
 * [#5898](../../jackson-databind/issues/5898): `DoubleDeserializer` rejects "+INF"/"+Infinity" despite accepting "INF"/"Infinity" and "-INF"/"-Infinity"
+* [#5923](../../jackson-databind/issues/5923): Deserialization behavior change with Records, `@JsonCreator` and `@JsonValue`
 
 ### Changes, data formats
 
