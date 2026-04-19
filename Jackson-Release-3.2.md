@@ -116,6 +116,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#3229](../../jackson-databind/issues/3229): Existing instance of a local/anonymous Class cannot be updated
 * [#3316](../../jackson-databind/issues/3316): Deserialization of a date with `@JsonFormat` specified with locale that is not a language tag
 * [#3355](../../jackson-databind/issues/3355): Deserialization fails depending on the order of deserialized objects with "Cannot construct instance (although at least one Creator exists)"
+* [#3547](../../jackson-databind/issues/3547): When using type id with `As.EXTERNAL_PROPERTY` together with `@JsonValue` inside type the serialiser omits external type id field from result when `@JsonValue` value is null
 * [#3573](../../jackson-databind/issues/3573): Inconsistent handling of nil `UUID` in property inclusion
 * [#3591](../../jackson-databind/issues/3591): Ignored fields not consistently exposed via `BeanDescription.getIgnoredPropertyNames()`
 * [#3604](../../jackson-databind/issues/3604): Allow use of `JsonNode` field for `@JsonAnyGetter`
