@@ -14,6 +14,7 @@ None yet
 * [#5918](../../jackson-databind/issues/5918): Creator properties always come first in 3.x
 * [#5923](../../jackson-databind/issues/5923): Deserialization behavior change with Records, `@JsonCreator` and `@JsonValue`
 * [#5925](../../jackson-databind/pull/5925): Pass dynamic serializer for `Iterable` content filtering
+* [#5931](../../jackson-databind/pull/5931): Fix `AtomicLongDeserializer` value truncation on coerced values
 
 ### Changes, Other modules
 
