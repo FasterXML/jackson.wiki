@@ -56,6 +56,7 @@ No changes.
 Issues with at least 5 thumbs-ups that were resolved in this version:
 
 * [databind#1757](../../jackson-databind/issues/1757): Regression in `JsonInclude.Include.NON_DEFAULT` set as global default serialization inclusion (add new `MapperFeature.USE_REAL_INCLUDE_NON_DEFAULT`)
+* [dataformat-xml#150](../../jackson-dataformat-xml/issues/150): Allow specifying DOCTYPE declaration (`<!DOCTYPE root ...>`) to write
 * [dataformat-xml#247](../../jackson-dataformat-xml/issues/247): `@JacksonXmlRootElement` does not enforce the local name during deserialization (add `XmlReadFeature.ENFORCE_ROOT_ELEMENT_NAME`)
 * [dataformat-xml#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
 * [dataformats-text#36](../../jackson-dataformats-text/issues/36): Allow emitting YAML comments (`YAMLGenerator.writeComment()`) 
@@ -170,6 +171,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#8](../../jackson-dataformat-xml/issues/8): Serialization of `List` incorrect if property declared as plain `java.lang.Object`
 * [#27](../../jackson-dataformat-xml/issues/27): `@JacksonXmlElementWrapper` conflicting getter/setter definitions for property
 * [#149](../../jackson-dataformat-xml/issues/149): `@JacksonXmlElementWrapper` as a `@JsonCreator parameter` not working
+* [#150](../../jackson-dataformat-xml/issues/150): Allow specifying DOCTYPE declaration (`<!DOCTYPE root ...>`) to write
 * [#192](../../jackson-dataformat-xml/issues/192): Two wrapped lists with items of same name conflict
 * [#247](../../jackson-dataformat-xml/issues/247): `@JacksonXmlRootElement` does not enforce the local name during deserialization (add `XmlReadFeature.ENFORCE_ROOT_ELEMENT_NAME`)
 * [#248](../../jackson-dataformat-xml/issues/248): `@JacksonXmlProperty` with attributes raises an exception when used with `@JsonIdentityInfo`
