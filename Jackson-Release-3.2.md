@@ -81,6 +81,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1575](../../jackson-core/pull/1575): Implement document length tracking for `DataInput`-backed JSON parsers via subclass
 * [#1576](../../jackson-core/issues/1576): Use Java 17 intrinstics for long multiplication
 * [#1593](../../jackson-core/issues/1593): Add `JsonGenerator.writeComment(String)`, `JsonGenerator.canWriteComments()`
+* [#1598](../../jackson-core/issues/1598): Possible TOCTOU timing bug in `BufferRecycler`
 
 #### [Databind](../../jackson-databind)
 
