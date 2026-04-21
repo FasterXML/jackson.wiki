@@ -184,6 +184,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#426](../../jackson-dataformat-xml/issues/426): `InvalidTypeIdException` when parsing XML to POJO containing nested `List<>` , custom `TypeIdResolver`
 * [#448](../../jackson-dataformat-xml/issues/448): Allow use of `@JsonRawValue` without wrapping element
 * [#449](../../jackson-dataformat-xml/issues/449): Trouble dealing with JacksonXMLText if properties are present or if element is in a collection
+* [#452](../../jackson-dataformat-xml/issues/452): Allow adding `<?xml-stylesheet ...>` declarations (Processing Instructions)
 * [#455](../../jackson-dataformat-xml/issues/455): Can't deserialize list in JsonSubtype when type property is visible
 * [#496](../../jackson-dataformat-xml/issues/496): Root name missing when root element has no attributes (add `FromXmlParser.getRootElementName()`)
 * [#514](../../jackson-dataformat-xml/issues/514): Deserialisation to polymorphic class using `JsonTypeInfo.Id.DEDUCTION` and `@JacksonXmlElementWrapper` annotation fails
