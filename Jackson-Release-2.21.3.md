@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1581](../../jackson-core/issues/1581): `NonBlockingByteBufferParser`: Unexpected Illegal surrogate character when parsing field names
+* [#1597](../../jackson-core/pull/1597): Rework 3rd party licenses in jar
 
 #### [Databind](../../jackson-databind)
 
