@@ -57,6 +57,7 @@ Maintenance (bug fixes).
 
 #### [Annotations](../../jackson-annotations)
 
+* [#78](../../jackson-annotations/issues/78): Add `@JsonApplyView` to allow changing active JsonView on child properties
 * [#339](../../jackson-annotations/issues/339): Add `OptBoolean` valued property "order" in `@JsonIncludeProperties`
 * [#342](../../jackson-annotations/issues/342): Add `@JsonTypeInfo.writeTypeIdForDefaultImpl` to allow skipping writing of type id for values of default type
 * [#344](../../jackson-annotations/issues/344): Improve `Locale` handling in `JsonFormat.Value`
