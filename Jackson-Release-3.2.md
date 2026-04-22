@@ -104,6 +104,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#2100](../../jackson-databind/issues/2100): Using `ObjectReader.withValueToUpdate()` with JsonPOJOBuilder no longer working
 * [#2572](../../jackson-databind/issues/2572): Can't deserialize inner class if default setter is `Nulls.AS_EMPTY`
 * [#2736](../../jackson-databind/issues/2736): Unable to deserialize `@JsonUnwrapped` `Optional<>` field
+* [#2747](../../jackson-databind/issues/2747): `@JsonTypeInfo(include = EXTERNAL_PROPERTY)` exposes bogus array via `JsonStreamContext` during deserialization
 * [#2780](../../jackson-databind/issues/2780): Deserialization with Default Typing and `@JsonIdentityInfo` in untyped collections fails
 * [#2955](../../jackson-databind/issues/2955): Handling UnresolvedForwardReference by pre-processing illegal values
 * [#3030](../../jackson-databind/issues/3030): Correctly deserialize forward `@JsonIdentityInfo` references when using `@JsonCreator`
