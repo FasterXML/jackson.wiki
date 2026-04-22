@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1570](../../jackson-core/issues/1570): Fail parsing from `DataInput` if `StreamReadConstraints.getMaxDocumentLength()` set [GHSA-2m67-wjpj-xhg9]
+* [#1600](../../jackson-core/pull/1600): Rework 3rd party licenses in jar
 
 ### Changes, data formats
 
