@@ -126,6 +126,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#4014](../../jackson-databind/issues/4014): No way to combine `@JsonTypeInfo(include = As.PROPERTY)` and `@JsonIdentityInfo(generator = PropertyGenerator.class)`
 * [#4758](../../jackson-databind/issues/4758): `ConfigOverride` using `Nulls.AS_EMPTY` does not work with `@JsonManagedReference`
 * [#4983](../../jackson-databind/issues/4983): `JsonTypeInfo.Id.MINIMAL_CLASS` generates invalid type on sub-package
+* [#5281](../../jackson-databind/issues/5281): Reading into existing instance uses creator property setup instead of mutator (setter, field)
 * [#5330](../../jackson-databind/issues/5330): `@JsonProperty`on enum values with `@JsonFormat(shape = JsonFormat.Shape.NUMBER)` is ignored
 * [#5353](../../jackson-databind/issues/5353): Preserve order of `@JsonAnySetter` creator property arguments
 * [#5615](../../jackson-databind/issues/5615): JsonMapper seems to be not thread-safe when using the polymorphic `JsonTypeInfo.As.PROPERTY` definition (and `@JsonIgnoreProperties`)
