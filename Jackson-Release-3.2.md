@@ -57,6 +57,7 @@ Issues with at least 5 thumbs-ups that were resolved in this version:
 
 * [databind#1757](../../jackson-databind/issues/1757): Regression in `JsonInclude.Include.NON_DEFAULT` set as global default serialization inclusion (add new `MapperFeature.USE_REAL_INCLUDE_NON_DEFAULT`)
 * [dataformat-xml#150](../../jackson-dataformat-xml/issues/150): Allow specifying DOCTYPE declaration (`<!DOCTYPE root ...>`) to write
+* [dataformat-xml#207](../../jackson-dataformat-xml/issues/207): Allow custom prefixes for Namespaces
 * [dataformat-xml#247](../../jackson-dataformat-xml/issues/247): `@JacksonXmlRootElement` does not enforce the local name during deserialization (add `XmlReadFeature.ENFORCE_ROOT_ELEMENT_NAME`)
 * [dataformat-xml#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
 * [dataformats-text#36](../../jackson-dataformats-text/issues/36): Allow emitting YAML comments (`YAMLGenerator.writeComment()`) 
@@ -178,6 +179,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#149](../../jackson-dataformat-xml/issues/149): `@JacksonXmlElementWrapper` as a `@JsonCreator parameter` not working
 * [#150](../../jackson-dataformat-xml/issues/150): Allow specifying DOCTYPE declaration (`<!DOCTYPE root ...>`) to write
 * [#192](../../jackson-dataformat-xml/issues/192): Two wrapped lists with items of same name conflict
+* [#207](../../jackson-dataformat-xml/issues/207): Allow custom prefixes for Namespaces
 * [#247](../../jackson-dataformat-xml/issues/247): `@JacksonXmlRootElement` does not enforce the local name during deserialization (add `XmlReadFeature.ENFORCE_ROOT_ELEMENT_NAME`)
 * [#248](../../jackson-dataformat-xml/issues/248): `@JacksonXmlProperty` with attributes raises an exception when used with `@JsonIdentityInfo`
 * [#299](../../jackson-dataformat-xml/issues/299): `@JsonUnwrapped` with a `@JacksonXmlElementWrapper(useWrapping=false)` on a collection fails reading from XML
@@ -193,7 +195,8 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#496](../../jackson-dataformat-xml/issues/496): Root name missing when root element has no attributes (add `FromXmlParser.getRootElementName()`)
 * [#514](../../jackson-dataformat-xml/issues/514): Deserialisation to polymorphic class using `JsonTypeInfo.Id.DEDUCTION` and `@JacksonXmlElementWrapper` annotation fails
 * [#517](../../jackson-dataformat-xml/issues/517): XML wrapper doesn't work with java records
-* [#525](../../jackson-dataformat-xml/issues/525):  Order of XML Properties trigger different behaviors with polymorphic nested objects 
+* [#525](../../jackson-dataformat-xml/issues/525): Order of XML Properties trigger different behaviors with polymorphic nested objects 
+* [#541](../../jackson-dataformat-xml/issues/541): Allow specifying URI of the default namespace for root element
 * [#565](../../jackson-dataformat-xml/issues/565): Blank text is ignored in `@JacksonXmlText`
 * [#561](../../jackson-dataformat-xml/issues/561): Deserializing empty timestamp fields to `null` value doesn't work (instead becomes "empty", Epoch time)
 * [#567](../../jackson-dataformat-xml/issues/567): First element in unwrapped XML array is ignored during deserialization to base class
