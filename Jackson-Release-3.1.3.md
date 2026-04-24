@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#5898](../../jackson-databind/issues/5898): `DoubleDeserializer` rejects "+INF"/"+Infinity" despite accepting "INF"/"Infinity" and "-INF"/"-Infinity"
+* [#5911](../../jackson-databind/issues/5911): Deserialization failed with `@JsonUnwrapped` and `@JsonAlias`
 * [#5918](../../jackson-databind/issues/5918): Creator properties always come first in 3.x
 * [#5923](../../jackson-databind/issues/5923): Deserialization behavior change with Records, `@JsonCreator` and `@JsonValue`
 * [#5925](../../jackson-databind/pull/5925): Pass dynamic serializer for `Iterable` content filtering
