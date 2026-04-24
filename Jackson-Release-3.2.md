@@ -215,6 +215,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#845](../../jackson-dataformat-xml/issues/845): Implement `JsonGenerator` methods `writeComment()` and `canWriteComments()`
 * [#849](../../jackson-dataformat-xml/issues/849): Allow writing Comments in Document Prolog (before root element)
 * [#853](../../jackson-dataformat-xml/issues/853): `InvalidDefinitionException` on classes using `@JacksonXmlElementWrapper` and `@JacksonXmlProperty`
+* [#857](../../jackson-dataformat-xml/pull/857): `@JacksonXmlText` with unwrapped Collection property fails to deserialize list (skips virtual wrapping)
 
 #### YAML
 
