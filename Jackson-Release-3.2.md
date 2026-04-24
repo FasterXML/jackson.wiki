@@ -143,7 +143,6 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#5861](../../jackson-databind/issues/5861): Allow injecting `MissingNode` for "absent" `JsonNode` via Creator (with `JsonNodeFeature.MAP_ABSENT_TO_MISSING`)
 * [#5872](../../jackson-databind/issues/5872): ObjectId resolution with Builder fails for interface types (`UnresolvedForwardReference`)
 * [#5897](../../jackson-databind/issues/5897): Excessive `TokenBuffer` allocations when deserializing records
-* [#5911](../../jackson-databind/issues/5911): Deserialization failed with `@JsonUnwrapped` and `@JsonAlias`
 * [#5937](../../jackson-databind/pull/5937): Add `SerializationContext.withActiveView()`
 
 ### Changes, data formats
