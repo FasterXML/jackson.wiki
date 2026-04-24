@@ -8,6 +8,7 @@ Following fixes will be included in this patch release.
 
 * [#1570](../../jackson-core/issues/1570): Fail parsing from `DataInput` if `StreamReadConstraints.getMaxDocumentLength()` set [GHSA-2m67-wjpj-xhg9]
 * [#1600](../../jackson-core/pull/1600): Rework 3rd party licenses in jar
+* [#1602](../../jackson-core/issues/1602): `UTF8DataInputJsonParser` needs to enforce `StreamReadConstraints.maxNameLength` limit
 
 ### Changes, data formats
 
