@@ -16,6 +16,7 @@ Following fixes will be included in this patch release.
 * [#5923](../../jackson-databind/issues/5923): Deserialization behavior change with Records, `@JsonCreator` and `@JsonValue`
 * [#5925](../../jackson-databind/pull/5925): Pass dynamic serializer for `Iterable` content filtering
 * [#5931](../../jackson-databind/pull/5931): Fix `AtomicLongDeserializer` value truncation on coerced values
+* [#5941](../../jackson-databind/pull/5941): Jackson 3 `MapperBuilder.addModule()` is not recursive wrt declared Module dependencies
 
 ### Changes, Other modules
 
