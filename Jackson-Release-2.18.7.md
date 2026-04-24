@@ -1,4 +1,4 @@
-Patch version of [2.18](Jackson-Release-2.18), under development as of February 2026.
+Patch version of [2.18](Jackson-Release-2.18), under development as of April 2026.
 
 Following fixes will be included in this patch release.
 
