@@ -60,6 +60,7 @@ Issues with at least 5 thumbs-ups that were resolved in this version:
 * [dataformat-xml#207](../../jackson-dataformat-xml/issues/207): Allow custom prefixes for Namespaces
 * [dataformat-xml#247](../../jackson-dataformat-xml/issues/247): `@JacksonXmlRootElement` does not enforce the local name during deserialization (add `XmlReadFeature.ENFORCE_ROOT_ELEMENT_NAME`)
 * [dataformat-xml#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
+* [dataformat-xml#315](../../jackson-dataformat-xml/issues/315): Allow specifying encodings other than UTF-8 in XML declaration written
 * [dataformats-text#36](../../jackson-dataformats-text/issues/36): Allow emitting YAML comments (`YAMLGenerator.writeComment()`) 
 
 -----
@@ -184,6 +185,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#248](../../jackson-dataformat-xml/issues/248): `@JacksonXmlProperty` with attributes raises an exception when used with `@JsonIdentityInfo`
 * [#299](../../jackson-dataformat-xml/issues/299): `@JsonUnwrapped` with a `@JacksonXmlElementWrapper(useWrapping=false)` on a collection fails reading from XML
 * [#306](../../jackson-dataformat-xml/issues/306): Can not use `@JacksonXmlText` for Creator property (creator parameter)
+* [#315](../../jackson-dataformat-xml/issues/315): Allow specifying encodings other than UTF-8 in XML declaration written
 * [#334](../../jackson-dataformat-xml/issues/334): `@JacksonXmlElementWrapper(useWrapping=false)` fails when using a `DeserializerModifier` that delegates
 * [#344](../../jackson-dataformat-xml/issues/344): Unable to (de)serialize `null` in polymorphic Collection -- may need to use `xsi:nil` handling?
 * [#358](../../jackson-dataformat-xml/issues/358): Allow skipping attributes from the `http://www.w3.org/2001/XMLSchema-instance` namespace (with new `XmlReadFeature.SKIP_UNKNOWN_XSI_ATTRIBUTES`)
