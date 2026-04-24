@@ -8,6 +8,7 @@ Following fixes will be included in this patch release.
 
 * [#1581](../../jackson-core/issues/1581): `NonBlockingByteBufferParser`: Unexpected Illegal surrogate character when parsing field names
 * [#1597](../../jackson-core/pull/1597): Rework 3rd party licenses in jar
+* [#1602](../../jackson-core/issues/1602): `UTF8DataInputJsonParser` needs to enforce `StreamReadConstraints.maxNameLength` limit
 
 #### [Databind](../../jackson-databind)
 
