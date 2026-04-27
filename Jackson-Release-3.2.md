@@ -198,6 +198,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#517](../../jackson-dataformat-xml/issues/517): XML wrapper doesn't work with java records
 * [#525](../../jackson-dataformat-xml/issues/525): Order of XML Properties trigger different behaviors with polymorphic nested objects 
 * [#541](../../jackson-dataformat-xml/issues/541): Allow specifying URI of the default namespace for root element
+* [#556](../../jackson-dataformat-xml/issues/556): `XmlMapper` does not support multi-dimensional arrays
 * [#565](../../jackson-dataformat-xml/issues/565): Blank text is ignored in `@JacksonXmlText`
 * [#561](../../jackson-dataformat-xml/issues/561): Deserializing empty timestamp fields to `null` value doesn't work (instead becomes "empty", Epoch time)
 * [#567](../../jackson-dataformat-xml/issues/567): First element in unwrapped XML array is ignored during deserialization to base class
