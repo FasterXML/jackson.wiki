@@ -145,6 +145,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#5897](../../jackson-databind/issues/5897): Excessive `TokenBuffer` allocations when deserializing records
 * [#5909](../../jackson-databind/issues/5909): Forward Object Id references inside Collection properties leak Builder instance (follow-up to #1496)
 * [#5937](../../jackson-databind/pull/5937): Add `SerializationContext.withActiveView()`
+* [#5946](../../jackson-databind/issues/5946): Forward Object Id references inside typed Array (T[] where T is NOT `java.lang.Object`) not handled correctly
 
 ### Changes, data formats
 
