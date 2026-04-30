@@ -10,4 +10,4 @@ None yet.
 
 #### [Databind](../../jackson-databind)
 
-None yet.
+* [#5931](../../jackson-databind/pull/5931): Fix `AtomicLongDeserializer` value truncation on coerced values
