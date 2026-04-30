@@ -64,12 +64,13 @@ Maintenance (bug fixes).
 
 #### [Streaming](../../jackson-core)
 
-...
+No changes
 
 #### [Databind](../../jackson-databind)
 
 * [#3064](../../jackson-databind/issues/3064): `@JsonPropertyOrder(alphabetic=true)` is ignored in case indices are defined for `@JsonProperty` -- add `MapperFeature.SORT_PROPERTIES_BY_INDEX`
 * [#3884](../../jackson-databind/issues/3884): Add `ObjectNode.put(JsonPointer, JsonNode)` method
+* [#3316](../../jackson-databind/issues/3316): Deserialization of a date with `@JsonFormat` specified with locale that is not a language tag
 
 ### Changes, dataformats
 
