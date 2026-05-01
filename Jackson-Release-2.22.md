@@ -22,7 +22,7 @@ No release yet.
 
 #### Android
 
-Same as [Jackson 2.20](Jackson-Release-2.20), SDK 26
+Same as [Jackson 2.21](Jackson-Release-2.21), SDK 26
 
 #### JDK
 
