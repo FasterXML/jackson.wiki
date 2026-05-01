@@ -178,7 +178,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#8](../../jackson-dataformat-xml/issues/8): Serialization of `List` incorrect if property declared as plain `java.lang.Object`
 * [#27](../../jackson-dataformat-xml/issues/27): `@JacksonXmlElementWrapper` conflicting getter/setter definitions for property
-* [#149](../../jackson-dataformat-xml/issues/149): `@JacksonXmlElementWrapper` as a `@JsonCreator parameter` not working
+* [#149](../../jackson-dataformat-xml/issues/149): `@JacksonXmlElementWrapper` as a `@JsonCreator` parameter not working
 * [#150](../../jackson-dataformat-xml/issues/150): Allow specifying DOCTYPE declaration (`<!DOCTYPE root ...>`) to write
 * [#192](../../jackson-dataformat-xml/issues/192): Two wrapped lists with items of same name conflict
 * [#207](../../jackson-dataformat-xml/issues/207): Allow custom prefixes for Namespaces
