@@ -56,6 +56,7 @@ No changes.
 Issues with at least 5 thumbs-ups that were resolved in this version:
 
 * [databind#1757](../../jackson-databind/issues/1757): Regression in `JsonInclude.Include.NON_DEFAULT` set as global default serialization inclusion (add new `MapperFeature.USE_REAL_INCLUDE_NON_DEFAULT`)
+* [dataformat-xml#90](../../jackson-dataformat-xml/issues/90): Add support for adding attributes to output for root element
 * [dataformat-xml#150](../../jackson-dataformat-xml/issues/150): Allow specifying DOCTYPE declaration (`<!DOCTYPE root ...>`) to write
 * [dataformat-xml#207](../../jackson-dataformat-xml/issues/207): Allow custom prefixes for Namespaces
 * [dataformat-xml#247](../../jackson-dataformat-xml/issues/247): `@JacksonXmlRootElement` does not enforce the local name during deserialization (add `XmlReadFeature.ENFORCE_ROOT_ELEMENT_NAME`)
