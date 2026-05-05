@@ -11,3 +11,4 @@ None yet
 #### [Databind](../../jackson-databind)
 
 * [#5950](../../jackson-databind/pull/5950): Improve `UUIDeserializer` error handling
+* [#5956](../../jackson-databind/pull/5956): Fix problem with float-to-byte range check
