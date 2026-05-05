@@ -12,3 +12,4 @@ None yet
 
 * [#5950](../../jackson-databind/pull/5950): Improve `UUIDeserializer` error handling
 * [#5956](../../jackson-databind/pull/5956): Fix problem with float-to-byte range check
+* [#5957](../../jackson-databind/pull/5957): Improve `java.time.Month` deserialization validation by enforcing `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS` check
