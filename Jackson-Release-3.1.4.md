@@ -10,4 +10,4 @@ None yet
 
 #### [Databind](../../jackson-databind)
 
-None yet
+* [#5950](../../jackson-databind/pull/5950): Improve `UUIDeserializer` error handling
