@@ -12,3 +12,4 @@ None yet.
 
 * [#5931](../../jackson-databind/pull/5931): Fix `AtomicLongDeserializer` value truncation on coerced values
 * [#5950](../../jackson-databind/pull/5950): Improve `UUIDeserializer` error handling
+* [#5967](../../jackson-databind/pull/5967): Renamed `@JsonIgnore`d setters can deserialize via private fields
