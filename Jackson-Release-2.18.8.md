@@ -11,3 +11,4 @@ None yet
 #### [Databind](../../jackson-databind)
 
 * [#5950](../../jackson-databind/pull/5950): Improve `UUIDeserializer` error handling
+* [#5951](../../jackson-databind/pull/5951): Improve `InetSocketAddress` deserialization
