@@ -150,6 +150,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#5946](../../jackson-databind/issues/5946): Forward Object Id references inside typed Array (T[] where T is NOT `java.lang.Object`) not handled correctly
 * [#5952](../../jackson-databind/issues/5952): `@JsonIgnore` does not prevent passing of property to `@JsonAnySetter`
 * [#5958](../../jackson-databind/issues/5958): `@JsonView` ignored with `@JsonTypeInfo(include = As.EXTERNAL_PROPERTY)`
+* [#5960](../../jackson-databind/issues/5960): Deprecate un-maintained `tools.jackson.databind.jsontype.impl.SubTypeValidator`
 
 ### Changes, data formats
 
