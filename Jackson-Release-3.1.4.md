@@ -14,3 +14,4 @@ None yet
 * [#5956](../../jackson-databind/pull/5956): Fix problem with float-to-byte range check
 * [#5957](../../jackson-databind/pull/5957): Improve `java.time.Month` deserialization validation by enforcing `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS` check
 * [#5962](../../jackson-databind/issues/5962): Case-insensitive deserialization may use wrong `@JsonIgnoreProperties`
+* [#5967](../../jackson-databind/pull/5967): Renamed `@JsonIgnore`d setters can deserialize via private fields
