@@ -14,3 +14,4 @@ None yet.
 * [#5950](../../jackson-databind/pull/5950): Improve `UUIDeserializer` error handling
 * [#5951](../../jackson-databind/pull/5951): Improve `InetSocketAddress` deserialization
 * [#5967](../../jackson-databind/pull/5967): Renamed `@JsonIgnore`d setters can deserialize via private fields
+* [#5969](../../jackson-databind/pull/5969): `@JsonView` by-passed for some "setterless" creator properties
