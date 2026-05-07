@@ -17,3 +17,4 @@ None yet
 * [#5967](../../jackson-databind/pull/5967): Renamed `@JsonIgnore`d setters can deserialize via private fields
 * [#5969](../../jackson-databind/pull/5969): `@JsonView` by-passed for some "setterless" creator properties
 * [#5971](../../jackson-databind/pull/5971): `@JsonView` by-passed for unwrapped creator parameters
+* [#5974](../../jackson-databind/pull/5974): `@JsonIgnore` on Record property ignored with `PropertyNamingStrategy`
