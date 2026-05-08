@@ -417,6 +417,7 @@ Jackson 3.0 depends on `jackson-annotations` 2.20.
 * [#887](../../jackson-module-kotlin/issues/887): Change 3.0 to use `module-info.java` directly [JSTEP-11]
 * [#936](../../jackson-module-kotlin/pull/936): `StrictNullChecks` and `SingletonSupport` are now enabled by default
 * [#952](../../jackson-module-kotlin/pull/952): The `isRequired` result from `kotlin-module` no longer overrides the result from `JacksonAnnotationIntrospector` or other `AnnotationIntrospector`s. Tests have confirmed that `@JsonProperty(required = true)` for nullable parameters has been changed to be determined as `required`.
+* [#1154](https://github.com/FasterXML/jackson-module-kotlin/issues/1154): Due to changes in [databind#2882](https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0#jackson-databind) and Kotlin's bytecode generation specification, fields starting with lowercase non ASCII characters are silently ignored when serializing now.
 
 ### Scala
 
