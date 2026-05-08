@@ -13,3 +13,4 @@ None yet
 * [#5950](../../jackson-databind/pull/5950): Improve `UUIDeserializer` error handling
 * [#5951](../../jackson-databind/pull/5951): Improve `InetSocketAddress` deserialization
 * [#5974](../../jackson-databind/pull/5974): `@JsonIgnore` on Record property ignored with `PropertyNamingStrategy`
+* [#5981](../../jackson-databind/issues/5981): `BasicPolymorphicTypeValidator` setting `allowIfSubTypeIsArray()` should validate element type
