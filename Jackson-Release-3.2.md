@@ -151,6 +151,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#5952](../../jackson-databind/issues/5952): `@JsonIgnore` does not prevent passing of property to `@JsonAnySetter`
 * [#5958](../../jackson-databind/issues/5958): `@JsonView` ignored with `@JsonTypeInfo(include = As.EXTERNAL_PROPERTY)`
 * [#5960](../../jackson-databind/issues/5960): Deprecate un-maintained `tools.jackson.databind.jsontype.impl.SubTypeValidator`
+* [#5975](../../jackson-databind/issues/5975): Parameters with an `ImplicitPropertyName` that matches the name of a property marked as `READ_ONLY` are ignored during deserialization
 * [#5977](../../jackson-databind/pull/5977): Apply per-property DYNAMIC typing override to `ObjectArraySerializer`
 
 ### Changes, data formats
