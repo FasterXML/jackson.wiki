@@ -103,6 +103,9 @@ to 3.0 baseline of:
       .build();
 ```
 
+#### jackson-module-kotlin
+* [#1154](https://github.com/FasterXML/jackson-module-kotlin/issues/1154): Due to changes in [databind#2882](https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0#jackson-databind) and Kotlin's bytecode generation specification, fields starting with lowercase non ASCII characters are silently ignored when serializing now.
+
 ------
 
 ## Major changes/features in 3.0
