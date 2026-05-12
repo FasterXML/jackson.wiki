@@ -19,3 +19,9 @@ None yet.
 * [#5974](../../jackson-databind/pull/5974): `@JsonIgnore` on Record property ignored with `PropertyNamingStrategy`
 * [#5981](../../jackson-databind/issues/5981): `BasicPolymorphicTypeValidator` setting `allowIfSubTypeIsArray()` should validate element type
 * [#5988](../../jackson-databind/pull/5988): `PolymorphicTypeValidator` needs to validate generic type parameters too
+
+### Changes, data formats
+
+#### [CBOR](../../jackson-dataformats-binary)
+
+* [#691](../../jackson-dataformats-binary/pull/691): Add parameterized tests covering all ASCII-optimization exit paths in CBORParser
