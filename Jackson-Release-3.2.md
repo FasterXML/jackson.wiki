@@ -181,6 +181,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#674](../../jackson-dataformats-binary/issues/674): Smile parser does not update `StreamReadContext` index or entry count
 
+#### TOML
+
+* [#672](../../jackson-dataformats-text/pull/672): Fix TOML int64 boundary parsing
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#8](../../jackson-dataformat-xml/issues/8): Serialization of `List` incorrect if property declared as plain `java.lang.Object`
