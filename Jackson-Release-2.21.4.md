@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-None yet.
+* [#1611](../../jackson-core/pull/1611): Apply number-length validator on streaming integer path of async parser
 
 #### [Databind](../../jackson-databind)
 
