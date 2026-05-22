@@ -183,7 +183,11 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 #### TOML
 
-* [#672](../../jackson-dataformats-text/pull/672): Fix TOML int64 boundary parsing
+* [#663](../../jackson-dataformats-text/issues/663): TOML parser: int64 max value parsed as truncated long
+* [#664](../../jackson-dataformats-text/issues/664): TOML parser: space separator in offset/local datetime not accepted
+* [#665](../../jackson-dataformats-text/issues/665): TOML parser: leading UTF-8 BOM rejected as 'Unknown token'
+* [#666](../../jackson-dataformats-text/issues/666): TOML parser: invalid UTF-8 byte sequences not rejected
+* [#668](../../jackson-dataformats-text/issues/668): TOML parser: surrogate-half unicode escapes accepted in strings
 
 #### [XML](../../jackson-dataformat-xml)
 
