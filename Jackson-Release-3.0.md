@@ -103,7 +103,12 @@ to 3.0 baseline of:
       .build();
 ```
 
+* [databind#5152](../../jackson-databind/issues/5152): Support "iPhone" style capitalized properties (add `MapperFeature.FIX_FIELD_NAME_UPPER_CASE_PREFIX`)
+    * Added in 2.x too, but the default was left as `false` in; but changed to `true` (enabled) for 3.0. This will change handling of specific type of properties; read the issue description for more.
+    * Typically affects Lombok usage most
+
 #### jackson-module-kotlin
+
 * [#1154](https://github.com/FasterXML/jackson-module-kotlin/issues/1154): Due to changes in [databind#2882](https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0#jackson-databind) and Kotlin's bytecode generation specification, fields starting with lowercase non ASCII characters are silently ignored when serializing now.
 
 ------
