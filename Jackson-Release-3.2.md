@@ -188,6 +188,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#665](../../jackson-dataformats-text/issues/665): TOML parser: leading UTF-8 BOM rejected as 'Unknown token'
 * [#666](../../jackson-dataformats-text/issues/666): TOML parser: invalid UTF-8 byte sequences not rejected
 * [#668](../../jackson-dataformats-text/issues/668): TOML parser: surrogate-half unicode escapes accepted in strings
+* [#669](../../jackson-dataformats-text/issues/669): TOML parser: invalid dotted-key extension of explicit tables / AOT not rejected
 
 #### [XML](../../jackson-dataformat-xml)
 
