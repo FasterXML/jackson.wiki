@@ -21,6 +21,7 @@ Following fixes will be included in this patch release.
 * [#5981](../../jackson-databind/issues/5981): `BasicPolymorphicTypeValidator` setting `allowIfSubTypeIsArray()` should validate element type
 * [#5993](../../jackson-databind/issues/5993): `UPPER_SNAKE_CASE` / `LOWER_CASE` `NamingStrategyImpls` fold case using JVM default locale (Turkish-I bug)
 * [#6001](../../jackson-databind/issues/6001): Regression with custom `@JsonUnwrapped` deserializer from 3.0 to 3.1
+* [#6011](../../jackson-databind/issues/6011): Add `MapperFeature.FIX_FIELD_NAME_UPPER_CASE_PREFIX` in `MapperBuilder.configureForJackson2()`
 
 ### Changes, data formats
 
