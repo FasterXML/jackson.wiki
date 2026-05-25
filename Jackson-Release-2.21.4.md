@@ -27,6 +27,10 @@ Following fixes will be included in this patch release.
 
 * [#691](../../jackson-dataformats-binary/pull/691): Add parameterized tests covering all ASCII-optimization exit paths in CBORParser
 
+#### TOML
+
+* [#679](../../jackson-dataformats-text/pull/679): Validate integer length for hex/octal/binary radix literals
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#863](../../jackson-dataformat-xml/pull/863): Fix to support Woodstox 7.2.0 (but no dep version bump)
