@@ -21,10 +21,6 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
-#### Avro
-
-* [#693](../../jackson-dataformats-binary/issues/693): Incomplete number length validation in Avro decoder (for `BigDecimal`)
-
 #### TOML
 
 * [#679](../../jackson-dataformats-text/pull/679): Validate integer length for hex/octal/binary radix literals
