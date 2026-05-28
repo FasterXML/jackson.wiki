@@ -21,6 +21,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
+#### Avro
+
+* [#696](../../jackson-dataformats-binary/issues/696): Incomplete number length validation in Ion decoder (for `BigDecimal` and/or `BigInteger`)
+
 #### TOML
 
 * [#679](../../jackson-dataformats-text/pull/679): Validate integer length for hex/octal/binary radix literals
