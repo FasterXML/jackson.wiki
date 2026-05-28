@@ -25,9 +25,17 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
-#### [CBOR](../../jackson-dataformats-binary)
+#### Avro
+
+* [#693](../../jackson-dataformats-binary/issues/693): Incomplete number length validation in Avro decoder (for `BigDecimal`)
+
+#### CBOR
 
 * [#691](../../jackson-dataformats-binary/pull/691): Add parameterized tests covering all ASCII-optimization exit paths in CBORParser
+
+#### Ion
+
+* [#696](../../jackson-dataformats-binary/issues/696): Incomplete number length validation in Ion decoder (for `BigDecimal` and/or `BigInteger`)
 
 #### [XML](../../jackson-dataformat-xml)
 
