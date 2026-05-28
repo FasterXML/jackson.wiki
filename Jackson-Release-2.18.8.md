@@ -21,7 +21,7 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
-#### Avro
+#### Ion
 
 * [#696](../../jackson-dataformats-binary/issues/696): Incomplete number length validation in Ion decoder (for `BigDecimal` and/or `BigInteger`)
 
