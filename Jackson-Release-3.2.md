@@ -272,6 +272,6 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#347](../../jackson-modules-base/pull/347): Add "afterburner-tests"; enhanced Afterburner-for-classpath tests
 * [#348](../../jackson-modules-base/issues/348): Afterburner parent-classloader caching silently broken on Java 9+ without `--add-opens java.base/java.lang=ALL-UNNAMED`
 
-#### Afterburner
+#### Blackbird
 
 * [#349](../../jackson-modules-base/pull/349): Added module "blackbird-tests" for classpath-mode Blackbird coverage
