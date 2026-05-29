@@ -111,6 +111,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#2736](../../jackson-databind/issues/2736): Unable to deserialize `@JsonUnwrapped` `Optional<>` field
 * [#2747](../../jackson-databind/issues/2747): `@JsonTypeInfo(include = EXTERNAL_PROPERTY)` exposes bogus array via `JsonStreamContext` during deserialization
 * [#2780](../../jackson-databind/issues/2780): Deserialization with Default Typing and `@JsonIdentityInfo` in untyped collections fails
+* [#2883](../../jackson-databind/issues/2883): Annotation `@JsonUnwrapped` can serialize duplicate properties
 * [#2955](../../jackson-databind/issues/2955): Handling UnresolvedForwardReference by pre-processing illegal values
 * [#3030](../../jackson-databind/issues/3030): Correctly deserialize forward `@JsonIdentityInfo` references when using `@JsonCreator`
 * [#3064](../../jackson-databind/issues/3064): `@JsonPropertyOrder(alphabetic=true)` is ignored in case indices are defined for `@JsonProperty` -- add `MapperFeature.SORT_PROPERTIES_BY_INDEX`
@@ -118,6 +119,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#3166](../../jackson-databind/issues/3166): Ability to sort `Set`s before serialization (add `SerializationFeature.ORDER_SET_ELEMENTS`)
 * [#3169](../../jackson-databind/issues/3169): `@JsonIncludeProperties` does not work together with `@JsonIdentityInfo`
 * [#3178](../../jackson-databind/issues/3178): `@JsonUnwrapped` deserialization results in empty nested object when using prefix
+* [#3185](../../jackson-databind/issues/3185): `@JsonIdentityInfo` with `@JsonCreator` incorrectly sets a field
 * [#3194](../../jackson-databind/issues/3194): Deserialization of 2-dimensional arrays of final types fails when using `DefaultTyping.NON_FINAL`
 * [#3209](../../jackson-databind/issues/3209): Polymorphism with aliases fails to utilize alias fields
 * [#3216](../../jackson-databind/issues/3216): Delegating `@JsonCreator` does not prevent unnecessary introspection of properties, leading to bogus failure
@@ -139,7 +141,6 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#5727](../../jackson-databind/issues/5727): `VisibilityChecker` overrides `equals()` without overriding `hashCode()`
 * [#5734](../../jackson-databind/issues/5734): `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES` treats absent field same as explicit `null`
 * [#5745](../../jackson-databind/issues/5745): Ability to change active JsonView on submodels (with `@JsonApplyView')
-* [#5814](../../jackson-databind/issues/5814): Enum deserialization does not respect `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` override
 * [#5821](../../jackson-databind/pull/5821): Fix dead code and side-effect bug in `BeanPropertyWriter.toString()`
 * [#5851](../../jackson-databind/issues/5851): Regression of `JsonTypeInfo.Id.MINIMAL_CLASS` in the 3.x branch
 * [#5860](../../jackson-databind/issues/5860): Add new extension point for `ObjectMapper`, `ObjectWriter`: handler `GeneratorInitializer` called immediately after `JsonGenerator` created, before used
@@ -155,6 +156,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#5975](../../jackson-databind/issues/5975): Parameters with an `ImplicitPropertyName` that matches the name of a property marked as `READ_ONLY` are ignored during deserialization
 * [#5977](../../jackson-databind/pull/5977): Apply per-property DYNAMIC typing override to `ObjectArraySerializer`
 * [#5980](../../jackson-databind/issues/5980): Property-based Creator clobbers enclosing value's `JsonParser.currentValue()`
+* [#6010](../../jackson-databind/issues/6010): `WRITE_ENUMS_TO_LOWERCASE` must use `Locale.ROOT` for case folding
 * [#6017](../../jackson-databind/issues/6017): Make `@JsonUnwrapped` compatible with `@JsonSerialize(converter = )`
 
 ### Changes, data formats
