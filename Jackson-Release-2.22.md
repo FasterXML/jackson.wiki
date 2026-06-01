@@ -1,16 +1,16 @@
-[Jackson Version](Jackson-Releases) 2.22 is under development as of January 18, 2026.
+[Jackson Version](Jackson-Releases) 2.22 was released on May 31, 2026.
 
-This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
+This wiki page gives a list of links to all changes (with brief descriptions) that are included.
 
 ## Status
 
-Version is under development (under branch `2.x`).
+Branch is open for new patch releases.
 
-It will not be designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) since 2.21 is a LTS.
+It is not be designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) since 2.21 is a LTS.
 
 ## Patches
 
-No release yet.
+* [2.22.1](Jackson-Release-2.22.1) (not yet released)
 
 ## Documentation
 
