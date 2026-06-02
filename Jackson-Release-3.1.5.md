@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-N/A
+* [#1616](../../jackson-core/issues/1616): `JsonParserSequence` read methods no longer use Parsers beyond the first
 
 #### [Databind](../../jackson-databind)
 
