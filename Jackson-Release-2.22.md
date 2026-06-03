@@ -1,4 +1,4 @@
-[Jackson Version](Jackson-Releases) 2.22 was released on May 31, 2026.
+[Jackson Version](Jackson-Releases) 2.22 was released on May 31, 2026 (although `jackson-core` delayed until June 3, 2026)
 
 This wiki page gives a list of links to all changes (with brief descriptions) that are included.
 
