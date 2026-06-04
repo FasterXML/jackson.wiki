@@ -195,6 +195,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#667](../../jackson-dataformats-text/issues/667): TOML parser: out-of-range datetime/date/time field values not rejected
 * [#668](../../jackson-dataformats-text/issues/668): TOML parser: surrogate-half unicode escapes accepted in strings
 * [#669](../../jackson-dataformats-text/issues/669): TOML parser: invalid dotted-key extension of explicit tables / AOT not rejected
+* [#685](../../jackson-dataformats-text/issues/685): Improve TOML 1.1.0 compatibility (parsing)
 
 #### [XML](../../jackson-dataformat-xml)
 
