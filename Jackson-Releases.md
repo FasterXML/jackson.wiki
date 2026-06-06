@@ -129,11 +129,11 @@ We can not guarantee it can be fixed -- there have been cases where unfortunatel
 As defined by [JSTEP-13](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13), Jackson versioning adopted LTS concept similar to how JDK handles versions.
 Basically:
 
-* Non-LTS version branches are kept open at most until there is new LTS version:
-    * Since 2.18 was designated LTS, branches 2.19 and 2.20 (non-LTS) were open only until 2.21.0 (LTS) was released
+* At most one non-LTS version branch (per major version) is kept open: the "Latest Release" branch
+    * Since 2.18 was designated LTS, branch 2.19 (non-LTS) was kept open once released, but closed when 2.20.0 (non-LTS) was released; 2.20 branch in turn was closed when 2.21(.0) (LTS) was released
 * LTS (or non-LTS) designation is determined at time of initial .0 (like, 2.21.0) release.
-* Typically every 3rd minor version is designated as LTS, but this is not a rule; is based on timing and general contents of releases (more experimental changes ideally going in NON-LTS versions.
-* LTS versions are kept open for minimum of 2 years.
+* Typically every 3rd minor version is designated as LTS, but this is not a rule; it is based on timing and general contents of releases (more experimental changes ideally going in NON-LTS versions.
+* LTS versions are kept open for minimum of 2 years (rounded up to quarter, typically)
 
 ## Older releases (from Old Jackson Wiki)
 
