@@ -4,7 +4,7 @@
 
 Following versions are under development without official .0 release (but possibly with Release Candidates)
 
-* [3.2](Jackson-Release-3.2): under development (May 2026)
+* [3.2](Jackson-Release-3.2): under development (June 2026)
     * Not planned to become LTS since 3.1 is one.
 * [2.23](Jackson-Release-2.23): starting development (June 2026)
     * Not planned to become LTS since 2.21 is one.
