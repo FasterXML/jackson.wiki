@@ -87,7 +87,7 @@ Jackson follows [Apache versioning](https://apr.apache.org/versioning.html) conv
 
 That is:
 
-1. Major version upgrades (only one so far, 1.x -> 2.x) can include all kinds of changes. However, we do this so that:
+1. Major version upgrades (two so far, 1.x -> 2.x, 2.x -> 3.x) can include all kinds of changes. However, we do this so that:
     * Neither Java nor Maven package names are reused (that is, we use different packages): this allows different major versions to co-exist
 2. Minor version upgrades can contain additions, new methods, and may deprecate existing functionality
     * Our goal is to support all existing **public** functionality (public methods, constants) with minor versions
