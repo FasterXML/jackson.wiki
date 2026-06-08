@@ -18,12 +18,12 @@ Following versions have public releases, and are considered "Open" with possible
 * [3.1](Jackson-Release-3.1): open branch (3.1.0 was released on February 23, 2026)
     * **Long-Term Support (LTS)** version
 * [2.22](Jackson-Release-2.22): open branch (2.22.0 was released on May 31, 2026)
-    * Latest Release (LR) for 2.x, not LTS
+    * Latest Release Branch (LRB) for 2.x, not LTS
 * [2.21](Jackson-Release-2.21): open branch (2.21.0 was released on January 18, 2026)
     * **Long-Term Support (LTS)** version
     * Backports accepted for fixes
-* [2.18](Jackson-Release-2.18): open branch (2.18.0 was released on September 2024)
-    * **LTS** version
+* [2.18](Jackson-Release-2.18): open branch (2.18.0 was released on September 26, 2024)
+    * **Long-Term Support (LTS)** version
     * Backports accepted for fixes
 
 ### Closed branches (EOL)
@@ -31,12 +31,12 @@ Following versions have public releases, and are considered "Open" with possible
 These are branches for which new patch releases are no longer planned: it is possible that in some rare cases micro-patches of components might get released.
 
 * [3.0](Jackson-Release-3.0): closed in February 2026 with release of 3.1.0
-    * 3.0.0 was released in October, 2025)
+    * 3.0.0 was released in October 2025
 * [2.20](Jackson-Release-2.20): closed in January 2026 with release of 2.20.2
     * 2.20.0 was released in August 2025
 * [2.19](Jackson-Release-2.19): closed in October 2025 with release of 2.19.4
     * 2.19.0 was released in April 2025
-* [2.17](Jackson-Release-2.17): closed branch (2.17.0 was released on March 2024)
+* [2.17](Jackson-Release-2.17): closed branch (2.17.0 was released in March 2024)
     * Closed in August 2025 with release of 2.20.0
 * [2.16](Jackson-Release-2.16)
     * Closed in April 2025 with release of 2.19.0
@@ -62,9 +62,9 @@ These are branches for which new patch releases are no longer planned: it is pos
 * [2.5](Jackson-Release-2.5)
 * [2.4](Jackson-Release-2.4)
 * [2.3](Jackson-Release-2.3)
-* [2.2]
-* [2.1]
-* [2.0]
+* 2.2
+* 2.1
+* 2.0
 
 ### Legacy
 
@@ -83,16 +83,13 @@ Support available for Jackson versions is explained on [Version Support](https:/
 
 ## General
 
-Jackson follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](http://semver.org/) from external user perspective (but not strictly following SemVer specification).
+Jackson follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and is similar to [Semantic Versioning](http://semver.org/) from external user perspective (but does not strictly follow the SemVer specification). The full model is documented in [VERSIONING.md](https://github.com/FasterXML/jackson/blob/main/VERSIONING.md); in brief:
 
-That is:
-
-1. Major version upgrades (two so far, 1.x -> 2.x, 2.x -> 3.x) can include all kinds of changes. However, we do this so that:
-    * Neither Java nor Maven package names are reused (that is, we use different packages): this allows different major versions to co-exist
+1. Major version upgrades (two so far: 1.x -> 2.x, 2.x -> 3.x) can include all kinds of changes. To make this possible, each major version uses different Java packages and Maven groupIds, so that different major versions can co-exist on the same classpath
 2. Minor version upgrades can contain additions, new methods, and may deprecate existing functionality
     * Our goal is to support all existing **public** functionality (public methods, constants) with minor versions
     * We do reserve the right to remove deprecated public methods as long as they have existed in deprecated form for at least two minor versions. We try to minimize such removals, but they are nonetheless made in cases where deprecated methods are problematic for future development (can not be supported, or prevent fixing other issues)
-3. Patch releases need to fully replaceable and have no changes to source or binary compatibility
+3. Patch releases must be fully replaceable, with no changes to source or binary compatibility
 
 #### 2.20.0 (most) vs 2.20 (jackson-annotations)
 
@@ -120,7 +117,7 @@ Specifically, the main user-facing guarantee is:
 
 * Extension modules are ONLY guaranteed to work with core components that have same minor version.
     * Jackson team will try to minimize changes that break compatibility, so that it is OFTEN (but not always) possible to use a LATER minor version of core components with an extension module: for example, `Joda` module version 2.3 with `jackson-core` and `jackson-databind` version 2.4.
-    * Unfortunately it is not possible to known in advance what the compatibility changes in Internal API are, so it is not possible to define forward-looking rules before actual releases of new minor versions.
+    * Unfortunately it is not possible to know in advance what the compatibility changes in Internal API are, so it is not possible to define forward-looking rules before actual releases of new minor versions.
 
 So why is there looser definition between Internal than External APIs? Simply because in many cases, extending functionality, and even some of bug fixes require changing of internal call sequences or argument passing. Without allowing for such changes in parts of code that are not end-user facing, we would need to do more frequent full major version upgrades. And since our firm belief is that Major Releases should go with both Maven and Java package name change (to allow for co-existence of different versions) -- belief supported by experience from relatively nice 1.x to 2.x upgrades -- these changes are much more disruptive than minor upgrades.
 
@@ -141,7 +138,7 @@ Basically:
 * At most one non-LTS version branch (per major version) is kept open: the "Latest Release" branch
     * Since 2.18 was designated LTS, branch 2.19 (non-LTS) was kept open once released, but closed when 2.20.0 (non-LTS) was released; 2.20 branch in turn was closed when 2.21(.0) (LTS) was released
 * LTS (or non-LTS) designation is determined at time of initial .0 (like, 2.21.0) release.
-* Typically every 3rd minor version is designated as LTS, but this is not a rule; it is based on timing and general contents of releases (more experimental changes ideally going in NON-LTS versions.
+* Typically every 3rd minor version is designated as LTS, but this is not a rule; it is based on timing and general contents of releases (more experimental changes ideally going in NON-LTS versions).
 * LTS versions are kept open for minimum of 2 years (rounded up to quarter, typically)
 
 ## Older releases (from Old Jackson Wiki)
