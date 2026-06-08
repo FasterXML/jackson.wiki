@@ -1,5 +1,7 @@
 ## Public releases
 
+NOTE: branching strategy is explained on [VERSIONING.md](https://github.com/FasterXML/jackson/blob/main/VERSIONING.md).
+
 ### Under development
 
 Following versions are under development without official .0 release (but possibly with Release Candidates)
@@ -71,6 +73,13 @@ Jackson 1.x branches are not supported; source code can be found from:
 https://github.com/FasterXML/jackson-1
 
 but there is no currently working mechanism for making new releases (original sources were migrated from Codehaus SVN, build used Ant with Maven task which does not appear to work with Sonatype OSS Nexus any more).
+
+### Support
+
+Support available for Jackson versions is explained on [Version Support](https://github.com/FasterXML/jackson#version-support) section of main README.md: generally:
+
+* "Open" branches (only) are supported by the Community (Jackson Project)
+* Commercial support exists for "Closed" branches (non-LTS versions, very old LTS versions)
 
 ## General
 
