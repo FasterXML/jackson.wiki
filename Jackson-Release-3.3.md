@@ -1,0 +1,70 @@
+[Jackson Version](Jackson-Releases) 3.3 is under development as of June, 2026.
+
+This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
+
+## Status
+
+Version is under development (under branch `3.x`).
+
+It will likely not be designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) since 3.1 is an LTS.
+
+## Patches
+
+No release yet.
+
+## Documentation
+
+### Articles, Blog posts
+
+-
+
+## Changes, compatibility
+
+#### Android
+
+Up to SDK 34 for all components ([Jackson 3.2](Jackson-Release-3.2) had SDK 26 for `jackson-core`, 34 for `jackson-databind`).
+Verified by "Animal Sniffer" plug-in.
+
+#### JDK
+
+Same as [Jackson 3.2](Jackson-Release-3.2); Java 17.
+
+#### Kotlin
+
+Same as [Jackson 3.2](Jackson-Release-3.2)?
+
+### Compatibility: datatype modules
+
+No changes.
+
+## Changes, behavior
+
+None
+
+-----
+
+## Major focus area(s)
+
+### Most wanted Issues resolved
+
+Issues with at least 5 thumbs-ups that were resolved in this version:
+
+   None so far
+
+-----
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Release-2.22).
+
+#### [Streaming](../../jackson-core)
+
+None so far
+
+#### [Databind](../../jackson-databind)
+
+None so far
