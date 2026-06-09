@@ -1,6 +1,6 @@
-[Jackson Version](Jackson-Releases) 3.2 is under development as of May, 2026.
+[Jackson Version](Jackson-Releases) 3.2 was released June 8, 2026.
 
-This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
+This wiki page gives a list of links to all changes (with brief descriptions) that are included.
 
 ## Status
 
@@ -8,9 +8,9 @@ Version is under development (under branch `3.x`).
 
 It will NOT be designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) since 3.1 is an LTS.
 
-## Patches
+### Patches
 
-No release yet.
+* [3.2.1](Jackson-Release-3.2.1) (Not yet released)
 
 ## Documentation
 
