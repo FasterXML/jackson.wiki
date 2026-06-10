@@ -10,5 +10,6 @@ N/A
 
 #### [Databind](../../jackson-databind)
 
+* [#6022](../../jackson-databind/issues/6022): Follow-up to #5369: apply content @JsonInclude in `StringCollectionSerializer.serializeWithType`
 * [#6028](../../jackson-databind/issues/6028): Verification of unwrapped fields should mention type containing unwrapped POJO
 
