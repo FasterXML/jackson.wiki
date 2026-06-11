@@ -11,3 +11,13 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 N/A
+
+### Changes, dataformats
+
+#### CBOR
+
+* [#700](../../jackson-dataformats-binary/issues/700): META-INF/services/tools.jackson.databind.ObjectMapper` references wrong class name (`...databind.CBORMapper` / `...databind.SmileMapper`)
+
+#### Smile
+
+* [#700](../../jackson-dataformats-binary/issues/700): META-INF/services/tools.jackson.databind.ObjectMapper` references wrong class name (`...databind.CBORMapper` / `...databind.SmileMapper`)
