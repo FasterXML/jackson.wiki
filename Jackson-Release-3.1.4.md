@@ -15,7 +15,7 @@ Following fixes are included in this patch release.
 * [#5956](../../jackson-databind/pull/5956): Fix problem with float-to-byte range check
 * [#5957](../../jackson-databind/pull/5957): Improve `java.time.Month` deserialization validation by enforcing `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS` check
 * [#5962](../../jackson-databind/issues/5962): Case-insensitive deserialization may use wrong `@JsonIgnoreProperties` [CVE-2026-54515]
-* [#5967](../../jackson-databind/pull/5967): Renamed `@JsonIgnore`d setters can deserialize via private fields
+* [#5967](../../jackson-databind/pull/5967): Renamed `@JsonIgnore`d setters can deserialize via private fields [CVE-2026-54516]
 * [#5969](../../jackson-databind/pull/5969): `@JsonView` by-passed for some "setterless" creator properties
 * [#5971](../../jackson-databind/pull/5971): `@JsonView` by-passed for unwrapped creator parameters
 * [#5974](../../jackson-databind/pull/5974): `@JsonIgnore` on Record property ignored with `PropertyNamingStrategy`
