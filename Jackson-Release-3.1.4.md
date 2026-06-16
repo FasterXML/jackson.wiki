@@ -11,6 +11,7 @@ Following fixes are included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#5950](../../jackson-databind/pull/5950): Improve `UUIDDeserializer` error handling
+* [#5951](../../jackson-databind/pull/5951): Improve `InetSocketAddress` deserialization [CVE-2026-54514]
 * [#5956](../../jackson-databind/pull/5956): Fix problem with float-to-byte range check
 * [#5957](../../jackson-databind/pull/5957): Improve `java.time.Month` deserialization validation by enforcing `DeserializationFeature.UNWRAP_SINGLE_VALUE_ARRAYS` check
 * [#5962](../../jackson-databind/issues/5962): Case-insensitive deserialization may use wrong `@JsonIgnoreProperties`
