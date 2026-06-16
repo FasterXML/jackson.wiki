@@ -15,7 +15,7 @@ Following fixes are included in this patch release.
 * [#5951](../../jackson-databind/pull/5951): Improve `InetSocketAddress` deserialization [CVE-2026-54514]
 * [#5967](../../jackson-databind/pull/5967): Renamed `@JsonIgnore`d setters can deserialize via private fields [CVE-2026-54516]
 * [#5969](../../jackson-databind/pull/5969): `@JsonView` by-passed for some "setterless" creator properties [CVE-2026-54517]
-* [#5971](../../jackson-databind/pull/5971): `@JsonView` by-passed for unwrapped creator parameters
+* [#5971](../../jackson-databind/pull/5971): `@JsonView` by-passed for unwrapped creator parameters [CVE-2026-54518]
 * [#5974](../../jackson-databind/pull/5974): `@JsonIgnore` on Record property ignored with `PropertyNamingStrategy`
 * [#5981](../../jackson-databind/issues/5981): `BasicPolymorphicTypeValidator` setting `allowIfSubTypeIsArray()` should validate element type [CVE-2026-54513]
 * [#5988](../../jackson-databind/pull/5988): `PolymorphicTypeValidator` needs to validate generic type parameters too [CVE-2026-54512]
