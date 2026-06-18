@@ -10,7 +10,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
-N/A
+* [#6042](../../jackson-databind/issues/6042): Inconsistency in current token on invalid type coercion for `List<String>`
 
 ### Changes, dataformats
 
