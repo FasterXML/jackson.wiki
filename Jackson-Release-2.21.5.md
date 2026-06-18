@@ -10,4 +10,4 @@ N/A
 
 #### [Databind](../../jackson-databind)
 
-N/A
+* [#5962](../../jackson-databind/issues/5962): Case-insensitive deserialization may use wrong `@JsonIgnoreProperties` [CVE-2026-54515]
