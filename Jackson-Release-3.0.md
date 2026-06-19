@@ -106,6 +106,11 @@ to 3.0 baseline of:
 * [databind#5152](../../jackson-databind/issues/5152): Support "iPhone" style capitalized properties (add `MapperFeature.FIX_FIELD_NAME_UPPER_CASE_PREFIX`)
     * Added in 2.x too, but the default was left as `false` in; but changed to `true` (enabled) for 3.0. This will change handling of specific type of properties; read the issue description for more.
     * Typically affects Lombok usage most
+* [databind#5318](../../jackson-databind/issues/5318): Allow auto-detection of Properties-based Constructor even if class has no-parameters (default) Constructor
+    * With inclusion of Constructor parameter name auto-detection (due to inclusion of functionality of `jackson-parameter-names`), default Constructor used may change from 2.x settings -- this is by design, but may be surprising
+    * To prevent, can either
+        * Make non-default Constructor non-visible (not `public`, or annotate with `@JsonIgnore`)
+        * Explicilty annotate default (no-args) Constructor with `@JsonCreator`
 
 #### jackson-module-kotlin
 
