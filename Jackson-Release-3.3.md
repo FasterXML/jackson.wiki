@@ -67,7 +67,7 @@ None so far
 
 #### [Databind](../../jackson-databind)
 
-None so far
+* [#1127](../../jackson-databind/issues/1127): `@JsonTypeInfo` with `EXTERNAL_PROPERTY` doesn't handle arrays of polymorphic types
 
 ### Changes, data formats
 
