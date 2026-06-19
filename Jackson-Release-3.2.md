@@ -172,7 +172,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#264](../../jackson-dataformats-text/issues/264): `CsvMapper` applies alphabetic Property Order  for Java Records
 * [#327](../../jackson-dataformats-text/issues/327): Catch and report duplicate column names in header line (add `CsvReadFeature.FAIL_ON_DUPLICATE_HEADER_COLUMNS`)
 * [#355](../../jackson-dataformats-text/issues/355): Allow mapping empty cells (columns) as "absent" properties (i.e. skip) by `CsvReadFeature.EMPTY_UNQUOTED_STRING_AS_MISSING`
-* [#368](../../jackson-dataformats-text/issues/368): Allow skipping csv rows with only empty values (line of commas)
+* [#368](../../jackson-dataformats-text/issues/368): Allow skipping csv rows with only empty values (line of commas) with `CsvReadFeature.SKIP_EMPTY_ROWS`
 * [#631](../../jackson-dataformats-text/issues/631): Add `CsvFactory.builder().maxQuoteCheckChars()` for configuring heuristic quoting check
 * [#634](../../jackson-dataformats-text/issues/634): Support for `StreamReadConstraints.maxNameLength` for CSV parsing
 * [#643](../../jackson-dataformats-text/issues/643): `CsvParser` doesn't handle whitespace outside of quoted values correctly
