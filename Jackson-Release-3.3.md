@@ -68,3 +68,9 @@ None so far
 #### [Databind](../../jackson-databind)
 
 None so far
+
+### Changes, data formats
+
+#### [XML](../../jackson-dataformat-xml)
+
+* [#873](../../jackson-dataformat-xml/pull/873): Fix handling of `@JsonApplyView`
