@@ -96,7 +96,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1298](../../jackson-databind/issues/1298): Writing ObjectId reference for `@JsonUnwrapped` property fails with obscure error message
 * [#1329](../../jackson-databind/issues/1329): External type property (`@JsonTypeInfo(include = As.EXTERNAL_PROPERTY`)) deserialized even if `visible = false`
 * [#1410](../../jackson-databind/issues/1410): Overlap between `@JsonTypeInfo.As.PROPERTY` indicated type id and field with same name results in `UnrecognizedPropertyException`
-* [#1496](../../jackson-databind/issues/1496): Support use of Object IDs with Builders
+* [#1496](../../jackson-databind/issues/1496): Support use of `@JsonIdentityInfo` with Builders
 * [#1515](../../jackson-databind/issues/1515): `@JsonSerialize(Typing.DYNAMIC)` in some cases does not override `MapperFeature.USE_STATIC_TYPING`
 * [#1528](../../jackson-databind/issues/1528): `@JsonTypeInfo` visible property set to `null` in defaultImpl class
 * [#1546](../../jackson-databind/issues/1546): Resolving forward references of collections might result in corrupt behaviour
@@ -104,7 +104,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1706](../../jackson-databind/issues/1706): `@JsonCreator` not working properly with `@JsonIdentityInfo` when deserializing a collection of interfaces (immutables.io compatibility) 
 * [#1755](../../jackson-databind/issues/1755): Get NPE on deserializing values with recursive `@JsonIgnoreProperties`
 * [#1757](../../jackson-databind/issues/1757): Regression in `JsonInclude.Include.NON_DEFAULT` set as global default serialization inclusion (add new `MapperFeature.USE_REAL_INCLUDE_NON_DEFAULT`)
-* [#1921](../../jackson-databind/issues/1921):Reader for updating do not use `@JsonCreator` constructor
+* [#1921](../../jackson-databind/issues/1921): Reader for updating do not use `@JsonCreator` constructor
 * [#2039](../../jackson-databind/issues/2039): `@JsonUnwrapped` and `JsonTypeInfo.As.EXTERNAL_PROPERTY` in the same bean doesn't work
 * [#2100](../../jackson-databind/issues/2100): Using `ObjectReader.withValueToUpdate()` with JsonPOJOBuilder no longer working
 * [#2572](../../jackson-databind/issues/2572): Can't deserialize inner class if default setter is `Nulls.AS_EMPTY`
