@@ -31,7 +31,7 @@ Same as [Jackson 3.2](Jackson-Release-3.2); Java 17.
 
 #### Kotlin
 
-Same as [Jackson 3.2](Jackson-Release-3.2)?
+Minimum supported Kotlin has been upgraded to 2.2.
 
 ### Compatibility: datatype modules
 
