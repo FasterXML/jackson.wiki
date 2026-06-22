@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#6042](../../jackson-databind/issues/6042): Inconsistency in current token on invalid type coercion for `List<String>`
+* [#6048](../../jackson-databind/pull/6048): Apply content converters for String collection values (`StringCollectionDeserializer`)
 
 ### Changes, dataformats
 
