@@ -13,6 +13,7 @@ N/A
 * [#6022](../../jackson-databind/issues/6022): Follow-up to #5369: apply content @JsonInclude in `StringCollectionSerializer.serializeWithType`
 * [#6028](../../jackson-databind/issues/6028): Verification of unwrapped fields should mention type containing unwrapped POJO
 * [#6031](../../jackson-databind/issues/6031): Getter annotated with `@JsonIgnore` prevents `@JsonAlias` from working on `@JsonCreator` parameter
+* [#6043](../../jackson-databind/issues/6043): `FAIL_ON_UNKNOWN_PROPERTIES` has no effect with `JsonFormat.Shape.ARRAY` when using creator-based instantiation (such as `record`)
 
 ### Changes, data formats
 
