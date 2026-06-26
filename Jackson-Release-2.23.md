@@ -59,4 +59,6 @@ Maintenance (bug fixes).
 
 #### [Streaming](../../jackson-core)
 
+* [#1622](../../jackson-core/issues/1622): `UTF8JsonGenerator.writeBinary()` should allocate buffer based on supplied length
+
 #### [Databind](../../jackson-databind)
