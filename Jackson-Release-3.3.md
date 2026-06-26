@@ -68,6 +68,7 @@ None so far
 #### [Databind](../../jackson-databind)
 
 * [#1127](../../jackson-databind/issues/1127): `@JsonTypeInfo` with `EXTERNAL_PROPERTY` doesn't handle arrays of polymorphic types
+* [#1803](../../jackson-databind/issues/1803): `TreeTraversingParser` should allow passing of parent context
 
 ### Changes, data formats
 
