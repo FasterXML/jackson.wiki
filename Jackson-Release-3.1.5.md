@@ -10,7 +10,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
-* [#6042](../../jackson-databind/issues/6042): Inconsistency in current token on invalid type coercion for `List<String>`
+* [#6040](../../jackson-databind/issues/6040): Inconsistency in current token on invalid type coercion for `List<String>`
 * [#6048](../../jackson-databind/pull/6048): Apply content converters for String collection values (`StringCollectionDeserializer`)
 * [#6060](../../jackson-databind/issues/6060): `@JsonView` by-passed for `@JsonUnwrapped` Field/Setter properties
 
