@@ -14,6 +14,7 @@ N/A
 * [#6028](../../jackson-databind/issues/6028): Verification of unwrapped fields should mention type containing unwrapped POJO
 * [#6031](../../jackson-databind/issues/6031): Getter annotated with `@JsonIgnore` prevents `@JsonAlias` from working on `@JsonCreator` parameter
 * [#6043](../../jackson-databind/issues/6043): `FAIL_ON_UNKNOWN_PROPERTIES` has no effect with `JsonFormat.Shape.ARRAY` when using creator-based instantiation (such as `record`)
+* [#6059](../../jackson-databind/issues/6059): `ObjectMapper.valueToTree()` with `byte[]` does not produce `BinaryNode`
 * [#6060](../../jackson-databind/issues/6060): `@JsonView` by-passed for `@JsonUnwrapped` Field/Setter properties
 
 ### Changes, data formats
