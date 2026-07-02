@@ -62,3 +62,12 @@ Maintenance (bug fixes).
 * [#1622](../../jackson-core/issues/1622): `UTF8JsonGenerator.writeBinary()` should allocate buffer based on supplied length
 
 #### [Databind](../../jackson-databind)
+
+N/A
+
+### Changes, dataformats
+
+#### TOML
+
+* [#696](../../jackson-dataformats-text/issues/696): `TomlMapper` writes `NaN`/`Infinity` as bare tokens, producing TOML it cannot read back
+
