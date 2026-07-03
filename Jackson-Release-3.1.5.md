@@ -23,3 +23,7 @@ Following fixes will be included in this patch release.
 #### Smile
 
 * [#700](../../jackson-dataformats-binary/issues/700): META-INF/services/tools.jackson.databind.ObjectMapper` references wrong class name (`...databind.CBORMapper` / `...databind.SmileMapper`)
+
+#### TOML
+
+* [#696](../../jackson-dataformats-text/issues/696): `TomlMapper` writes `NaN`/`Infinity` as bare tokens, producing TOML it cannot read back
