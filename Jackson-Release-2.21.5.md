@@ -12,3 +12,10 @@ N/A
 
 * [#5962](../../jackson-databind/issues/5962): Case-insensitive deserialization may use wrong `@JsonIgnoreProperties` [CVE-2026-54515]
 * [#6060](../../jackson-databind/issues/6060): `@JsonView` by-passed for `@JsonUnwrapped` Field/Setter properties
+
+### Changes, dataformats
+
+#### Protobuf
+
+* [#73](../../jackson-dataformats-binary/issues/73): Cannot resolve inner types in protoc definitions
+* [#598](../../jackson-dataformats-binary/issues/598): Protobuf parser state handling wrong for implicit close (END_OBJECT)
