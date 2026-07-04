@@ -20,6 +20,10 @@ Following fixes will be included in this patch release.
 
 * [#700](../../jackson-dataformats-binary/issues/700): META-INF/services/tools.jackson.databind.ObjectMapper` references wrong class name (`...databind.CBORMapper` / `...databind.SmileMapper`)
 
+#### Protobuf
+
+* [#134](../../jackson-dataformats-binary/issues/134) : `oneof` fields and some repeated fields incorrectly decoded for proto3 schemas
+
 #### Smile
 
 * [#700](../../jackson-dataformats-binary/issues/700): META-INF/services/tools.jackson.databind.ObjectMapper` references wrong class name (`...databind.CBORMapper` / `...databind.SmileMapper`)
