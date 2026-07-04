@@ -18,4 +18,5 @@ N/A
 #### Protobuf
 
 * [#73](../../jackson-dataformats-binary/issues/73): Cannot resolve inner types in protoc definitions
+* [#134](../../jackson-dataformats-binary/issues/134) : `oneof` fields and some repeated fields incorrectly decoded for proto3 schemas
 * [#598](../../jackson-dataformats-binary/issues/598): Protobuf parser state handling wrong for implicit close (END_OBJECT)
