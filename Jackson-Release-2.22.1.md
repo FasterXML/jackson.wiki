@@ -11,6 +11,7 @@ N/A
 #### [Databind](../../jackson-databind)
 
 * [#5962](../../jackson-databind/issues/5962): Case-insensitive deserialization may use wrong `@JsonIgnoreProperties` [CVE-2026-54515]
+* [#6054](../../jackson-databind/pull/6054): Honor `@JsonView` for external-type-id (`EXTERNAL_PROPERTY`) properties [GHSA-mhm7-754m-9p8w]
 * [#6060](../../jackson-databind/issues/6060): `@JsonView` by-passed for `@JsonUnwrapped` Field/Setter properties
 
 ### Changes, dataformats
