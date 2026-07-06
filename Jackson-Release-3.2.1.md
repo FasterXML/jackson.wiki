@@ -15,6 +15,7 @@ N/A
 * [#6031](../../jackson-databind/issues/6031): Getter annotated with `@JsonIgnore` prevents `@JsonAlias` from working on `@JsonCreator` parameter
 * [#6043](../../jackson-databind/issues/6043): `FAIL_ON_UNKNOWN_PROPERTIES` has no effect with `JsonFormat.Shape.ARRAY` when using creator-based instantiation (such as `record`)
 * [#6055](../../jackson-databind/pull/6055): Honor `@JsonView` for external-type-id (`EXTERNAL_PROPERTY`) properties [GHSA-mhm7-754m-9p8w]
+* [#6058](../../jackson-databind/pull/6058): Do not allow DNS resolution when deserializing `InetAddress`
 * [#6059](../../jackson-databind/issues/6059): `ObjectMapper.valueToTree()` with `byte[]` does not produce `BinaryNode`
 * [#6060](../../jackson-databind/issues/6060): `@JsonView` by-passed for `@JsonUnwrapped` Field/Setter properties
 
