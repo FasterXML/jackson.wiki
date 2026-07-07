@@ -1,12 +1,12 @@
-Patch version of [2.22](Jackson-Release-2.22), under development as of June 2026.
+Patch version of [2.22](Jackson-Release-2.22), released on June 7, 2026.
 
-Following fixes will be included in this patch release.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
 #### [Streaming](../../jackson-core)
 
-N/A
+None
 
 #### [Databind](../../jackson-databind)
 
