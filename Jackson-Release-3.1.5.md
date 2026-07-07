@@ -14,7 +14,7 @@ Following fixes will be included in this patch release.
 * [#6048](../../jackson-databind/pull/6048): Apply content converters for String collection values (`StringCollectionDeserializer`)
 * [#6055](../../jackson-databind/pull/6055): Honor `@JsonView` for external-type-id (`EXTERNAL_PROPERTY`) properties [GHSA-mhm7-754m-9p8w]
 * [#6058](../../jackson-databind/pull/6058): Do not allow DNS resolution when deserializing `InetAddress`
-* [#6060](../../jackson-databind/issues/6060): `@JsonView` by-passed for `@JsonUnwrapped` Field/Setter properties
+* [#6060](../../jackson-databind/issues/6060): `@JsonView` by-passed for `@JsonUnwrapped` Field/Setter properties [CVE-2026-59889]
 
 ### Changes, dataformats
 
