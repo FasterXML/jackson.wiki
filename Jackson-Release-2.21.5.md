@@ -6,7 +6,7 @@ Following fixes are included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-N/A
+None
 
 #### [Databind](../../jackson-databind)
 
