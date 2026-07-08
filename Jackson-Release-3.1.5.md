@@ -20,7 +20,7 @@ Following fixes will be included in this patch release.
 
 #### CBOR
 
-* [#700](../../jackson-dataformats-binary/issues/700): META-INF/services/tools.jackson.databind.ObjectMapper` references wrong class name (`...databind.CBORMapper` / `...databind.SmileMapper`)
+* [#700](../../jackson-dataformats-binary/issues/700): `META-INF/services/tools.jackson.databind.ObjectMapper` references wrong class name (`...databind.CBORMapper` / `...databind.SmileMapper`)
 
 #### Protobuf
 
@@ -28,7 +28,7 @@ Following fixes will be included in this patch release.
 
 #### Smile
 
-* [#700](../../jackson-dataformats-binary/issues/700): META-INF/services/tools.jackson.databind.ObjectMapper` references wrong class name (`...databind.CBORMapper` / `...databind.SmileMapper`)
+* [#700](../../jackson-dataformats-binary/issues/700): `META-INF/services/tools.jackson.databind.ObjectMapper` references wrong class name (`...databind.CBORMapper` / `...databind.SmileMapper`)
 
 #### TOML
 
