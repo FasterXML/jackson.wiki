@@ -1,6 +1,6 @@
 Patch version of [3.1](Jackson-Release-3.1), released on July 7, 2026.
 
-Following fixes will be included in this patch release.
+Following fixes are included in this patch release.
 
 ### Changes, core
 
