@@ -9,15 +9,6 @@ Following fixes will be included in this patch release.
 * [#1616](../../jackson-core/issues/1616): `JsonParserSequence` read methods no longer use Parsers beyond the first
 
 #### [Databind](../../jackson-databind)
-se.
-
-### Changes, core
-
-#### [Streaming](../../jackson-core)
-
-* [#1616](../../jackson-core/issues/1616): `JsonParserSequence` read methods no longer use Parsers beyond the first
-
-#### [Databind](../../jackson-databind)
 
 * [#6040](../../jackson-databind/issues/6040): Inconsistency in current token on invalid type coercion for `List<String>`
 * [#6048](../../jackson-databind/pull/6048): Apply content converters for String collection values (`StringCollectionDeserializer`)
