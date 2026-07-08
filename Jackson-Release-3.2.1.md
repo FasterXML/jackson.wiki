@@ -21,6 +21,14 @@ N/A
 
 ### Changes, data formats
 
+#### Protobuf
+
+* [#134](../../jackson-dataformats-binary/issues/134) : `oneof` fields and some repeated fields incorrectly decoded for proto3 schemas
+
+#### TOML
+
+* [#696](../../jackson-dataformats-text/issues/696): `TomlMapper` writes `NaN`/`Infinity` as bare tokens, producing TOML it cannot read back
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#871](../../jackson-dataformat-xml/issues/871): Incorrect deserialization of unwrapped `List`s from "null" input (regression due to #627)
