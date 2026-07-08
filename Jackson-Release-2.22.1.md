@@ -1,4 +1,4 @@
-Patch version of [2.22](Jackson-Release-2.22), released on June 7, 2026.
+Patch version of [2.22](Jackson-Release-2.22), released on July 7, 2026.
 
 Following fixes are included in this patch release.
 
