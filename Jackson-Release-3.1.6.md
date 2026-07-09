@@ -4,6 +4,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, core
 
+#### [Streaming](../../jackson-core)
+
+* [#1630](../../jackson-core/issues/1630): `UTF8StreamJsonParser.nextName()` ignores `JsonReadFeature.ALLOW_LEADING_DECIMAL_POINT_FOR_NUMBERS`
+
 #### [Databind](../../jackson-databind)
 
 None
