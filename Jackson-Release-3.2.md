@@ -10,7 +10,8 @@ It will NOT be designated as [Long-Term-Support (LTS)](https://github.com/Faster
 
 ### Patches
 
-* [3.2.1](Jackson-Release-3.2.1) (Not yet released)
+* [3.2.1](Jackson-Release-3.2.1) (10-Jul-2026)
+* [3.2.2](Jackson-Release-3.2.2) (Not yet released)
 
 ## Documentation
 
