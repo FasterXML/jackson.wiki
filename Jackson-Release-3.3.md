@@ -77,3 +77,9 @@ None so far
 #### [XML](../../jackson-dataformat-xml)
 
 * [#873](../../jackson-dataformat-xml/pull/873): Fix handling of `@JsonApplyView`
+
+### Changes, data types
+
+#### [Hibernate](../../jackson-datatype-hibernate)
+
+* [#85](../../jackson-datatype-hibernate/pull/205): Update Hibernate version to 7.4.1.Final
