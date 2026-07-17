@@ -11,3 +11,9 @@ None
 #### [Databind](../../jackson-databind)
 
 None
+
+### Changes, dataformats
+
+#### TOML
+
+* [#702](../../jackson-dataformats-text/pull/702): Expand TOML dotted key nesting checks
