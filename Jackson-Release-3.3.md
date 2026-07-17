@@ -69,6 +69,7 @@ None so far
 
 * [#1127](../../jackson-databind/issues/1127): `@JsonTypeInfo` with `EXTERNAL_PROPERTY` doesn't handle arrays of polymorphic types
 * [#1803](../../jackson-databind/issues/1803): `TreeTraversingParser` should allow passing of parent context
+* [#4762](../../jackson-databind/issues/4762): `@JsonValue` ignores annotations on annotated field (particularly `@JsonInclude`) 
 * [#6068](../../jackson-databind/issues/6068): 3.x `ObjectMapper.convertValue()` stop throwing `java.lang.IllegalArgumentException`
 
 ### Changes, data formats
