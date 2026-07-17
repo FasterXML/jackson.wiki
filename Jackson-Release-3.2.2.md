@@ -23,3 +23,7 @@ None
 #### Smile
 
 * [#720](../../jackson-dataformats-binary/issues/720): `SmileGenerator` writes past output buffer (`ArrayIndexOutOfBoundsException`) for very long Strings due to int overflow in maxLen
+
+#### TOML
+
+* [#702](../../jackson-dataformats-text/pull/702): Expand TOML dotted key nesting checks
