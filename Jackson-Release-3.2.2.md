@@ -10,7 +10,7 @@ None
 
 #### [Databind](../../jackson-databind)
 
-None
+* [#6101](../../jackson-databind/issues/6101): `@JsonInclude(NON_EMPTY, content=CUSTOM)` does not omit a Map property after all entries are filtered
 
 ### Changes, dataformats
 
