@@ -6,7 +6,7 @@ Following fixes would be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-[#6099](../../jackson-core/pull/6099): Resolve classes without initialization in `TypeFactory.findClass()`
+* [#6099](../../jackson-core/pull/6099): Resolve classes without initialization in `TypeFactory.findClass()`
 
 #### [Databind](../../jackson-databind)
 
