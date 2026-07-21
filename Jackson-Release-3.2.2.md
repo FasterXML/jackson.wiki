@@ -10,6 +10,7 @@ None
 
 #### [Databind](../../jackson-databind)
 
+* [#6099](../../jackson-databind/pull/6099): Resolve classes without initialization in `TypeFactory.findClass()`
 * [#6101](../../jackson-databind/issues/6101): `@JsonInclude(NON_EMPTY, content=CUSTOM)` does not omit a Map property after all entries are filtered
 
 ### Changes, dataformats
