@@ -30,3 +30,9 @@ None
 #### TOML
 
 * [#702](../../jackson-dataformats-text/pull/702): Expand TOML dotted key nesting checks
+
+### Changes, Other modules
+
+#### Blackbird
+
+* [#355](../../jackson-modules-base/issues/355): Blackbird silently reverts Optional<T> (reference-type) properties to reflection MethodProperty: Jdk8OptionalDeserializer fails isDefaultDeserializer check
