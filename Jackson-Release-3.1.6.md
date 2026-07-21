@@ -10,6 +10,7 @@ None
 
 #### [Databind](../../jackson-databind)
 
+* [#6096](../../jackson-databind/pull/6096): Honor `@JsonView` in `BeanAsArrayDeserializer` update path
 * [#6099](../../jackson-databind/pull/6099): Resolve classes without initialization in `TypeFactory.findClass()`
 
 ### Changes, dataformats
