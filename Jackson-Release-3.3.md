@@ -77,6 +77,7 @@ None so far
 #### [XML](../../jackson-dataformat-xml)
 
 * [#873](../../jackson-dataformat-xml/pull/873): Fix handling of `@JsonApplyView`
+* [#879](../../jackson-dataformat-xml/pull/879): Use `Locale.ROOT` for case folding in `CaseInsensitiveNameSet`
 
 ### Changes, data types
 
