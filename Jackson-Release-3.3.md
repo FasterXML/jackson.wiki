@@ -79,6 +79,7 @@ None so far
 * [#873](../../jackson-dataformat-xml/pull/873): Fix handling of `@JsonApplyView`
 * [#878](../../jackson-dataformat-xml/pull/878): Re-apply entity/DTD hardening after JDK deserialization of `XmlFactory`
 * [#879](../../jackson-dataformat-xml/pull/879): Use `Locale.ROOT` for case folding in `CaseInsensitiveNameSet`
+* [#882](../../jackson-dataformat-xml/pull/882): Translate base64 name-decode errors to `StreamReadException`
 
 ### Changes, data types
 
