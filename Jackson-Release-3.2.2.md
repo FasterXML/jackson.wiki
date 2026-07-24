@@ -15,7 +15,7 @@ None
 * [#6101](../../jackson-databind/issues/6101): `@JsonInclude(NON_EMPTY, content=CUSTOM)` does not omit a Map property after all entries are filtered
 * [#6109](../../jackson-databind/pull/6109): Mark built-in JDK 8 handlers as Jackson standard implementations
 * [#6115](../../jackson-databind/pull/6115): Honor `@JsonIgnoreProperties` before any-setter on more deser paths
-
+* [#6116](../../jackson-databind/pull/6116): Reject non-ASCII digits in `InetAddress` literal validation
 
 ### Changes, dataformats
 
