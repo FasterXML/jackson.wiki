@@ -21,6 +21,10 @@ None
 * [#727](../../jackson-dataformats-binary/issues/727): `CBORParser.nextFieldName(SerializableString)` confuses 5-bit length marker 23 with 24 ("1-byte length follows")
 * [#728](../../jackson-dataformats-binary/issues/728): `CBORParser.nextFieldName(SerializableString)` consumes Object entry slot twice on fast-path miss, truncating definite-length Objects
 
+#### Smile
+
+* [#726](../../jackson-dataformats-binary/issues/726): Ensure `maxNameLength` limit enforced for Smile parser
+
 #### TOML
 
 * [#702](../../jackson-dataformats-text/pull/702): Expand TOML dotted key nesting checks
