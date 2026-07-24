@@ -15,6 +15,10 @@ None
 
 ### Changes, dataformats
 
+#### CBOR
+
+* [#727](../../jackson-dataformats-binary/issues/727): `CBORParser.nextFieldName(SerializableString)` confuses 5-bit length marker 23 with 24 ("1-byte length follows")
+
 #### TOML
 
 * [#702](../../jackson-dataformats-text/pull/702): Expand TOML dotted key nesting checks
