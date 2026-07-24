@@ -12,8 +12,7 @@ Branch is closed since it is not a [Long-Term-Support (LTS)](https://github.com/
 * [2.19.1](Jackson-Release-2.19.1) (13-Jun-2025)
 * [2.19.2](Jackson-Release-2.19.2) (18-Jul-2025)
 * [2.19.3](Jackson-Release-2.19.3) (BROKEN, do not use)
-* [2.19.4](Jackson-Release-2.19.4) (29-Oct-2025)
-* [2.19.5](Jackson-Release-2.19.5) (not yet released)
+* [2.19.4](Jackson-Release-2.19.4) (29-Oct-2025) -- the last planned patch
 
 ## Documentation
 
