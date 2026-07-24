@@ -31,4 +31,4 @@ None
 
 #### YAML
 
-* [#701](../../jackson-dataformats-text/issues/701): `YAMLMapper`  `YAMLGenerator.Feature.MINIMIZE_QUOTES ` emits number-like Strings unquoted, producing a document that does not round-trip
+* [#701](../../jackson-dataformats-text/issues/701): `ALWAYS_QUOTE_NUMBERS_AS_STRINGS` does not quote YAML 1.1 exponent (`1e5`), hex (`0x1F`) and underscore (`12_34`) number forms
