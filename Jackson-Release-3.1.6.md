@@ -13,6 +13,7 @@ None
 * [#6096](../../jackson-databind/pull/6096): Honor `@JsonView` in `BeanAsArrayDeserializer` update path
 * [#6099](../../jackson-databind/pull/6099): Resolve classes without initialization in `TypeFactory.findClass()`
 * [#6109](../../jackson-databind/pull/6109): Mark built-in JDK 8 handlers as Jackson standard implementations
+* [#6115](../../jackson-databind/pull/6115): Honor `@JsonIgnoreProperties` before any-setter on more deser paths
 
 ### Changes, dataformats
 
