@@ -28,3 +28,7 @@ None
 #### TOML
 
 * [#702](../../jackson-dataformats-text/pull/702): Expand TOML dotted key nesting checks
+
+#### YAML
+
+* [#701](../../jackson-dataformats-text/issues/701): `YAMLMapper`  `YAMLGenerator.Feature.MINIMIZE_QUOTES ` emits number-like Strings unquoted, producing a document that does not round-trip
