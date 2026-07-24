@@ -71,6 +71,7 @@ None so far
 * [#1803](../../jackson-databind/issues/1803): `TreeTraversingParser` should allow passing of parent context
 * [#4762](../../jackson-databind/issues/4762): `@JsonValue` ignores annotations on annotated field (particularly `@JsonInclude`) 
 * [#6068](../../jackson-databind/issues/6068): 3.x `ObjectMapper.convertValue()` stop throwing `java.lang.IllegalArgumentException`
+* [#6113](../../jackson-databind/pull/6113): Fix `DOMSerializer` to support polymorphic serialization
 
 ### Changes, data formats
 
