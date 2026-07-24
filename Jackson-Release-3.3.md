@@ -85,6 +85,7 @@ None so far
 * [#878](../../jackson-dataformat-xml/pull/878): Re-apply entity/DTD hardening after JDK deserialization of `XmlFactory`
 * [#879](../../jackson-dataformat-xml/pull/879): Use `Locale.ROOT` for case folding in `CaseInsensitiveNameSet`
 * [#882](../../jackson-dataformat-xml/pull/882): Translate base64 name-decode errors to `StreamReadException`
+* [#883](../../jackson-dataformat-xml/pull/883): Translate `XMLStreamReader` creation errors to `StreamReadException`
 
 ### Changes, data types
 
