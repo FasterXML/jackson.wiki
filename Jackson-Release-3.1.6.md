@@ -18,6 +18,10 @@ None
 
 ### Changes, dataformats
 
+#### CBOR
+
+* [#727](../../jackson-dataformats-binary/issues/727): `CBORParser.nextFieldName(SerializableString)` confuses 5-bit length marker 23 with 24 ("1-byte length follows")
+
 #### Protobuf
 
 * [#708](../../jackson-dataformats-binary/issues/708): Proto3 fields without label fail to parse
