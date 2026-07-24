@@ -75,6 +75,10 @@ None so far
 
 ### Changes, data formats
 
+#### CSV
+
+* [#699](../../jackson-dataformats-text/issues/699): Add ability to modify columns in `CsvSchema.Builder` by name
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#873](../../jackson-dataformat-xml/pull/873): Fix handling of `@JsonApplyView`
