@@ -67,6 +67,10 @@ N/A
 
 ### Changes, dataformats
 
+#### CSV
+
+* [#699](../../jackson-dataformats-text/issues/699): Add ability to modify columns in `CsvSchema.Builder` by name
+
 #### TOML
 
 * [#696](../../jackson-dataformats-text/issues/696): `TomlMapper` writes `NaN`/`Infinity` as bare tokens, producing TOML it cannot read back
