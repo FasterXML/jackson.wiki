@@ -14,6 +14,8 @@ None
 * [#6099](../../jackson-databind/pull/6099): Resolve classes without initialization in `TypeFactory.findClass()`
 * [#6101](../../jackson-databind/issues/6101): `@JsonInclude(NON_EMPTY, content=CUSTOM)` does not omit a Map property after all entries are filtered
 * [#6109](../../jackson-databind/pull/6109): Mark built-in JDK 8 handlers as Jackson standard implementations
+* [#6115](../../jackson-databind/pull/6115): Honor `@JsonIgnoreProperties` before any-setter on more deser paths
+
 
 ### Changes, dataformats
 
