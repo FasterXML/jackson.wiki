@@ -21,6 +21,7 @@ None
 * [#727](../../jackson-dataformats-binary/issues/727): `CBORParser.nextFieldName(SerializableString)` confuses 5-bit length marker 23 with 24 ("1-byte length follows")
 * [#728](../../jackson-dataformats-binary/issues/728): `CBORParser.nextFieldName(SerializableString)` consumes Object entry slot twice on fast-path miss, truncating definite-length Objects
 * [#733](../../jackson-dataformats-binary/issues/733): Stringref: Strings decoded by `_finishLongText()` not added to string-ref table, causing wrong values (or bogus "out of range" failures)
+* [#735](../../jackson-dataformats-binary/issues/735): "stringref" property-name paths pass 5-bit length marker instead of actual length to `shouldReferenceString()`
 
 #### Smile
 
