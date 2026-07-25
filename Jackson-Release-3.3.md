@@ -63,7 +63,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 #### [Streaming](../../jackson-core)
 
-None so far
+* [#1637](../../jackson-core/issues/1637): Add `JsonPointer.startsWith()` method
 
 #### [Databind](../../jackson-databind)
 
