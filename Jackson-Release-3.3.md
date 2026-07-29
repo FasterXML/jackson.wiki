@@ -73,6 +73,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#6068](../../jackson-databind/issues/6068): 3.x `ObjectMapper.convertValue()` stop throwing `java.lang.IllegalArgumentException`
 * [#6113](../../jackson-databind/pull/6113): Fix `DOMSerializer` to support polymorphic serialization
 * [#6120](../../jackson-databind/issues/6120): Use per-node-type Type Ids for DOM values, reconstruct via DOM factory instead of always parsing a `Document`
+* [#6126](../../jackson-databind/pull/6126): Honor `@JsonFilter` for POJOs written with `shape=ARRAY`
 
 ### Changes, data formats
 
