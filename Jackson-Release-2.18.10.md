@@ -13,6 +13,7 @@ Following fixes would be included in this patch release.
 
 * [#6099](../../jackson-databind/pull/6099): Resolve classes without initialization in `TypeFactory.findClass()`
 * [#6116](../../jackson-databind/pull/6116): Reject non-ASCII digits in `InetAddress` literal validation
+* [#6127](../../jackson-databind/pull/6127): Add `StreamReadConstraints` number len constraint to GregorianCalendar and Duration [GHSA-q4xh-88c3-wmh7]
 
 ### Changes, dataformats
 
