@@ -14,6 +14,7 @@ Following fixes will be included in this patch release.
 * [#6099](../../jackson-databind/pull/6099): Resolve classes without initialization in `TypeFactory.findClass()`
 * [#6101](../../jackson-databind/issues/6101): `@JsonInclude(NON_EMPTY, content=CUSTOM)` does not omit a Map property after all entries are filtered
 * [#6116](../../jackson-databind/pull/6116): Reject non-ASCII digits in `InetAddress` literal validation
+* [#6127](../../jackson-databind/pull/6127): Add `StreamReadConstraints` number len constraint to GregorianCalendar and Duration [GHSA-q4xh-88c3-wmh7]
 
 ### Changes, dataformats
 
