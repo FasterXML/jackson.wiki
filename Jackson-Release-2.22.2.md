@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1642](../../jackson-core/pull/1642): Fix maxDocumentLength bypass in async parser single-feedInput() case [GHSA-2c4j-63jj-9fqr]
+* [#1643](../../jackson-core/pull/1643): Enforce maxNameLength incrementally in ReaderBasedJsonParser [GHSA-649p-m576-vr99]
 
 #### [Databind](../../jackson-databind)
 
