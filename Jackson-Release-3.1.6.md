@@ -27,6 +27,7 @@ Following fixes will be included in this patch release.
 * [#728](../../jackson-dataformats-binary/issues/728): `CBORParser.nextFieldName(SerializableString)` consumes Object entry slot twice on fast-path miss, truncating definite-length Objects
 * [#735](../../jackson-dataformats-binary/issues/735): "stringref" property-name paths pass 5-bit length marker instead of actual length to `shouldReferenceString()`
 * [#736](../../jackson-dataformats-binary/issues/736): Long Object property names added to "stringref" reference table twice
+* [#742](../../jackson-dataformats-binary/issues/742): Use `ArrayDeque` instead of `Stack` in `CBORParser`
 
 #### Protobuf
 
