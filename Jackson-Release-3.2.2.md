@@ -52,6 +52,7 @@ Following fixes will be included in this patch release.
 #### YAML
 
 * [#701](../../jackson-dataformats-text/issues/701): `ALWAYS_QUOTE_NUMBERS_AS_STRINGS` does not quote YAML 1.1 exponent (`1e5`), hex (`0x1F`) and underscore (`12_34`) number forms
+* [#707](../../jackson-dataformats-text/issues/707): Should constraint deeply nested YAML merge keys in `YAMLAnchorReplayingParser` [GHSA-255r-36wv-4qpr]
 
 ### Changes, Other modules
 
