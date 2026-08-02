@@ -57,6 +57,8 @@ Maintenance (bug fixes).
 
 #### [Annotations](../../jackson-annotations)
 
+* [#346](../../jackson-annotations/pull/346): Add `@JsonWrapped` annotation
+
 #### [Streaming](../../jackson-core)
 
 * [#1622](../../jackson-core/issues/1622): `UTF8JsonGenerator.writeBinary()` should allocate buffer based on supplied length
