@@ -17,7 +17,7 @@ It will NOT be designated as [Long-Term-Support (LTS)](https://github.com/Faster
 
 ### Articles, Blog posts
 
--
+* [Jackson 3.2.0 released](https://cowtowncoder.medium.com/jackson-3-2-0-released-a-while-ago-025eca61a266)
 
 ## Changes, compatibility
 
