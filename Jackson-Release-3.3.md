@@ -90,6 +90,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#882](../../jackson-dataformat-xml/pull/882): Translate base64 name-decode errors to `StreamReadException`
 * [#883](../../jackson-dataformat-xml/pull/883): Translate `XMLStreamReader` creation errors to `StreamReadException`
 * [#886](../../jackson-dataformat-xml/pull/886): Escape names already starting with prefix in `Base64NameProcessor`
+* [#887](../../jackson-dataformat-xml/pull/887): Apply `XmlNameProcessor` to unwrapped `ObjectNode` root element name
 
 ### Changes, data types
 
