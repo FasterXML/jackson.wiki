@@ -24,7 +24,7 @@ Following fixes will be included in this patch release.
 
 #### CBOR
 
-* [#725](../../jackson-dataformats-binary/issues/725): Ensure `maxNameLength` limit enforced for CBOR parser
+* [#725](../../jackson-dataformats-binary/issues/725): Ensure `maxNameLength` limit enforced for CBOR parser [CVE-2026-68495]
 * [#727](../../jackson-dataformats-binary/issues/727): `CBORParser.nextFieldName(SerializableString)` confuses 5-bit length marker 23 with 24 ("1-byte length follows")
 * [#728](../../jackson-dataformats-binary/issues/728): `CBORParser.nextFieldName(SerializableString)` consumes Object entry slot twice on fast-path miss, truncating definite-length Objects
 * [#735](../../jackson-dataformats-binary/issues/735): "stringref" property-name paths pass 5-bit length marker instead of actual length to `shouldReferenceString()`
@@ -40,7 +40,7 @@ Following fixes will be included in this patch release.
 #### Smile
 
 * [#720](../../jackson-dataformats-binary/issues/720): `SmileGenerator` writes past output buffer (`ArrayIndexOutOfBoundsException`) for very long Strings due to int overflow in maxLen
-* [#726](../../jackson-dataformats-binary/issues/726): Ensure `maxNameLength` limit enforced for Smile parser
+* [#726](../../jackson-dataformats-binary/issues/726): Ensure `maxNameLength` limit enforced for Smile parser [CVE-2026-68496]
 
 #### TOML
 
