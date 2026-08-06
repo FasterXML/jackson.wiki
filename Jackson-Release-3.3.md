@@ -64,6 +64,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### [Streaming](../../jackson-core)
 
 * [#1637](../../jackson-core/issues/1637): Add `JsonPointer.startsWith()` method
+* [#1646](../../jackson-core/issues/1646): Non-blocking ByteBuffer parser `releaseBuffered()` can write already-consumed bytes
 
 #### [Databind](../../jackson-databind)
 
