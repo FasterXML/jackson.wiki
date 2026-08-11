@@ -77,3 +77,11 @@ N/A
 
 * [#696](../../jackson-dataformats-text/issues/696): `TomlMapper` writes `NaN`/`Infinity` as bare tokens, producing TOML it cannot read back
 
+### Changes, Other modules
+
+#### Java 8 Date/time
+
+* [#76](../../jackson-modules-java8/issues/76): Missing milliseconds when serializing Java 8 date-time if they are zeros (add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS`)
+
+
+
