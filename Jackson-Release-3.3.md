@@ -70,6 +70,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#1127](../../jackson-databind/issues/1127): `@JsonTypeInfo` with `EXTERNAL_PROPERTY` doesn't handle arrays of polymorphic types
 * [#1803](../../jackson-databind/issues/1803): `TreeTraversingParser` should allow passing of parent context
+* [#3182](../../jackson-databind/issues/3182): Support value deduplication for enumeration like values: add `StringCanonicalizingConverter`
 * [#3947](../../jackson-databind/issues/3947): Multiple suitable annotated Creator factory methods to be used as the Key deserializer when using record as key in Map
 * [#4762](../../jackson-databind/issues/4762): `@JsonValue` ignores annotations on annotated field (particularly `@JsonInclude`) 
 * [#6068](../../jackson-databind/issues/6068): 3.x `ObjectMapper.convertValue()` stop throwing `java.lang.IllegalArgumentException`
