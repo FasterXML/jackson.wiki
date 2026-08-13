@@ -97,6 +97,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#886](../../jackson-dataformat-xml/pull/886): Escape names already starting with prefix in `Base64NameProcessor`
 * [#887](../../jackson-dataformat-xml/pull/887): Apply `XmlNameProcessor` to unwrapped `ObjectNode` root element name
 * [#888](../../jackson-dataformat-xml/pull/888): Honor `xsi:nil` in any attribute position and `xs:boolean` form
+* [#890](../../jackson-dataformat-xml/pull/890): Update token on 19-digit `long` coercion in `isExpectedNumberIntToken`
 
 ### Changes, data types
 
