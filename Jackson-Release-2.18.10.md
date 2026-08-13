@@ -36,6 +36,10 @@ Following fixes would be included in this patch release.
 
 * [#702](../../jackson-dataformats-text/pull/702): Expand TOML dotted key nesting checks
 
+#### XML
+
+* [#891](../../jackson-dataformat-xml/pull/891): Enforce `StreamReadConstraints.maxNestingDepth` in `FromXmlParser`
+
 ### Changes, Other modules
 
 #### Java 8 Date/time
