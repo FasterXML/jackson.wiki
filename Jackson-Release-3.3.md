@@ -79,7 +79,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#6120](../../jackson-databind/issues/6120): Use per-node-type Type Ids for DOM values, reconstruct via DOM factory instead of always parsing a `Document`
 * [#6128](../../jackson-databind/issues/6128): Fail explicitly on POJO that has both `@JsonFormat(shape=ARRAY)` and `@JsonFilter`
 * [#6142](../../jackson-databind/issues/6142): `SerializerCache`read-only lookup is not invalidated when replacing typed serializers
-* [#6151](../../jackson-databind/pull/615113): Add `DateTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS`
+* [#6151](../../jackson-databind/pull/6151): Add `DateTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS`
 
 ### Changes, data formats
 
@@ -98,6 +98,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#887](../../jackson-dataformat-xml/pull/887): Apply `XmlNameProcessor` to unwrapped `ObjectNode` root element name
 * [#888](../../jackson-dataformat-xml/pull/888): Honor `xsi:nil` in any attribute position and `xs:boolean` form
 * [#890](../../jackson-dataformat-xml/pull/890): Update token on 19-digit `long` coercion in `isExpectedNumberIntToken`
+* [#893](../../jackson-dataformat-xml/pull/893): Decode element name before matching virtual wrapper in `_initStartElement`
 
 ### Changes, data types
 
