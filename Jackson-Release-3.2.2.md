@@ -53,7 +53,7 @@ Following fixes will be included in this patch release.
 
 #### XML
 
-* [#884](../../jackson-dataformat-xml/pull/884): java.lang.NullPointerException: Cannot invoke "tools.jackson.databind.introspect.Annotated.getAnnotation(java.lang.Class)" because "ann" is null
+* [#884](../../jackson-dataformat-xml/issues/884): java.lang.NullPointerException: Cannot invoke "tools.jackson.databind.introspect.Annotated.getAnnotation(java.lang.Class)" because "ann" is null
 * [#891](../../jackson-dataformat-xml/pull/891): Enforce `StreamReadConstraints.maxNestingDepth` in `FromXmlParser`
 
 #### YAML
