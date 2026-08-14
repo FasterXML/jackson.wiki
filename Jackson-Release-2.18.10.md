@@ -16,6 +16,7 @@ Following fixes would be included in this patch release.
 * [#6127](../../jackson-databind/pull/6127): Add `StreamReadConstraints` number len constraint to `javax.xml.datatype.GregorianCalendar` and `javax.xml.datatype.Duration` [CVE-2026-68497]
 * [#6129](../../jackson-databind/pull/6129):  Limit the supported URL schemes for `java.nio.file.Path` deserialization [CVE-2026-19032]
 * [#6155](../../jackson-databind/pull/6155): Add `java.lang.Comparable` as an "unsafe" polymorphic base type
+* [#6165](../../jackson-databind/pull/6165): Apply number length limits to `BigDecimal`/`BigInteger`/`Double`/`Float` Map keys
 
 ### Changes, dataformats
 
