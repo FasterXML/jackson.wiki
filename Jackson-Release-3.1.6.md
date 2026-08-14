@@ -22,6 +22,7 @@ Following fixes will be included in this patch release.
 * [#6133](../../jackson-databind/pull/6133): Limit number sizes allowed in `java.time.Instant` deserializer
 * [#6137](../../jackson-databind/issues/6137): `DefaultCacheProvider.Builder` does not preserve default cache sizes for unspecified values
 * [#6155](../../jackson-databind/pull/6155): Add `java.lang.Comparable` as an "unsafe" polymorphic base type
+* [#6165](../../jackson-databind/pull/6165): Apply number length limits to `BigDecimal`/`BigInteger`/`Double`/`Float` Map keys
 
 ### Changes, dataformats
 
