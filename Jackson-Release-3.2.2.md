@@ -10,6 +10,7 @@ Following fixes will be included in this patch release.
 * [#1643](../../jackson-core/pull/1643): Enforce maxNameLength incrementally in ReaderBasedJsonParser [CVE-2026-68498]
 * [#1649](../../jackson-core/issues/1649): Optimize `NumberInput.looksLikeValidNumber`
 * [#1651](../../jackson-core/pull/1651): Fix object context handling for buffered `INCLUDE_NON_NULL` tokens
+* [#1657](../../jackson-core/pull/1657): UTF8JsonGenerator: writeNumber fast path that avoids extra String allocation
 
 #### [Databind](../../jackson-databind)
 
