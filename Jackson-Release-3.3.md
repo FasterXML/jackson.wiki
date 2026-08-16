@@ -83,6 +83,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 ### Changes, data formats
 
+#### Avro
+
+* [#745](../../jackson-dataformats-binary/pull/745): Fix Avro bugs
+
 #### CSV
 
 * [#699](../../jackson-dataformats-text/issues/699): Add ability to modify columns in `CsvSchema.Builder` by name
