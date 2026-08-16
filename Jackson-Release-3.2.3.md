@@ -12,3 +12,9 @@ None
 
 None
 
+### Changes, dataformats
+
+#### Avro
+
+* [#745](../../jackson-dataformats-binary/pull/745): Fix Avro bugs
+
