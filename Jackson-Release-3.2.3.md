@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-None
+* [#1670](../../jackson-core/issues/1670): Fix `willInternPropertyNames()` when canonicalization is disabled
 
 #### [Databind](../../jackson-databind)
 
