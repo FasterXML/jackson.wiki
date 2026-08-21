@@ -65,6 +65,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#1637](../../jackson-core/issues/1637): Add `JsonPointer.startsWith()` method
 * [#1646](../../jackson-core/issues/1646): Non-blocking ByteBuffer parser `releaseBuffered()` can write already-consumed bytes
+* [#1664](../../jackson-core/issues/1664): UTF-8 byte-backed parsers report raw byte instead of decoded character for invalid root-value separator
 
 #### [Databind](../../jackson-databind)
 
