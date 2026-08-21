@@ -81,6 +81,10 @@ N/A
 
 * [#696](../../jackson-dataformats-text/issues/696): `TomlMapper` writes `NaN`/`Infinity` as bare tokens, producing TOML it cannot read back
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#899](../../jackson-dataformat-xml/pull/899): Return `null` from `nextStringValue()` at end of input
+
 ### Changes, Other modules
 
 #### Java 8 Date/time
