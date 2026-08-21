@@ -84,6 +84,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 ### Changes, data formats
 
+#### CBOR
+
+* [#752](../../jackson-dataformats-text/pull/752): Use varhandle for array access in `CBORGenerator`
+
 #### CSV
 
 * [#699](../../jackson-dataformats-text/issues/699): Add ability to modify columns in `CsvSchema.Builder` by name
