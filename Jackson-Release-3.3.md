@@ -108,6 +108,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#888](../../jackson-dataformat-xml/pull/888): Honor `xsi:nil` in any attribute position and `xs:boolean` form
 * [#890](../../jackson-dataformat-xml/pull/890): Update token on 19-digit `long` coercion in `isExpectedNumberIntToken`
 * [#893](../../jackson-dataformat-xml/pull/893): Decode element name before matching virtual wrapper in `_initStartElement`
+* [#899](../../jackson-dataformat-xml/pull/899): Return `null` from `nextStringValue()` at end of input
 
 ### Changes, data types
 
