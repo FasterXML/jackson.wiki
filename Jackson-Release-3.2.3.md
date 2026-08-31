@@ -6,8 +6,9 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-* [#1670](../../jackson-core/issues/1670): Fix `willInternPropertyNames()` when canonicalization is disabled
 * [#1668](../../jackson-core/issues/1668): `WriterBasedJsonGenerator` throws `ArrayIndexOutOfBoundsException` when a zero-length custom escape ends exactly at the output buffer boundary
+* [#1670](../../jackson-core/issues/1670): Fix `willInternPropertyNames()` when canonicalization is disabled
+* [#1673](../../jackson-core/pull/1673): Fix AIOOBE in `readString(Writer)` at output buffer boundary
 
 #### [Databind](../../jackson-databind)
 
