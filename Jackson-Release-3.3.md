@@ -118,4 +118,5 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 #### [Hibernate](../../jackson-datatype-hibernate)
 
-* [#85](../../jackson-datatype-hibernate/pull/205): Update Hibernate version to 7.4.1.Final
+* [#204](../../jackson-datatype-hibernate/isssues/204): Hibernate7: FORCE_LAZY_LOADING behavior change between Hibernate ORM 7.2.x and 7.3+/7.4 — unbounded recursion (StreamConstraintsException) on bidirectional graphs, truncated JSON output
+* [#205](../../jackson-datatype-hibernate/pull/205): Update Hibernate version to 7.4.1.Final
