@@ -11,7 +11,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
-None
+* [#6179](../../jackson-databind/pull/6179): Validate number length when coercing String to double
 
 ### Changes, dataformats
 
