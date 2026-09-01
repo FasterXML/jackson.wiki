@@ -81,6 +81,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#6128](../../jackson-databind/issues/6128): Fail explicitly on POJO that has both `@JsonFormat(shape=ARRAY)` and `@JsonFilter`
 * [#6142](../../jackson-databind/issues/6142): `SerializerCache`read-only lookup is not invalidated when replacing typed serializers
 * [#6151](../../jackson-databind/pull/6151): Add `DateTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS`
+* [#6175](../../jackson-databind/issues/6175): `QName` object form is skipped when polymorphic type id is written `As.PROPERTY`
 
 ### Changes, data formats
 
