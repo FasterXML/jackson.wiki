@@ -120,3 +120,4 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#204](../../jackson-datatype-hibernate/isssues/204): Add `Hibernate7Module.Feature.REPLACE_CYCLES_WITH_NULL` to handle bi-directional graphs
 * [#205](../../jackson-datatype-hibernate/pull/205): Update Hibernate version to 7.4.1.Final
+* [#208](../../jackson-datatype-hibernate/pull/208): Avoid creating unnecessary temp session
