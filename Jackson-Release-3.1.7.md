@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#6179](../../jackson-databind/pull/6179): Validate number length when coercing String to double
+* [#6185](../../jackson-databind/issues/6185): Unresolved IPv6 InetSocketAddress serialized without brackets, losing port on round-trip
 
 ### Changes, dataformats
 
