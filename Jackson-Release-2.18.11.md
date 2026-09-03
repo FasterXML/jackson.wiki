@@ -10,4 +10,4 @@ None
 
 #### [Databind](../../jackson-databind)
 
-None
+* [#6185](../../jackson-databind/issues/6185): Unresolved IPv6 InetSocketAddress serialized without brackets, losing port on round-trip
