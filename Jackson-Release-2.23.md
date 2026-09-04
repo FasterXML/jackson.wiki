@@ -83,6 +83,7 @@ N/A
 
 #### [XML](../../jackson-dataformat-xml)
 
+* [#894](../../jackson-dataformat-xml/pull/894): Read stream to end for negative length in `writeBinary(InputStream)`
 * [#899](../../jackson-dataformat-xml/pull/899): Return `null` from `nextStringValue()` at end of input
 
 ### Changes, Other modules
