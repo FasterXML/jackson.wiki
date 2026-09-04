@@ -22,3 +22,7 @@ Following fixes will be included in this patch release.
 
 * [#745](../../jackson-dataformats-binary/pull/745): Fix Avro bugs
 
+#### [XML](../../jackson-dataformat-xml)
+
+* [#894](../../jackson-dataformat-xml/pull/894): Read stream to end for negative length in `writeBinary(InputStream)`
+
