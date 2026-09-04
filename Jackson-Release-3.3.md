@@ -92,6 +92,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#624](../../jackson-dataformats-text/issues/624): Use more efficient (in JDK 17) `String` construction wrt "Compact Strings"
 * [#752](../../jackson-dataformats-text/pull/752): Use varhandle for array access in `CBORGenerator`
+* [#758](../../jackson-dataformats-text/pull/758): Use SWAR in `CBORParser`
 
 #### CSV
 
