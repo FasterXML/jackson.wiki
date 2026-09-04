@@ -23,6 +23,10 @@ Following fixes will be included in this patch release.
 
 * [#745](../../jackson-dataformats-binary/pull/745): Fix Avro bugs
 
+#### Smile
+
+* [#761](../../jackson-dataformats-binary/issues/761): Async Smile parser misses #312 NUL-padding: short property name collides with NUL-prefixed longer one
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#894](../../jackson-dataformat-xml/pull/894): Read stream to end for negative length in `writeBinary(InputStream)`
