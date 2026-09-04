@@ -51,7 +51,7 @@ Following fixes are included in this patch release.
 
 #### TOML
 
-* [#702](../../jackson-dataformats-text/pull/702): Expand TOML dotted key nesting checks
+* [#702](../../jackson-dataformats-text/pull/702): Expand TOML dotted key nesting checks [CVE-2026-85278]
 
 #### XML
 
