@@ -11,3 +11,9 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#6185](../../jackson-databind/issues/6185): Unresolved IPv6 InetSocketAddress serialized without brackets, losing port on round-trip
+
+### Changes, dataformats
+
+#### Smile
+
+* [#761](../../jackson-dataformats-binary/issues/761): Async Smile parser misses #312 NUL-padding: short property name collides with NUL-prefixed longer one
