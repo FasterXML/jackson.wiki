@@ -88,6 +88,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 ### Changes, data formats
 
+#### Avro
+
+* [#762](../../jackson-dataformats-text/pull/762): Use varhandle for float/double reads in Avro parser
+
 #### CBOR
 
 * [#624](../../jackson-dataformats-text/issues/624): Use more efficient (in JDK 17) `String` construction wrt "Compact Strings"
