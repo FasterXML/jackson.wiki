@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#6157](../../jackson-databind/issues/6157): `@JsonIncludeProperties` not honored for `Throwable` types with `@JsonAnySetter`
 * [#6174](../../jackson-databind/pull/6174): Honor `@JsonView` in `ThrowableDeserializer.deserializeFromObject()`
 * [#6179](../../jackson-databind/pull/6179): Validate number length when coercing String to double
 * [#6182](../../jackson-databind/issues/6182): `StdDateFormat.<clinit>` degrades JIT compilation of `UTF8JsonGenerator._writeStringSegment`
