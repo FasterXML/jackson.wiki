@@ -26,6 +26,7 @@ Following fixes will be included in this patch release.
 #### Smile
 
 * [#761](../../jackson-dataformats-binary/issues/761): Async Smile parser misses #312 NUL-padding: short property name collides with NUL-prefixed longer one
+* [#770](../../jackson-dataformats-binary/pull/770): Fix async parser decoding of short ASCII values split across input feeds
 
 #### [XML](../../jackson-dataformat-xml)
 
