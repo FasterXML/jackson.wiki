@@ -114,6 +114,14 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#759](../../jackson-dataformats-text/issues/759): Use more efficient `String` construction wrt "Compact Strings" for Smile "long" text values
 * [#767](../../jackson-dataformats-text/pull/767): Optimize async short ASCII string decoding
 
+#### TOML
+
+* [#713](../../jackson-dataformats-text/pull/713): Misc perf fixes (TOML)
+
+#### YAML
+
+* [#713](../../jackson-dataformats-text/pull/713): Misc perf fixes (YAML)
+
 #### [XML](../../jackson-dataformat-xml)
 
 * [#873](../../jackson-dataformat-xml/pull/873): Fix handling of `@JsonApplyView`
