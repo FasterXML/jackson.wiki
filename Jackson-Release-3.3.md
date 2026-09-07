@@ -103,6 +103,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#699](../../jackson-dataformats-text/issues/699): Add ability to modify columns in `CsvSchema.Builder` by name
 
+#### Protobuf
+
+* [#763](../../jackson-dataformats-text/pu/763): Use varhandles to to improve perf in Protobuf Parser and Generator
+
 #### Smile
 
 * [#750](../../jackson-dataformats-text/pull/750): SmileGenerator: avoid String allocation in `SmileGenerator.writeString(char[],int,int)`
