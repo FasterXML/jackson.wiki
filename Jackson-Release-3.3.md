@@ -86,6 +86,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#6175](../../jackson-databind/issues/6175): `QName` object form is skipped when polymorphic type id is written `As.PROPERTY`
 * [#6178](../../jackson-databind/issues/6178): `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` does not work for `java.time.Month`
 * [#6188](../../jackson-databind/issues/6188): `ThrowableDeserializer` does not resolve standard `Throwable` property names against `PropertyNamingStrategy`
+* [#6190](../../jackson-databind/issues/6190): Explicit `@JsonView` on a standard `Throwable` property is ignored by `ThrowableDeserializer`
 
 ### Changes, data formats
 
