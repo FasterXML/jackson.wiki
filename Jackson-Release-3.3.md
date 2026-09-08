@@ -69,6 +69,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1664](../../jackson-core/issues/1664): UTF-8 byte-backed parsers report raw byte instead of decoded character for invalid root-value separator
 * [#1675](../../jackson-core/pull/1675): Allocate `ByteArrayBuilder` past-block list lazily
 * [#1685](../../jackson-core/issues/1685): Revisit `BigDecimalParser`'s 500-character FastDoubleParser threshold (lower to 200)
+* [#1686](../../jackson-core/issues/1686): Synchronous decimal number parsing buffers oversized values before `maxNumberLength` validation
 
 #### [Databind](../../jackson-databind)
 
