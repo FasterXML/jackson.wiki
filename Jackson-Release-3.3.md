@@ -123,6 +123,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#757](../../jackson-dataformats-text/pull/757): Use SWAR in `SmileParser`
 * [#759](../../jackson-dataformats-text/issues/759): Use more efficient `String` construction wrt "Compact Strings" for Smile "long" text values
 * [#767](../../jackson-dataformats-text/pull/767): Optimize async short ASCII string decoding
+* [#774](../../jackson-dataformats-text/pull/774): Use SWAR + `VarHandle` for 7-bit binary Smile encode/decode
 
 #### TOML
 
