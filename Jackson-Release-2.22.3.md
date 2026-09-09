@@ -14,6 +14,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, dataformats
 
+#### Protobuf
+
+* [#776](../../jackson-dataformats-binary/pull/776): Fix `writeString(char[],int,int)` writing enum values twice
+
 #### Smile
 
 * [#761](../../jackson-dataformats-binary/issues/761): Async Smile parser misses #312 NUL-padding: short property name collides with NUL-prefixed longer one
