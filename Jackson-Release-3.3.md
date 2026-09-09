@@ -98,6 +98,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### Avro
 
 * [#762](../../jackson-dataformats-text/pull/762): Use varhandle for float/double reads in Avro parser
+* [#777](../../jackson-dataformats-text/issues/777): Properties following an `@AvroEncode`d value are silently dropped
 
 #### CBOR
 
