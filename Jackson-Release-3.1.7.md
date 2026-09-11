@@ -6,6 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#1649](../../jackson-core/issues/1649): Optimize `NumberInput.looksLikeValidNumber`
 * [#1668](../../jackson-core/issues/1668): `WriterBasedJsonGenerator` throws `ArrayIndexOutOfBoundsException` when a zero-length custom escape ends exactly at the output buffer boundary
 * [#1673](../../jackson-core/pull/1673): Fix AIOOBE in `readString(Writer)` at output buffer boundary
 
