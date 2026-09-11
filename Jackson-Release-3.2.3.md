@@ -10,6 +10,7 @@ Following fixes will be included in this patch release.
 * [#1670](../../jackson-core/issues/1670): Fix `willInternPropertyNames()` when canonicalization is disabled
 * [#1673](../../jackson-core/pull/1673): Fix AIOOBE in `readString(Writer)` at output buffer boundary
 * [#1698](../../jackson-core/pull/1698): Honor `maxErrorTokenLength` in `UTF8DataInputJsonParser` [GHSA-7hhh-6rmp-j9qf]
+* [#1703](../../jackson-core/pull/1703): Validate name length in `UTF8DataInputJsonParser` before quad buffer growth
 
 #### [Databind](../../jackson-databind)
 
