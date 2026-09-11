@@ -6,7 +6,7 @@ Following fixes would be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-None
+* [#1649](../../jackson-core/issues/1649): Optimize `NumberInput.looksLikeValidNumber`
 
 #### [Databind](../../jackson-databind)
 
