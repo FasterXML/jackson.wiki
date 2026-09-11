@@ -22,7 +22,7 @@ No release yet.
 
 #### Android
 
-Up to SDK 34 for all components ([Jackson 3.2](Jackson-Release-3.2) had SDK 26 for `jackson-core`, 34 for `jackson-databind`).
+SDK 34 for all components (since [Jackson 3.2](Jackson-Release-3.2); up from 3.1).
 Verified by "Animal Sniffer" plug-in.
 
 #### JDK
