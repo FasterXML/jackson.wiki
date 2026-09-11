@@ -94,6 +94,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#6187](../../jackson-databind/issues/6187): Make `InvokerHolder` access in `AnnotatedConstructor` lazy, to reduce unnecessary eager processing
 * [#6188](../../jackson-databind/issues/6188): `ThrowableDeserializer` does not resolve standard `Throwable` property names against `PropertyNamingStrategy`
 * [#6190](../../jackson-databind/issues/6190): Explicit `@JsonView` on a standard `Throwable` property is ignored by `ThrowableDeserializer`
+* [#6196](../../jackson-databind/pull/6196): Close generator if initialization fails before any content is written in `ObjectMapper`, `ObjectWriter`
 * [#6197](../../jackson-databind/pull/6197): Fix `ClassCastException` for `AutoCloseable` values in `ObjectMapper.writeValue(JsonGenerator, ...)`
 
 ### Changes, data formats
