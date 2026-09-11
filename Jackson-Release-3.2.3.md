@@ -9,6 +9,7 @@ Following fixes will be included in this patch release.
 * [#1668](../../jackson-core/issues/1668): `WriterBasedJsonGenerator` throws `ArrayIndexOutOfBoundsException` when a zero-length custom escape ends exactly at the output buffer boundary
 * [#1670](../../jackson-core/issues/1670): Fix `willInternPropertyNames()` when canonicalization is disabled
 * [#1673](../../jackson-core/pull/1673): Fix AIOOBE in `readString(Writer)` at output buffer boundary
+* [#1694](../../jackson-core/pull/1694): Release IOContext when parser/generator construction fails
 * [#1695](../../jackson-core/pull/1695): Release resources in `UTF8Writer.close()` when flush of pending content fails
 * [#1698](../../jackson-core/pull/1698): Honor `maxErrorTokenLength` in `UTF8DataInputJsonParser` [GHSA-7hhh-6rmp-j9qf]
 * [#1703](../../jackson-core/pull/1703): Validate name length in `UTF8DataInputJsonParser` before quad buffer growth
