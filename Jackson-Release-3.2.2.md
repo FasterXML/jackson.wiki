@@ -8,7 +8,7 @@ Following fixes are included in this patch release.
 
 * [#1642](../../jackson-core/pull/1642): Fix maxDocumentLength bypass in async parser single-feedInput() case [GHSA-2c4j-63jj-9fqr]
 * [#1643](../../jackson-core/pull/1643): Enforce maxNameLength incrementally in ReaderBasedJsonParser [CVE-2026-68498]
-* [#1649](../../jackson-core/issues/1649): Optimize `NumberInput.looksLikeValidNumber`
+* [#1649](../../jackson-core/issues/1649): Optimize `NumberInput.looksLikeValidNumber` [CVE-2026-89407]
 * [#1651](../../jackson-core/pull/1651): Fix object context handling for buffered `INCLUDE_NON_NULL` tokens
 * [#1657](../../jackson-core/pull/1657): UTF8JsonGenerator: writeNumber fast path that avoids extra String allocation
 
