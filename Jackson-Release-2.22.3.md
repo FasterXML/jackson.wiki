@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-* [#1649](../../jackson-core/issues/1649): Optimize `NumberInput.looksLikeValidNumber`
+* [#1649](../../jackson-core/issues/1649): Optimize `NumberInput.looksLikeValidNumber` [CVE-2026-89407]
 * [#1668](../../jackson-core/issues/1668): `WriterBasedJsonGenerator` throws `ArrayIndexOutOfBoundsException` when a zero-length custom escape ends exactly at the output buffer boundary
 * [#1698](../../jackson-core/pull/1698): Honor `maxErrorTokenLength` in `UTF8DataInputJsonParser` [GHSA-7hhh-6rmp-j9qf]
 
