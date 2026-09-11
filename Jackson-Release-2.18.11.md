@@ -7,6 +7,7 @@ Following fixes would be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1649](../../jackson-core/issues/1649): Optimize `NumberInput.looksLikeValidNumber`
+* [#1698](../../jackson-core/pull/1698): Honor `maxErrorTokenLength` in `UTF8DataInputJsonParser` [GHSA-7hhh-6rmp-j9qf]
 
 #### [Databind](../../jackson-databind)
 
