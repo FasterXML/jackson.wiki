@@ -10,6 +10,7 @@ Following fixes will be included in this patch release.
 * [#1668](../../jackson-core/issues/1668): `WriterBasedJsonGenerator` throws `ArrayIndexOutOfBoundsException` when a zero-length custom escape ends exactly at the output buffer boundary
 * [#1673](../../jackson-core/pull/1673): Fix AIOOBE in `readString(Writer)` at output buffer boundary
 * [#1692](../../jackson-core/pull/1692): Fix lost output for non-UTF-8 generators, and close File/Path targets on failed construction
+* [#1693](../../jackson-core/pull/1693): Close streams opened for File/Path sources when parser construction fails
 * [#1694](../../jackson-core/pull/1694): Release IOContext when parser/generator construction fails
 * [#1695](../../jackson-core/pull/1695): Release resources in `UTF8Writer.close()` when flush of pending content fails
 * [#1698](../../jackson-core/pull/1698): Honor `maxErrorTokenLength` in `UTF8DataInputJsonParser` [CVE-2026-89425]
