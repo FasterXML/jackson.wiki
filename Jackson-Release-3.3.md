@@ -74,6 +74,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1688](../../jackson-core/pull/1688): Add `JsonParser.nextNameMatchAndToken()`: fused name match plus value-token advance
 * [#1691](../../jackson-core/pull/1691): Validate name length in `UTF8DataInputJsonParser` before quad buffer growth
 * [#1697](../../jackson-core/pull/1697): Add `ByteArrayUtil` for codecs to use
+* [#1704](../../jackson-core/pull/1704): Add `NumberOutput.outputDouble/outputFloat(char[])`, use in `WriterBasedJsonGenerator`
 
 #### [Databind](../../jackson-databind)
 
