@@ -12,7 +12,7 @@ Following fixes will be included in this patch release.
 * [#1692](../../jackson-core/pull/1692): Fix lost output for non-UTF-8 generators, and close File/Path targets on failed construction
 * [#1694](../../jackson-core/pull/1694): Release IOContext when parser/generator construction fails
 * [#1695](../../jackson-core/pull/1695): Release resources in `UTF8Writer.close()` when flush of pending content fails
-* [#1698](../../jackson-core/pull/1698): Honor `maxErrorTokenLength` in `UTF8DataInputJsonParser` [GHSA-7hhh-6rmp-j9qf]
+* [#1698](../../jackson-core/pull/1698): Honor `maxErrorTokenLength` in `UTF8DataInputJsonParser` [CVE-2026-89425]
 * [#1703](../../jackson-core/pull/1703): Validate name length in `UTF8DataInputJsonParser` before quad buffer growth
 
 #### [Databind](../../jackson-databind)
