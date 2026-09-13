@@ -98,6 +98,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#6190](../../jackson-databind/issues/6190): Explicit `@JsonView` on a standard `Throwable` property is ignored by `ThrowableDeserializer`
 * [#6196](../../jackson-databind/pull/6196): Close generator if initialization fails before any content is written in `ObjectMapper`, `ObjectWriter`
 * [#6197](../../jackson-databind/pull/6197): Fix `ClassCastException` for `AutoCloseable` values in `ObjectMapper.writeValue(JsonGenerator, ...)`
+* [#6216](../../jackson-databind/pull/6216): Add `TreeTraversingParser` constructors taking explicit `StreamReadConstraints`
 
 ### Changes, data formats
 
