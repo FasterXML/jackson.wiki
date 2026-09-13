@@ -151,6 +151,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#893](../../jackson-dataformat-xml/pull/893): Decode element name before matching virtual wrapper in `_initStartElement`
 * [#895](../../jackson-dataformat-xml/pull/895): Fix leading digit in `AlwaysOnBase64NameProcessor` encoded names
 * [#899](../../jackson-dataformat-xml/pull/899): Return `null` from `nextStringValue()` at end of input
+* [#903](../../jackson-dataformat-xml/pull/903): Split embedded `]]>` across CDATA sections when serializing
 
 ### Changes, data types
 
