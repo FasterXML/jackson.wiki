@@ -152,6 +152,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#895](../../jackson-dataformat-xml/pull/895): Fix leading digit in `AlwaysOnBase64NameProcessor` encoded names
 * [#899](../../jackson-dataformat-xml/pull/899): Return `null` from `nextStringValue()` at end of input
 * [#903](../../jackson-dataformat-xml/pull/903): Split embedded `]]>` across CDATA sections when serializing
+* [#905](../../jackson-dataformat-xml/pull/905): Guard `ToXmlGenerator` cast in `serializeWithType()`/`_serializeObjectId()` for `convertValue()`
 
 ### Changes, data types
 
