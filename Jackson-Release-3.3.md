@@ -153,6 +153,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#893](../../jackson-dataformat-xml/pull/893): Decode element name before matching virtual wrapper in `_initStartElement`
 * [#895](../../jackson-dataformat-xml/pull/895): Fix leading digit in `AlwaysOnBase64NameProcessor` encoded names
 * [#899](../../jackson-dataformat-xml/pull/899): Return `null` from `nextStringValue()` at end of input
+* [#901](../../jackson-dataformat-xml/pull/901): Include `ENTITY_REFERENCE` replacement text in element values (instead of silently dropping it)
 * [#903](../../jackson-dataformat-xml/pull/903): Split embedded `]]>` across CDATA sections when serializing
 * [#905](../../jackson-dataformat-xml/pull/905): Guard `ToXmlGenerator` cast in `serializeWithType()`/`_serializeObjectId()` for `convertValue()`
 * [#907](../../jackson-dataformat-xml/pull/907): Recompute XML metadata for filtered props in `XmlBeanSerializerBase`
