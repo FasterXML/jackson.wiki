@@ -172,4 +172,4 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 #### [json-org](../../jackson-datatypes-misc)
 
-* 
+* [#90]((../../jackson-datatypes-misc/issues/90): Fail on non-Object input for `JSONObject` instead of quietly returning empty Object
