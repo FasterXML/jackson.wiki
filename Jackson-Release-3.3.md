@@ -178,6 +178,11 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#90](../../jackson-datatypes-misc/issues/90): Fail on non-Object input for `JSONObject` instead of quietly returning empty Object
 
+#### [JSR-353](../../jackson-datatypes-misc)
+
+* [#96](../../jackson-datatypes-misc/issues/96): Support embedded binary in Arrays, as already done for Objects
+* [#99](../../jackson-datatypes-misc/issues/99): Port `JsonPatch` START_ARRAY check from jsr-353 module
+
 #### [Moneta](../../jackson-datatypes-misc)
 
 * [#93](../../jackson-datatypes-misc/issues/93): Fix `MonetaMoneyModule.getModuleName()` returning "JavaxMoneyModule"
