@@ -15,6 +15,7 @@ Following fixes will be included in this patch release.
 * [#6185](../../jackson-databind/issues/6185): Unresolved IPv6 InetSocketAddress serialized without brackets, losing port on round-trip
 * [#6203](../../jackson-databind/pull/6203): Prevent unbounded growth of type id cache in `TypeDeserializer` [GHSA-wv8q-qhhj-9h54]
 * [#6204](../../jackson-databind/pull/6204): Avoid quadratic forward-reference resolution in Collection/Map deserializers [GHSA-cxp5-3px4-pw24]
+* [#6205](../../jackson-databind/pull/6205): Avoid quadratic forward-reference resolution in `ObjectArrayDeserializer`
 
 ### Changes, dataformats
 
