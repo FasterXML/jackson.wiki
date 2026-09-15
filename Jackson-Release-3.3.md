@@ -173,6 +173,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### [javax.money](../../jackson-datatypes-misc)
 
 * [#91](../../jackson-datatypes-misc/issues/91): Fail cleanly on non-Object input instead of throwing `NullPointerException`
+* [#95](../../jackson-datatypes-misc/issues/95): Report bad `CurrencyUnit` input as databind exception rather than `UnknownCurrencyException`/NPE
 
 #### [json-org](../../jackson-datatypes-misc)
 
