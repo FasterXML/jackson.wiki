@@ -170,7 +170,14 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#205](../../jackson-datatype-hibernate/pull/205): Update Hibernate version to 7.4.1.Final
 * [#208](../../jackson-datatype-hibernate/pull/208): Avoid creating unnecessary temp session
 
+#### [javax.money](../../jackson-datatypes-misc)
+
+* [#91]((../../jackson-datatypes-misc/issues/91): Fail cleanly on non-Object input instead of throwing `NullPointerException`
+
 #### [json-org](../../jackson-datatypes-misc)
 
 * [#90]((../../jackson-datatypes-misc/issues/90): Fail on non-Object input for `JSONObject` instead of quietly returning empty Object
+
+#### [Moneta](../../jackson-datatypes-misc)
+
 * [#93]((../../jackson-datatypes-misc/issues/93): Fix `MonetaMoneyModule.getModuleName()` returning "JavaxMoneyModule"
