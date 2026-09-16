@@ -26,6 +26,7 @@ Following fixes will be included in this patch release.
 * [#6203](../../jackson-databind/pull/6203): Prevent unbounded growth of type id cache in `TypeDeserializer` [CVE-2026-91776]
 * [#6204](../../jackson-databind/pull/6204): Avoid quadratic forward-reference resolution in Collection/Map deserializers [CVE-2026-91777]
 * [#6205](../../jackson-databind/pull/6205): Avoid quadratic forward-reference resolution in `ObjectArrayDeserializer`
+* [#6214](../../jackson-databind/issues/6214): `DecimalNode` to `BigInteger` conversion no longer guarded by `StreamReadConstraints.validateBigIntegerScale()`
 
 ### Changes, dataformats
 
