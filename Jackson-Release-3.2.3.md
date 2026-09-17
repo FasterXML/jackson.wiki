@@ -27,6 +27,7 @@ Following fixes will be included in this patch release.
 * [#6204](../../jackson-databind/pull/6204): Avoid quadratic forward-reference resolution in Collection/Map deserializers [CVE-2026-91777]
 * [#6205](../../jackson-databind/pull/6205): Avoid quadratic forward-reference resolution in `ObjectArrayDeserializer`
 * [#6214](../../jackson-databind/issues/6214): `DecimalNode` to `BigInteger` conversion no longer guarded by `StreamReadConstraints.validateBigIntegerScale()`
+* [#6223](../../jackson-databind/pull/6223): Avoid quadratic Object Id rebinding for Builder- and delegate-based values
 
 ### Changes, dataformats
 
