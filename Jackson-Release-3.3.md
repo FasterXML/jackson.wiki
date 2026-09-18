@@ -139,6 +139,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#759](../../jackson-dataformats-binary/issues/759): Use more efficient `String` construction wrt "Compact Strings" for Smile "long" text values
 * [#767](../../jackson-dataformats-binary/pull/767): Optimize async short ASCII string decoding
 * [#774](../../jackson-dataformats-binary/pull/774): Use SWAR + `VarHandle` for 7-bit binary Smile encode/decode
+* [#781](../../jackson-dataformats-binary/issues/781): `SmileGenerator.writeNumber(String)` validates number length against default `StreamReadConstraints` instead of configured ones
 
 #### TOML
 
