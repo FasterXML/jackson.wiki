@@ -110,31 +110,35 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 #### Avro
 
-* [#762](../../jackson-dataformats-text/pull/762): Use varhandle for float/double reads in Avro parser
-* [#775](../../jackson-dataformats-text/pull/775): Update apache Avro dep to 1.12.2
-* [#777](../../jackson-dataformats-text/issues/777): Properties following an `@AvroEncode`d value are silently dropped
+* [#762](../../jackson-dataformats-binary/pull/762): Use varhandle for float/double reads in Avro parser
+* [#775](../../jackson-dataformats-binary/pull/775): Update apache Avro dep to 1.12.2
+* [#777](../../jackson-dataformats-binary/issues/777): Properties following an `@AvroEncode`d value are silently dropped
 
 #### CBOR
 
-* [#624](../../jackson-dataformats-text/issues/624): Use more efficient (in JDK 17) `String` construction wrt "Compact Strings"
-* [#752](../../jackson-dataformats-text/pull/752): Use varhandle for array access in `CBORGenerator`
-* [#758](../../jackson-dataformats-text/pull/758): Use SWAR in `CBORParser`
+* [#624](../../jackson-dataformats-binary/issues/624): Use more efficient (in JDK 17) `String` construction wrt "Compact Strings"
+* [#752](../../jackson-dataformats-binary/pull/752): Use varhandle for array access in `CBORGenerator`
+* [#758](../../jackson-dataformats-binary/pull/758): Use SWAR in `CBORParser`
 
 #### CSV
 
 * [#699](../../jackson-dataformats-text/issues/699): Add ability to modify columns in `CsvSchema.Builder` by name
 
+#### Ion
+
+* [#780](../../jackson-dataformats-binary/issues/780): `IonFactory` leaks stream when parser/generator construction fails for `File`/`Path`
+
 #### Protobuf
 
-* [#763](../../jackson-dataformats-text/pu/763): Use varhandles to to improve perf in Protobuf Parser and Generator
+* [#763](../../jackson-dataformats-binary/pull/763): Use varhandles to to improve perf in Protobuf Parser and Generator
 
 #### Smile
 
-* [#750](../../jackson-dataformats-text/pull/750): SmileGenerator: avoid String allocation in `SmileGenerator.writeString(char[],int,int)`
-* [#757](../../jackson-dataformats-text/pull/757): Use SWAR in `SmileParser`
-* [#759](../../jackson-dataformats-text/issues/759): Use more efficient `String` construction wrt "Compact Strings" for Smile "long" text values
-* [#767](../../jackson-dataformats-text/pull/767): Optimize async short ASCII string decoding
-* [#774](../../jackson-dataformats-text/pull/774): Use SWAR + `VarHandle` for 7-bit binary Smile encode/decode
+* [#750](../../jackson-dataformats-binary/pull/750): SmileGenerator: avoid String allocation in `SmileGenerator.writeString(char[],int,int)`
+* [#757](../../jackson-dataformats-binary/pull/757): Use SWAR in `SmileParser`
+* [#759](../../jackson-dataformats-binary/issues/759): Use more efficient `String` construction wrt "Compact Strings" for Smile "long" text values
+* [#767](../../jackson-dataformats-binary/pull/767): Optimize async short ASCII string decoding
+* [#774](../../jackson-dataformats-binary/pull/774): Use SWAR + `VarHandle` for 7-bit binary Smile encode/decode
 
 #### TOML
 
