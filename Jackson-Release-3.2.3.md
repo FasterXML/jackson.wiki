@@ -16,6 +16,7 @@ Following fixes will be included in this patch release.
 * [#1698](../../jackson-core/pull/1698): Honor `maxErrorTokenLength` in `UTF8DataInputJsonParser` [CVE-2026-89425]
 * [#1703](../../jackson-core/pull/1703): Validate name length in `UTF8DataInputJsonParser` before quad buffer growth
 * [#1713](../../jackson-core/issues/1713): `UTF32Reader` corrupts or drops the low surrogate when a supplementary character splits across a read() boundary
+* [#1718](../../jackson-core/issues/1718): Source opened for `File`/`Path` parser leaks if decorated stream `close()` fails on failed construction
 
 #### [Databind](../../jackson-databind)
 
