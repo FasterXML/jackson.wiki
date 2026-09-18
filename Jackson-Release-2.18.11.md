@@ -14,3 +14,10 @@ Following fixes would be included in this patch release.
 * [#6185](../../jackson-databind/issues/6185): Unresolved IPv6 InetSocketAddress serialized without brackets, losing port on round-trip
 * [#6203](../../jackson-databind/pull/6203): Prevent unbounded growth of type id cache in `TypeDeserializer` [CVE-2026-91776]
 * [#6204](../../jackson-databind/pull/6204): Avoid quadratic forward-reference resolution in Collection/Map deserializers [CVE-2026-91777]
+
+### Changes, dataformats
+
+#### Protobuf
+
+* [#783](../../jackson-dataformats-binary/issues/783): Support `StreamReadConstraints.maxDocumentLength` in `ProtobufParser`
+
