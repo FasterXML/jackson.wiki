@@ -124,6 +124,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#699](../../jackson-dataformats-text/issues/699): Add ability to modify columns in `CsvSchema.Builder` by name
 * [#718](../../jackson-dataformats-text/pull/718): Fix `AUTO_CLOSE_SOURCE` overrides and recycled-buffer leaks on read paths
+* [#719](../../jackson-dataformats-text/pull/719): Fix output lost when writing to OutputStream with auto-close and flush both disabled
 * [#721](../../jackson-dataformats-text/pull/721): Write double/float directly into output buffer in `CsvEncoder` when fast writer enabled
 
 #### Ion
