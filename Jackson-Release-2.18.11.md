@@ -21,3 +21,7 @@ Following fixes would be included in this patch release.
 
 * [#783](../../jackson-dataformats-binary/issues/783): Support `StreamReadConstraints.maxDocumentLength` in `ProtobufParser`
 
+#### TOML
+
+* [#736](../../jackson-dataformats-text/pull/736): Support `StreamReadConstraints` maxNameLength/maxDocumentLength in TOML parser
+
