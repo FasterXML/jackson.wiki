@@ -23,6 +23,7 @@ Following fixes will be included in this patch release.
 #### Protobuf
 
 * [#776](../../jackson-dataformats-binary/pull/776): Fix `writeString(char[],int,int)` writing enum values twice
+* [#783](../../jackson-dataformats-binary/issues/783): Support `StreamReadConstraints.maxDocumentLength` in `ProtobufParser`
 
 #### Smile
 
