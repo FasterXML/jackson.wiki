@@ -123,10 +123,15 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### CSV
 
 * [#699](../../jackson-dataformats-text/issues/699): Add ability to modify columns in `CsvSchema.Builder` by name
+* [#718](../../jackson-dataformats-text/pull/718): Fix `AUTO_CLOSE_SOURCE` overrides and recycled-buffer leaks on read paths
 
 #### Ion
 
 * [#780](../../jackson-dataformats-binary/issues/780): `IonFactory` leaks stream when parser/generator construction fails for `File`/`Path`
+
+#### Properties
+
+* [#718](../../jackson-dataformats-text/pull/718): Fix `AUTO_CLOSE_SOURCE` overrides and recycled-buffer leaks on read paths
 
 #### Protobuf
 
@@ -144,10 +149,12 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### TOML
 
 * [#713](../../jackson-dataformats-text/pull/713): Misc perf fixes (TOML)
+* [#718](../../jackson-dataformats-text/pull/718): Fix `AUTO_CLOSE_SOURCE` overrides and recycled-buffer leaks on read paths
 
 #### YAML
 
 * [#713](../../jackson-dataformats-text/pull/713): Misc perf fixes (YAML)
+* [#718](../../jackson-dataformats-text/pull/718): Fix `AUTO_CLOSE_SOURCE` overrides and recycled-buffer leaks on read paths
 
 #### [XML](../../jackson-dataformat-xml)
 
