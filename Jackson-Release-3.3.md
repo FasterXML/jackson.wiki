@@ -126,6 +126,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#718](../../jackson-dataformats-text/pull/718): Fix `AUTO_CLOSE_SOURCE` overrides and recycled-buffer leaks on read paths
 * [#719](../../jackson-dataformats-text/pull/719): Fix output lost when writing to OutputStream with auto-close and flush both disabled
 * [#721](../../jackson-dataformats-text/pull/721): Write double/float directly into output buffer in `CsvEncoder` when fast writer enabled
+* [#724](../../jackson-dataformats-text/pull/724): Single-pass String value writing in CsvEncoder; native char[] path; primitive array appends
 
 #### Ion
 
