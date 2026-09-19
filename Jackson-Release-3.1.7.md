@@ -57,3 +57,7 @@ Following fixes will be included in this patch release.
 
 * [#894](../../jackson-dataformat-xml/pull/894): Read stream to end for negative length in `writeBinary(InputStream)`
 * [#911](../../jackson-dataformat-xml/pull/911): Verify Stax factory type before instantiating in `XmlFactory.readResolve()`
+
+#### YAML
+
+* [#737](../../jackson-dataformats-text/pull/737): Support `StreamReadConstraints` maxNameLength/maxDocumentLength in YAML parser
