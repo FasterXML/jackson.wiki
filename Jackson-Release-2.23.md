@@ -77,6 +77,10 @@ N/A
 
 * [#699](../../jackson-dataformats-text/issues/699): Add ability to modify columns in `CsvSchema.Builder` by name
 
+#### Ion
+
+* [#800](../../jackson-dataformats-binary/issues/800): Upgrade `ion-java` dependency to 1.12.1
+
 #### TOML
 
 * [#696](../../jackson-dataformats-text/issues/696): `TomlMapper` writes `NaN`/`Infinity` as bare tokens, producing TOML it cannot read back
