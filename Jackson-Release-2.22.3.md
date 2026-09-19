@@ -24,6 +24,10 @@ Following fixes will be included in this patch release.
 
 * [#785](../../jackson-dataformats-binary/issues/785): Support `StreamReadConstraints.maxDocumentLength` and `maxTokenCount` in Avro parser
 
+#### Properties
+
+* [#738](../../jackson-dataformats-text/pull/738): Support `StreamReadConstraints.maxDocumentLength()` in Properties parser
+
 #### Protobuf
 
 * [#776](../../jackson-dataformats-binary/pull/776): Fix `writeString(char[],int,int)` writing enum values twice
