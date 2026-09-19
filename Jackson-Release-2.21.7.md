@@ -27,6 +27,7 @@ Following fixes will be included in this patch release.
 #### Ion
 
 * [#803](../../jackson-dataformats-binary/pull/803): Support `StreamReadConstraints.maxNestingDepth` in Ion parser
+* [#805](../../jackson-dataformats-binary/pull/805): Support `StreamReadConstraints.maxDocumentLength` in Ion parser
 
 #### Properties
 
