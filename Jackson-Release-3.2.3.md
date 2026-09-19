@@ -36,6 +36,7 @@ Following fixes will be included in this patch release.
 #### Avro
 
 * [#745](../../jackson-dataformats-binary/pull/745): Fix Avro bugs
+* [#785](../../jackson-dataformats-binary/issues/785): Support `StreamReadConstraints.maxDocumentLength` and `maxTokenCount` in Avro parser
 
 #### Protobuf
 
