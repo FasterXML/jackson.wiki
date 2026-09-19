@@ -41,6 +41,7 @@ Following fixes will be included in this patch release.
 #### Ion
 
 * [#800](../../jackson-dataformats-binary/pull/800): Upgrade `ion-java` dependency to 1.12.1
+* [#803](../../jackson-dataformats-binary/pull/803): Support `StreamReadConstraints.maxNestingDepth` in Ion parser
 
 #### Properties
 
