@@ -38,6 +38,10 @@ Following fixes will be included in this patch release.
 * [#745](../../jackson-dataformats-binary/pull/745): Fix Avro bugs
 * [#785](../../jackson-dataformats-binary/issues/785): Support `StreamReadConstraints.maxDocumentLength` and `maxTokenCount` in Avro parser
 
+#### Ion
+
+* [#800](../../jackson-dataformats-binary/pull/800): Upgrade `ion-java` dependency to 1.12.1
+
 #### Properties
 
 * [#738](../../jackson-dataformats-text/pull/738): Support `StreamReadConstraints.maxDocumentLength()` in Properties parser
