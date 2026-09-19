@@ -38,3 +38,7 @@ Following fixes will be included in this patch release.
 
 * [#723](../../jackson-dataformats-text/pull/723): Fix `TomlGenerator.writeNumber(short)` writing an extra empty line
 * [#736](../../jackson-dataformats-text/pull/736): Support `StreamReadConstraints` maxNameLength/maxDocumentLength in TOML parser
+
+#### YAML
+
+* [#737](../../jackson-dataformats-text/pull/737): Support `StreamReadConstraints` maxNameLength/maxDocumentLength in YAML parser
