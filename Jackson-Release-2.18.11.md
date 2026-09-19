@@ -29,3 +29,6 @@ Following fixes would be included in this patch release.
 
 * [#736](../../jackson-dataformats-text/pull/736): Support `StreamReadConstraints` maxNameLength/maxDocumentLength in TOML parser
 
+#### YAML
+
+* [#737](../../jackson-dataformats-text/pull/737): Support `StreamReadConstraints` maxNameLength/maxDocumentLength in YAML parser
