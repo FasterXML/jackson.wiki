@@ -67,6 +67,8 @@ Following fixes will be included in this patch release.
 
 * [#894](../../jackson-dataformat-xml/pull/894): Read stream to end for negative length in `writeBinary(InputStream)`
 * [#911](../../jackson-dataformat-xml/pull/911): Verify Stax factory type before instantiating in `XmlFactory.readResolve()`
+* [#914](../../jackson-dataformat-xml/pull/914): Apply format features set via `XmlFactoryBuilder` to `XmlFactory`
+* [#915](../../jackson-dataformat-xml/pull/915): Retain constraints and stream features in `XmlFactory.readResolve()`
 
 #### YAML
 
