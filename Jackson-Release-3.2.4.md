@@ -10,7 +10,7 @@ None yet
 
 #### [Databind](../../jackson-databind)
 
-None yet
+* [#6206](../../jackson-databind/pull/6206): Report cycle through `@JsonValue` accessor as `DatabindException`
 
 #### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
