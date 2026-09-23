@@ -180,6 +180,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#903](../../jackson-dataformat-xml/pull/903): Split embedded `]]>` across CDATA sections when serializing
 * [#905](../../jackson-dataformat-xml/pull/905): Guard `ToXmlGenerator` cast in `serializeWithType()`/`_serializeObjectId()` for `convertValue()`
 * [#907](../../jackson-dataformat-xml/pull/907): Recompute XML metadata for filtered props in `XmlBeanSerializerBase`
+* [#909](../../jackson-dataformat-xml/pull/909): Clear forced `xsi:type` attribute state in `ToXmlGenerator.writeName`
 
 ### Changes, data types
 
