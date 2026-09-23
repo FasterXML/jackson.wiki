@@ -205,3 +205,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### [Moneta](../../jackson-datatypes-misc)
 
 * [#93](../../jackson-datatypes-misc/issues/93): Fix `MonetaMoneyModule.getModuleName()` returning "JavaxMoneyModule"
+
+#### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
+
+* [#77](../../jackson-jakarta-rs-providers/pull/77): Minor jetty, jersey test updates
