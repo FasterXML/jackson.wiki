@@ -72,6 +72,7 @@ N/A
 #### Avro
 
 * [#745](../../jackson-dataformats-binary/pull/745): Fix Avro bugs
+* [#797](../../jackson-dataformats-binary/issues/797): Apache decoder fails with `UnsupportedOperationException` when `AvroParser.Feature.AVRO_BUFFERING` disabled
 
 #### CSV
 
