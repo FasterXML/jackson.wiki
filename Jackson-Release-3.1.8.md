@@ -11,6 +11,7 @@ None yet
 #### [Databind](../../jackson-databind)
 
 * [#6206](../../jackson-databind/pull/6206): Report cycle through `@JsonValue` accessor as `DatabindException`
+* [#6236](../../jackson-databind/issues/6236): `java.time` serializers drop `JsonFormat.Shape` in `withFormat()`
 
 ### Changes, dataformats
 
