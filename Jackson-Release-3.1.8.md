@@ -12,6 +12,12 @@ None yet
 
 * [#6206](../../jackson-databind/pull/6206): Report cycle through `@JsonValue` accessor as `DatabindException`
 
+### Changes, dataformats
+
+#### Avro
+
+* [#797](../../jackson-dataformats-binary/issues/797): Apache decoder fails with `UnsupportedOperationException` when `AvroParser.Feature.AVRO_BUFFERING` disabled
+
 #### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
 * [#76](../../jackson-jakarta-rs-providers/pull/76): Widen `jakarta.ws.rs` import range for Jakarta EE 11
