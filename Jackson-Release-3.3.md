@@ -105,6 +105,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#6198](../../jackson-databind/issues/6198): Make `InvokerHolder` access in `AnnotatedMethod` lazy, to reduce unnecessary eager processing
 * [#6216](../../jackson-databind/pull/6216): Add `TreeTraversingParser` constructors taking explicit `StreamReadConstraints`
 * [#6220](../../jackson-databind/pull/6220): Build a property's type deserializer for the type `@JsonDeserialize(as/keyAs/contentAs)` refines it to
+* [#6233](../../jackson-databind/issues/6233): Serialize `Month` as Enum name with `@JsonFormat(shape = STRING)`
 
 ### Changes, data formats
 
