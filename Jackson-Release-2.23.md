@@ -65,7 +65,7 @@ Maintenance (bug fixes).
 
 #### [Databind](../../jackson-databind)
 
-N/A
+* [#6240](../../jackson-databind/issues/6240): `@JsonValue` ignored on getter also annotated with `@JsonKey`
 
 ### Changes, dataformats
 
