@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-None yet
+* [#1724](../../jackson-core/issues/1724): `InvocationTargetException` cause may produce misleading messages in `wrapWithPath()`
 
 #### [Databind](../../jackson-databind)
 
