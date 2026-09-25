@@ -11,6 +11,7 @@ None yet
 #### [Databind](../../jackson-databind)
 
 * [#6206](../../jackson-databind/pull/6206): Report cycle through `@JsonValue` accessor as `DatabindException`
+* [#6232](../../jackson-databind/pull/6232): Validate number length when coercing `StringNode` to number
 * [#6236](../../jackson-databind/issues/6236): `withFormat()` of `Month`, `MonthDay`, `Year`, `YearMonth` serializers drops `JsonFormat.Shape`
 
 ### Changes, dataformats
