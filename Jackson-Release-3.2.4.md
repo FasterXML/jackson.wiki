@@ -14,6 +14,7 @@ Following fixes will be included in this patch release.
 * [#6227](../../jackson-databind/issues/6227): `BeanDescription.findProperties()` is not thread-safe when called concurrently on the same (shared/cached) instance
 * [#6232](../../jackson-databind/pull/6232): Validate number length when coercing `StringNode` to number
 * [#6236](../../jackson-databind/issues/6236): `withFormat()` of `Month`, `MonthDay`, `Year`, `YearMonth` serializers drops `JsonFormat.Shape`
+* [#6240](../../jackson-databind/issues/6240): `@JsonValue` ignored on getter also annotated with `@JsonKey`
 
 ### Changes, dataformats
 
