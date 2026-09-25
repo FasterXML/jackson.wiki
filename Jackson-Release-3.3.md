@@ -105,6 +105,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#6198](../../jackson-databind/issues/6198): Make `InvokerHolder` access in `AnnotatedMethod` lazy, to reduce unnecessary eager processing
 * [#6216](../../jackson-databind/pull/6216): Add `TreeTraversingParser` constructors taking explicit `StreamReadConstraints`
 * [#6220](../../jackson-databind/pull/6220): Build a property's type deserializer for the type `@JsonDeserialize(as/keyAs/contentAs)` refines it to
+* [#6229](../../jackson-databind/issues/6229): `MapperFeature.DETECT_PARAMETER_NAMES`=false silently disables `@ConstructorProperties`-based Creator detection too
 * [#6233](../../jackson-databind/issues/6233): Serialize `Month` as Enum name with `@JsonFormat(shape = STRING)`
 * [#6239](../../jackson-databind/issues/6239): Explicit `JsonFormat.Shape.NUMBER_INT`/`NUMBER_FLOAT` not honored for nanosecond handling of `java.time` values
 
