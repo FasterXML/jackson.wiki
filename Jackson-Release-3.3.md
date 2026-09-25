@@ -210,6 +210,12 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#93](../../jackson-datatypes-misc/issues/93): Fix `MonetaMoneyModule.getModuleName()` returning "JavaxMoneyModule"
 
+#### [PCollections](../../jackson-datatypes-collections)
+
+* [#229](../../jackson-datatypes-collections/pull/229): Add deserializers for PCollection `TreePSet`, `TreePMap`, `OrderedPMap` and `AmortizedPQueue` types
+
+### Changes, Providers
+
 #### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
 * [#77](../../jackson-jakarta-rs-providers/pull/77): Minor jetty, jersey test updates
