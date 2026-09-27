@@ -98,4 +98,3 @@ Maintenance (bug fixes).
 * [#76](../../jackson-modules-java8/issues/76): Missing milliseconds when serializing Java 8 date-time if they are zeros (add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS`)
 
 
-
