@@ -10,6 +10,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#6146](../../jackson-databind/pull/6146): Honor `@JsonIgnoreProperties` for Creator props on builder and external-type-id paths
 * [#6206](../../jackson-databind/pull/6206): Report cycle through `@JsonValue` accessor as `DatabindException`
 * [#6227](../../jackson-databind/issues/6227): `BeanDescription.findProperties()` is not thread-safe when called concurrently on the same (shared/cached) instance
 * [#6232](../../jackson-databind/pull/6232): Validate number length when coercing `StringNode` to number
