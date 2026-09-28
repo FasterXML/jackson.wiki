@@ -93,6 +93,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#6142](../../jackson-databind/issues/6142): `SerializerCache`read-only lookup is not invalidated when replacing typed serializers
 * [#6151](../../jackson-databind/pull/6151): Add `DateTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS`
 * [#6168](../../jackson-databind/pull/6168): Cache raw parameter types in `AnnotatedConstructor`
+* [#6173](../../jackson-databind/pull/6173): Allow `BeanSerializerModifier` to override property serializers
 * [#6175](../../jackson-databind/issues/6175): `QName` object form is skipped when polymorphic type id is written `As.PROPERTY`
 * [#6178](../../jackson-databind/issues/6178): `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` does not work for `java.time.Month`
 * [#6187](../../jackson-databind/issues/6187): Make `InvokerHolder` access in `AnnotatedConstructor` lazy, to reduce unnecessary eager processing
