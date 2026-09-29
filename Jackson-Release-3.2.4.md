@@ -16,6 +16,7 @@ Following fixes will be included in this patch release.
 * [#6232](../../jackson-databind/pull/6232): Validate number length when coercing `StringNode` to number
 * [#6236](../../jackson-databind/issues/6236): `withFormat()` of `Month`, `MonthDay`, `Year`, `YearMonth` serializers drops `JsonFormat.Shape`
 * [#6240](../../jackson-databind/issues/6240): `@JsonValue` ignored on getter also annotated with `@JsonKey`
+* [#6246](../../jackson-databind/pull/6246): Retain case-insensitivity of Creator properties in `PropertyBasedCreator.renameAll()`
 
 ### Changes, dataformats
 
