@@ -86,6 +86,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#3947](../../jackson-databind/issues/3947): Multiple suitable annotated Creator factory methods to be used as the Key deserializer when using record as key in Map
 * [#4762](../../jackson-databind/issues/4762): `@JsonValue` ignores annotations on annotated field (particularly `@JsonInclude`) 
 * [#6068](../../jackson-databind/issues/6068): 3.x `ObjectMapper.convertValue()` stop throwing `java.lang.IllegalArgumentException`
+* [#6091](../../jackson-databind/issues/6091): Current token incorrectly reported when using `@JsonTypeInfo`
 * [#6113](../../jackson-databind/pull/6113): Fix `DOMSerializer` to support polymorphic serialization
 * [#6114](../../jackson-databind/pull/6114): Fix QName object deserialization to reject non-String namespaceURI/prefix
 * [#6120](../../jackson-databind/issues/6120): Use per-node-type Type Ids for DOM values, reconstruct via DOM factory instead of always parsing a `Document`
