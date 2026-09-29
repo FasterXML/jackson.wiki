@@ -16,6 +16,7 @@ Following fixes will be included in this patch release.
 * [#6236](../../jackson-databind/issues/6236): `withFormat()` of `Month`, `MonthDay`, `Year`, `YearMonth` serializers drops `JsonFormat.Shape`
 * [#6240](../../jackson-databind/issues/6240): `@JsonValue` ignored on getter also annotated with `@JsonKey`
 * [#6246](../../jackson-databind/pull/6246): Retain case-insensitivity of Creator properties in `PropertyBasedCreator.renameAll()`
+* [#6249](../../jackson-databind/pull/6249): Avoid NPE when parser reports `VALUE_STRING` with `null` text
 
 ### Changes, dataformats
 
