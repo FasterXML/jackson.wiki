@@ -90,6 +90,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#6114](../../jackson-databind/pull/6114): Fix QName object deserialization to reject non-String namespaceURI/prefix
 * [#6120](../../jackson-databind/issues/6120): Use per-node-type Type Ids for DOM values, reconstruct via DOM factory instead of always parsing a `Document`
 * [#6128](../../jackson-databind/issues/6128): Fail explicitly on POJO that has both `@JsonFormat(shape=ARRAY)` and `@JsonFilter`
+* [#6136](../../jackson-databind/issues/6136): `@JsonFilter` with `serializeAllExcept()` does not filter `@JsonAnyGetter` entries
 * [#6142](../../jackson-databind/issues/6142): `SerializerCache`read-only lookup is not invalidated when replacing typed serializers
 * [#6151](../../jackson-databind/pull/6151): Add `DateTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS`
 * [#6168](../../jackson-databind/pull/6168): Cache raw parameter types in `AnnotatedConstructor`
