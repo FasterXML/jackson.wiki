@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 
 * [#6146](../../jackson-databind/pull/6146): Honor `@JsonIgnoreProperties` for Creator props on builder and external-type-id paths
 * [#6206](../../jackson-databind/pull/6206): Report cycle through `@JsonValue` accessor as `DatabindException`
+* [#6225](../../jackson-databind/issues/6225): `ArrayStoreException` for Builder-based type with Object Id when a forward reference in a typed array is resolved by a later element of the same array
 * [#6227](../../jackson-databind/issues/6227): `BeanDescription.findProperties()` is not thread-safe when called concurrently on the same (shared/cached) instance
 * [#6232](../../jackson-databind/pull/6232): Validate number length when coercing `StringNode` to number
 * [#6236](../../jackson-databind/issues/6236): `withFormat()` of `Month`, `MonthDay`, `Year`, `YearMonth` serializers drops `JsonFormat.Shape`
