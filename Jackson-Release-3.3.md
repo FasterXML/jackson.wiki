@@ -78,6 +78,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1706](../../jackson-core/pull/1706): Write number text directly as ASCII bytes in `UTF8JsonGenerator`
 * [#1715](../../jackson-core/pull/1715): Add `StreamReadConstraints.getMaxBigIntegerScale()`
 * [#1727](../../jackson-core/pull/1727): Fix UTF-8 surrogate validation in String skip path
+* [#1731](../../jackson-core/pull/1731): `FilteringGeneratorDelegate.writeUTF8String()` and `writeRawUTF8String()` filtered via `includeRawValue()` instead of `includeString()`
 
 #### [Databind](../../jackson-databind)
 
