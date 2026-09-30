@@ -114,7 +114,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#6233](../../jackson-databind/issues/6233): Serialize `Month` as Enum name with `@JsonFormat(shape = STRING)`
 * [#6239](../../jackson-databind/issues/6239): Explicit `JsonFormat.Shape.NUMBER_INT`/`NUMBER_FLOAT` not honored for nanosecond handling of `java.time` values
 * [#6243](../../jackson-databind/issues/6243): Filter ignored Creator properties at build time instead of per-loop read-time checks
-* [#6255](../../jackson-databind/issues/6255): 
+* [#6255](../../jackson-databind/issues/6255): `@JsonIgnoreProperties`/`@JsonIncludeProperties` not honored for `ObjectNode`/`JsonNode` `@JsonAnyGetter` entries
 
 ### Changes, data formats
 
