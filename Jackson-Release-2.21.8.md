@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-None yet
+* [#1730](../../jackson-core/pull/1730): Make `FilteringGeneratorDelegate` handle embedded objects, typed arrays and raw/binary values consistently
 
 #### [Databind](../../jackson-databind)
 
