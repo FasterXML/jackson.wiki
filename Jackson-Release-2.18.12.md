@@ -11,3 +11,9 @@ None yet
 #### [Databind](../../jackson-databind)
 
 None yet
+
+### Changes, dataformats
+
+#### Protobuf
+
+* [#817](../../jackson-dataformats-binary/pull/817): Improve length validation for length-prefixed values in `ProtobufParser`
