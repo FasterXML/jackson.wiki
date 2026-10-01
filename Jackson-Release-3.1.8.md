@@ -27,6 +27,10 @@ Following fixes will be included in this patch release.
 
 * [#797](../../jackson-dataformats-binary/issues/797): Apache decoder fails with `UnsupportedOperationException` when `AvroParser.Feature.AVRO_BUFFERING` disabled
 
+#### Protobuf
+
+* [#817](../../jackson-dataformats-binary/pull/817): Improve length validation for length-prefixed values in `ProtobufParser`
+
 #### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
 * [#76](../../jackson-jakarta-rs-providers/pull/76): Widen `jakarta.ws.rs` import range for Jakarta EE 11
