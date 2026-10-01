@@ -13,3 +13,9 @@ Following fixes will be included in this patch release.
 * [#6206](../../jackson-databind/pull/6206): Report cycle through `@JsonValue` accessor as `DatabindException`
 * [#6227](../../jackson-databind/issues/6227): `BeanDescription.findProperties()` is not thread-safe when called concurrently on the same (shared/cached) instance
 * [#6249](../../jackson-databind/pull/6249): Avoid NPE when parser reports `VALUE_STRING` with `null` text
+
+### Changes, dataformats
+
+#### Protobuf
+
+* [#817](../../jackson-dataformats-binary/pull/817): Improve length validation for length-prefixed values in `ProtobufParser`
