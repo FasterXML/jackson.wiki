@@ -28,6 +28,7 @@ Following fixes will be included in this patch release.
 #### Avro
 
 * [#797](../../jackson-dataformats-binary/issues/797): Apache decoder fails with `UnsupportedOperationException` when `AvroParser.Feature.AVRO_BUFFERING` disabled
+* [#819](../../jackson-dataformats-binary/issues/819): Avro `bytes` value allocated to declared length before checking available content [CVE-2026-104015]
 
 #### Protobuf
 
