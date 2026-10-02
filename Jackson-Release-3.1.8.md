@@ -6,6 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#1683](../../jackson-core/issues/1683): JSON`\uXXXX` escape accepts lone surrogates in field names for `ReaderBasedJsonParser`
 * [#1724](../../jackson-core/issues/1724): `InvocationTargetException` cause may produce misleading messages in `wrapWithPath()`
 * [#1728](../../jackson-core/issues/1728): Error message drops high bits from supplementary code points
 * [#1730](../../jackson-core/pull/1730): Make `FilteringGeneratorDelegate` handle embedded objects, typed arrays and raw/binary values consistently
