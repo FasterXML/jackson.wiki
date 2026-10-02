@@ -46,6 +46,7 @@ Following fixes will be included in this patch release.
 * [#833](../../jackson-dataformats-binary/issues/833): Non-blocking `_decodeShortUnicodeText()` reads past declared String length on truncated UTF-8 sequence
 * [#834](../../jackson-dataformats-binary/issues/834): `SmileGenerator` silently writes wrong `BigDecimal` scale outside [-2^30, 2^30-1]
 * [#835](../../jackson-dataformats-binary/issues/835): `SmileParser.getText(Writer)` writes stale text for numeric tokens
+* [#838](../../jackson-dataformats-binary/issues/838): Non-blocking Smile parser requires a header after a root-level scalar value (rejects end marker, following root values)
 
 #### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
