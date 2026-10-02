@@ -37,6 +37,7 @@ Following fixes will be included in this patch release.
 
 * [#825](../../jackson-dataformats-binary/issues/825): Non-blocking Smile parser should validate raw binary length and not pre-allocate full buffer [CVE-2026-104895]
 * [#830](../../jackson-dataformats-binary/issues/830): Non-blocking Smile parser silently drops truncated root-level value at end-of-input
+* [#831](../../jackson-dataformats-binary/issues/831): Non-blocking Smile parser reports wrong `currentLocation()` / `currentTokenLocation()` byte offsets
 * [#833](../../jackson-dataformats-binary/issues/833): Non-blocking `_decodeShortUnicodeText()` reads past declared String length on truncated UTF-8 sequence
 * [#834](../../jackson-dataformats-binary/issues/834): `SmileGenerator` silently writes wrong `BigDecimal` scale outside [-2^30, 2^30-1]
 
