@@ -83,6 +83,10 @@ Maintenance (bug fixes).
 
 * [#800](../../jackson-dataformats-binary/issues/800): Upgrade `ion-java` dependency to 1.12.1
 
+#### Smile
+
+* [#834](../../jackson-dataformats-binary/issues/834): `SmileGenerator` silently writes wrong `BigDecimal` scale outside [-2^30, 2^30-1]
+
 #### TOML
 
 * [#696](../../jackson-dataformats-text/issues/696): `TomlMapper` writes `NaN`/`Infinity` as bare tokens, producing TOML it cannot read back
