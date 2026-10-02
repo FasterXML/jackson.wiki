@@ -23,3 +23,7 @@ Following fixes will be included in this patch release.
 #### Protobuf
 
 * [#817](../../jackson-dataformats-binary/pull/817): Improve length validation for length-prefixed values in `ProtobufParser` [CVE-2026-104016][CVE-2026-104017]
+
+#### Smile
+
+* [#825](../../jackson-dataformats-binary/issues/825): Non-blocking Smile parser should validate raw binary length and not pre-allocate full buffer [CVE-2026-104895]
