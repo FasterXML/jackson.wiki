@@ -36,7 +36,7 @@ Following fixes will be included in this patch release.
 #### Smile
 
 * [#825](../../jackson-dataformats-binary/issues/825): Non-blocking Smile parser should validate raw binary length and not pre-allocate full buffer [CVE-2026-104895]
-
+* [#830](../../jackson-dataformats-binary/issues/830): Non-blocking Smile parser silently drops truncated root-level value at end-of-input
 
 #### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
