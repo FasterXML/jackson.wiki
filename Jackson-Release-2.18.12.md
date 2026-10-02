@@ -24,4 +24,5 @@ None yet
 
 #### Smile
 
+* [#770](../../jackson-dataformats-binary/pull/770): Fix async parser decoding of short ASCII values split across input feeds
 * [#825](../../jackson-dataformats-binary/issues/825): Non-blocking Smile parser should validate raw binary length and not pre-allocate full buffer [CVE-2026-104895]
