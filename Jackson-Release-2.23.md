@@ -96,6 +96,7 @@ Maintenance (bug fixes).
 * [#831](../../jackson-dataformats-binary/issues/831): Non-blocking Smile parser reports wrong `currentLocation()` / `currentTokenLocation()` byte offsets
 * [#834](../../jackson-dataformats-binary/issues/834): `SmileGenerator` silently writes wrong `BigDecimal` scale outside [-2^30, 2^30-1]
 * [#835](../../jackson-dataformats-binary/issues/835): `SmileParser.getText(Writer)` writes stale text for numeric tokens
+* [#838](../../jackson-dataformats-binary/issues/838): Non-blocking Smile parser requires a header after a root-level scalar value (rejects end marker, following root values)
 
 #### TOML
 
