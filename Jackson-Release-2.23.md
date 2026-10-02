@@ -87,6 +87,10 @@ Maintenance (bug fixes).
 
 * [#800](../../jackson-dataformats-binary/issues/800): Upgrade `ion-java` dependency to 1.12.1
 
+#### Protobuf
+
+* [#846](../../jackson-dataformats-binary/issues/846): `ProtobufParser.getText(Writer)` writes stale text for numeric tokens, NPE for binary
+
 #### Smile
 
 * [#831](../../jackson-dataformats-binary/issues/831): Non-blocking Smile parser reports wrong `currentLocation()` / `currentTokenLocation()` byte offsets
