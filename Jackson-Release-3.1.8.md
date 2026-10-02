@@ -29,6 +29,10 @@ Following fixes will be included in this patch release.
 * [#797](../../jackson-dataformats-binary/issues/797): Apache decoder fails with `UnsupportedOperationException` when `AvroParser.Feature.AVRO_BUFFERING` disabled
 * [#819](../../jackson-dataformats-binary/issues/819): Avro `bytes` value allocated to declared length before checking available content [CVE-2026-104015]
 
+#### CBOR
+
+* [#842](../../jackson-dataformats-binary/issues/842): `CBORGenerator` writes wrong exponent for `BigDecimal` with scale `Integer.MIN_VALUE`
+
 #### Protobuf
 
 * [#817](../../jackson-dataformats-binary/pull/817): Improve length validation for length-prefixed values in `ProtobufParser` [CVE-2026-104016][CVE-2026-104017]
