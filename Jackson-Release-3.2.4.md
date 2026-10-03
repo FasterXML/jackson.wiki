@@ -38,6 +38,10 @@ Following fixes will be included in this patch release.
 * [#842](../../jackson-dataformats-binary/issues/842): `CBORGenerator` writes wrong exponent for `BigDecimal` with scale `Integer.MIN_VALUE`
 * [#844](../../jackson-dataformats-binary/issues/844): `CBORParser.getText(Writer)` writes stale text for numeric tokens, NPE for binary
 
+#### Ion
+
+* [#818](../../jackson-dataformats-binary/pull/818): Report corrupt Ion content for String/Symbol value without text
+
 #### Protobuf
 
 * [#817](../../jackson-dataformats-binary/pull/817): Improve length validation for length-prefixed values in `ProtobufParser` [CVE-2026-104016][CVE-2026-104017]
