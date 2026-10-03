@@ -18,6 +18,7 @@ Following fixes will be included in this patch release.
 
 #### Avro
 
+* [#816](../../jackson-dataformats-binary/pull/816): Validate union index in `UnionReader.nextToken()`
 * [#819](../../jackson-dataformats-binary/issues/819): Avro `bytes` value allocated to declared length before checking available content [CVE-2026-104015]
 
 #### Protobuf
