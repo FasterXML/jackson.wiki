@@ -125,6 +125,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#762](../../jackson-dataformats-binary/pull/762): Use varhandle for float/double reads in Avro parser
 * [#775](../../jackson-dataformats-binary/pull/775): Update apache Avro dep to 1.12.2
 * [#777](../../jackson-dataformats-binary/issues/777): Properties following an `@AvroEncode`d value are silently dropped
+* [#812](../../jackson-dataformats-binary/issues/812): Avro: deserializing as `Object` fails with `InvalidTypeIdException` for unresolvable type id (3.x regression from 2.x)
 
 #### CBOR
 
