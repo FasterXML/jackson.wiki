@@ -33,6 +33,7 @@ Following fixes will be included in this patch release.
 * [#819](../../jackson-dataformats-binary/issues/819): Avro `bytes` value allocated to declared length before checking available content [CVE-2026-104015]
 * [#845](../../jackson-dataformats-binary/issues/845): Avro parsers' `getText(Writer)` write wrong text for numeric tokens, NPE for binary; `ApacheAvroParserImpl.getText()` returns stale text for non-String scalars
 * [#852](../../jackson-dataformats-binary/issues/852): `skipMap()` / `skipArray()` on `Decoder` passed to `@AvroEncode` `CustomEncoding` misreads data
+* [#855](../../jackson-dataformats-binary/issues/855):  `arrayNext()` / `mapNext()` on `Decoder` passed to `@AvroEncode` `CustomEncoding` lose elements and the following field
 
 #### CBOR
 
