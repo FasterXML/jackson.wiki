@@ -37,6 +37,7 @@ Following fixes will be included in this patch release.
 
 #### CBOR
 
+* [#821](../../jackson-dataformats-binary/issues/821): `CBORParser.TagList` should grow its backing array geometrically
 * [#842](../../jackson-dataformats-binary/issues/842): `CBORGenerator` writes wrong exponent for `BigDecimal` with scale `Integer.MIN_VALUE`
 * [#844](../../jackson-dataformats-binary/issues/844): `CBORParser.getText(Writer)` writes stale text for numeric tokens, NPE for binary
 
