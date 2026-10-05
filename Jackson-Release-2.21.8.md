@@ -22,6 +22,10 @@ Following fixes will be included in this patch release.
 * [#819](../../jackson-dataformats-binary/issues/819): Avro `bytes` value allocated to declared length before checking available content [CVE-2026-104015]
 * [#852](../../jackson-dataformats-binary/issues/852): `skipMap()` / `skipArray()` on `Decoder` passed to `@AvroEncode` `CustomEncoding` misreads data
 
+#### CBOR
+
+* [#821](../../jackson-dataformats-binary/issues/821): `CBORParser.TagList` should grow its backing array geometrically
+
 #### Ion
 
 * [#818](../../jackson-dataformats-binary/pull/818): Report corrupt Ion content for String/Symbol value without text
