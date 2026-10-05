@@ -18,6 +18,10 @@ None yet
 
 * [#819](../../jackson-dataformats-binary/issues/819): Avro `bytes` value allocated to declared length before checking available content [CVE-2026-104015]
 
+#### CBOR
+
+* [#821](../../jackson-dataformats-binary/issues/821): `CBORParser.TagList` should grow its backing array geometrically
+
 #### Protobuf
 
 * [#817](../../jackson-dataformats-binary/pull/817): Improve length validation for length-prefixed values in `ProtobufParser` [CVE-2026-104016][CVE-2026-104017]
