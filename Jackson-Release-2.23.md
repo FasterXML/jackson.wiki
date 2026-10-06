@@ -104,6 +104,7 @@ Maintenance (bug fixes).
 #### TOML
 
 * [#696](../../jackson-dataformats-text/issues/696): `TomlMapper` writes `NaN`/`Infinity` as bare tokens, producing TOML it cannot read back
+* [#746](../../jackson-dataformats-text/pull/746): Fix remaining `TomlGenerator` String write issues
 
 #### [XML](../../jackson-dataformat-xml)
 
