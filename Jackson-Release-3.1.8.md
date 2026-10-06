@@ -63,6 +63,12 @@ Following fixes will be included in this patch release.
 * [#726](../../jackson-dataformats-text/pull/726): Fix `TomlGenerator.writeString(char[],int,int)` index bug when escaping needed
 * [#746](../../jackson-dataformats-text/pull/746): Fix remaining `TomlGenerator` String write issues
 
+### Changes, data types
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#190](../../jackson-datatype-joda/pull/190): Reject out-of-range int in `PeriodDeserializer` object form
+
 ### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
 * [#76](../../jackson-jakarta-rs-providers/pull/76): Widen `jakarta.ws.rs` import range for Jakarta EE 11
