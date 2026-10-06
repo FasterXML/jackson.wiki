@@ -60,6 +60,10 @@ Following fixes will be included in this patch release.
 * [#835](../../jackson-dataformats-binary/issues/835): `SmileParser.getText(Writer)` writes stale text for numeric tokens
 * [#838](../../jackson-dataformats-binary/issues/838): Non-blocking Smile parser requires a header after a root-level scalar value (rejects end marker, following root values)
 
-#### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
+#### TOML
+
+* [#726](../../jackson-dataformats-text/pull/726): Fix `TomlGenerator.writeString(char[],int,int)` index bug when escaping needed
+
+### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
 * [#76](../../jackson-jakarta-rs-providers/pull/76): Widen `jakarta.ws.rs` import range for Jakarta EE 11
