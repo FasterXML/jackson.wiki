@@ -63,6 +63,7 @@ Following fixes will be included in this patch release.
 #### TOML
 
 * [#726](../../jackson-dataformats-text/pull/726): Fix `TomlGenerator.writeString(char[],int,int)` index bug when escaping needed
+* [#746](../../jackson-dataformats-text/pull/746): Fix remaining `TomlGenerator` String write issues
 
 ### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
