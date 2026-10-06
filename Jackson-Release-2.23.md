@@ -111,6 +111,12 @@ Maintenance (bug fixes).
 * [#894](../../jackson-dataformat-xml/pull/894): Read stream to end for negative length in `writeBinary(InputStream)`
 * [#899](../../jackson-dataformat-xml/pull/899): Return `null` from `nextStringValue()` at end of input
 
+### Changes, data types
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#190](../../jackson-datatype-joda/pull/190): Reject out-of-range int in `PeriodDeserializer` object form
+
 ### Changes, Other modules
 
 #### Java 8 Date/time
