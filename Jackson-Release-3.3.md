@@ -170,6 +170,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#713](../../jackson-dataformats-text/pull/713): Misc perf fixes (TOML)
 * [#718](../../jackson-dataformats-text/pull/718): Fix `AUTO_CLOSE_SOURCE` overrides and recycled-buffer leaks on read paths
 * [#722](../../jackson-dataformats-text/pull/722): Use `NumberOutput` for number writes in Properties, TOML and YAML generators
+* [#725](../../jackson-dataformats-text/pull/725): TOML: lookup table for ASCII string categorization; cheaper `writeRaw()` variants
 
 #### YAML
 
