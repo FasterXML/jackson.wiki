@@ -155,6 +155,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#722](../../jackson-dataformats-text/pull/722): Use `NumberOutput` for number writes in Properties, TOML and YAML generators
 * [#734](../../jackson-dataformats-text/pull/734): Fix output lost when writing to `OutputStream` with auto-close and flush both disabled
 * [#748](../../jackson-dataformats-text/pull/748): Honor stream-write features changed on generator after creation (follow-up to #734, #735)
+* [#751](../../jackson-dataformats-text/pull/751): Properties `WriterBackedGenerator`: no flush after close, expose caller's stream as output target, don't mask close failures
 
 #### Protobuf
 
@@ -179,6 +180,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#725](../../jackson-dataformats-text/pull/725): TOML: lookup table for ASCII string categorization; cheaper `writeRaw()` variants
 * [#735](../../jackson-dataformats-text/pull/735): Fix output lost when writing to `OutputStream` with auto-close and flush both disabled
 * [#748](../../jackson-dataformats-text/pull/748): Honor stream-write features changed on generator after creation (follow-up to #734, #735)
+* [#750](../../jackson-dataformats-text/pull/750): `TomlGenerator`: no flush after close, expose caller's stream as output target, don't mask close failures
 
 #### YAML
 
@@ -186,6 +188,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#718](../../jackson-dataformats-text/pull/718): Fix `AUTO_CLOSE_SOURCE` overrides and recycled-buffer leaks on read paths
 * [#722](../../jackson-dataformats-text/pull/722): Use `NumberOutput` for number writes in Properties, TOML and YAML generators
 * [#749](../../jackson-dataformats-text/pull/749): Fix `YAMLGenerator` flushing/closing of `OutputStream` target (follow-up to #735)
+* [#752](../../jackson-dataformats-text/pull/752): `YAMLGenerator`: close target even if writing out buffered content fails with an unchecked exception (follow-up to #749)
 
 #### [XML](../../jackson-dataformat-xml)
 
