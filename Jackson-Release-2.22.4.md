@@ -24,7 +24,7 @@ Following fixes will be included in this patch release.
 
 #### CBOR
 
-* [#821](../../jackson-dataformats-binary/issues/821): `CBORParser.TagList` should grow its backing array geometrically
+* [#821](../../jackson-dataformats-binary/issues/821): `CBORParser.TagList` should grow its backing array geometrically [CVE-2026-106554]
 
 #### Ion
 
