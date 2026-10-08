@@ -1,7 +1,7 @@
 [Jackson Version](Jackson-Releases) 3.3 is under development as of June, 2026.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
-
+Reject malformed zone id suffix in `DateTimeDeserializer`
 ## Status
 
 Version is under development (under branch `3.x`).
@@ -222,6 +222,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### [javax.money](../../jackson-datatypes-misc)
 
 * [#91](../../jackson-datatypes-misc/issues/91): Fail cleanly on non-Object input instead of throwing `NullPointerException`
+
+#### [Joda](../../jackson-datatype-joda)
+
+* [#191](../../jackson-datatype-joda/pull/191): Reject malformed zone id suffix in `DateTimeDeserializer`
 
 #### [json-org](../../jackson-datatypes-misc)
 
