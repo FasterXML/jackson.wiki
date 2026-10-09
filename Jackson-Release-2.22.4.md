@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1730](../../jackson-core/pull/1730): Make `FilteringGeneratorDelegate` handle embedded objects, typed arrays and raw/binary values consistently
+* [#1742](../../jackson-core/issues/1742): Non-blocking parser returns `NOT_AVAILABLE` with `needMoreInput()` false when a feed ends inside an escaped surrogate pair in a property name
 
 #### [Databind](../../jackson-databind)
 
