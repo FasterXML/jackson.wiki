@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 * [#1742](../../jackson-core/issues/1742): Non-blocking parser returns `NOT_AVAILABLE` with `needMoreInput()` false when a feed ends inside an escaped surrogate pair in a property name
 * [#1744](../../jackson-core/issues/1744): `UTF8DataInputJsonParser` fails on JSON-escaped surrogate pairs in property names
 * [#1746](../../jackson-core/issues/1746): Non-blocking parser rejects leading-decimal-point numbers after `,` or `:` with `ALLOW_LEADING_DECIMAL_POINT_FOR_NUMBERS`
+* [#1750](../../jackson-core/issues/1750): `ALLOW_UNESCAPED_CONTROL_CHARS` ignored for single-quoted string values in UTF-8 byte parsers
 
 #### [Databind](../../jackson-databind)
 
