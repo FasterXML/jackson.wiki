@@ -222,6 +222,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### [Guava](../../jackson-datatypes-collections)
 
 * [#232](../../jackson-datatypes-collections/issues/232): Invalid stringified `Range` and incomparable sorted elements throw raw runtime exceptions
+* [#233](../../jackson-datatypes-collections/issues/233): `Nulls.SKIP` on immutable collection contents drops `null`s returned by value deserializer
 * [#245](../../jackson-datatypes-collections/issues/245): `ImmutableSortedSet` / `ImmutableSortedMultiset` cannot be deserialized as `Object` with default typing
 
 #### [Hibernate](../../jackson-datatype-hibernate)
