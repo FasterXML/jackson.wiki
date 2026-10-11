@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 * [#1744](../../jackson-core/issues/1744): `UTF8DataInputJsonParser` fails on JSON-escaped surrogate pairs in property names
 * [#1746](../../jackson-core/issues/1746): Non-blocking parser rejects leading-decimal-point numbers after `,` or `:` with `ALLOW_LEADING_DECIMAL_POINT_FOR_NUMBERS`
 * [#1750](../../jackson-core/issues/1750): `ALLOW_UNESCAPED_CONTROL_CHARS` ignored for single-quoted string values in UTF-8 byte parsers
+* [#1756](../../jackson-core/issues/1756): Non-blocking parser does not decode multi-byte UTF-8 character after backslash escape
 
 #### [Databind](../../jackson-databind)
 
