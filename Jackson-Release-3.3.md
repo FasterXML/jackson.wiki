@@ -81,6 +81,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1727](../../jackson-core/pull/1727): Fix UTF-8 surrogate validation in String skip path
 * [#1731](../../jackson-core/pull/1731): `FilteringGeneratorDelegate.writeUTF8String()` and `writeRawUTF8String()` filtered via `includeRawValue()` instead of `includeString()`
 * [#1738](../../jackson-core/issues/1738): Add `GuardedOutputStream` (non-flushing, non-closing `OutputStream` wrapper) for textual format backends
+* [#1752](../../jackson-core/issues/1752): `UTF8DataInputJsonParser` sould preserve I/O failures during invalid token reporting
 * [#1753](../../jackson-core/issues/1753): Reject 4-byte UTF-8 sequences exceeding U+10FFFF
 
 #### [Databind](../../jackson-databind)
