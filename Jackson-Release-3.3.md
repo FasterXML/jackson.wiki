@@ -219,6 +219,11 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 ### Changes, data types
 
+#### [Guava](../../jackson-datatypes-collections)
+
+* [#232](../../jackson-datatypes-collections/issues/232): Invalid stringified `Range` and incomparable sorted elements throw raw runtime exceptions
+* [#245](../../jackson-datatypes-collections/issues/245): `ImmutableSortedSet` / `ImmutableSortedMultiset` cannot be deserialized as `Object` with default typing
+
 #### [Hibernate](../../jackson-datatype-hibernate)
 
 * [#204](../../jackson-datatype-hibernate/isssues/204): Add `Hibernate7Module.Feature.REPLACE_CYCLES_WITH_NULL` to handle bi-directional graphs
