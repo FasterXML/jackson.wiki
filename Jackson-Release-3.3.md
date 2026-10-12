@@ -234,7 +234,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#245](../../jackson-datatypes-collections/issues/245): `ImmutableSortedSet` / `ImmutableSortedMultiset` cannot be deserialized as `Object` with default typing
 * [#253](../../jackson-datatypes-collections/issues/253): Avoid redundant copy when deserializing Guava `Multimap` already of requested type
 * [#256](../../jackson-datatypes-collections/issues/256): Avoid boxing every element when deserializing `Ints.asList` (etc) primitive lists
-* [#273](../../jackson-datatypes-collections/pull/273): Report `null`s rejected by `Multimap`s and `Table`s as input mismatch
+* [#273](../../jackson-datatypes-collections/pull/273): Report `null`s rejected by `Multimap`s and `Table`s as input mismatch; apply content null handling to single-value `Multimap`s
 
 #### [Hibernate](../../jackson-datatype-hibernate)
 
