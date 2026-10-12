@@ -242,6 +242,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### [HPPC](../../jackson-datatypes-collections)
 
 * [#258](../../jackson-datatypes-collections/issues/258): Hppc `BitSet` serialized up to allocated capacity (`size()`), not highest set bit
+* [#260](../../jackson-datatypes-collections/issues/260): Specialized `IntIndexedContainer` serializer never used (checks `JavaType.getClass()` instead of raw class)
 
 #### [javax.money](../../jackson-datatypes-misc)
 
