@@ -224,6 +224,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 
 * [#240](../../jackson-datatypes-collections/issues/240): Most types fail to round-trip with default typing enabled; primitive maps silently lose data
 * [#251](../../jackson-datatypes-collections/issues/251): `Pair` / `Triple` deserialization fails for raw types and implementation classes (default typing); `Triplet` read as `TripleImpl`
+* [#264](../../jackson-datatypes-collections/issues/264): Avoid allocating a `char[]` per entry when serializing `char`-valued primitive maps
 
 #### [Guava](../../jackson-datatypes-collections)
 
