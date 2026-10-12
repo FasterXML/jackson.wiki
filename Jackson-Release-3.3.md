@@ -256,6 +256,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 #### [Joda](../../jackson-datatype-joda)
 
 * [#191](../../jackson-datatype-joda/pull/191): Reject malformed zone id suffix in `DateTimeDeserializer`
+* [#194](../../jackson-datatype-joda/pull/194): Fix timestamp time zone resolution (explicit zone equal to JVM default; `ADJUST_DATES_TO_CONTEXT_TIME_ZONE`)
 
 #### [json-org](../../jackson-datatypes-misc)
 
