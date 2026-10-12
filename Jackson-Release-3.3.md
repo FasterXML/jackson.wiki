@@ -230,6 +230,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#232](../../jackson-datatypes-collections/issues/232): Invalid stringified `Range` and incomparable sorted elements throw raw runtime exceptions
 * [#233](../../jackson-datatypes-collections/issues/233): `Nulls.SKIP` on immutable collection contents drops `null`s returned by value deserializer
 * [#245](../../jackson-datatypes-collections/issues/245): `ImmutableSortedSet` / `ImmutableSortedMultiset` cannot be deserialized as `Object` with default typing
+* [#253](../../jackson-datatypes-collections/issues/253): Avoid redundant copy when deserializing Guava `Multimap` already of requested type
 
 #### [Hibernate](../../jackson-datatype-hibernate)
 
