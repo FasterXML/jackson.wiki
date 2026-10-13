@@ -259,6 +259,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#192](../../jackson-datatype-joda/pull/192): Resolve `LocalTime` timestamps with the configured time zone
 * [#193](../../jackson-datatype-joda/pull/193): Reject partial `LocalDateTime` array instead of returning null
 * [#194](../../jackson-datatype-joda/pull/194): Fix timestamp time zone resolution (explicit zone equal to JVM default; `ADJUST_DATES_TO_CONTEXT_TIME_ZONE`)
+* [#195](../../jackson-datatype-joda/issues/195): Invalid String values for `LocalDate`/`LocalDateTime`/`LocalTime`/`DateTime` fail with raw Joda `IllegalArgumentException`
 
 #### [json-org](../../jackson-datatypes-misc)
 
