@@ -57,7 +57,7 @@ Maintenance (bug fixes).
 
 #### [Annotations](../../jackson-annotations)
 
-* [#346](../../jackson-annotations/pull/346): Add `@JsonWrapped` annotation
+No changes
 
 #### [Streaming](../../jackson-core)
 
