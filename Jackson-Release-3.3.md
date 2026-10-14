@@ -84,6 +84,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.22](Jackson-Relea
 * [#1752](../../jackson-core/issues/1752): `UTF8DataInputJsonParser` sould preserve I/O failures during invalid token reporting
 * [#1753](../../jackson-core/issues/1753): Reject 4-byte UTF-8 sequences exceeding U+10FFFF
 * [#1760](../../jackson-core/pull/1760): Extend 4-byte UTF-8 range validation to remaining parser paths
+* [#1766](../../jackson-core/issues/1766): `ReaderBasedJsonParser` undercounts number length when fraction or exponent is absent
 * [#1768](../../jackson-core/issues/1768): `MergedStream` edge cases: negative `skip()`, empty pushback range
 * [#1771](../../jackson-core/issues/1771): `ByteArrayBuilder.write(byte[], int, int)` does not validate `off`/`len`
 
