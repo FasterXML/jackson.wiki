@@ -30,6 +30,7 @@ Following fixes will be included in this patch release.
 * [#6246](../../jackson-databind/pull/6246): Retain case-insensitivity of Creator properties in `PropertyBasedCreator.renameAll()`
 * [#6249](../../jackson-databind/pull/6249): Avoid NPE when parser reports `VALUE_STRING` with `null` text
 * [#6252](../../jackson-databind/issues/6252): `@JsonIgnoreProperties` / `@JsonIncludeProperties` not applied to `EnumMap` (and `Map<Enum,V>`) properties
+* [#6261](../../jackson-databind/issues/6261): Support `@JsonView` on properties-based Creator parameters of `Enum`, `Map` and `EnumMap` types
 * [#6273](../../jackson-databind/issues/6273): Deserializing empty Locale map keys fails
 
 ### Changes, dataformats
