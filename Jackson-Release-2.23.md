@@ -68,6 +68,7 @@ No changes
 #### [Databind](../../jackson-databind)
 
 * [#6240](../../jackson-databind/issues/6240): `@JsonValue` ignored on getter also annotated with `@JsonKey`
+* [#6261](../../jackson-databind/issues/6261): Support `@JsonView` on properties-based Creator parameters of `Enum`, `Map` and `EnumMap` types
 
 ### Changes, dataformats
 
