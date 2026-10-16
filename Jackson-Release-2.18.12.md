@@ -11,7 +11,7 @@ None yet
 #### [Databind](../../jackson-databind)
 
 * [#5967](../../jackson-databind/pull/5967): Renamed `@JsonIgnore`d setters can deserialize via private fields [CVE-2026-54516]
-* [#6827](../../jackson-databind/pull/6827): Validate type parameters and array element types of type ids [CVE-2026-110879]
+* [#6287](../../jackson-databind/pull/6287): Validate type parameters and array element types of type ids [CVE-2026-110879]
 
 ### Changes, dataformats
 
