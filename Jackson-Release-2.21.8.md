@@ -38,7 +38,7 @@ Following fixes will be included in this patch release.
 
 #### Protobuf
 
-* [#817](../../jackson-dataformats-binary/pull/817): Improve length validation for length-prefixed values in `ProtobufParser` [CVE-2026-104016][CVE-2026-104017]
+* [#817](../../jackson-dataformats-binary/pull/817): Improve length validation for length-prefixed values in `ProtobufParser` [CVE-2026-104016][CVE-2026-104017][CVE-2026-110747]
 
 #### Smile
 
