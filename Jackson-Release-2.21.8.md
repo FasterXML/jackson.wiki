@@ -50,3 +50,7 @@ Following fixes will be included in this patch release.
 
 * [#726](../../jackson-dataformats-text/pull/726): Fix `TomlGenerator.writeString(char[],int,int)` index bug when escaping needed
 
+#### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
+
+* [#74](../../jackson-jakarta-rs-providers/pull/74): Widen jakarta.ws.rs OSGi import range for Jakarta EE 11 / Jakarta REST 4.x
+
