@@ -19,7 +19,7 @@ Following fixes will be included in this patch release.
 * [#6206](../../jackson-databind/pull/6206): Report cycle through `@JsonValue` accessor as `DatabindException`
 * [#6227](../../jackson-databind/issues/6227): `BeanDescription.findProperties()` is not thread-safe when called concurrently on the same (shared/cached) instance
 * [#6249](../../jackson-databind/pull/6249): Avoid NPE when parser reports `VALUE_STRING` with `null` text
-* [#6827](../../jackson-databind/pull/6827): Validate type parameters and array element types of type ids [CVE-2026-110879]
+* [#6287](../../jackson-databind/pull/6287): Validate type parameters and array element types of type ids [CVE-2026-110879]
 
 ### Changes, dataformats
 
