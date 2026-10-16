@@ -28,6 +28,7 @@ Following fixes will be included in this patch release.
 * [#6249](../../jackson-databind/pull/6249): Avoid NPE when parser reports `VALUE_STRING` with `null` text
 * [#6252](../../jackson-databind/issues/6252): `@JsonIgnoreProperties` / `@JsonIncludeProperties` not applied to `EnumMap` (and `Map<Enum,V>`) properties
 * [#6261](../../jackson-databind/issues/6261): Support `@JsonView` on properties-based Creator parameters of `Enum`, `Map` and `EnumMap` types
+* [#6287](../../jackson-databind/pull/6287): Validate type parameters and array element types of type ids [CVE-2026-110879]
 
 ### Changes, dataformats
 
