@@ -10,7 +10,7 @@ None yet
 
 #### [Databind](../../jackson-databind)
 
-None yet
+* [#5967](../../jackson-databind/pull/5967): Renamed `@JsonIgnore`d setters can deserialize via private fields [CVE-2026-54516]
 
 ### Changes, dataformats
 
