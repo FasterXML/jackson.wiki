@@ -265,6 +265,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#195](../../jackson-datatype-joda/issues/195): Invalid String values for `LocalDate`/`LocalDateTime`/`LocalTime`/`DateTime` fail with raw Joda `IllegalArgumentException`
 * [#197](../../jackson-datatype-joda/issues/197): `DateTimeZoneDeserializer` leaks raw `NumberFormatException` for out-of-`int`-range timestamp String
 * [#199](../../jackson-datatype-joda/pull/199): Reject timestamp that overflows zone offset in Local* deserializers
+* [#200](../../jackson-datatype-joda/pull/200): Reject overflowing period in `IntervalDeserializer` instead of leaking `ArithmeticException`
 
 #### [json-org](../../jackson-datatypes-misc)
 
