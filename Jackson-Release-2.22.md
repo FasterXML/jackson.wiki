@@ -13,7 +13,8 @@ It is not be designated as [Long-Term-Support (LTS)](https://github.com/FasterXM
 * [2.22.1](Jackson-Release-2.22.1) (07-Jul-2026)
 * [2.22.2](Jackson-Release-2.22.2) (16-Aug-2026)
 * [2.22.3](Jackson-Release-2.22.3) (21-Sep-2026)
-* [2.22.4](Jackson-Release-2.22.4) (not yet released)
+* [2.22.4](Jackson-Release-2.22.4) (17-Oct-2026)
+* [2.22.5](Jackson-Release-2.22.5) (not yet released)
 
 ## Documentation
 
