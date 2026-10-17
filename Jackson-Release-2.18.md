@@ -21,7 +21,8 @@ It is planned to remain open until end of 2026 (minimum of 2 years from .0).
 * [2.18.9](Jackson-Release-2.18.9) (07-Jul-2026)
 * [2.18.10](Jackson-Release-2.18.10) (15-Aug-2026)
 * [2.18.11](Jackson-Release-2.18.11) (20-Sep-2026)
-* [2.18.12](Jackson-Release-2.18.12) (not yet released)
+* [2.18.12](Jackson-Release-2.18.12) (17-Oct-2026)
+* [2.18.13](Jackson-Release-2.18.13) (not yet released)
 
 ## Documentation
 
