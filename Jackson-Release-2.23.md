@@ -1,4 +1,4 @@
-[Jackson Version](Jackson-Releases) 2.23 is under development as of June, 2026.
+[Jackson Version](Jackson-Releases) 2.23 is under development as of October, 2026.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
 
