@@ -87,7 +87,6 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#1766](../../jackson-core/issues/1766): `ReaderBasedJsonParser` undercounts number length when fraction or exponent is absent
 * [#1768](../../jackson-core/issues/1768): `MergedStream` edge cases: negative `skip()`, empty pushback range
 * [#1771](../../jackson-core/issues/1771): `ByteArrayBuilder.write(byte[], int, int)` does not validate `off`/`len`
-* [#1778](../../jackson-core/pull/1778): Use local pointer in `UTF8StreamJsonParser` fraction and long-name loops
 
 #### [Databind](../../jackson-databind)
 
