@@ -64,6 +64,7 @@ No changes
 * [#1622](../../jackson-core/issues/1622): `UTF8JsonGenerator.writeBinary()` should allocate buffer based on supplied length
 * [#1683](../../jackson-core/issues/1683): JSON`\uXXXX` escape accepts lone surrogates in field names for `ReaderBasedJsonParser`
 * [#1748](../../jackson-core/issues/1748): Unquoted non-ASCII property names fail in UTF-8 byte parsers with `ALLOW_UNQUOTED_FIELD_NAMES`
+* [#1787](../../jackson-core/issues/1787): `CharTypes#charToHex` handles non-ASCII incorrectly
 
 #### [Databind](../../jackson-databind)
 
