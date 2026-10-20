@@ -89,6 +89,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#1771](../../jackson-core/issues/1771): `ByteArrayBuilder.write(byte[], int, int)` does not validate `off`/`len`
 * [#1782](../../jackson-core/issues/1782): Overlong 2- and 3-byte UTF-8 sequences in String values and comments are decoded instead of rejected
 * [#1784](../../jackson-core/issues/1784): UTF-8 parsers may return wrong cached property name for names containing 0xFF bytes
+* [#1787](../../jackson-core/issues/1787): `CharTypes#charToHex` handles non-ASCII incorrectly
 
 #### [Databind](../../jackson-databind)
 
