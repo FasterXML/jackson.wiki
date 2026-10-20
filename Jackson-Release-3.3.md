@@ -87,6 +87,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#1766](../../jackson-core/issues/1766): `ReaderBasedJsonParser` undercounts number length when fraction or exponent is absent
 * [#1768](../../jackson-core/issues/1768): `MergedStream` edge cases: negative `skip()`, empty pushback range
 * [#1771](../../jackson-core/issues/1771): `ByteArrayBuilder.write(byte[], int, int)` does not validate `off`/`len`
+* [#1782](../../jackson-core/issues/1782): Overlong 2- and 3-byte UTF-8 sequences in String values and comments are decoded instead of rejected
 
 #### [Databind](../../jackson-databind)
 
