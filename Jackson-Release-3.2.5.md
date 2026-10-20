@@ -7,6 +7,7 @@ Following fixes would be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#1782](../../jackson-core/issues/1782): Overlong 2- and 3-byte UTF-8 sequences in String values and comments are decoded instead of rejected
 * [#1787](../../jackson-core/issues/1787): `CharTypes#charToHex` handles non-ASCII incorrectly
 
 #### [Databind](../../jackson-databind)
