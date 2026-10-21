@@ -1,7 +1,7 @@
 [Jackson Version](Jackson-Releases) 3.3 is under development as of June, 2026.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
-Reject malformed zone id suffix in `DateTimeDeserializer`
+
 ## Status
 
 Version is under development (under branch `3.x`).
@@ -39,7 +39,7 @@ No changes.
 
 ## Changes, behavior
 
-None
+None.
 
 -----
 
