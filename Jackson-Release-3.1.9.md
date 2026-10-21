@@ -12,7 +12,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
-None
+* [#6295](../../jackson-databind/issues/6295): `@JsonInclude(NON_DEFAULT)` omits a changed array property when the default array contains `null`
 
 ### Changes, data types
 
