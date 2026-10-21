@@ -129,6 +129,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6243](../../jackson-databind/issues/6243): Filter ignored Creator properties at build time instead of per-loop read-time checks
 * [#6255](../../jackson-databind/issues/6255): `@JsonIgnoreProperties`/`@JsonIncludeProperties` not honored for `ObjectNode`/`JsonNode` `@JsonAnyGetter` entries
 * [#6257](../../jackson-databind/issues/6257): `MapDeserializer`: `@JsonIgnoreProperties`/`@JsonIncludeProperties` checked after key deserialization, so ignored non-convertible key names still fail
+* [#6295](../../jackson-databind/issues/6295): `@JsonInclude(NON_DEFAULT)` omits a changed array property when the default array contains `null`
 
 ### Changes, data formats
 
