@@ -74,6 +74,7 @@ No changes
 * [#6261](../../jackson-databind/issues/6261): Support `@JsonView` on properties-based Creator parameters of `Enum`, `Map` and `EnumMap` types
 * [#6295](../../jackson-databind/issues/6295): `@JsonInclude(NON_DEFAULT)` omits a changed array property when the default array contains `null`
 * [#6296](../../jackson-databind/issues/6296): Duplicate properties merged under the wrong key in non-vanilla `UntypedObjectDeserializer`
+* [#6300](../../jackson-databind/issues/6300): NPE when a `DeserializationProblemHandler` returns `null` for `byte[]` (single value unwrapped) and `char[]` elements
 * [#6305](../../jackson-databind/issues/6305): `InetSocketAddress` deserialization ignores text after the closing bracket of an IPv6 address
 * [#6306](../../jackson-databind/issues/6306): NPE serializing `@JsonIdentityReference(alwaysAsId = true)` to an object whose id is `null`
 
