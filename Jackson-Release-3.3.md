@@ -134,7 +134,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6296](../../jackson-databind/issues/6296): Duplicate properties merged under the wrong key in non-vanilla `UntypedObjectDeserializer`
 * [#6305](../../jackson-databind/issues/6305): `InetSocketAddress` deserialization ignores text after the closing bracket of an IPv6 address
 * [#6306](../../jackson-databind/issues/6306): NPE serializing `@JsonIdentityReference(alwaysAsId = true)` to an object whose id is `null`
-* [#6317](../../jackson-databind/issues/6317): Global `NON_DEFAULT` with `USE_REAL_INCLUDE_NON_DEFAULT` should write explicit `null` over non-null default (like per-type)
+* [#6317](../../jackson-databind/issues/6317): Global `NON_DEFAULT` with `USE_REAL_INCLUDE_NON_DEFAULT` now writes explicit `null` over a non-null default (like per-type, also for per-property `NON_DEFAULT`); previously nulls were suppressed
 
 ### Changes, data formats
 
