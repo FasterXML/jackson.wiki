@@ -135,6 +135,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6305](../../jackson-databind/issues/6305): `InetSocketAddress` deserialization ignores text after the closing bracket of an IPv6 address
 * [#6306](../../jackson-databind/issues/6306): NPE serializing `@JsonIdentityReference(alwaysAsId = true)` to an object whose id is `null`
 * [#6317](../../jackson-databind/issues/6317): Global `NON_DEFAULT` with `USE_REAL_INCLUDE_NON_DEFAULT` now writes explicit null` over a non-null default (like per-type); previously nulls were suppressed
+* [#6320](../../jackson-databind/issues/6320): `Locale` Map keys are still serialized using `Locale.toString()` instead of `Locale.toLanguageTag()`
 
 ### Changes, data formats
 
