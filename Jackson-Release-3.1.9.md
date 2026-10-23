@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 
 #### [Databind](../../jackson-databind)
 
+* [#6077](../../jackson-databind/issues/6077): `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES` not being respected with constructor-backed properties
 * [#6295](../../jackson-databind/issues/6295): `@JsonInclude(NON_DEFAULT)` omits a changed array property when the default array contains `null`
 * [#6296](../../jackson-databind/issues/6296): Duplicate properties merged under the wrong key in non-vanilla `UntypedObjectDeserializer`
 * [#6300](../../jackson-databind/issues/6300): NPE when a `DeserializationProblemHandler` returns `null` for `byte[]` (single value unwrapped) and `char[]` elements
