@@ -18,6 +18,12 @@ No release yet.
 
 -
 
+## New Modules
+
+### jackson-datatype-fastutil
+
+TO BE WRITTEN, see https://github.com/FasterXML/jackson-datatypes-collections
+
 ## Changes, compatibility
 
 #### Android
