@@ -297,6 +297,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 #### [PCollections](../../jackson-datatypes-collections)
 
 * [#229](../../jackson-datatypes-collections/pull/229): Add deserializers for PCollection `TreePSet`, `TreePMap`, `OrderedPMap` and `AmortizedPQueue` types
+* [#237](../../jackson-datatypes-collections/issues/237): `PStack` / `ConsPStack` element order is reversed on round-trip
 
 ### Changes, Providers
 
