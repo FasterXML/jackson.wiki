@@ -252,6 +252,10 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#264](../../jackson-datatypes-collections/issues/264): Avoid allocating a `char[]` per entry when serializing `char`-valued primitive maps
 * [#270](../../jackson-datatypes-collections/issues/270): Use `NumberInput` to parse numeric map keys, as `jackson-databind` does
 
+#### [Fastutil](../../jackson-datatypes-collections)
+
+* [#38](../../jackson-datatypes-collections/issues/38): Support for fastutil collections
+
 #### [Guava](../../jackson-datatypes-collections)
 
 * [#232](../../jackson-datatypes-collections/issues/232): Invalid stringified `Range` and incomparable sorted elements throw raw runtime exceptions
