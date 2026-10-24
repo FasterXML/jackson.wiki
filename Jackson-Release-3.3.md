@@ -264,6 +264,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#241](../../jackson-datatypes-collections/issues/241): `RangeSetSerializer` does not implement `serializeWithType()`: `RangeSet` fails to serialize with default typing
 * [#242](../../jackson-datatypes-collections/issues/242): Guava `ImmutableIntArray` / `ImmutableLongArray` / `ImmutableDoubleArray` serializers do not implement `serializeWithType()`
 * [#243](../../jackson-datatypes-collections/issues/243): Guava `HashCode` cannot be deserialized with default typing: type id is non-public subclass
+* [#244](../../jackson-datatypes-collections/issues/244): Guava `Multimap` / `RangeMap` / `Cache` with `Object` values serialize each value as `{}` even when root type is given
 * [#245](../../jackson-datatypes-collections/issues/245): `ImmutableSortedSet` / `ImmutableSortedMultiset` cannot be deserialized as `Object` with default typing
 * [#253](../../jackson-datatypes-collections/issues/253): Avoid redundant copy when deserializing Guava `Multimap` already of requested type
 * [#256](../../jackson-datatypes-collections/issues/256): Avoid boxing every element when deserializing `Ints.asList` (etc) primitive lists
