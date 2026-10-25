@@ -21,3 +21,9 @@ Following fixes will be included in this patch release.
 * [#6306](../../jackson-databind/issues/6306): NPE serializing `@JsonIdentityReference(alwaysAsId = true)` to an object whose id is `null`
 * [#6315](../../jackson-databind/issues/6315): Map key deserializers should apply same type checks as bean deserializers
 * [#6329](../../jackson-databind/pull/6329): Add JDK-bundled RowSet gadget siblings to deserialization deny-list
+
+### Changes, dataformats
+
+#### CSV
+
+* [#763](../../jackson-dataformats-text/issues/763): Overlong UTF-8 sequences not rejected in CSV
