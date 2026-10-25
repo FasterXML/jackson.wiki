@@ -99,6 +99,7 @@ No changes
 #### CSV
 
 * [#699](../../jackson-dataformats-text/issues/699): Add ability to modify columns in `CsvSchema.Builder` by name
+* [#763](../../jackson-dataformats-text/issues/763): Overlong UTF-8 sequences not rejected in CSV
 
 #### Ion
 
