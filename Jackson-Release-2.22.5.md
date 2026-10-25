@@ -1,6 +1,6 @@
-Patch version of [2.22](Jackson-Release-2.22), under development as of October 2026.
+Patch version of [2.22](Jackson-Release-2.22), that may (or may not) be released.
 
-Following fixes will be included in this patch release.
+Following fixes will be included if a patch release is made.
 
 ### Changes, core
 
@@ -10,4 +10,4 @@ None
 
 #### [Databind](../../jackson-databind)
 
-None
+* [#6315](../../jackson-databind/issues/6315): Map key deserializers should apply same type checks as bean deserializers
