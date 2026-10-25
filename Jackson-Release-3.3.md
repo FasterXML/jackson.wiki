@@ -219,14 +219,6 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#755](../../jackson-dataformats-text/issues/755): `TomlParser`: use a single `StreamReadConstraints` source
 * [#765](../../jackson-dataformats-text/issues/765): Wrong byte position (`byte #-1`) in invalid UTF-8 error messages
 
-#### YAML
-
-* [#713](../../jackson-dataformats-text/pull/713): Misc perf fixes (YAML)
-* [#718](../../jackson-dataformats-text/pull/718): Fix `AUTO_CLOSE_SOURCE` overrides and recycled-buffer leaks on read paths
-* [#722](../../jackson-dataformats-text/pull/722): Use `NumberOutput` for number writes in Properties, TOML and YAML generators
-* [#749](../../jackson-dataformats-text/pull/749): Fix `YAMLGenerator` flushing/closing of `OutputStream` target (follow-up to #735)
-* [#752](../../jackson-dataformats-text/pull/752): `YAMLGenerator`: close target even if writing out buffered content fails with an unchecked exception (follow-up to #749)
-
 #### [XML](../../jackson-dataformat-xml)
 
 * [#873](../../jackson-dataformat-xml/pull/873): Fix handling of `@JsonApplyView`
@@ -247,6 +239,15 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#907](../../jackson-dataformat-xml/pull/907): Recompute XML metadata for filtered props in `XmlBeanSerializerBase`
 * [#909](../../jackson-dataformat-xml/pull/909): Clear forced `xsi:type` attribute state in `ToXmlGenerator.writeName`
 * [#913](../../jackson-dataformat-xml/pull/913): Keep `Builder.defaultUseWrapper()` from modifying shared introspector
+
+#### YAML
+
+* [#713](../../jackson-dataformats-text/pull/713): Misc perf fixes (YAML)
+* [#718](../../jackson-dataformats-text/pull/718): Fix `AUTO_CLOSE_SOURCE` overrides and recycled-buffer leaks on read paths
+* [#722](../../jackson-dataformats-text/pull/722): Use `NumberOutput` for number writes in Properties, TOML and YAML generators
+* [#749](../../jackson-dataformats-text/pull/749): Fix `YAMLGenerator` flushing/closing of `OutputStream` target (follow-up to #735)
+* [#752](../../jackson-dataformats-text/pull/752): `YAMLGenerator`: close target even if writing out buffered content fails with an unchecked exception (follow-up to #749)
+* [#764](../../jackson-dataformats-text/issues/764): Overlong UTF-8 sequences not rejected in YAML
 
 ### Changes, data types
 
