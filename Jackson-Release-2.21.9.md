@@ -10,4 +10,4 @@ None yet
 
 #### [Databind](../../jackson-databind)
 
-None yet
+* [#6315](../../jackson-databind/issues/6315): Map key deserializers should apply same type checks as bean deserializers
