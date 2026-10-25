@@ -175,6 +175,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#721](../../jackson-dataformats-text/pull/721): Write double/float directly into output buffer in `CsvEncoder` when fast writer enabled
 * [#724](../../jackson-dataformats-text/pull/724): Single-pass String value writing in CsvEncoder; native char[] path; primitive array appends
 * [#727](../../jackson-dataformats-text/pull/727): Avoid `char[]` copy of value text when parsing integer numbers in `CsvDecoder`
+* [#763](../../jackson-dataformats-text/issues/763): Overlong UTF-8 sequences not rejected in CSV
 
 #### Ion
 
