@@ -326,5 +326,6 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 
 #### [Jakarta-RS Providers](../../jackson-jakarta-rs-providers)
 
+* [#69](../../jackson-jakarta-rs-providers/issues/69): `ProviderBase.readFrom()` fails to advance past `START_ARRAY` for `MappingIterator` with JSON array input
 * [#77](../../jackson-jakarta-rs-providers/pull/77): Minor jetty, jersey test updates
 * [#78](../../jackson-jakarta-rs-providers/pull/78): Upgrade Jersey used for tests from 3.0 to 3.1; remove unused RESTeasy test dependency
