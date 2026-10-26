@@ -239,6 +239,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#907](../../jackson-dataformat-xml/pull/907): Recompute XML metadata for filtered props in `XmlBeanSerializerBase`
 * [#909](../../jackson-dataformat-xml/pull/909): Clear forced `xsi:type` attribute state in `ToXmlGenerator.writeName`
 * [#913](../../jackson-dataformat-xml/pull/913): Keep `Builder.defaultUseWrapper()` from modifying shared introspector
+* [#918](../../jackson-dataformat-xml/pull/918): Apply `XmlNameProcessor` consistently to all written element/attribute names
 
 #### YAML
 
