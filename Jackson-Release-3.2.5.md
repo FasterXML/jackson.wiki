@@ -28,6 +28,10 @@ Following fixes would be included in this patch release.
 
 * [#876](../../jackson-dataformats-binary/issues/876): `nextNameMatch()` mixes up unknown property names differing only by NUL bytes (unpadded symbol-table lookup)
 
+#### Protobuf
+
+* [#874](../../jackson-dataformats-binary/issues/874): `nextName()` / `nextNameMatch()` do not skip an unread string value, decode its bytes as the next tag
+
 #### Smile
 
 * [#873](../../jackson-dataformats-binary/issues/873): `nextNameMatch()` misreads short non-ASCII property names (input not advanced on symbol-table hit, wrong quad count)
