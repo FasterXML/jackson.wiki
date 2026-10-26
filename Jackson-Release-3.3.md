@@ -240,6 +240,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#909](../../jackson-dataformat-xml/pull/909): Clear forced `xsi:type` attribute state in `ToXmlGenerator.writeName`
 * [#913](../../jackson-dataformat-xml/pull/913): Keep `Builder.defaultUseWrapper()` from modifying shared introspector
 * [#918](../../jackson-dataformat-xml/pull/918): Apply `XmlNameProcessor` consistently to all written element/attribute names
+* [#921](../../jackson-dataformat-xml/pull/921): Escape colon in XML names written by escaping `XmlNameProcessors`
 
 #### YAML
 
