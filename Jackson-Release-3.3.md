@@ -195,6 +195,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 
 * [#398](../../jackson-dataformats-binary/issues/398): Add `ProtobufReadFeature.READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE` for unknown ids of "non-standard" enums
 * [#763](../../jackson-dataformats-binary/pull/763): Use varhandles to to improve perf in Protobuf Parser and Generator
+* [#874](../../jackson-dataformats-binary/issues/874): `nextName()` / `nextNameMatch()` do not skip an unread string value, decode its bytes as the next tag
 
 #### Smile
 
