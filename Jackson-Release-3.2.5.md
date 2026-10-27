@@ -38,5 +38,5 @@ Following fixes would be included in this patch release.
 
 #### Smile
 
-* [#871](../../jackson-dataformats-binary/issues/870): Reject 0xFF lead byte in last quad of property names
+* [#871](../../jackson-dataformats-binary/issues/871): Reject 0xFF lead byte in last quad of property names
 * [#873](../../jackson-dataformats-binary/issues/873): `nextNameMatch()` misreads short non-ASCII property names (input not advanced on symbol-table hit, wrong quad count)
