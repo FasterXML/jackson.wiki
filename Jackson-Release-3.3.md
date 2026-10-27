@@ -169,6 +169,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#823](../../jackson-dataformats-binary/issues/823): `maxStringLength` not consistently checked for chunked (indefinite-length) CBOR text values
 * [#876](../../jackson-dataformats-binary/issues/876): `nextNameMatch()` mixes up unknown property names differing only by NUL bytes (unpadded symbol-table lookup)
 * [#882](../../jackson-dataformats-binary/issues/882): `nextNameMatch()` does not pop stringref nesting on `END_OBJECT`, resolves later stringrefs against wrong namespace
+* [#870](../../jackson-dataformats-binary/issues/870): Reject 0xFF lead byte in last quad of property names
 
 #### CSV
 
@@ -209,6 +210,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#767](../../jackson-dataformats-binary/pull/767): Optimize async short ASCII string decoding
 * [#774](../../jackson-dataformats-binary/pull/774): Use SWAR + `VarHandle` for 7-bit binary Smile encode/decode
 * [#781](../../jackson-dataformats-binary/issues/781): `SmileGenerator.writeNumber(String)` validates number length against default `StreamReadConstraints` instead of configured ones
+* [#871](../../jackson-dataformats-binary/issues/871): Reject 0xFF lead byte in last quad of property names
 * [#873](../../jackson-dataformats-binary/issues/873): `nextNameMatch()` misreads short non-ASCII property names (input not advanced on symbol-table hit, wrong quad count)
 
 #### TOML
