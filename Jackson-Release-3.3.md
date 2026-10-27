@@ -167,6 +167,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#758](../../jackson-dataformats-binary/pull/758): Use SWAR in `CBORParser`
 * [#823](../../jackson-dataformats-binary/issues/823): `maxStringLength` not consistently checked for chunked (indefinite-length) CBOR text values
 * [#876](../../jackson-dataformats-binary/issues/876): `nextNameMatch()` mixes up unknown property names differing only by NUL bytes (unpadded symbol-table lookup)
+* [#882](../../jackson-dataformats-binary/issues/882): `nextNameMatch()` does not pop stringref nesting on `END_OBJECT`, resolves later stringrefs against wrong namespace
 
 #### CSV
 
