@@ -12,3 +12,9 @@ None
 
 * [#6315](../../jackson-databind/issues/6315): Map key deserializers should apply same type checks as bean deserializers
 * [#6329](../../jackson-databind/pull/6329): Add JDK-bundled RowSet gadget siblings to deserialization deny-list
+
+### Changes, dataformats
+
+#### Protobuf
+
+* [#881](../../jackson-dataformats-binary/issues/881): Known field after a skipped unknown field gets wrong wire type / state / location, differently per `nextToken()` / `nextName*()`
