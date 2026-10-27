@@ -33,6 +33,7 @@ Following fixes will be included in this patch release.
 
 * [#874](../../jackson-dataformats-binary/issues/874): `nextName()` / `nextNameMatch()` do not skip an unread string value, decode its bytes as the next tag
 * [#879](../../jackson-dataformats-binary/issues/879): `nextName()` / `nextNameMatch()` fast paths skip per-token state reset done by `nextToken()` (stale number, wrong token location)
+* [#881](../../jackson-dataformats-binary/issues/881): Known field after a skipped unknown field gets wrong wire type / state / location, differently per `nextToken()` / `nextName*()`
 
 #### Smile
 
