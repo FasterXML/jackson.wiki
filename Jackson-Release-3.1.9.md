@@ -28,6 +28,7 @@ Following fixes will be included in this patch release.
 
 * [#876](../../jackson-dataformats-binary/issues/876): `nextNameMatch()` mixes up unknown property names differing only by NUL bytes (unpadded symbol-table lookup)
 * [#882](../../jackson-dataformats-binary/issues/882): `nextNameMatch()` does not pop stringref nesting on `END_OBJECT`, resolves later stringrefs against wrong namespace
+* [#870](../../jackson-dataformats-binary/issues/870): Reject 0xFF lead byte in last quad of property names
 
 #### Protobuf
 
@@ -37,4 +38,5 @@ Following fixes will be included in this patch release.
 
 #### Smile
 
+* [#871](../../jackson-dataformats-binary/issues/870): Reject 0xFF lead byte in last quad of property names
 * [#873](../../jackson-dataformats-binary/issues/873): `nextNameMatch()` misreads short non-ASCII property names (input not advanced on symbol-table hit, wrong quad count)
