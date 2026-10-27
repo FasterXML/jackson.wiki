@@ -15,6 +15,14 @@ None
 
 ### Changes, dataformats
 
+#### CBOR
+
+* [#870](../../jackson-dataformats-binary/issues/870): Reject 0xFF lead byte in last quad of property names
+
 #### Protobuf
 
 * [#881](../../jackson-dataformats-binary/issues/881): Known field after a skipped unknown field gets wrong wire type / state / location, differently per `nextToken()` / `nextName*()`
+
+#### Smile
+
+* [#871](../../jackson-dataformats-binary/issues/871): Reject 0xFF lead byte in last quad of property names
