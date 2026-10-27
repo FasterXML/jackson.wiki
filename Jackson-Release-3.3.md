@@ -199,6 +199,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#763](../../jackson-dataformats-binary/pull/763): Use varhandles to to improve perf in Protobuf Parser and Generator
 * [#874](../../jackson-dataformats-binary/issues/874): `nextName()` / `nextNameMatch()` do not skip an unread string value, decode its bytes as the next tag
 * [#879](../../jackson-dataformats-binary/issues/879): `nextName()` / `nextNameMatch()` fast paths skip per-token state reset done by `nextToken()` (stale number, wrong token location)
+* [#881](../../jackson-dataformats-binary/issues/881): Known field after a skipped unknown field gets wrong wire type / state / location, differently per `nextToken()` / `nextName*()`
 
 #### Smile
 
