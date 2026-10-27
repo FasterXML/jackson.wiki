@@ -31,7 +31,7 @@ Following fixes will be included in this patch release.
 #### Protobuf
 
 * [#874](../../jackson-dataformats-binary/issues/874): `nextName()` / `nextNameMatch()` do not skip an unread string value, decode its bytes as the next tag
-* [#879](../../jackson-dataformats-binary/issues/879: `nextName()` / `nextNameMatch()` fast paths skip per-token state reset done by `nextToken()` (stale number, wrong token location)
+* [#879](../../jackson-dataformats-binary/issues/879): `nextName()` / `nextNameMatch()` fast paths skip per-token state reset done by `nextToken()` (stale number, wrong token location)
 
 #### Smile
 
