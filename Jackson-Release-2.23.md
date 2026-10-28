@@ -112,6 +112,7 @@ No changes
 #### Protobuf
 
 * [#846](../../jackson-dataformats-binary/issues/846): `ProtobufParser.getText(Writer)` writes stale text for numeric tokens, NPE for binary
+* [#863](../../jackson-dataformats-binary/issues/863): Invalid UTF-8 sequences (overlong, surrogates, > U+10FFFF, bad continuation bytes) not rejected in Protobuf string values
 * [#881](../../jackson-dataformats-binary/issues/881): Known field after a skipped unknown field gets wrong wire type / state / location, differently per `nextToken()` / `nextName*()`
 
 #### Smile
