@@ -201,6 +201,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 
 * [#398](../../jackson-dataformats-binary/issues/398): Add `ProtobufReadFeature.READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE` for unknown ids of "non-standard" enums
 * [#763](../../jackson-dataformats-binary/pull/763): Use varhandles to to improve perf in Protobuf Parser and Generator
+* [#863](../../jackson-dataformats-binary/issues/863): Invalid UTF-8 sequences (overlong, surrogates, > U+10FFFF, bad continuation bytes) not rejected in Protobuf string values
 * [#874](../../jackson-dataformats-binary/issues/874): `nextName()` / `nextNameMatch()` do not skip an unread string value, decode its bytes as the next tag
 * [#879](../../jackson-dataformats-binary/issues/879): `nextName()` / `nextNameMatch()` fast paths skip per-token state reset done by `nextToken()` (stale number, wrong token location)
 * [#881](../../jackson-dataformats-binary/issues/881): Known field after a skipped unknown field gets wrong wire type / state / location, differently per `nextToken()` / `nextName*()`
