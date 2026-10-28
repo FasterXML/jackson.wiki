@@ -90,6 +90,7 @@ No changes
 * [#797](../../jackson-dataformats-binary/issues/797): Apache decoder fails with `UnsupportedOperationException` when `AvroParser.Feature.AVRO_BUFFERING` disabled
 * [#845](../../jackson-dataformats-binary/issues/845): Avro parsers' `getText(Writer)` write wrong text for numeric tokens, NPE for binary; `ApacheAvroParserImpl.getText()` returns stale text for non-String scalars
 * [#855](../../jackson-dataformats-binary/issues/855):  `arrayNext()` / `mapNext()` on `Decoder` passed to `@AvroEncode` `CustomEncoding` lose elements and the following field
+* [#862](../../jackson-dataformats-binary/issues/862): Invalid UTF-8 sequences (overlong, surrogates, > U+10FFFF, bad continuation bytes) not rejected in Avro string values
 
 #### CBOR
 
