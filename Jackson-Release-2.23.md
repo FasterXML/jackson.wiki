@@ -97,6 +97,7 @@ No changes
 * [#844](../../jackson-dataformats-binary/issues/844): `CBORParser.getText(Writer)` writes stale text for numeric tokens, NPE for binary
 * [#860](../../jackson-dataformats-binary/issues/860): Invalid UTF-8 sequences (overlong, surrogates, > U+10FFFF) not rejected in CBOR names, text values
 * [#870](../../jackson-dataformats-binary/issues/870): Reject 0xFF lead byte in last quad of property names
+* [#888](../../jackson-dataformats-binary/issues/888): `nextFieldName(SerializableString)` matches against JSON-escaped name bytes (`asQuotedUTF8()`)
 
 #### CSV
 
@@ -120,6 +121,7 @@ No changes
 * [#838](../../jackson-dataformats-binary/issues/838): Non-blocking Smile parser requires a header after a root-level scalar value (rejects end marker, following root values)
 * [#861](../../jackson-dataformats-binary/issues/861): Invalid UTF-8 sequences (overlong, surrogates, > U+10FFFF, bad continuation bytes) not rejected in Smile string values
 * [#869](../../jackson-dataformats-binary/issues/869): Reject 0xFF lead byte in last quad of property names
+* [#888](../../jackson-dataformats-binary/issues/888): `nextFieldName(SerializableString)` matches against JSON-escaped name bytes (`asQuotedUTF8()`)
 
 #### TOML
 
