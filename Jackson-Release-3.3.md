@@ -213,6 +213,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#781](../../jackson-dataformats-binary/issues/781): `SmileGenerator.writeNumber(String)` validates number length against default `StreamReadConstraints` instead of configured ones
 * [#869](../../jackson-dataformats-binary/issues/869): Reject 0xFF lead byte in last quad of property names
 * [#873](../../jackson-dataformats-binary/issues/873): `nextNameMatch()` misreads short non-ASCII property names (input not advanced on symbol-table hit, wrong quad count)
+* [#885](../../jackson-dataformats-binary/issues/885): Cheap validation of short Smile ASCII property names, to prevent symbol table by-pass
 
 #### TOML
 
