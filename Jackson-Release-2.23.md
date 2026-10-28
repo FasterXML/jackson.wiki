@@ -95,6 +95,7 @@ No changes
 
 * [#842](../../jackson-dataformats-binary/issues/842): `CBORGenerator` writes wrong exponent for `BigDecimal` with scale `Integer.MIN_VALUE`
 * [#844](../../jackson-dataformats-binary/issues/844): `CBORParser.getText(Writer)` writes stale text for numeric tokens, NPE for binary
+* [#860](../../jackson-dataformats-binary/issues/860): Invalid UTF-8 sequences (overlong, surrogates, > U+10FFFF) not rejected in CBOR text values
 * [#870](../../jackson-dataformats-binary/issues/870): Reject 0xFF lead byte in last quad of property names
 
 #### CSV
