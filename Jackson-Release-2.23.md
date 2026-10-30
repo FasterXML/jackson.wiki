@@ -73,6 +73,7 @@ No changes
 #### [Databind](../../jackson-databind)
 
 * [#6077](../../jackson-databind/issues/6077): `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES` not being respected with constructor-backed properties
+* [#6210](../../jackson-databind/issues/6210): `@JsonAlias` ignored in enum if `@JsonValue` is present
 * [#6240](../../jackson-databind/issues/6240): `@JsonValue` ignored on getter also annotated with `@JsonKey`
 * [#6261](../../jackson-databind/issues/6261): Support `@JsonView` on properties-based Creator parameters of `Enum`, `Map` and `EnumMap` types
 * [#6295](../../jackson-databind/issues/6295): `@JsonInclude(NON_DEFAULT)` omits a changed array property when the default array contains `null`
