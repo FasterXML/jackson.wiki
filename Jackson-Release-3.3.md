@@ -153,6 +153,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6320](../../jackson-databind/issues/6320): `Locale` Map keys are still serialized using `Locale.toString()` instead of `Locale.toLanguageTag()`
 * [#6329](../../jackson-databind/pull/6329): Add JDK-bundled RowSet gadget siblings to deserialization deny-list
 * [#6342](../../jackson-databind/issues/6342): `@JacksonStdImpl` on B`ooleanSerializer.AsNumber` (3.1.6) makes Blackbird write primitive boolean getters as true/false instead of 1/0
+* [#6350](../../jackson-databind/issues/6350): `allowSubTypesWithExplicitDeserializer()` denies `java.sql.Date` and `java.sql.Timestamp`: `hasExplicitDeserializerFor()` returns `false` for them
 
 ### Changes, data formats
 
