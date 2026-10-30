@@ -152,6 +152,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6317](../../jackson-databind/issues/6317): Global `NON_DEFAULT` with `USE_REAL_INCLUDE_NON_DEFAULT` now writes explicit null` over a non-null default (like per-type); previously nulls were suppressed
 * [#6319](../../jackson-databind/issues/6319): Global `NON_DEFAULT` with `USE_REAL_INCLUDE_NON_DEFAULT` skips "empty" check when default bean cannot be created
 * [#6320](../../jackson-databind/issues/6320): `Locale` Map keys are still serialized using `Locale.toString()` instead of `Locale.toLanguageTag()`
+* [#6324](../../jackson-databind/issues/6324): `ArrayIndexOutOfBoundsException` in BeanPropertyMap.withoutProperties()` with property-level `@JsonIdentityInfo` + `@JsonIgnoreProperties` when the value type has `@JsonAlias`
 * [#6329](../../jackson-databind/pull/6329): Add JDK-bundled RowSet gadget siblings to deserialization deny-list
 * [#6342](../../jackson-databind/issues/6342): `@JacksonStdImpl` on B`ooleanSerializer.AsNumber` (3.1.6) makes Blackbird write primitive boolean getters as true/false instead of 1/0
 * [#6350](../../jackson-databind/issues/6350): `allowSubTypesWithExplicitDeserializer()` denies `java.sql.Date` and `java.sql.Timestamp`: `hasExplicitDeserializerFor()` returns `false` for them
