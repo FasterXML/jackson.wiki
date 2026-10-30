@@ -156,7 +156,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6324](../../jackson-databind/issues/6324): `ArrayIndexOutOfBoundsException` in BeanPropertyMap.withoutProperties()` with property-level `@JsonIdentityInfo` + `@JsonIgnoreProperties` when the value type has `@JsonAlias`
 * [#6329](../../jackson-databind/pull/6329): Add JDK-bundled RowSet gadget siblings to deserialization deny-list
 * [#6339](../../jackson-databind/issues/6339): Enum aliases from an appended `AnnotationIntrospector` are discarded: `JacksonAnnotationIntrospector.findEnumAliases()` overwrites every slot
-* [#6342](../../jackson-databind/issues/6342): `@JacksonStdImpl` on B`ooleanSerializer.AsNumber` (3.1.6) makes Blackbird write primitive boolean getters as true/false instead of 1/0
+* [#6342](../../jackson-databind/issues/6342): `@JacksonStdImpl` on `BooleanSerializer.AsNumber` (3.1.6) makes Blackbird write primitive boolean getters as true/false instead of 1/0
 * [#6350](../../jackson-databind/issues/6350): `allowSubTypesWithExplicitDeserializer()` denies `java.sql.Date` and `java.sql.Timestamp`: `hasExplicitDeserializerFor()` returns `false` for them
 
 ### Changes, data formats
@@ -350,6 +350,12 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 
 * [#229](../../jackson-datatypes-collections/pull/229): Add deserializers for PCollection `TreePSet`, `TreePMap`, `OrderedPMap` and `AmortizedPQueue` types
 * [#237](../../jackson-datatypes-collections/issues/237): `PStack` / `ConsPStack` element order is reversed on round-trip
+
+### Changes, Other modules
+
+#### Blackbird
+
+* [#](../../jackson-modules-base/pull/): 
 
 ### Changes, Providers
 
