@@ -6,7 +6,7 @@ Following fixes will be included if a patch release is made.
 
 #### [Streaming](../../jackson-core)
 
-None
+* [#1792](../../jackson-core/pull/1792): Validate maxStringLength for string values in `getString(Writer)`
 
 #### [Databind](../../jackson-databind)
 
