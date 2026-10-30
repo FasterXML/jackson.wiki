@@ -43,3 +43,9 @@ Following fixes would be included in this patch release.
 * [#869](../../jackson-dataformats-binary/issues/869): Reject 0xFF lead byte in last quad of property names
 * [#873](../../jackson-dataformats-binary/issues/873): `nextNameMatch()` misreads short non-ASCII property names (input not advanced on symbol-table hit, wrong quad count)
 * [#888](../../jackson-dataformats-binary/issues/888): `nextFieldName(SerializableString)` matches against JSON-escaped name bytes (`asQuotedUTF8()`)
+
+### Changes, Other modules
+
+#### Blackbird
+
+* [#366](../../jackson-modules-base/pull/366): Blackbird: skip generated setters the accessor can't call
