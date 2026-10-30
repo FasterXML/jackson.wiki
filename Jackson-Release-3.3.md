@@ -99,6 +99,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#1782](../../jackson-core/issues/1782): Overlong 2- and 3-byte UTF-8 sequences in String values and comments are decoded instead of rejected
 * [#1784](../../jackson-core/issues/1784): UTF-8 parsers may return wrong cached property name for names containing 0xFF bytes
 * [#1787](../../jackson-core/issues/1787): `CharTypes#charToHex` handles non-ASCII incorrectly
+* [#1792](../../jackson-core/pull/1792): Validate maxStringLength for string values in `getString(Writer)`
 * [#1795](../../jackson-core/issues/1795): `UTF8DataInputJsonParser` accepts any control character as white space between tokens
 * [#1798](../../jackson-core/issues/1798): `BinaryNameMatcher` does not pad partial quads: binary parsers match NUL-containing names to known properties
 
