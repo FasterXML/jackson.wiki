@@ -355,7 +355,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 
 #### Blackbird
 
-* [#](../../jackson-modules-base/pull/): 
+* [#363](../../jackson-modules-base/issues/363): Blackbird ignores `@JsonSetter(nulls = Nulls.SKIP)` for properties of beans with a properties-based creator
 
 ### Changes, Providers
 
