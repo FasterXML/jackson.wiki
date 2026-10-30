@@ -51,5 +51,6 @@ Following fixes would be included in this patch release.
 
 #### Blackbird
 
+* [#363](../../jackson-modules-base/issues/363): Blackbird ignores `@JsonSetter(nulls = Nulls.SKIP)` for properties of beans with a properties-based creator
 * [#364](../../jackson-modules-base/pull/364): Blackbird: use generated setters for builder-based deserialization
 * [#366](../../jackson-modules-base/pull/366): Blackbird: skip generated setters the accessor can't call
