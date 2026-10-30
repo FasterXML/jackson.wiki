@@ -79,6 +79,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#1680](../../jackson-core/issues/1680): Avoid per-character escape-table load in `_writeStringSegment` ASCII loop
 * [#1685](../../jackson-core/issues/1685): Revisit `BigDecimalParser`'s 500-character FastDoubleParser threshold (lower to 200)
 * [#1686](../../jackson-core/issues/1686): Synchronous decimal number parsing buffers oversized values before `maxNumberLength` validation
+* [#1687](../../jackson-core/pull/1687): Add `StripedArrayPool` and virtual-thread-aware `HybridPool` recycler pools
 * [#1688](../../jackson-core/pull/1688): Add `JsonParser.nextNameMatchAndToken()`: fused name match plus value-token advance
 * [#1691](../../jackson-core/pull/1691): Validate name length in `UTF8DataInputJsonParser` before quad buffer growth
 * [#1697](../../jackson-core/pull/1697): Add `ByteArrayUtil` for codecs to use
