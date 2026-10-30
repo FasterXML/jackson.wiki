@@ -155,6 +155,10 @@ No changes
 
 ### Changes, Other modules
 
+#### Blackbird
+
+* [#366](../../jackson-modules-base/pull/366): Blackbird: skip generated setters the accessor can't call
+
 #### Java 8 Date/time
 
 * [#76](../../jackson-modules-java8/issues/76): Missing milliseconds when serializing Java 8 date-time if they are zeros (add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS`)
