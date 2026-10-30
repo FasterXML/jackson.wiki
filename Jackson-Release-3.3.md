@@ -154,6 +154,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6319](../../jackson-databind/issues/6319): Global `NON_DEFAULT` with `USE_REAL_INCLUDE_NON_DEFAULT` skips "empty" check when default bean cannot be created
 * [#6320](../../jackson-databind/issues/6320): `Locale` Map keys are still serialized using `Locale.toString()` instead of `Locale.toLanguageTag()`
 * [#6324](../../jackson-databind/issues/6324): `ArrayIndexOutOfBoundsException` in BeanPropertyMap.withoutProperties()` with property-level `@JsonIdentityInfo` + `@JsonIgnoreProperties` when the value type has `@JsonAlias`
+* [#6325](../../jackson-databind/issues/6325): `NullPointerException` when a `@JsonCreator` returns `null` and the input has an Object Id forward reference
 * [#6329](../../jackson-databind/pull/6329): Add JDK-bundled RowSet gadget siblings to deserialization deny-list
 * [#6338](../../jackson-databind/issues/6338): `readerForUpdating()` ignores `@JsonSetter(nulls = Nulls.SKIP)` for creator properties: existing value is overwritten with `null`
 * [#6339](../../jackson-databind/issues/6339): Enum aliases from an appended `AnnotationIntrospector` are discarded: `JacksonAnnotationIntrospector.findEnumAliases()` overwrites every slot
