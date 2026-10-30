@@ -159,6 +159,7 @@ No changes
 
 #### Blackbird
 
+* [#364](../../jackson-modules-base/pull/364): Blackbird: use generated setters for builder-based deserialization
 * [#366](../../jackson-modules-base/pull/366): Blackbird: skip generated setters the accessor can't call
 
 #### Java 8 Date/time
