@@ -135,6 +135,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6196](../../jackson-databind/pull/6196): Close generator if initialization fails before any content is written in `ObjectMapper`, `ObjectWriter`
 * [#6197](../../jackson-databind/pull/6197): Fix `ClassCastException` for `AutoCloseable` values in `ObjectMapper.writeValue(JsonGenerator, ...)`
 * [#6198](../../jackson-databind/issues/6198): Make `InvokerHolder` access in `AnnotatedMethod` lazy, to reduce unnecessary eager processing
+* [#6210](../../jackson-databind/issues/6210): `@JsonAlias` ignored in enum if `@JsonValue` is present
 * [#6216](../../jackson-databind/pull/6216): Add `TreeTraversingParser` constructors taking explicit `StreamReadConstraints`
 * [#6220](../../jackson-databind/pull/6220): Build a property's type deserializer for the type `@JsonDeserialize(as/keyAs/contentAs)` refines it to
 * [#6229](../../jackson-databind/issues/6229): `MapperFeature.DETECT_PARAMETER_NAMES`=false silently disables `@ConstructorProperties`-based Creator detection too
