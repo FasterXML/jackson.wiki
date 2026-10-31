@@ -26,22 +26,24 @@ TO BE WRITTEN, see https://github.com/FasterXML/jackson-datatypes-collections
 
 ## Changes, compatibility
 
-#### Android
+### Android
 
 SDK 34 for all components (since [Jackson 3.2](Jackson-Release-3.2); up from 3.1).
 Verified by "Animal Sniffer" plug-in.
 
-#### JDK
+### JDK
 
 Same as [Jackson 3.2](Jackson-Release-3.2); Java 17.
 
-#### Kotlin
+### Kotlin
 
 Minimum supported Kotlin has been upgraded to 2.2.
 
-### Compatibility: datatype modules
+### Compatibility:modules
 
-No changes.
+#### Blackbird
+
+Now requires JDK 25 (unlike JDK in 3.2 and before)
 
 ## Changes, behavior
 
