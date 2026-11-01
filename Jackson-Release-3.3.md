@@ -165,6 +165,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6350](../../jackson-databind/issues/6350): `allowSubTypesWithExplicitDeserializer()` denies `java.sql.Date` and `java.sql.Timestamp`: `hasExplicitDeserializerFor()` returns `false` for them
 * [#6352](../../jackson-databind/issues/6352): `BeanPropertyMap.withProperty()` modifies shared map when Object Id property name matches existing property (property-level `@JsonIdentityInfo`)
 * [#6364](../../jackson-databind/pull/6364): Report property name as found in input (alias) in deserialization error paths
+* [#6365](../../jackson-databind/issues/6365): `JsonMapper.builder().filterProvider(...).build()` throws NPE when a `SimpleFilterProvider` has a `null` filter
 
 ### Changes, data formats
 
