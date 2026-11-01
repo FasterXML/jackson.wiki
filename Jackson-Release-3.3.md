@@ -43,7 +43,7 @@ Minimum supported Kotlin has been upgraded to 2.2.
 
 #### Blackbird
 
-Now requires JDK 25 (unlike JDK in 3.2 and before)
+Now requires JDK 25 (unlike JDK in 3.2 and before), after full rewrite via [modules-base#359](../../jackson-modules-base/pull/359).
 
 ## Changes, behavior
 
@@ -361,6 +361,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 
 #### Blackbird
 
+* [#359](../../jackson-modules-base/pull/359): Blackbird rewrite: ClassFile generation of unrolled codec class, optimize record / builder / field
 * [#363](../../jackson-modules-base/issues/363): Blackbird ignores `@JsonSetter(nulls = Nulls.SKIP)` for properties of beans with a properties-based creator
 
 ### Changes, Providers
