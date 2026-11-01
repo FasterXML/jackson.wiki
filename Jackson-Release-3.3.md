@@ -362,10 +362,15 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 
 ### Changes, Other modules
 
+#### Afterburner
+
+* [#368](../../jackson-modules-base/pull/368): Report property name as found in input in deserialization error paths
+
 #### Blackbird
 
 * [#359](../../jackson-modules-base/pull/359): Blackbird rewrite: ClassFile generation of unrolled codec class, optimize record / builder / field
 * [#363](../../jackson-modules-base/issues/363): Blackbird ignores `@JsonSetter(nulls = Nulls.SKIP)` for properties of beans with a properties-based creator
+* [#368](../../jackson-modules-base/pull/368): Report property name as found in input in deserialization error paths
 
 ### Changes, Providers
 
