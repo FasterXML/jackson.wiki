@@ -57,3 +57,9 @@ Following fixes will be included in this patch release.
 * [#364](../../jackson-modules-base/pull/364): Blackbird: use generated setters for builder-based deserialization
 * [#366](../../jackson-modules-base/pull/366): Blackbird: skip generated setters the accessor can't call
 * [#367](../../jackson-modules-base/pull/367): Blackbird: avoid retrying failed bean setters
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#223](../../jackson-jr/issues/223): Reading `List<List<X>>` or `List<String[]>` never returns when an element isn't an array
