@@ -170,4 +170,9 @@ No changes
 
 * [#76](../../jackson-modules-java8/issues/76): Missing milliseconds when serializing Java 8 date-time if they are zeros (add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS`)
 
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#223](../../jackson-jr/issues/223): Reading `List<List<X>>` or `List<String[]>` never returns when an element isn't an array
 
