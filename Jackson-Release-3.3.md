@@ -376,3 +376,9 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 #### [JAX-RS Providers](../../jackson-jaxrs-providers)
 
 * [#234](../../jackson-jaxrs-providers/issues/234): `ProviderBase.readFrom()` fails to advance past `START_ARRAY` for `MappingIterator` with Array input
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#223](../../jackson-jr/issues/223): Reading `List<List<X>>` or `List<String[]>` never returns when an element isn't an array
