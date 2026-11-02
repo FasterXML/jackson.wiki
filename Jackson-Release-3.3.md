@@ -169,6 +169,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6363](../../jackson-databind/issues/6363): `@JsonFormat(shape = ARRAY)` Builder loses property values when not using vanilla processing (e.g. with active View): `deserializeSetAndReturn()` result ignored
 * [#6364](../../jackson-databind/pull/6364): Report property name as found in input (alias) in deserialization error paths
 * [#6365](../../jackson-databind/issues/6365): `JsonMapper.builder().filterProvider(...).build()` throws NPE when a `SimpleFilterProvider` has a `null` filter
+* [#6366](../../jackson-databind/issues/6366): `NullPointerException` ("Null 'propertyType' passed") deserializing raw `Map.Entry` with a `Shape.POJO` config override
 
 ### Changes, data formats
 
