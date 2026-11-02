@@ -286,6 +286,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#749](../../jackson-dataformats-text/pull/749): Fix `YAMLGenerator` flushing/closing of `OutputStream` target (follow-up to #735)
 * [#752](../../jackson-dataformats-text/pull/752): `YAMLGenerator`: close target even if writing out buffered content fails with an unchecked exception (follow-up to #749)
 * [#764](../../jackson-dataformats-text/issues/764): Overlong UTF-8 sequences not rejected in YAML
+* [#773](../../jackson-dataformats-text/pull/773): Fix a regression: keep `END_OBJECT` current for empty YAML documents
 
 ### Changes, data types
 
