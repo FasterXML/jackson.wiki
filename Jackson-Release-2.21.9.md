@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1792](../../jackson-core/pull/1792): Validate maxStringLength for string values in `getString(Writer)`
+* [#1813](../../jackson-core/issues/1813): `getDoubleValue()` returns `0.0` after `getNumberType()`, `getFloatValue()` for floating-point value
 
 #### [Databind](../../jackson-databind)
 
