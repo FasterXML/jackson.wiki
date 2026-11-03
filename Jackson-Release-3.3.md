@@ -174,6 +174,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6366](../../jackson-databind/issues/6366): `NullPointerException` ("Null 'propertyType' passed") deserializing raw `Map.Entry` with a `Shape.POJO` config override
 * [#6372](../../jackson-databind/pull/6372): Preserve immutable builder updates for unwrapped properties
 * [#6374](../../jackson-databind/issues/6374): `@JsonFormat(shape = ARRAY)` Builder: structured first extra array element not skipped correctly, leaves parser misaligned
+* [#6385](../../jackson-databind/issues/6385): Record update with `readerForUpdating()` fails for non-public Record: accessor not made accessible
 * [#6399](../../jackson-databind/issues/6399): `NullSerializer` should not be annotated with `@JacksonStdImpl`
 
 ### Changes, data formats
