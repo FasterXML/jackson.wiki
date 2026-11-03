@@ -57,6 +57,7 @@ Following fixes would be included in this patch release.
 * [#364](../../jackson-modules-base/pull/364): Blackbird: use generated setters for builder-based deserialization
 * [#366](../../jackson-modules-base/pull/366): Blackbird: skip generated setters the accessor can't call
 * [#367](../../jackson-modules-base/pull/367): Blackbird: avoid retrying failed bean setters
+* [#375](../../jackson-modules-base/pull/375): Blackbird: use generated accessors for primitive double properties
 
 ### Changes, other
 
