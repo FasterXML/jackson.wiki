@@ -105,7 +105,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#1795](../../jackson-core/issues/1795): `UTF8DataInputJsonParser` accepts any control character as white space between tokens
 * [#1798](../../jackson-core/issues/1798): `BinaryNameMatcher` does not pad partial quads: binary parsers match NUL-containing names to known properties
 * [#1802](../../jackson-core/pull/1802): Pad `BufferRecycler` slots to avoid false sharing
-* [#1803](../../jackson-core/issues/1803): Consider validating async decimal number lengths before buffer expansion
+* [#1803](../../jackson-core/issues/1803): Validate async decimal number lengths before buffer expansion
 
 #### [Databind](../../jackson-databind)
 
