@@ -107,6 +107,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#1802](../../jackson-core/pull/1802): Pad `BufferRecycler` slots to avoid false sharing
 * [#1803](../../jackson-core/issues/1803): Validate async decimal number lengths before buffer expansion
 * [#1813](../../jackson-core/issues/1813): `getDoubleValue()` returns `0.0` after `getNumberType()`, `getFloatValue()` for floating-point value
+* [#1814](../../jackson-core/issues/1814): `getBigIntegerValue()` fails after `getNumberType()`, `getDoubleValue()`/`getFloatValue()` for `BigInteger`
 * [#1815](../../jackson-core/issues/1815): Stale `BigDecimal` from previous token returned by `getBigIntegerValue()` after `getNumberType()`
 
 #### [Databind](../../jackson-databind)
