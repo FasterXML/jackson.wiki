@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 * [#1787](../../jackson-core/issues/1787): `CharTypes#charToHex` handles non-ASCII incorrectly
 * [#1792](../../jackson-core/pull/1792): Validate maxStringLength for string values in `getString(Writer)`
 * [#1795](../../jackson-core/issues/1795): `UTF8DataInputJsonParser` accepts any control character as white space between tokens
+* [#1813](../../jackson-core/issues/1813): `getDoubleValue()` returns `0.0` after `getNumberType()`, `getFloatValue()` for floating-point value
 
 #### [Databind](../../jackson-databind)
 
