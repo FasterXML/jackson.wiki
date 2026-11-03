@@ -171,6 +171,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6365](../../jackson-databind/issues/6365): `JsonMapper.builder().filterProvider(...).build()` throws NPE when a `SimpleFilterProvider` has a `null` filter
 * [#6366](../../jackson-databind/issues/6366): `NullPointerException` ("Null 'propertyType' passed") deserializing raw `Map.Entry` with a `Shape.POJO` config override
 * [#6374](../../jackson-databind/issues/6374): `@JsonFormat(shape = ARRAY)` Builder: structured first extra array element not skipped correctly, leaves parser misaligned
+* [#6399](../../jackson-databind/issues/6399): `NullSerializer` should not be annotated with `@JacksonStdImpl`
 
 ### Changes, data formats
 
