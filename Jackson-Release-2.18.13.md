@@ -7,6 +7,7 @@ Following fixes would be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1792](../../jackson-core/pull/1792): Validate maxStringLength for string values in `getString(Writer)`
+* [#1794](../../jackson-core/issues/1794): `maxStringLength` not enforced by `getBinaryValue()` when decoding Base64 directly from input
 
 #### [Databind](../../jackson-databind)
 
