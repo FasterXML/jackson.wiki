@@ -134,6 +134,7 @@ No changes
 * [#861](../../jackson-dataformats-binary/issues/861): Invalid UTF-8 sequences (overlong, surrogates, > U+10FFFF, bad continuation bytes) not rejected in Smile string values
 * [#869](../../jackson-dataformats-binary/issues/869): Reject 0xFF lead byte in last quad of property names
 * [#888](../../jackson-dataformats-binary/issues/888): `nextFieldName(SerializableString)` matches against JSON-escaped name bytes (`asQuotedUTF8()`)
+* [#895](../../jackson-dataformats-binary/pull/895): Enforce `maxNestingDepth` in non-blocking Smile parser
 
 #### TOML
 
