@@ -35,6 +35,10 @@ Following fixes would be included in this patch release.
 
 ### Changes, dataformats
 
+#### Avro
+
+* [#896](../../jackson-dataformats-binary/pull/896): Reject negative byte size of skipped Avro Array/Map block
+
 #### CBOR
 
 * [#870](../../jackson-dataformats-binary/issues/870): Reject 0xFF lead byte in last quad of property names
