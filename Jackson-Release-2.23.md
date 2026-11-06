@@ -101,6 +101,7 @@ No changes
 * [#845](../../jackson-dataformats-binary/issues/845): Avro parsers' `getText(Writer)` write wrong text for numeric tokens, NPE for binary; `ApacheAvroParserImpl.getText()` returns stale text for non-String scalars
 * [#855](../../jackson-dataformats-binary/issues/855):  `arrayNext()` / `mapNext()` on `Decoder` passed to `@AvroEncode` `CustomEncoding` lose elements and the following field
 * [#862](../../jackson-dataformats-binary/issues/862): Invalid UTF-8 sequences (overlong, surrogates, > U+10FFFF, bad continuation bytes) not rejected in Avro string values
+* [#896](../../jackson-dataformats-binary/pull/896): Reject negative byte size of skipped Avro Array/Map block
 
 #### CBOR
 
