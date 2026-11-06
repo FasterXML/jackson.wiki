@@ -19,6 +19,10 @@ Following fixes will be included if a patch release is made.
 
 ### Changes, dataformats
 
+#### Avro
+
+* [#896](../../jackson-dataformats-binary/pull/896): Reject negative byte size of skipped Avro Array/Map block
+
 #### CBOR
 
 * [#888](../../jackson-dataformats-binary/issues/888): `nextFieldName(SerializableString)` matches against JSON-escaped name bytes (`asQuotedUTF8()`)
