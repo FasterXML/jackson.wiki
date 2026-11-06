@@ -139,6 +139,7 @@ No changes
 
 #### TOML
 
+* [#663](../../jackson-dataformats-text/issues/663): TOML parser: int64 max value parsed as truncated long
 * [#696](../../jackson-dataformats-text/issues/696): `TomlMapper` writes `NaN`/`Infinity` as bare tokens, producing TOML it cannot read back
 * [#746](../../jackson-dataformats-text/pull/746): Fix remaining `TomlGenerator` String write issues
 
