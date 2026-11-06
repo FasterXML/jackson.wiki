@@ -270,6 +270,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#755](../../jackson-dataformats-text/issues/755): `TomlParser`: use a single `StreamReadConstraints` source
 * [#758](../../jackson-dataformats-text/issues/758): `TomlGenerator`: invalid TOML output for root-level values
 * [#765](../../jackson-dataformats-text/issues/765): Wrong byte position (`byte #-1`) in invalid UTF-8 error messages
+* [#781](../../jackson-dataformats-text/issues/781): `TomlGenerator.writeName()`: rejected key leaves generator stuck
 
 #### [XML](../../jackson-dataformat-xml)
 
