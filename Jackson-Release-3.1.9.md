@@ -35,6 +35,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, dataformats
 
+#### Avro
+
+* [#896](../../jackson-dataformats-binary/pull/896): Reject negative byte size of skipped Avro Array/Map block
+
 #### CBOR
 
 * [#876](../../jackson-dataformats-binary/issues/876): `nextNameMatch()` mixes up unknown property names differing only by NUL bytes (unpadded symbol-table lookup)
