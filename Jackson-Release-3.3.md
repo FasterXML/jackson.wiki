@@ -257,6 +257,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 
 #### TOML
 
+* [#663](../../jackson-dataformats-text/issues/663): TOML parser: int64 max value parsed as truncated long
 * [#713](../../jackson-dataformats-text/pull/713): Misc perf fixes (TOML)
 * [#718](../../jackson-dataformats-text/pull/718): Fix `AUTO_CLOSE_SOURCE` overrides and recycled-buffer leaks on read paths
 * [#720](../../jackson-dataformats-text/issues/720): TOML, Java Properties double-close File/Path source on construction failure
