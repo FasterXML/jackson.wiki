@@ -252,6 +252,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#885](../../jackson-dataformats-binary/issues/885): Cheap validation of short Smile ASCII property names, to prevent symbol table by-pass
 * [#888](../../jackson-dataformats-binary/issues/888): `nextFieldName(SerializableString)` matches against JSON-escaped name bytes (`asQuotedUTF8()`)
 * [#889](../../jackson-dataformats-binary/issues/889): Speed up UTF-8 validation in Smile: check 3- and 4-byte sequences with a second-byte range lookup keyed on lead byte
+* [#895](../../jackson-dataformats-binary/pull/895): Enforce `maxNestingDepth` in non-blocking Smile parser
 
 #### TOML
 
