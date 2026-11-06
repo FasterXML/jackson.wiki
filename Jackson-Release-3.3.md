@@ -267,6 +267,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#748](../../jackson-dataformats-text/pull/748): Honor stream-write features changed on generator after creation (follow-up to #734, #735)
 * [#750](../../jackson-dataformats-text/pull/750): `TomlGenerator`: no flush after close, expose caller's stream as output target, don't mask close failures
 * [#755](../../jackson-dataformats-text/issues/755): `TomlParser`: use a single `StreamReadConstraints` source
+* [#758](../../jackson-dataformats-text/issues/758): `TomlGenerator`: invalid TOML output for root-level values
 * [#765](../../jackson-dataformats-text/issues/765): Wrong byte position (`byte #-1`) in invalid UTF-8 error messages
 
 #### [XML](../../jackson-dataformat-xml)
