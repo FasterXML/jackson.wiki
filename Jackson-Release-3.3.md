@@ -181,6 +181,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6374](../../jackson-databind/issues/6374): `@JsonFormat(shape = ARRAY)` Builder: structured first extra array element not skipped correctly, leaves parser misaligned
 * [#6385](../../jackson-databind/issues/6385): Record update with `readerForUpdating()` fails for non-public Record: accessor not made accessible
 * [#6394](../../jackson-databind/issues/6394): `@JsonFormat(shape = ARRAY)` deserialization hangs when input ends before `END_ARRAY` while skipping extra values
+* [#6398](../../jackson-databind/issues/6398): `@JsonFormat(shape = ARRAY)` builder: `null` from `DeserializationProblemHandler` causes NPE
 * [#6399](../../jackson-databind/issues/6399): `NullSerializer` should not be annotated with `@JacksonStdImpl`
 * [#6401](../../jackson-databind/issues/6401): Raw `IllegalArgumentException` escapes polymorphic type-id resolution
 
