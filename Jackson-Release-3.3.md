@@ -186,6 +186,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6398](../../jackson-databind/issues/6398): `@JsonFormat(shape = ARRAY)` builder: `null` from `DeserializationProblemHandler` causes NPE
 * [#6399](../../jackson-databind/issues/6399): `NullSerializer` should not be annotated with `@JacksonStdImpl`
 * [#6401](../../jackson-databind/issues/6401): Raw `IllegalArgumentException` escapes polymorphic type-id resolution
+* [#6410](../../jackson-databind/issues/6410): Object Ids should NOT be affected by JSON Views or `@JsonFilter`
 
 ### Changes, data formats
 
