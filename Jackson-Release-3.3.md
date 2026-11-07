@@ -179,6 +179,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#6366](../../jackson-databind/issues/6366): `NullPointerException` ("Null 'propertyType' passed") deserializing raw `Map.Entry` with a `Shape.POJO` config override
 * [#6372](../../jackson-databind/pull/6372): Preserve immutable builder updates for unwrapped properties
 * [#6374](../../jackson-databind/issues/6374): `@JsonFormat(shape = ARRAY)` Builder: structured first extra array element not skipped correctly, leaves parser misaligned
+* [#6375](../../jackson-databind/issues/6375): Wrap non-Jackson exceptions from `BeanDeserializerBase.handleUnknownProperty()`
 * [#6385](../../jackson-databind/issues/6385): Record update with `readerForUpdating()` fails for non-public Record: accessor not made accessible
 * [#6394](../../jackson-databind/issues/6394): `@JsonFormat(shape = ARRAY)` deserialization hangs when input ends before `END_ARRAY` while skipping extra values
 * [#6398](../../jackson-databind/issues/6398): `@JsonFormat(shape = ARRAY)` builder: `null` from `DeserializationProblemHandler` causes NPE
