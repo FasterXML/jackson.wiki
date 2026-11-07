@@ -198,6 +198,7 @@ No separate 3.x versions released, uses [jackson-annotations 2.23](Jackson-Relea
 * [#812](../../jackson-dataformats-binary/issues/812): Avro: deserializing as `Object` fails with `InvalidTypeIdException` for unresolvable type id (3.x regression from 2.x)
 * [#862](../../jackson-dataformats-binary/issues/862): Invalid UTF-8 sequences (overlong, surrogates, > U+10FFFF, bad continuation bytes) not rejected in Avro string values
 * [#896](../../jackson-dataformats-binary/pull/896): Reject negative byte size of skipped Avro Array/Map block
+* [#901](../../jackson-dataformats-binary/pull/901): Read `string` values and Map keys in chunks in Apache Avro decoder
 
 #### CBOR
 
