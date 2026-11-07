@@ -59,6 +59,10 @@ Following fixes will be included in this patch release.
 * [#888](../../jackson-dataformats-binary/issues/888): `nextFieldName(SerializableString)` matches against JSON-escaped name bytes (`asQuotedUTF8()`)
 * [#895](../../jackson-dataformats-binary/pull/895): Enforce `maxNestingDepth` in non-blocking Smile parser
 
+#### TOML
+
+* [#663](../../jackson-dataformats-text/issues/663): TOML parser: int64 max value parsed as truncated long
+
 ### Changes, Other modules
 
 #### Blackbird
