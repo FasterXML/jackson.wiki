@@ -39,6 +39,7 @@ Following fixes would be included in this patch release.
 #### Avro
 
 * [#896](../../jackson-dataformats-binary/pull/896): Reject negative byte size of skipped Avro Array/Map block
+* [#901](../../jackson-dataformats-binary/pull/901): Read `string` values and Map keys in chunks in Apache Avro decoder
 
 #### CBOR
 
