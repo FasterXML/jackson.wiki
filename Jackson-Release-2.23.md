@@ -1,4 +1,5 @@
-[Jackson Version](Jackson-Releases) 2.23 was released on November 7, 2026 
+[Jackson Version](Jackson-Releases) 2.23(.0) was released on November 7, 2026.
+It contains all fixes up to LTS release 2.21.9 (in addition to what is listed here)
 
 This wiki page gives a list of links to all changes (with brief descriptions) that are included.
 
