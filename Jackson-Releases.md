@@ -6,8 +6,8 @@ NOTE: branching strategy is explained in [VERSIONING.md](https://github.com/Fast
 
 Following versions are under development without official .0 release (but possibly with Release Candidates)
 
-* [3.3](Jackson-Release-3.3): under development (October 2026)
-    * Not planned to become LTS since 3.1 is one.
+* [3.4](Jackson-Release-3.4): under development (November 2026)
+    * Likely to become LTS since 3.1 is the previous one.
 * [2.24](Jackson-Release-2.24): starting development (November 2026)
     * Likely to become LTS since 2.21 is the previous one.
 
@@ -15,7 +15,7 @@ Following versions are under development without official .0 release (but possib
 
 Following versions have public releases, and are considered "Open" with possible new patch releases in future.
 
-* [3.2](Jackson-Release-3.2): open branch (3.2.0 was released on June 8, 2026)
+* [3.3](Jackson-Release-3.3): open branch (3.3.0 was released on November 7, 2026)
     * Latest Release Branch (LRB) for 3.x, not LTS
 * [3.1](Jackson-Release-3.1): open branch (3.1.0 was released on February 23, 2026)
     * **Long-Term Support (LTS)** version
@@ -32,6 +32,8 @@ Following versions have public releases, and are considered "Open" with possible
 
 These are branches for which new patch releases are no longer planned: it is possible that in some rare cases micro-patches of components might get released.
 
+* [3.2](Jackson-Release-3.2): closed in November 2026 with release of 3.3.0
+    * 3.2.0 was released in June 2026
 * [3.0](Jackson-Release-3.0): closed in February 2026 with release of 3.1.0
     * 3.0.0 was released in October 2025
 * [2.22](Jackson-Release-2.22): closed in November 2026 with release of 2.23.0
