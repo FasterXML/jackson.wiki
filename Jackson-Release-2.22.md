@@ -4,7 +4,7 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Branch is open for new patch releases.
+Branch is closed after release of 2.23.0.
 
 It is not be designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) since 2.21 is a LTS.
 
@@ -14,7 +14,7 @@ It is not be designated as [Long-Term-Support (LTS)](https://github.com/FasterXM
 * [2.22.2](Jackson-Release-2.22.2) (16-Aug-2026)
 * [2.22.3](Jackson-Release-2.22.3) (21-Sep-2026)
 * [2.22.4](Jackson-Release-2.22.4) (17-Oct-2026)
-* [2.22.5](Jackson-Release-2.22.5) (not yet released)
+* [2.22.5](Jackson-Release-2.22.5) (not released)
 
 ## Documentation
 
