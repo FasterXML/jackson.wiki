@@ -33,7 +33,9 @@ Verified by "Animal Sniffer" plug-in.
 
 ### JDK
 
-Same as [Jackson 3.2](Jackson-Release-3.2); Java 17.
+Same as [Jackson 3.2](Jackson-Release-3.2); Java 17, except:
+
+* JDK 25 for [jackson-module-blackbird]
 
 ### Kotlin
 
