@@ -1,7 +1,7 @@
-Potential patch version of [3.2](Jackson-Release-3.2), open for development as of October 2026.
-May or may not be released before non-LTS branch closes with 3.3.0 release.
+Potential patch version of [3.2](Jackson-Release-3.2).
+Was not be released before non-LTS branch closed with 3.3.0 release.
 
-Following fixes would be included in this patch release.
+Following fixes would have been included in this patch release.
 
 ### Changes, core
 
