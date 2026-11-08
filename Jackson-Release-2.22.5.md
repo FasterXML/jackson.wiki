@@ -1,6 +1,6 @@
-Patch version of [2.22](Jackson-Release-2.22), that may (or may not) be released due to 2.23 release (and non-LTS status of 2.22)
+Patch version of [2.22](Jackson-Release-2.22), that was not released due to 2.23.0 release (and non-LTS status of 2.22)
 
-Following fixes will be included if a patch release is made.
+Following fixes would have been included if a patch release was made.
 
 ### Changes, core
 
