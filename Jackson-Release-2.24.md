@@ -65,4 +65,4 @@ No changes
 
 #### [Databind](../../jackson-databind)
 
-No changes
+* [#6309](../../jackson-databind/issues/6309): NPE serializing an Enum whose `toString()` returns `null`
