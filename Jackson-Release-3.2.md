@@ -4,9 +4,9 @@ This wiki page gives a list of links to all changes (with brief descriptions) th
 
 ## Status
 
-Version is under development (under branch `3.x`).
+Closed with release of 3.3.0.
 
-It will NOT be designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) since 3.1 is an LTS.
+It was NOT be designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) since 3.1 is an LTS.
 
 ### Patches
 
@@ -14,7 +14,7 @@ It will NOT be designated as [Long-Term-Support (LTS)](https://github.com/Faster
 * [3.2.2](Jackson-Release-3.2.2) (14-Aug-2026)
 * [3.2.3](Jackson-Release-3.2.3) (21-Sep-2026)
 * [3.2.4](Jackson-Release-3.2.4) (18-Oct-2026)
-* [3.2.5](Jackson-Release-3.2.5) (Not yet released)
+* [3.2.5](Jackson-Release-3.2.5) (Not released)
 
 ## Documentation
 
