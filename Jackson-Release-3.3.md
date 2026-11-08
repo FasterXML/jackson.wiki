@@ -57,7 +57,7 @@ None.
 
 Issues with at least 5 thumbs-ups that were resolved in this version:
 
-   None so far
+* [base-modules#38](../../jackson-datatypes-collections/issues/38): Support for fastutil collections
 
 -----
 
