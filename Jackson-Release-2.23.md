@@ -1,16 +1,16 @@
-[Jackson Version](Jackson-Releases) 2.23 is under development as of October, 2026.
+[Jackson Version](Jackson-Releases) 2.23 was released on November 7, 2026 
 
-This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
+This wiki page gives a list of links to all changes (with brief descriptions) that are included.
 
 ## Status
 
-Version is under development (under branch `2.x`).
+Branch is open for new patch releases.
 
-It will probably not be designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) since 2.21 is a LTS.
+It is not designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) since 2.21 is a LTS.
 
 ## Patches
 
-No release yet
+None yet.
 
 ## Documentation
 
@@ -33,7 +33,7 @@ Same as [Jackson 2.22](Jackson-Release-2.22); mostly Java 8, with some modules r
 
 #### Kotlin
 
-Same as [Jackson 2.22](Jackson-Release-2.22)?
+Same as [Jackson 2.22](Jackson-Release-2.22)
 
 ### Compatibility: datatype modules
 
