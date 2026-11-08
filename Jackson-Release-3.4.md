@@ -1,0 +1,72 @@
+Jackson Version](Jackson-Releases) 3.4 is under development as of November, 2026.
+
+This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
+
+## Status
+
+Version is under development (under branch `3.x`).
+
+It will likely be designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-13) since 3.1 is the previous LTS.
+
+## Patches
+
+No release yet.
+
+## Documentation
+
+### Articles, Blog posts
+
+-
+
+## New Modules
+
+None
+
+## Changes, compatibility
+
+### Android
+
+SDK 34 for all components (since [Jackson 3.3](Jackson-Release-3.3)).
+Verified by "Animal Sniffer" plug-in.
+
+### JDK
+
+Same as [Jackson 3.3](Jackson-Release-3.3); Java 17, except for:
+
+* JDK 25 for [jackson-module-blackbird]
+
+### Kotlin
+
+Minimum supported Kotlin same as [Jackson 3.3](Jackson-Release-3.3): 2.2.
+
+### Compatibility:modules
+
+No changes.
+
+## Changes, behavior
+
+None.
+
+-----
+
+## Major focus area(s)
+
+Fixes?
+
+### Most wanted Issues resolved
+
+None yet
+
+-----
+
+## Full Change list
+
+### Changes, core
+
+#### [Annotations](../../jackson-annotations)
+
+No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-Release-2.24).
+
+#### [Streaming](../../jackson-core)
+
+None yet
