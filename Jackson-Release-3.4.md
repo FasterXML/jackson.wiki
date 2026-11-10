@@ -70,3 +70,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 #### [Streaming](../../jackson-core)
 
 None yet
+
+#### [Databind](../../jackson-databind)
+
+* [#6397](../../jackson-databind/issues/6397): `@JsonFormat(shape = ARRAY)` builder with `@JsonCreator` silently loses buffered property if builder is immutable
