@@ -66,3 +66,9 @@ No changes
 #### [Databind](../../jackson-databind)
 
 * [#6309](../../jackson-databind/issues/6309): NPE serializing an Enum whose `toString()` returns `null`
+
+### Changes, data types
+
+#### org.json
+
+* [#105](../../jackson-datatypes-misc/issues/105): Bump `org.json:json` dependency to latest, `20260814`
