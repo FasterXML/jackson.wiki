@@ -74,3 +74,9 @@ None yet
 #### [Databind](../../jackson-databind)
 
 * [#6397](../../jackson-databind/issues/6397): `@JsonFormat(shape = ARRAY)` builder with `@JsonCreator` silently loses buffered property if builder is immutable
+
+### Changes, data types
+
+#### org.json
+
+* [#105](../../jackson-datatypes-misc/issues/105): Bump `org.json:json` dependency to latest, `20260814`
