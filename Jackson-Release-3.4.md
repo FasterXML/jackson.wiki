@@ -74,6 +74,7 @@ None yet
 #### [Databind](../../jackson-databind)
 
 * [#6397](../../jackson-databind/issues/6397): `@JsonFormat(shape = ARRAY)` builder with `@JsonCreator` silently loses buffered property if builder is immutable
+* [#6413](../../jackson-databind/issues/6413): Consolidate "effective input names" for `@JsonUnwrapped` properties (include polymorphic type id) instead of special-casing in `UnwrappedPropertyHandler`
 
 ### Changes, data types
 
