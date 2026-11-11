@@ -32,7 +32,7 @@ Following fixes will be included in this patch release.
 * [#6332](../../jackson-databind/issues/6332): `@JsonUnwrapped` drops/rejects the type id property of a polymorphic unwrapped value
 * [#6338](../../jackson-databind/issues/6338): `readerForUpdating()` ignores `@JsonSetter(nulls = Nulls.SKIP)` for creator properties: existing value is overwritten with `null`
 * [#6339](../../jackson-databind/issues/6339): Enum aliases from an appended `AnnotationIntrospector` are discarded: `JacksonAnnotationIntrospector.findEnumAliases()` overwrites every slot
-* [#6342](../../jackson-databind/issues/6342): `@JacksonStdImpl` on B`ooleanSerializer.AsNumber` (3.1.6) makes Blackbird write primitive boolean getters as true/false instead of 1/0
+* [#6342](../../jackson-databind/issues/6342): `@JacksonStdImpl` on `BooleanSerializer.AsNumber` (3.1.6) makes Blackbird write primitive boolean getters as true/false instead of 1/0
 * [#6350](../../jackson-databind/issues/6350): `allowSubTypesWithExplicitDeserializer()` denies `java.sql.Date` and `java.sql.Timestamp`: `hasExplicitDeserializerFor()` returns `false` for them
 * [#6422](../../jackson-databind/pull/6422): Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing
 
