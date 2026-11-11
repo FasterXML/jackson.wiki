@@ -10,4 +10,4 @@ None
 
 #### [Databind](../../jackson-databind)
 
-None
+* [#6422](../../jackson-databind/pull/6422): Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing
