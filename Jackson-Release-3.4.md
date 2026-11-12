@@ -78,6 +78,7 @@ None yet
 * [#6303](../../jackson-databind/issues/6303): `IllegalArgumentException` thrown by a setter is reported as a type mismatch ("Problem deserializing property ... expected type ... actual type")
 * [#6397](../../jackson-databind/issues/6397): `@JsonFormat(shape = ARRAY)` builder with `@JsonCreator` silently loses buffered property if builder is immutable
 * [#6413](../../jackson-databind/issues/6413): Consolidate "effective input names" for `@JsonUnwrapped` properties (include polymorphic type id) instead of special-casing in `UnwrappedPropertyHandler`
+* [#6430](../../jackson-databind/pull/6430): Treat `null` `AnnotationIntrospector` as "no introspection" instead of failing with NPE
 
 ### Changes, data types
 
