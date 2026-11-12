@@ -66,6 +66,7 @@ No changes
 #### [Databind](../../jackson-databind)
 
 * [#6309](../../jackson-databind/issues/6309): NPE serializing an Enum whose `toString()` returns `null`
+* [#6326](../../jackson-databind/issues/632609): NPE in `SerializationContext.findKeySerializer()` when `SerializerFactory.createKeySerializer()` returns `null`
 
 ### Changes, data types
 
