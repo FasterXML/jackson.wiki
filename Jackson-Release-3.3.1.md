@@ -12,3 +12,9 @@ None
 
 * [#6422](../../jackson-databind/pull/6422): Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing
 * [#6426](../../jackson-databind/issues/6426): Varargs delegating `@JsonCreator` fails with "Cannot cast [Ljava.lang.String; to java.lang.String"
+
+### Changes, Other modules
+
+#### Blackbird
+
+* [#378](../../jackson-modules-base/issues/378): Record codegen gated off for generic record components
