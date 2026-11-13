@@ -12,6 +12,7 @@ None
 
 * [#6422](../../jackson-databind/pull/6422): Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing
 * [#6426](../../jackson-databind/issues/6426): Varargs delegating `@JsonCreator` fails with "Cannot cast [Ljava.lang.String; to java.lang.String"
+* [#6437](../../jackson-databind/issues/6437): `OptionalInt`/`OptionalLong`/`OptionalDouble` deserializers report `AccessPattern.ALWAYS_NULL` but return an empty Optional
 
 ### Changes, Other modules
 
