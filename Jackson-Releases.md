@@ -37,9 +37,9 @@ These are branches for which new patch releases are no longer planned: it is pos
 * [3.0](Jackson-Release-3.0): closed in February 2026 with release of 3.1.0
     * 3.0.0 was released in October 2025
 * [2.22](Jackson-Release-2.22): closed in November 2026 with release of 2.23.0
-    * 2.22.0 was released in May 2026
+    * 2.22.0 was released in May 2026; last release [2.22.4](Jackson-Release-2.22.4)
 * [2.20](Jackson-Release-2.20): closed in January 2026 with release of 2.21.0
-    * 2.20.0 was released in August 2025
+    * 2.20.0 was released in August 2025; last release [2.20.2](Jackson-Release-2.20.2)
 * [2.19](Jackson-Release-2.19): closed in October 2025 with release of 2.19.4
     * 2.19.0 was released in April 2025
 * [2.17](Jackson-Release-2.17): closed branch (2.17.0 was released in March 2024)
