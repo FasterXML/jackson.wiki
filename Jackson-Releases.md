@@ -33,7 +33,7 @@ Following versions have public releases, and are considered "Open" with possible
 These are branches for which new patch releases are no longer planned: it is possible that in some rare cases micro-patches of components might get released.
 
 * [3.2](Jackson-Release-3.2): closed in November 2026 with release of 3.3.0
-    * 3.2.0 was released in June 2026
+    * 3.2.0 was released in June 2026; last release [3.2.4](Jackson-Release-3.2.4)
 * [3.0](Jackson-Release-3.0): closed in February 2026 with release of 3.1.0
     * 3.0.0 was released in October 2025
 * [2.22](Jackson-Release-2.22): closed in November 2026 with release of 2.23.0
