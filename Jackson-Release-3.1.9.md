@@ -37,6 +37,7 @@ Following fixes will be included in this patch release.
 * [#6422](../../jackson-databind/pull/6422): Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing
 * [#6426](../../jackson-databind/issues/6426): Varargs delegating `@JsonCreator` fails with "Cannot cast [Ljava.lang.String; to java.lang.String"
 * [#6437](../../jackson-databind/issues/6437): `OptionalInt`/`OptionalLong`/`OptionalDouble` deserializers report `AccessPattern.ALWAYS_NULL` but return an empty Optional
+* [#6443](../../jackson-databind/issues/6443): JDK deserialization of a `JsonNode` with a negative length prefix throws `NegativeArraySizeException` instead of an `IOException`
 
 ### Changes, dataformats
 
