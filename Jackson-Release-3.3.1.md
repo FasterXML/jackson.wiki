@@ -19,3 +19,4 @@ None
 #### Blackbird
 
 * [#378](../../jackson-modules-base/issues/378): Record codegen gated off for generic record components
+* [#380](../../jackson-modules-base/issues/380): Record codegen falls back to stock creator when a component is absent
