@@ -66,7 +66,8 @@ No changes
 #### [Databind](../../jackson-databind)
 
 * [#6309](../../jackson-databind/issues/6309): NPE serializing an Enum whose `toString()` returns `null`
-* [#6326](../../jackson-databind/issues/632609): NPE in `SerializationContext.findKeySerializer()` when `SerializerFactory.createKeySerializer()` returns `null`
+* [#6326](../../jackson-databind/issues/6326): NPE in `SerializationContext.findKeySerializer()` when `SerializerFactory.createKeySerializer()` returns `null`
+* [#6443](../../jackson-databind/issues/6443): JDK deserialization of a `JsonNode` with a negative length prefix throws `NegativeArraySizeException` instead of an `IOException`
 
 ### Changes, data types
 
