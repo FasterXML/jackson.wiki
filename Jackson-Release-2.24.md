@@ -61,7 +61,7 @@ No changes
 
 #### [Streaming](../../jackson-core)
 
-No changes
+* [#1828](../../jackson-core/issues/1828): `JsonParser.getDecimalValue()` throws raw `NumberFormatException` for out-of-range exponent (instead of `StreamReadException`)
 
 #### [Databind](../../jackson-databind)
 
