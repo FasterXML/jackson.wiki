@@ -1,4 +1,4 @@
-Jackson Version](Jackson-Releases) 3.4 is under development as of November, 2026.
+[Jackson Version](Jackson-Releases) 3.4 is under development as of November, 2026.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included.
 
