@@ -15,6 +15,12 @@ Following fixes will be included in this patch release.
 * [#6437](../../jackson-databind/issues/6437): `OptionalInt`/`OptionalLong`/`OptionalDouble` deserializers report `AccessPattern.ALWAYS_NULL` but return an empty Optional
 * [#6443](../../jackson-databind/issues/6443): JDK deserialization of a `JsonNode` with a negative length prefix throws `NegativeArraySizeException` instead of an `IOException`
 
+### Changes, data formats
+
+#### Avro
+
+* [#906](../../jackson-dataformats-binary/pull/906): Do not initialize class named by Avro schema when resolving its full name
+
 ### Changes, Other modules
 
 #### Blackbird
