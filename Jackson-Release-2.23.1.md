@@ -11,3 +11,9 @@ None
 #### [Databind](../../jackson-databind)
 
 * [#6422](../../jackson-databind/pull/6422): Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing
+
+### Changes, data formats
+
+#### Avro
+
+* [#906](../../jackson-dataformats-binary/pull/906): Do not initialize class named by Avro schema when resolving its full name
