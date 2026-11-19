@@ -21,6 +21,7 @@ Following fixes will be included in this patch release.
 #### Avro
 
 * [#906](../../jackson-dataformats-binary/pull/906): Do not initialize class named by Avro schema when resolving its full name
+* [#908](../../jackson-dataformats-binary/issues/908): `AvroSchemaHelper.getFullName()` probes for nested classes with different ClassLoader than databind uses to load them
 
 ### Changes, Other modules
 
