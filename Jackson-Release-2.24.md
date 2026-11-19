@@ -75,3 +75,9 @@ No changes
 #### org.json
 
 * [#105](../../jackson-datatypes-misc/issues/105): Bump `org.json:json` dependency to latest, `20260814`
+
+### Changes, data formats
+
+#### Avro
+
+* [#908](../../jackson-dataformats-binary/issues/908): `AvroSchemaHelper.getFullName()` probes for nested classes with different ClassLoader than databind uses to load them
