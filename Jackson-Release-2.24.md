@@ -68,6 +68,7 @@ No changes
 * [#6309](../../jackson-databind/issues/6309): NPE serializing an Enum whose `toString()` returns `null`
 * [#6326](../../jackson-databind/issues/6326): NPE in `SerializationContext.findKeySerializer()` when `SerializerFactory.createKeySerializer()` returns `null`
 * [#6443](../../jackson-databind/issues/6443): JDK deserialization of a `JsonNode` with a negative length prefix throws `NegativeArraySizeException` instead of an `IOException`
+* [#6461](../../jackson-databind/issues/6461): `ReferenceTypeDeserializer` NPE when updating with a value deserializer whose `supportsUpdate()` returns `null` (the default)
 * [#6463](../../jackson-databind/issues/6463): `TypeFactory.constructSpecializedType()` throws `IndexOutOfBoundsException` for a raw nested type argument in the subtype's supertype
 
 ### Changes, data types
