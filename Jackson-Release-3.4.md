@@ -88,6 +88,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6455](../../jackson-databind/pull/6455): `@JsonSerialize(contentUsing)` on `Collection<String>` drops content `@JsonInclude` and `@JsonFormat` settings
 * [#6457](../../jackson-databind/issues/6457): Add `JacksonModule.canAutoRegister()` to allow modules to opt out of auto-registration
 * [#6469](../../jackson-databind/issues/6469): `POJONode.asDecimalOpt()` throws NPE for a wrapped NaN (and `asDecimal()` variants return `null`)
+* [#6474](../../jackson-databind/issues/6474): `POJONode.asBigInteger()` returns wrong values for wrapped NaN, infinities and out-of-`long`-range doubles
 
 ### Changes, data formats
 
