@@ -90,6 +90,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6469](../../jackson-databind/issues/6469): `POJONode.asDecimalOpt()` throws NPE for a wrapped NaN (and `asDecimal()` variants return `null`)
 * [#6474](../../jackson-databind/issues/6474): `POJONode.asBigInteger()` returns wrong values for wrapped NaN, infinities and out-of-`long`-range doubles
 * [#6475](../../jackson-databind/issues/6475): `POJONode.asDouble()` fails for a wrapped `Float.NaN` (but not `Double.NaN`)
+* [#6476](../../jackson-databind/issues/6476): `POJONode.asDecimal()` loses precision for wrapped `AtomicLong` (and other integral `Number`s that are not boxed primitives)
 
 ### Changes, data formats
 
