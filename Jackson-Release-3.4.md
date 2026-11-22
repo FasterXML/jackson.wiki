@@ -83,6 +83,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6397](../../jackson-databind/issues/6397): `@JsonFormat(shape = ARRAY)` builder with `@JsonCreator` silently loses buffered property if builder is immutable
 * [#6413](../../jackson-databind/issues/6413): Consolidate "effective input names" for `@JsonUnwrapped` properties (include polymorphic type id) instead of special-casing in `UnwrappedPropertyHandler`
 * [#6430](../../jackson-databind/pull/6430): Treat `null` `AnnotationIntrospector` as "no introspection" instead of failing with NPE
+* [#6445](../../jackson-databind/issues/6445): `@JsonMerge` does not work properly for `EnumMap`
 * [#6447](../../jackson-databind/issues/6447): `EnumSet` serializers re-resolved for every value: dynamic serializer maps never hit for `EnumSet` subclasses
 * [#6449](../../jackson-databind/issues/6449): Add lookup-then-resolve helper for dynamic serializers in `StdDynamicSerializer`/`StdContainerSerializer`
 * [#6455](../../jackson-databind/pull/6455): `@JsonSerialize(contentUsing)` on `Collection<String>` drops content `@JsonInclude` and `@JsonFormat` settings
