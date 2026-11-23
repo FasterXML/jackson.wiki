@@ -25,6 +25,7 @@ Following fixes will be included in this patch release.
 * [#907](../../jackson-dataformats-binary/pull/907): Avoid slow `BigDecimal` math converting Ion timestamps to `Instant`
 * [#908](../../jackson-dataformats-binary/issues/908): `AvroSchemaHelper.getFullName()` probes for nested classes with different ClassLoader than databind uses to load them
 * [#911](../../jackson-dataformats-binary/pull/911): Enforce `maxNestingDepth` when reading `IonValue`
+* [#912](../../jackson-dataformats-binary/pull/912): Do not read CBOR 32-bit lengths >= 2^31 as indefinite length
 
 ### Changes, Other modules
 
