@@ -69,6 +69,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 #### [Streaming](../../jackson-core)
 
+* [#1158](../../jackson-core/issues/1158): Allow suppresion of source information in exception messages
 * [#1827](../../jackson-core/issues/1827): Custom `CharacterEscapes` drop escaping of non-default `quoteChar`
 
 #### [Databind](../../jackson-databind)
