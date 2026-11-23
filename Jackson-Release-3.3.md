@@ -58,9 +58,10 @@ None.
 
 ### Performance
 
-TONS of performance improvements, f.ex:
+Multiple performance improvements, f.ex:
 
-[TO BE WRITTEN]
+* Blackbird module rewrite ([modules-base#359](../../jackson-modules-base/pull/359))
+* "Vanilla" deserialization path improvements ([databind#6219](../../jackson-databind/issues/6219))
 
 ### Most wanted Issues resolved
 
