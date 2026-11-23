@@ -17,7 +17,7 @@ It is not designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/j
 
 ### Articles, Blog posts
 
--
+* [Jackson 3.3.0 Released](https://cowtowncoder.medium.com/jackson-3-3-0-released-faster-stricter-beedab5ad12a)
 
 ## New Modules
 
