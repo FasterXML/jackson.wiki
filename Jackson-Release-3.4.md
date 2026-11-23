@@ -16,7 +16,7 @@ No release yet.
 
 ### Articles, Blog posts
 
-* [Jackson 3.3.0 Released](https://cowtowncoder.medium.com/jackson-3-3-0-released-faster-stricter-beedab5ad12a)
+-
 
 ## New Modules
 
