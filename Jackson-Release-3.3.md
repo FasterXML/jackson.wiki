@@ -23,7 +23,7 @@ It is not designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/j
 
 ### jackson-datatype-fastutil
 
-TO BE WRITTEN, see https://github.com/FasterXML/jackson-datatypes-collections
+Support for [fastutil](https://github.com/vigna/fastutil/) library was added through new `jackson-datatype-fastutil` module (see [datatypes-collections#38](../../jackson-datatypes-collections/issues/38))
 
 ## Changes, compatibility
 
