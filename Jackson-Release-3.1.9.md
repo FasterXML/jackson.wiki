@@ -18,6 +18,7 @@ Following fixes will be included in this patch release.
 * [#1815](../../jackson-core/issues/1815): Stale `BigDecimal` from previous token returned by `getBigIntegerValue()` after `getNumberType()`
 * [#1828](../../jackson-core/issues/1828): `JsonParser.getDecimalValue()` throws raw `NumberFormatException` for out-of-range exponent (instead of `StreamReadException`)
 * [#1835](../../jackson-core/pull/1835): Don't merge failed `ByteQuadsCanonicalizer` child into root table
+* [#1838](../../jackson-core/pull/1838): Escape custom quote char in `SerializableString` name and value writes
 
 #### [Databind](../../jackson-databind)
 
