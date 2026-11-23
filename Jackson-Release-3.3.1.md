@@ -6,6 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
+* [#1824](../../jackson-core/issues/1824): Concurrent `BufferRecycler.releaseToPool()` calls can return the same recycler more than once
 * [#1828](../../jackson-core/issues/1828): `JsonParser.getDecimalValue()` throws raw `NumberFormatException` for out-of-range exponent (instead of `StreamReadException`)
 
 #### [Databind](../../jackson-databind)
