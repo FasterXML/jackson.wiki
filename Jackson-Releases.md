@@ -19,14 +19,18 @@ Following versions have public releases, and are considered "Open" with possible
     * Latest Release Branch (LRB) for 3.x, not LTS
 * [3.1](Jackson-Release-3.1): open branch (3.1.0 was released on February 23, 2026)
     * **Long-Term Support (LTS)** version
+    * Open at least until end of February 2028
+    * Backports accepted for fixes
 * [2.23](Jackson-Release-2.23): open branch (2.23.0 was released on November 7, 2026)
     * Latest Release Branch (LRB) for 2.x, not LTS
 * [2.21](Jackson-Release-2.21): open branch (2.21.0 was released on January 18, 2026)
     * **Long-Term Support (LTS)** version
-    * Backports accepted for fixes
+    * Open at least until end of January 2028
+    * Backports accepted for CRITICAL fixes
 * [2.18](Jackson-Release-2.18): open branch (2.18.0 was released on September 26, 2024)
     * **Long-Term Support (LTS)** version
-    * Backports accepted for fixes
+    * Open until end of December 2026
+    * Backports accepted for CRITICAL SECURITY fixes
 
 ### Closed branches (EOL)
 
