@@ -26,14 +26,17 @@ Following fixes will be included in this patch release.
 * [#896](../../jackson-dataformats-binary/pull/896): Reject negative byte size of skipped Avro Array/Map block
 * [#901](../../jackson-dataformats-binary/pull/901): Read `string` values and Map keys in chunks in Apache Avro decoder
 * [#906](../../jackson-dataformats-binary/pull/906): Do not initialize class named by Avro schema when resolving its full name
-* [#907](../../jackson-dataformats-binary/pull/907): Avoid slow `BigDecimal` math converting Ion timestamps to `Instant`
-* [#911](../../jackson-dataformats-binary/pull/911): Enforce `maxNestingDepth` when reading `IonValue`
 * [#915](../../jackson-dataformats-binary/pull/915): Skip Arrays with zero-length elements in `skipChildren()` without iterating
 
 #### CBOR
 
 * [#888](../../jackson-dataformats-binary/issues/888): `nextFieldName(SerializableString)` matches against JSON-escaped name bytes (`asQuotedUTF8()`)
 * [#912](../../jackson-dataformats-binary/pull/912): Do not read CBOR 32-bit lengths >= 2^31 as indefinite length
+
+#### Ion
+
+* [#907](../../jackson-dataformats-binary/pull/907): Avoid slow `BigDecimal` math converting Ion timestamps to `Instant`
+* [#911](../../jackson-dataformats-binary/pull/911): Enforce `maxNestingDepth` when reading `IonValue`
 
 #### Protobuf
 
