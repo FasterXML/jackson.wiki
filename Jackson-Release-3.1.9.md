@@ -53,8 +53,7 @@ Following fixes will be included in this patch release.
 * [#906](../../jackson-dataformats-binary/pull/906): Do not initialize class named by Avro schema when resolving its full name
 * [#907](../../jackson-dataformats-binary/pull/907): Avoid slow `BigDecimal` math converting Ion timestamps to `Instant`
 * [#908](../../jackson-dataformats-binary/issues/908): `AvroSchemaHelper.getFullName()` probes for nested classes with different ClassLoader than databind uses to load them
-* [#911](../../jackson-dataformats-binary/pull/911): Enforce `maxNestingDepth` when reading `IonValue`
-* [#912](../../jackson-dataformats-binary/pull/912): Do not read CBOR 32-bit lengths >= 2^31 as indefinite length
+* [#915](../../jackson-dataformats-binary/pull/915): Skip Arrays with zero-length elements in `skipChildren()` without iterating
 
 #### CBOR
 
@@ -62,6 +61,11 @@ Following fixes will be included in this patch release.
 * [#882](../../jackson-dataformats-binary/issues/882): `nextNameMatch()` does not pop stringref nesting on `END_OBJECT`, resolves later stringrefs against wrong namespace
 * [#870](../../jackson-dataformats-binary/issues/870): Reject 0xFF lead byte in last quad of property names
 * [#888](../../jackson-dataformats-binary/issues/888): `nextFieldName(SerializableString)` matches against JSON-escaped name bytes (`asQuotedUTF8()`)
+* [#912](../../jackson-dataformats-binary/pull/912): Do not read CBOR 32-bit lengths >= 2^31 as indefinite length
+
+#### Ion
+
+* [#911](../../jackson-dataformats-binary/pull/911): Enforce `maxNestingDepth` when reading `IonValue`
 
 #### Protobuf
 
