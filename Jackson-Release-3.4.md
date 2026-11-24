@@ -55,7 +55,9 @@ Fixes?
 
 ### Most wanted Issues resolved
 
-None yet
+Issues with at least 5 thumbs-ups that were resolved in this version:
+
+* [databind#1591](../../jackson-databind/issues/1591): Add `convertValue()` method to `ObjectReader`
 
 -----
 
@@ -75,6 +77,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 #### [Databind](../../jackson-databind)
 
+* [#1591](../../jackson-databind/issues/1591): Add `convertValue()` method to `ObjectReader`
 * [#6164](../../jackson-databind/issues/6164): `@JsonCreator` for Enums converts value to `String` even if it is not
 * [#6264](../../jackson-databind/issues/6264): `@JsonIgnoreProperties` / `@JsonIncludeProperties` not honored on `@JsonAnySetter` properties
 * [#6276](../../jackson-databind/pull/6276): Honor `@JsonApplyView` for unwrapped and any-getter properties
