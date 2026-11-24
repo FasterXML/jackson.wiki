@@ -17,7 +17,7 @@ Following fixes will be included in this patch release.
 
 * [#6315](../../jackson-databind/issues/6315): Map key deserializers should apply same type checks as bean deserializers
 * [#6329](../../jackson-databind/pull/6329): Add JDK-bundled RowSet gadget siblings to deserialization deny-list
-* [#6422](../../jackson-databind/pull/6422): Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing
+* [#6422](../../jackson-databind/pull/6422): Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing [GHSA-x6mh-m44j-q5vw]
 
 ### Changes, data formats
 
