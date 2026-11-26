@@ -73,6 +73,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 * [#1158](../../jackson-core/issues/1158): Allow suppresion of source information in exception messages
 * [#1827](../../jackson-core/issues/1827): Custom `CharacterEscapes` drop escaping of non-default `quoteChar`
+* [#1833](../../jackson-core/issues/1833): With `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled (default), 3.x error locations lose line/column for textual input
 * [#1837](../../jackson-core/pull/1837): Enforce `maxStringLength` in `JsonParser.getStringCharacters()`
 
 #### [Databind](../../jackson-databind)
