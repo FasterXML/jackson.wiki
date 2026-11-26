@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#6422](../../jackson-databind/pull/6422): Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing [GHSA-x6mh-m44j-q5vw]
+* [#6496](../../jackson-databind/issues/6496): Polymorphic type validation should use resolved content types if possible (not raw)
 
 ### Changes, data formats
 
