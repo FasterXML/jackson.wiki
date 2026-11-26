@@ -11,3 +11,4 @@ None
 #### [Databind](../../jackson-databind)
 
 * [#6490](../../jackson-databind/issues/6490): `@JsonAnySetter` on a method creates and adapts a new `MethodHandle` per call (`AnnotatedMethod.callOnWith`)
+* [#6496](../../jackson-databind/issues/6496): Polymorphic type validation should use resolved content types if possible (not raw)
