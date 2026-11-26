@@ -15,6 +15,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, data formats
 
+#### CSV
+
+* [#793](../../jackson-dataformats-text/pull/793): Fix "Internal error" message for header column limit
+
 #### Avro
 
 * [#906](../../jackson-dataformats-binary/pull/906): Do not initialize class named by Avro schema when resolving its full name
@@ -23,6 +27,10 @@ Following fixes will be included in this patch release.
 #### CBOR
 
 * [#912](../../jackson-dataformats-binary/pull/912): Do not read CBOR 32-bit lengths >= 2^31 as indefinite length
+
+#### CSV
+
+* [#793](../../jackson-dataformats-text/pull/793): Fix "Internal error" message for header column limit
 
 #### Ion
 
