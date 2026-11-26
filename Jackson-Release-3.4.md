@@ -111,6 +111,10 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 * [#792](../../jackson-dataformats-text/pull/792): Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for CSV, YAML, TOML locations
 
+#### XML
+
+* [#938](../../jackson-dataformat-xml/pull/938): Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for XML locations
+
 #### YAML
 
 * [#792](../../jackson-dataformats-text/pull/792): Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for CSV, YAML, TOML locations
