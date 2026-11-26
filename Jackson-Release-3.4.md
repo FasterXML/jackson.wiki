@@ -98,6 +98,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6474](../../jackson-databind/issues/6474): `POJONode.asBigInteger()` returns wrong values for wrapped NaN, infinities and out-of-`long`-range doubles
 * [#6475](../../jackson-databind/issues/6475): `POJONode.asDouble()` fails for a wrapped `Float.NaN` (but not `Double.NaN`)
 * [#6476](../../jackson-databind/issues/6476): `POJONode.asDecimal()` loses precision for wrapped `AtomicLong` (and other integral `Number`s that are not boxed primitives)
+* [#6499](../../jackson-databind/issues/6499): `@JsonSetter(contentNulls)` on `Map.Entry` property not applied to entry value, but propagates into nested container value
 
 ### Changes, data formats
 
