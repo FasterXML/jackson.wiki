@@ -20,6 +20,7 @@ Following fixes will be included in this patch release.
 * [#6461](../../jackson-databind/issues/6461): `ReferenceTypeDeserializer` NPE when updating with a value deserializer whose `supportsUpdate()` returns `null` (the default)
 * [#6463](../../jackson-databind/issues/6463): `TypeFactory.constructSpecializedType()` throws `IndexOutOfBoundsException` for a raw nested type argument in the subtype's supertype
 * [#6490](../../jackson-databind/issues/6490): `@JsonAnySetter` on a method creates and adapts a new `MethodHandle` per call (`AnnotatedMethod.callOnWith`)
+* [#6496](../../jackson-databind/issues/6496): Polymorphic type validation should use resolved content types if possible (not raw)
 
 ### Changes, data formats
 
