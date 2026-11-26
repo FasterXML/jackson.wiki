@@ -35,6 +35,10 @@ Following fixes will be included in this patch release.
 
 * [#912](../../jackson-dataformats-binary/pull/912): Do not read CBOR 32-bit lengths >= 2^31 as indefinite length
 
+#### CSV
+
+* [#793](../../jackson-dataformats-text/pull/793): Fix "Internal error" message for header column limit
+
 #### Ion
 
 * [#907](../../jackson-dataformats-binary/pull/907): Avoid slow `BigDecimal` math converting Ion timestamps to `Instant`
