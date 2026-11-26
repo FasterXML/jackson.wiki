@@ -103,7 +103,17 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 ### Changes, data formats
 
-#### Avro
+#### CSV
+
+* [#792](../../jackson-dataformats-text/pull/792): Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for CSV, YAML, TOML locations
+
+#### TOML
+
+* [#792](../../jackson-dataformats-text/pull/792): Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for CSV, YAML, TOML locations
+
+#### YAML
+
+* [#792](../../jackson-dataformats-text/pull/792): Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for CSV, YAML, TOML locations
 
 ### Changes, data types
 
