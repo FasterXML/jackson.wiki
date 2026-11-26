@@ -11,3 +11,9 @@ None
 #### [Databind](../../jackson-databind)
 
 * [#6496](../../jackson-databind/issues/6496): Polymorphic type validation should use resolved content types if possible (not raw)
+
+### Changes, data formats
+
+#### CSV
+
+* [#793](../../jackson-dataformats-text/pull/793): Fix "Internal error" message for header column limit
