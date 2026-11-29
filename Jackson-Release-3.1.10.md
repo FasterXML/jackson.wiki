@@ -7,6 +7,7 @@ Following fixes will be included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1839](../../jackson-core/pull/1839): Skip Objects in excluded Array elements in `FilteringGeneratorDelegate`
+* [#1846](../../jackson-core/pull/1846): `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
 
 #### [Databind](../../jackson-databind)
 
