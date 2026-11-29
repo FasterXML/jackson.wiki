@@ -62,6 +62,7 @@ No changes
 #### [Streaming](../../jackson-core)
 
 * [#1828](../../jackson-core/issues/1828): `JsonParser.getDecimalValue()` throws raw `NumberFormatException` for out-of-range exponent (instead of `StreamReadException`)
+* [#1846](../../jackson-core/pull/1846): `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
 
 #### [Databind](../../jackson-databind)
 
