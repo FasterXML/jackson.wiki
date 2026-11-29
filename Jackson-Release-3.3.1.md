@@ -52,3 +52,10 @@ Following fixes will be included in this patch release.
 
 * [#378](../../jackson-modules-base/issues/378): Record codegen gated off for generic record components
 * [#380](../../jackson-modules-base/issues/380): Record codegen falls back to stock creator when a component is absent
+
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#229](../../jackson-jr/issues/229): `JSON.beanFrom(Map.class, ...)` fails with `IndexOutOfBoundsException`
