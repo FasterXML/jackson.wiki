@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 * [#1835](../../jackson-core/pull/1835): Don't merge failed `ByteQuadsCanonicalizer` child into root table
 * [#1838](../../jackson-core/pull/1838): Escape custom quote char in `SerializableString` name and value writes
 * [#1839](../../jackson-core/pull/1839): Skip Objects in excluded Array elements in `FilteringGeneratorDelegate`
+* [#1846](../../jackson-core/pull/1846): `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
 
 #### [Databind](../../jackson-databind)
 
