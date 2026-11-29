@@ -19,3 +19,7 @@ Following fixes will be included in this patch release.
 #### CSV
 
 * [#793](../../jackson-dataformats-text/pull/793): Fix "Internal error" message for header column limit
+
+#### TOML
+
+* [#781](../../jackson-dataformats-text/issues/781): `TomlGenerator.writeName()`: rejected key leaves generator stuck
