@@ -76,6 +76,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#1831](../../jackson-core/pull/1831): Non-blocking parser accepts `}` after `:` or `,` at a feed boundary
 * [#1833](../../jackson-core/issues/1833): With `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled (default), 3.x error locations lose line/column for textual input
 * [#1837](../../jackson-core/pull/1837): Enforce `maxStringLength` in `JsonParser.getStringCharacters()`
+* [#1844](../../jackson-core/issues/1844): Reduce initial buffer allocation for small Base64 inputs
 
 #### [Databind](../../jackson-databind)
 
