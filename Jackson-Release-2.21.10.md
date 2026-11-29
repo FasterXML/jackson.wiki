@@ -10,6 +10,7 @@ None
 
 #### [Databind](../../jackson-databind)
 
+* [#6482](../../jackson-databind/issues/6482): Avoid re-buffering content read from `TokenBuffer` into another `TokenBuffer` [GHSA-wvjw-39xc-4jxc]
 * [#6496](../../jackson-databind/issues/6496): Polymorphic type validation should use resolved content types if possible (not raw)
 
 ### Changes, data formats
