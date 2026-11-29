@@ -24,3 +24,10 @@ Following fixes will be included in this patch release.
 #### TOML
 
 * [#781](../../jackson-dataformats-text/issues/781): `TomlGenerator.writeName()`: rejected key leaves generator stuck
+
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#229](../../jackson-jr/issues/229): `JSON.beanFrom(Map.class, ...)` fails with `IndexOutOfBoundsException`
