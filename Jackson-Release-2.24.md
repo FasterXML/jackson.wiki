@@ -82,3 +82,10 @@ No changes
 #### Avro
 
 * [#908](../../jackson-dataformats-binary/issues/908): `AvroSchemaHelper.getFullName()` probes for nested classes with different ClassLoader than databind uses to load them
+
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#229](../../jackson-jr/issues/229): `JSON.beanFrom(Map.class, ...)` fails with `IndexOutOfBoundsException`
