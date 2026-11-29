@@ -37,3 +37,6 @@ Following fixes will be included in this patch release.
 * [#907](../../jackson-dataformats-binary/pull/907): Avoid slow `BigDecimal` math converting Ion timestamps to `Instant`
 * [#911](../../jackson-dataformats-binary/pull/911): Enforce `maxNestingDepth` when reading `IonValue`
 
+#### TOML
+
+* [#781](../../jackson-dataformats-text/issues/781): `TomlGenerator.writeName()`: rejected key leaves generator stuck
