@@ -125,3 +125,9 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 #### org.json
 
 * [#105](../../jackson-datatypes-misc/issues/105): Bump `org.json:json` dependency to latest, `20260814`
+
+### Changes, other
+
+#### [Jackson-jr](../../jackson-jr)
+
+* [#229](../../jackson-jr/issues/229): `JSON.beanFrom(Map.class, ...)` fails with `IndexOutOfBoundsException`
