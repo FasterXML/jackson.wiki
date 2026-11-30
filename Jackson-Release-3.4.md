@@ -106,6 +106,10 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 ### Changes, data formats
 
+#### Avro
+
+* [#340](../../jackson-dataformats-binary/issues/340): Support Avro "single-object encoding" decoding with `AvroReadFeature.READ_SINGLE_OBJECT_ENCODING`
+
 #### CSV
 
 * [#792](../../jackson-dataformats-text/pull/792): Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for CSV, YAML, TOML locations
