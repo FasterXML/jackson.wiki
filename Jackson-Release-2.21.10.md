@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-None
+* [#1840](../../jackson-core/pull/1840): Improve `ByteQuadsCanonicalizer` hash mixing for long property names [GHSA-qfgh-52x5-cx93]
 
 #### [Databind](../../jackson-databind)
 
