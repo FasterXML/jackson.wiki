@@ -61,4 +61,5 @@ Following fixes will be included in this patch release.
 
 #### [Jackson-jr](../../jackson-jr)
 
+* [#226](../../jackson-jr/issues/226): Reading `List<int[]>` or `int[][]` fails on `null` elements, misleading error for scalar elements
 * [#229](../../jackson-jr/issues/229): `JSON.beanFrom(Map.class, ...)` fails with `IndexOutOfBoundsException`
