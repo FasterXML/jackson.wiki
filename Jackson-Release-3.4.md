@@ -107,6 +107,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6499](../../jackson-databind/issues/6499): `@JsonSetter(contentNulls)` on `Map.Entry` property not applied to entry value, but propagates into nested container value
 * [#6517](../../jackson-databind/issues/6517): `@JsonFormat` on `@JsonValue` accessor ignored when accessor has explicit serializer (`@JsonSerialize(using=...)`)
 * [#6519](../../jackson-databind/issues/6519): `@JsonValue` value serializer no longer sees enclosing property (regression in 3.3.0)
+* [#6526](../../jackson-databind/pull/6526): Decode `UUID` values directly from parser text buffer (avoid intermediate `String`)
 
 ### Changes, data formats
 
