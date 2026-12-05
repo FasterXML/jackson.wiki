@@ -13,19 +13,6 @@ Following fixes will be included in this patch release.
 * [#1815](../../jackson-core/issues/1815): Stale `BigDecimal` from previous token returned by `getBigIntegerValue()` after `getNumberType()`
 * [#1835](../../jackson-core/pull/1835): Don't merge failed `ByteQuadsCanonicalizer` child into root table
 
-#### [Databind](../../jackson-databind) patch release.
-
-### Changes, core
-
-#### [Streaming](../../jackson-core)
-
-* [#1792](../../jackson-core/pull/1792): Validate maxStringLength for string values in `getString(Writer)`
-* [#1794](../../jackson-core/issues/1794): `maxStringLength` not enforced by `getBinaryValue()` when decoding Base64 directly from input
-* [#1800](../../jackson-core/pull/1800): Don't read past end of `byte[]` slice for UTF-16 input in `ByteSourceJsonBootstrapper`
-* [#1813](../../jackson-core/issues/1813): `getDoubleValue()` returns `0.0` after `getNumberType()`, `getFloatValue()` for floating-point value
-* [#1815](../../jackson-core/issues/1815): Stale `BigDecimal` from previous token returned by `getBigIntegerValue()` after `getNumberType()`
-* [#1835](../../jackson-core/pull/1835): Don't merge failed `ByteQuadsCanonicalizer` child into root table
-
 #### [Databind](../../jackson-databind)
 
 * [#6315](../../jackson-databind/issues/6315): Map key deserializers should apply same type checks as bean deserializers
