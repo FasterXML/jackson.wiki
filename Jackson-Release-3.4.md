@@ -79,6 +79,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#1837](../../jackson-core/pull/1837): Enforce `maxStringLength` in `JsonParser.getStringCharacters()`
 * [#1844](../../jackson-core/issues/1844): Reduce initial buffer allocation for small Base64 inputs
 * [#1849](../../jackson-core/issues/1849): Non-blocking parser rejects keyword literal immediately followed by `[` or `{`
+* [#1857](../../jackson-core/pull/1857): XJBWriter: short-decimal fast path for doubles, jeaiii/SWAR digit writing
 * [#1862](../../jackson-core/pull/1862): Honor `ALLOW_RS_CONTROL_CHAR` wherever TAB is allowed
 
 #### [Databind](../../jackson-databind)
