@@ -72,6 +72,7 @@ No changes
 * [#6461](../../jackson-databind/issues/6461): `ReferenceTypeDeserializer` NPE when updating with a value deserializer whose `supportsUpdate()` returns `null` (the default)
 * [#6463](../../jackson-databind/issues/6463): `TypeFactory.constructSpecializedType()` throws `IndexOutOfBoundsException` for a raw nested type argument in the subtype's supertype
 * [#6515](../../jackson-databind/pull/6515): Make `JsonNode.at(JsonPointer)` iterative to avoid StackOverflowError on deep pointers
+* [#6545](../../jackson-databind/pull/6545): Add `PolymorphicTypeValidator.isKnownSafeType()`, `BasicPolymorphicTypeValidator.Builder.allowIfSubTypeIsKnownSafe()`; make `DefaultBaseTypeLimitingValidator.UnsafeBaseTypes` public
 
 ### Changes, data types
 
