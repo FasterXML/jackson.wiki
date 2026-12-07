@@ -121,6 +121,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 #### Avro
 
 * [#340](../../jackson-dataformats-binary/issues/340): Support Avro "single-object encoding" decoding with `AvroReadFeature.READ_SINGLE_OBJECT_ENCODING`
+* [#920](../../jackson-dataformats-binary/issues/920): Avro schema type ids can make `AvroMapper` instantiate any class on classpath for "untyped" (`java.lang.Object`) values
 
 #### CSV
 
