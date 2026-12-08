@@ -115,6 +115,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6527](../../jackson-databind/pull/6527): Optimize `StdDateFormat` (`java.util.Date`, `Calendar`) reading and writing of common ISO-8601 forms
 * [#6540](../../jackson-databind/pull/6540): Make `DefaultBaseTypeLimitingValidator.UnsafeBaseTypes` public (was private)
 * [#6541](../../jackson-databind/pull/6541): Add `PolymorphicTypeValidator.isKnownSafeType()` and `BasicPolymorphicTypeValidator.Builder.allowIfSubTypeIsKnownSafe()`
+* [#6542](../../jackson-databind/issues/6542): `ThrowableDeserializer` drops pre-`"message"` properties (`stackTrace`, `cause`, etc.) on duplicate `"message"` since 3.0.0
 * [#6544](../../jackson-databind/issues/6544): `BasicPolymorphicTypeValidator` with any `allowIf...()` rule is not JDK serializable
 
 ### Changes, data formats
