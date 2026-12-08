@@ -117,6 +117,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6541](../../jackson-databind/pull/6541): Add `PolymorphicTypeValidator.isKnownSafeType()` and `BasicPolymorphicTypeValidator.Builder.allowIfSubTypeIsKnownSafe()`
 * [#6542](../../jackson-databind/issues/6542): `ThrowableDeserializer` drops pre-`"message"` properties (`stackTrace`, `cause`, etc.) on duplicate `"message"` since 3.0.0
 * [#6544](../../jackson-databind/issues/6544): `BasicPolymorphicTypeValidator` with any `allowIf...()` rule is not JDK serializable
+* [#6553](../../jackson-databind/issues/6553): Add `ObjectMapper` configuration for `Locale` used for property names (`_configMapperPropertyNameLocale`), default `Locale.ROOT`
 
 ### Changes, data formats
 
