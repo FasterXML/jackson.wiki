@@ -73,6 +73,7 @@ No changes
 * [#6463](../../jackson-databind/issues/6463): `TypeFactory.constructSpecializedType()` throws `IndexOutOfBoundsException` for a raw nested type argument in the subtype's supertype
 * [#6515](../../jackson-databind/pull/6515): Make `JsonNode.at(JsonPointer)` iterative to avoid StackOverflowError on deep pointers
 * [#6545](../../jackson-databind/pull/6545): Add `PolymorphicTypeValidator.isKnownSafeType()`, `BasicPolymorphicTypeValidator.Builder.allowIfSubTypeIsKnownSafe()`; make `DefaultBaseTypeLimitingValidator.UnsafeBaseTypes` public
+* [#6543](../../jackson-databind/issues/6543): `InnerClassProperty.deserializeAndSet` leaves non-object tokens unconsumed: silently truncates outer bean in 2.x and throws `MismatchedInputException` blaming outer class in 3.x
 
 ### Changes, data types
 
