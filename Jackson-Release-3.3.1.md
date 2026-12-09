@@ -53,13 +53,16 @@ Following fixes will be included in this patch release.
 * [#907](../../jackson-dataformats-binary/pull/907): Avoid slow `BigDecimal` math converting Ion timestamps to `Instant`
 * [#911](../../jackson-dataformats-binary/pull/911): Enforce `maxNestingDepth` when reading `IonValue`
 
+#### Smile
+
+* [#923](../../jackson-dataformats-binary/issues/923): Non-blocking `nextNameMatch()` returns `MATCH_END_OBJECT` on `NOT_AVAILABLE` after nested Object end
+
 ### Changes, Other modules
 
 #### Blackbird
 
 * [#378](../../jackson-modules-base/issues/378): Record codegen gated off for generic record components
 * [#380](../../jackson-modules-base/issues/380): Record codegen falls back to stock creator when a component is absent
-
 
 ### Changes, other
 
