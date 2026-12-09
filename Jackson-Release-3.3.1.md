@@ -15,6 +15,7 @@ Following fixes will be included in this patch release.
 * [#1841](../../jackson-core/pull/1841): Improve `BinaryNameMatcher` hash mixing for long property names
 * [#1846](../../jackson-core/pull/1846): `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
 * [#1851](../../jackson-core/pull/1851): Make `BinaryNameMatcher` long-name hash consistent with `ByteQuadsCanonicalizer`
+* [#1866](../../jackson-core/issues/1866): Non-blocking `nextNameMatch()` returns `MATCH_END_OBJECT` on `NOT_AVAILABLE` after nested Object end
 
 #### [Databind](../../jackson-databind)
 
