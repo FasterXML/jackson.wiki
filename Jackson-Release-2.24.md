@@ -88,6 +88,10 @@ No changes
 * [#908](../../jackson-dataformats-binary/issues/908): `AvroSchemaHelper.getFullName()` probes for nested classes with different ClassLoader than databind uses to load them
 * [#920](../../jackson-dataformats-binary/issues/920): Avro schema type ids can make `AvroMapper` instantiate any class on classpath for "untyped" (`java.lang.Object`) values
 
+#### CSV
+
+* [#795](../../jackson-dataformats-text/pull/795): Add `CsvSchema.withMaxColumns(int)` to make header column limit configurable
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
