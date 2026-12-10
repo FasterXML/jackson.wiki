@@ -11,6 +11,7 @@ Following fixes will be included in this patch release.
 * [#1841](../../jackson-core/pull/1841): Improve `BinaryNameMatcher` hash mixing for long property names
 * [#1846](../../jackson-core/pull/1846): `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
 * [#1851](../../jackson-core/pull/1851): Make `BinaryNameMatcher` long-name hash consistent with `ByteQuadsCanonicalizer`
+* [#1865](../../jackson-core/pull/1865): `JsonGeneratorDelegate` drops `setCharacterEscapes()` and constraints
 
 #### [Databind](../../jackson-databind)
 
