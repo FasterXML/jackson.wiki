@@ -45,7 +45,8 @@ No changes.
 
 ## Changes, behavior
 
-None.
+* [databind#6553](../../jackson-databind/issues/6553): Add new `ObjectMapper` configuration for `Locale` used for property names (instead of existing `Locale` configuration for values); defaults `Locale.ROOT`
+    * Affects capitalization of property names with "Turkish i"s
 
 -----
 
@@ -88,7 +89,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#1591](../../jackson-databind/issues/1591): Add `convertValue()` method to `ObjectReader`
 * [#5742](../../jackson-databind/issues/5742): `JsonSetter.contentNulls` propagates unexpectedly into nested structures
 * [#6164](../../jackson-databind/issues/6164): `@JsonCreator` for Enums converts value to `String` even if it is not
-* [#6247](../../jackson-databind/issues/6247: `ACCEPT_CASE_INSENSITIVE_PROPERTIES` not applied to `@JsonUnwrapped` properties
+* [#6247](../../jackson-databind/issues/6247): `ACCEPT_CASE_INSENSITIVE_PROPERTIES` not applied to `@JsonUnwrapped` properties
 * [#6260](../../jackson-databind/issues/6260): Support `@JsonView` for `@JsonAnySetter` deserialization
 * [#6264](../../jackson-databind/issues/6264): `@JsonIgnoreProperties` / `@JsonIncludeProperties` not honored on `@JsonAnySetter` properties
 * [#6276](../../jackson-databind/pull/6276): Honor `@JsonApplyView` for unwrapped and any-getter properties
