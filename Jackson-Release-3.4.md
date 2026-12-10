@@ -83,7 +83,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#1857](../../jackson-core/pull/1857): XJBWriter: short-decimal fast path for doubles, jeaiii/SWAR digit writing
 * [#1861](../../jackson-core/issues/1861): Non-blocking parser returns NOT_AVAILABLE after endOfInput() for content ending mid-token
 * [#1862](../../jackson-core/pull/1862): Honor `ALLOW_RS_CONTROL_CHAR` wherever TAB is allowed
-* [#1867](../../jackson-core/issues/1867): `JsonGeneratorDelegate` does not delegate `writeRawValue(SerializableString)`, type id, `copyCurrentXxxExact()` methods
+* [#1867](../../jackson-core/issues/1867): `JsonGeneratorDelegate` does not delegate `writeRawValue(SerializableString)`, `copyCurrentXxxExact()`, `writeBinary()` methods
 
 #### [Databind](../../jackson-databind)
 
