@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 * [#1846](../../jackson-core/pull/1846): `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
 * [#1851](../../jackson-core/pull/1851): Make `BinaryNameMatcher` long-name hash consistent with `ByteQuadsCanonicalizer`
 * [#1865](../../jackson-core/pull/1865): `JsonGeneratorDelegate` drops `setCharacterEscapes()` and constraints
+* [#1905](../../jackson-core/pull/1905): Stale `currentToken()` in `FilteringParserDelegate` for empty Array/Object
 
 #### [Databind](../../jackson-databind)
 
