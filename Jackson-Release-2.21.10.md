@@ -12,7 +12,7 @@ Following fixes will be included in this patch release.
 
 * [#6482](../../jackson-databind/issues/6482): Avoid re-buffering content read from `TokenBuffer` into another `TokenBuffer` [CVE-2026-142546]
 * [#6496](../../jackson-databind/issues/6496): Polymorphic type validation should use resolved content types if possible (not raw) [GHSA-268j-6pjg-73vh]
-* [#6563](../../jackson-databind/pull/6563): Polymorphic deduction must not accept type ids from input
+* [#6563](../../jackson-databind/pull/6563): Polymorphic deduction must not accept type ids from input [CVE-2026-150521]
 
 ### Changes, data formats
 
