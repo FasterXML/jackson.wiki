@@ -32,7 +32,7 @@ Following fixes will be included in this patch release.
 * [#6515](../../jackson-databind/pull/6515): Make `JsonNode.at(JsonPointer)` iterative to avoid StackOverflowError on deep pointers
 * [#6529](../../jackson-databind/issues/6529): `List<String>` silently flattens nested arrays (`[["a","b"],"c"]` → `["a","b"]`) since 3.1.0
 * [#6543](../../jackson-databind/issues/6543): `InnerClassProperty.deserializeAndSet` leaves non-object tokens unconsumed: silently truncates outer bean in 2.x and throws `MismatchedInputException` blaming outer class in 3.x
-* [#6563](../../jackson-databind/pull/6563): Polymorphic deduction must not accept type ids from input
+* [#6563](../../jackson-databind/pull/6563): Polymorphic deduction must not accept type ids from input [CVE-2026-150521]
 
 ### Changes, data formats
 
