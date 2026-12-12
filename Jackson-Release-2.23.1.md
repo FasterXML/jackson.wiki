@@ -1,4 +1,4 @@
-Patch version of [2.23](Jackson-Release-2.23), under development as of November 2026.
+Patch version of [2.23](Jackson-Release-2.23), under development as of December 2026.
 
 Following fixes will be included in this patch release.
 
