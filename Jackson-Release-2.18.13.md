@@ -15,7 +15,7 @@ Following fixes would be included in this patch release.
 * [#6329](../../jackson-databind/pull/6329): Add JDK-bundled RowSet gadget siblings to deserialization deny-list
 * [#6422](../../jackson-databind/pull/6422): Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing [CVE-2026-142548]
 * [#6496](../../jackson-databind/issues/6496): Polymorphic type validation should use resolved content types if possible (not raw) [GHSA-268j-6pjg-73vh]
-* [#6563](../../jackson-databind/pull/6563): Polymorphic deduction must not accept type ids from input
+* [#6563](../../jackson-databind/pull/6563): Polymorphic deduction must not accept type ids from input [CVE-2026-150521]
 
 ### Changes, data formats
 
