@@ -66,6 +66,7 @@ Following fixes will be included in this patch release.
 
 * [#378](../../jackson-modules-base/issues/378): Record codegen gated off for generic record components
 * [#380](../../jackson-modules-base/issues/380): Record codegen falls back to stock creator when a component is absent
+* [#390](../../jackson-modules-base/issues/390): Property inlined as scalar when its serializer or deserializer is the stock one of a different scalar type
 
 ### Changes, other
 
