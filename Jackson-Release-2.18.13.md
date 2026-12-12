@@ -1,6 +1,8 @@
-Possible patch version of [2.18](Jackson-Release-2.18), open for development as of December 2026.
+Possible patch version of [2.18](Jackson-Release-2.18), released on December 12, 2026.
 
-Following fixes would be included in this patch release.
+Following fixes are included in this patch release.
+
+This is very likely the last release from 2.18 branch.
 
 ### Changes, core
 
