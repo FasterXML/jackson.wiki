@@ -62,6 +62,10 @@ Following fixes will be included in this patch release.
 
 ### Changes, Other modules
 
+#### Afterburner
+
+* [#406](../../jackson-modules-base/pull/406): Afterburner: honor `@JsonApplyView` on fields and getters
+
 #### Blackbird
 
 * [#378](../../jackson-modules-base/issues/378): Record codegen gated off for generic record components
