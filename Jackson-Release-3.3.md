@@ -11,7 +11,8 @@ It is not designated as [Long-Term-Support (LTS)](https://github.com/FasterXML/j
 
 ## Patches
 
-* [3.3.1](Jackson-Release-3.3.1) (Not yet released)
+* [3.3.1](Jackson-Release-3.3.1) (13-Dec-2026)
+* [3.3.2](Jackson-Release-3.3.2) (Not yet released)
 
 ## Documentation
 
