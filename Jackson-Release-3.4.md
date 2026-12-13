@@ -124,6 +124,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6544](../../jackson-databind/issues/6544): `BasicPolymorphicTypeValidator` with any `allowIf...()` rule is not JDK serializable
 * [#6553](../../jackson-databind/issues/6553): Add `ObjectMapper` configuration for `Locale` used for property names (`_configMapperPropertyNameLocale`), default `Locale.ROOT`
 * [#6555](../../jackson-databind/pull/6555): Prefer more specific return type in `AnnotatedMethodCollector`
+* [#6643](../../jackson-databind/pull/6643): Add `BeanPropertyWriter` accessors for applied view, null serializer and suppressable value
 
 ### Changes, data formats
 
