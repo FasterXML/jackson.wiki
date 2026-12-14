@@ -7,7 +7,7 @@ Following fixes are included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1839](../../jackson-core/pull/1839): Skip Objects in excluded Array elements in `FilteringGeneratorDelegate`
-* [#1840](../../jackson-core/pull/1840): Improve `ByteQuadsCanonicalizer` hash mixing for long property names [GHSA-qfgh-52x5-cx93]
+* [#1840](../../jackson-core/pull/1840): Improve `ByteQuadsCanonicalizer` hash mixing for long property names [CVE-2026-142547]
 * [#1841](../../jackson-core/pull/1841): Improve `BinaryNameMatcher` hash mixing for long property names
 * [#1846](../../jackson-core/pull/1846): `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
 * [#1851](../../jackson-core/pull/1851): Make `BinaryNameMatcher` long-name hash consistent with `ByteQuadsCanonicalizer`
