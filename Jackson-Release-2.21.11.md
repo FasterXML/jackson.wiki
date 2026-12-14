@@ -10,4 +10,4 @@ None
 
 #### [Databind](../../jackson-databind)
 
-None
+* [#6644](../../jackson-databind/pull/6644): Reduce stack frames per nesting level in `BeanDeserializer`
