@@ -7,7 +7,7 @@ Following fixes are included in this patch release.
 #### [Streaming](../../jackson-core)
 
 * [#1835](../../jackson-core/pull/1835): Don't merge failed `ByteQuadsCanonicalizer` child into root table
-* [#1840](../../jackson-core/pull/1840): Improve `ByteQuadsCanonicalizer` hash mixing for long property names [GHSA-qfgh-52x5-cx93]
+* [#1840](../../jackson-core/pull/1840): Improve `ByteQuadsCanonicalizer` hash mixing for long property names [CVE-2026-142547]
 
 #### [Databind](../../jackson-databind)
 
