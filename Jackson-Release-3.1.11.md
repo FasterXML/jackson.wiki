@@ -13,3 +13,9 @@ Following fixes will be included in this patch release.
 
 * [#6644](../../jackson-databind/pull/6644): Reduce stack frames per nesting level in `BeanDeserializer`
 * [#6645](../../jackson-databind/pull/6645): Reduce stack frames for polymorphic Creator-based beans in `BeanDeserializer.deserialize()`
+
+### Changes, data formats
+
+#### CSV
+
+* [#814](../../jackson-dataformats-text/issues/814): `CsvParser` does not return its `BufferRecycler` to the pool after reaching end-of-input
