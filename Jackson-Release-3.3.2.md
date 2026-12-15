@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-None
+* [#1914](../../jackson-core/pull/1914): `TextBuffer` gives a smaller segment back to the `BufferRecycler` after trimming trailing spaces
 
 #### [Databind](../../jackson-databind)
 
