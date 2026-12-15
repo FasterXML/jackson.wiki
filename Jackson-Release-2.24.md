@@ -64,7 +64,8 @@ No changes
 * [#1828](../../jackson-core/issues/1828): `JsonParser.getDecimalValue()` throws raw `NumberFormatException` for out-of-range exponent (instead of `StreamReadException`)
 * [#1846](../../jackson-core/pull/1846): `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
 * [#1905](../../jackson-core/pull/1905): Stale `currentToken()` in `FilteringParserDelegate` for empty Array/Object
-* [#1914](../../jackson-core/pull/1914): `TextBuffer` gives a smaller segment back to the `BufferRecycler` after trimming trailing spaces
+* [#1911](../../jackson-core/issues/1911): `ByteArrayBuilder.release()` returns the overflow block to `BufferRecycler`, so the first block is reallocated on every use
+* [#1914](../../jackson-core/issues/1914): `TextBuffer` gives a smaller segment back to the `BufferRecycler` after trimming trailing spaces
 
 #### [Databind](../../jackson-databind)
 
