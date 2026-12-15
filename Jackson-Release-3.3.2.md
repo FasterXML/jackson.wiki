@@ -6,7 +6,8 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-* [#1914](../../jackson-core/pull/1914): `TextBuffer` gives a smaller segment back to the `BufferRecycler` after trimming trailing spaces
+* [#1911](../../jackson-core/issues/1911): `ByteArrayBuilder.release()` returns the overflow block to `BufferRecycler`, so the first block is reallocated on every use
+* [#1914](../../jackson-core/issues/1914): `TextBuffer` gives a smaller segment back to the `BufferRecycler` after trimming trailing spaces
 
 #### [Databind](../../jackson-databind)
 
