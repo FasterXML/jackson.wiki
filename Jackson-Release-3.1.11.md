@@ -15,3 +15,7 @@ Following fixes will be included in this patch release.
 * [#6645](../../jackson-databind/pull/6645): Reduce stack frames for polymorphic Creator-based beans in `BeanDeserializer.deserialize()`
 
 ### Changes, data formats
+
+#### CSV
+
+* [#816](../../jackson-dataformats-text/issues/816): `YAMLFactory` takes an extra `BufferRecycler` from the pool per parser and never gives it back
