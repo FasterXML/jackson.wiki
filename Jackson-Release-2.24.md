@@ -94,6 +94,7 @@ No changes
 #### CSV
 
 * [#795](../../jackson-dataformats-text/pull/795): Add `CsvSchema.withMaxColumns(int)` to make header column limit configurable
+* [#814](../../jackson-dataformats-text/issues/814): `CsvParser` does not return its `BufferRecycler` to the pool after reaching end-of-input
 
 ### Changes, other
 
