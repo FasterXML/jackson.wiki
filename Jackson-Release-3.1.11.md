@@ -14,6 +14,7 @@ Following fixes will be included in this patch release.
 * [#6644](../../jackson-databind/pull/6644): Reduce stack frames per nesting level in `BeanDeserializer`
 * [#6645](../../jackson-databind/pull/6645): Reduce stack frames for polymorphic Creator-based beans in `BeanDeserializer.deserialize()`
 * [#6652](../../jackson-databind/issues/6652): Integral input uses the delegating creator even when a `long` creator exists
+* [#6654](../../jackson-databind/issues/6654): `ClassUtil.getRootCause()` loops forever on an exception cause cycle
 
 ### Changes, data formats
 
