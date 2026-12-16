@@ -79,6 +79,7 @@ No changes
 * [#6543](../../jackson-databind/issues/6543): `InnerClassProperty.deserializeAndSet` leaves non-object tokens unconsumed: silently truncates outer bean in 2.x and throws `MismatchedInputException` blaming outer class in 3.x
 * [#6652](../../jackson-databind/issues/6652): Integral input uses the delegating creator even when a `long` creator exists
 * [#6654](../../jackson-databind/issues/6654): `ClassUtil.getRootCause()` loops forever on an exception cause cycle
+* [#6656](../../jackson-databind/issues/6656): `NamedType.setName()` leaves the cached `hashCode` stale, breaking the `equals`/`hashCode` contract
 
 ### Changes, data types
 
