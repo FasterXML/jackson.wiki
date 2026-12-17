@@ -129,6 +129,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6632](../../jackson-databind/issues/6632): `DoubleNode` accepts 2^63 as a `long` and `FloatNode` accepts 2^31 as an `int`
 * [#6643](../../jackson-databind/pull/6643): Add `BeanPropertyWriter` accessors for applied view, null serializer and suppressable value
 * [#6646](../../jackson-databind/pull/6646): Reduce stack frames for buffered polymorphic replay; add `DeserializationContext.deserializeWithParser()`
+* [#6655](../../jackson-databind/issues/6655): `TokenBuffer.writeBinary(byte[], offset, len)` zero-pads when `offset + len` exceeds the array
 * [#6677](../../jackson-databind/pull/6677): Fix `TokenBuffer` handling of floating-point values near `Long.MAX_VALUE`
 
 ### Changes, data formats
