@@ -12,6 +12,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#6493](../../jackson-databind/issues/6493): `FloatNode.canConvertToExactIntegral()` returns `false` for integral values outside of `int` range
+* [#6632](../../jackson-databind/issues/6632): `DoubleNode` accepts 2^63 as a `long` and `FloatNode` accepts 2^31 as an `int`
 * [#6644](../../jackson-databind/pull/6644): Reduce stack frames per nesting level in `BeanDeserializer`
 * [#6645](../../jackson-databind/pull/6645): Reduce stack frames for polymorphic Creator-based beans in `BeanDeserializer.deserialize()`
 * [#6652](../../jackson-databind/issues/6652): Integral input uses the delegating creator even when a `long` creator exists
