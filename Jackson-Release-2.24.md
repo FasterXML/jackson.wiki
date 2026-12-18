@@ -69,6 +69,7 @@ Maintenance (bug fixes).
 
 #### [Databind](../../jackson-databind)
 
+* [#6177](../../jackson-databind/issues/6177): Add opt-in feature to fail on duplicate elements when deserializing JSON arrays into Set types
 * [#6309](../../jackson-databind/issues/6309): NPE serializing an Enum whose `toString()` returns `null`
 * [#6326](../../jackson-databind/issues/6326): NPE in `SerializationContext.findKeySerializer()` when `SerializerFactory.createKeySerializer()` returns `null`
 * [#6443](../../jackson-databind/issues/6443): JDK deserialization of a `JsonNode` with a negative length prefix throws `NegativeArraySizeException` instead of an `IOException`
