@@ -17,6 +17,7 @@ Following fixes will be included in this patch release.
 * [#6645](../../jackson-databind/pull/6645): Reduce stack frames for polymorphic Creator-based beans in `BeanDeserializer.deserialize()`
 * [#6648](../../jackson-databind/issues/6648): `RawValue` wrapping a `String` writes nothing under polymorphic typing, producing invalid JSON
 * [#6652](../../jackson-databind/issues/6652): Integral input uses the delegating creator even when a `long` creator exists
+* [#6653](../../jackson-databind/issues/6653): `ORDER_MAP_ENTRIES_BY_KEYS` fails with NPE for a `null` key in a non-`HashMap` map
 * [#6654](../../jackson-databind/issues/6654): `ClassUtil.getRootCause()` loops forever on an exception cause cycle
 * [#6656](../../jackson-databind/issues/6656): `NamedType.setName()` leaves the cached `hashCode` stale, breaking the `equals`/`hashCode` contract
 
