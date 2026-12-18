@@ -90,6 +90,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 #### [Databind](../../jackson-databind)
 
 * [#1591](../../jackson-databind/issues/1591): Add `convertValue()` method to `ObjectReader`
+* [#3288](../../jackson-databind/issues/3288): Inner classes that get their generic information from an outer class lose type information
 * [#5742](../../jackson-databind/issues/5742): `JsonSetter.contentNulls` propagates unexpectedly into nested structures
 * [#6164](../../jackson-databind/issues/6164): `@JsonCreator` for Enums converts value to `String` even if it is not
 * [#6247](../../jackson-databind/issues/6247): `ACCEPT_CASE_INSENSITIVE_PROPERTIES` not applied to `@JsonUnwrapped` properties
