@@ -119,6 +119,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6520](../../jackson-databind/issues/6520): `SequenceWriter.close()` skips closing its owned generator if `writeEndArray()` fails
 * [#6526](../../jackson-databind/pull/6526): Decode `UUID` values directly from parser text buffer (avoid intermediate `String`)
 * [#6527](../../jackson-databind/pull/6527): Optimize `StdDateFormat` (`java.util.Date`, `Calendar`) reading and writing of common ISO-8601 forms
+* [#6534](../../jackson-databind/issues/6534): `DateTimeFeature.WRITE_UTC_AS_OFFSET` is ignored by `DateTimeSerializerBase.createContextual` when `@JsonFormat(shape = STRING)` / `locale` / `timezone` is set
 * [#6537](../../jackson-databind/issues/6537): `StackOverflowError` during `createContextual` for cyclic `@JsonValue` types
 * [#6540](../../jackson-databind/pull/6540): Make `DefaultBaseTypeLimitingValidator.UnsafeBaseTypes` public (was private)
 * [#6541](../../jackson-databind/pull/6541): Add `PolymorphicTypeValidator.isKnownSafeType()` and `BasicPolymorphicTypeValidator.Builder.allowIfSubTypeIsKnownSafe()`
