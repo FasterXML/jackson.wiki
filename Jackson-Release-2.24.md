@@ -57,7 +57,7 @@ Maintenance (bug fixes).
 
 #### [Annotations](../../jackson-annotations)
 
-No changes
+* [#378](../../jackson-annotation/pull/378): Add `JsonFormat.Feature.FAIL_ON_DUPLICATE_SET_ELEMENTS`
 
 #### [Streaming](../../jackson-core)
 
