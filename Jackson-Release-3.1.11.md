@@ -15,6 +15,7 @@ Following fixes will be included in this patch release.
 * [#6632](../../jackson-databind/issues/6632): `DoubleNode` accepts 2^63 as a `long` and `FloatNode` accepts 2^31 as an `int`
 * [#6644](../../jackson-databind/pull/6644): Reduce stack frames per nesting level in `BeanDeserializer`
 * [#6645](../../jackson-databind/pull/6645): Reduce stack frames for polymorphic Creator-based beans in `BeanDeserializer.deserialize()`
+* [#6648](../../jackson-databind/issues/6648): `RawValue` wrapping a `String` writes nothing under polymorphic typing, producing invalid JSON
 * [#6652](../../jackson-databind/issues/6652): Integral input uses the delegating creator even when a `long` creator exists
 * [#6654](../../jackson-databind/issues/6654): `ClassUtil.getRootCause()` loops forever on an exception cause cycle
 * [#6656](../../jackson-databind/issues/6656): `NamedType.setName()` leaves the cached `hashCode` stale, breaking the `equals`/`hashCode` contract
