@@ -83,6 +83,7 @@ No changes
 * [#6653](../../jackson-databind/issues/6653): `ORDER_MAP_ENTRIES_BY_KEYS` fails with NPE for a `null` key in a non-`HashMap` map
 * [#6654](../../jackson-databind/issues/6654): `ClassUtil.getRootCause()` loops forever on an exception cause cycle
 * [#6656](../../jackson-databind/issues/6656): `NamedType.setName()` leaves the cached `hashCode` stale, breaking the `equals`/`hashCode` contract
+* [#6682](../../jackson-databind/pull/6682): Apply type ids, filters and inclusion to `null`-keyed Map entry with `ORDER_MAP_ENTRIES_BY_KEYS`
 
 ### Changes, data types
 
