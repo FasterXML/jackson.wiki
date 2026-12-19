@@ -13,6 +13,7 @@ Following fixes will be included in this patch release.
 
 * [#6493](../../jackson-databind/issues/6493): `FloatNode.canConvertToExactIntegral()` returns `false` for integral values outside of `int` range
 * [#6632](../../jackson-databind/issues/6632): `DoubleNode` accepts 2^63 as a `long` and `FloatNode` accepts 2^31 as an `int`
+* [#6638](../../jackson-databind/issues/6638): `Locale` deserializer does not read `Locale.toString()` form with script or extensions (`"zh_TW_#Hant"`), as written by 2.x (3.x regression)
 * [#6644](../../jackson-databind/pull/6644): Reduce stack frames per nesting level in `BeanDeserializer`
 * [#6645](../../jackson-databind/pull/6645): Reduce stack frames for polymorphic Creator-based beans in `BeanDeserializer.deserialize()`
 * [#6648](../../jackson-databind/issues/6648): `RawValue` wrapping a `String` writes nothing under polymorphic typing, producing invalid JSON
