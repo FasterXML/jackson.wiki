@@ -163,6 +163,11 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 ### Changes, data types
 
+#### [Joda](../../jackson-datatype-joda)
+
+* [#220](../../jackson-datatype-joda/issues/220): `@JsonFormat(pattern)` drops format time zone, making `DateTime`/`Instant` (de)serialization depend on JVM default zone
+
 #### org.json
 
 * [#105](../../jackson-datatypes-misc/issues/105): Bump `org.json:json` dependency to latest, `20260814`
+
