@@ -173,3 +173,8 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 * [#105](../../jackson-datatypes-misc/issues/105): Bump `org.json:json` dependency to latest, `20260814`
 
+### Changes, Other modules
+
+#### Blackbird
+
+* [#412](../../jackson-modules-base/issues/412): Record read that fails on an absent component asks an earlier absent-value provider twice
