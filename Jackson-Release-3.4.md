@@ -165,6 +165,10 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 ### Changes, data types
 
+#### Guava
+
+* [#246](../../jackson-datatypes-collections/issues/246): Guava `RangeMap` cannot be deserialized as `Object` with default typing (no key deserializer for `Comparable`)
+
 #### [Joda](../../jackson-datatype-joda)
 
 * [#220](../../jackson-datatype-joda/issues/220): `@JsonFormat(pattern)` drops format time zone, making `DateTime`/`Instant` (de)serialization depend on JVM default zone
