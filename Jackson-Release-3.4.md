@@ -100,6 +100,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6276](../../jackson-databind/pull/6276): Honor `@JsonApplyView` for unwrapped and any-getter properties
 * [#6299](../../jackson-databind/issues/6299): Malformed JSON (or failure) for a single-element container whose only element is filtered with `APPLY_JSON_INCLUDE_FOR_CONTAINERS` + `WRITE_SINGLE_ELEM_ARRAYS_UNWRAPPED`
 * [#6303](../../jackson-databind/issues/6303): `IllegalArgumentException` thrown by a setter is reported as a type mismatch ("Problem deserializing property ... expected type ... actual type")
+* [#6361](../../jackson-databind/issues/6361): `@JsonIgnoreType` not honored for Creator properties (including Record components)
 * [#6392](../../jackson-databind/issues/6392): `JsonValueSerializer` re-resolves serializer for every dynamically typed `@JsonValue` result, filling its cache with duplicates
 * [#6395](../../jackson-databind/issues/6395): `StdConvertingSerializer` looks up and contextualizes delegate serializer for every value when converter output type is dynamic
 * [#6397](../../jackson-databind/issues/6397): `@JsonFormat(shape = ARRAY)` builder with `@JsonCreator` silently loses buffered property if builder is immutable
