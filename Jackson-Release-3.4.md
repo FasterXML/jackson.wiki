@@ -94,6 +94,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#5742](../../jackson-databind/issues/5742): `JsonSetter.contentNulls` propagates unexpectedly into nested structures
 * [#6164](../../jackson-databind/issues/6164): `@JsonCreator` for Enums converts value to `String` even if it is not
 * [#6177](../../jackson-databind/issues/6177): Add opt-in feature to fail on duplicate elements when deserializing JSON arrays into Set types
+* [#6201](../../jackson-databind/issues/6201): `@JacksonInject(useInput = OptBoolean.FALSE)` ignored for Field and Setter properties
 * [#6247](../../jackson-databind/issues/6247): `ACCEPT_CASE_INSENSITIVE_PROPERTIES` not applied to `@JsonUnwrapped` properties
 * [#6260](../../jackson-databind/issues/6260): Support `@JsonView` for `@JsonAnySetter` deserialization
 * [#6264](../../jackson-databind/issues/6264): `@JsonIgnoreProperties` / `@JsonIncludeProperties` not honored on `@JsonAnySetter` properties
