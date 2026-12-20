@@ -139,6 +139,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6655](../../jackson-databind/issues/6655): `TokenBuffer.writeBinary(byte[], offset, len)` zero-pads when `offset + len` exceeds the array
 * [#6677](../../jackson-databind/pull/6677): Fix `TokenBuffer` handling of floating-point values near `Long.MAX_VALUE`
 * [#6695](../../jackson-databind/issues/6695): Unify handling of injectable accessors (`@JacksonInject` annotated Fields, Methods) with regular property definitions, accessors
+* [#6702](../../jackson-databind/pull/6702): Inject value for Field/Setter with `@JacksonInject(useInput=TRUE)` if no input; use property definition for Creator injection
 
 ### Changes, data formats
 
