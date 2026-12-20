@@ -151,6 +151,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 #### CSV
 
+* [#778](../../jackson-dataformats-text/pull/778): `CsvEncoder`: always quote leading `#` in first column with comments
 * [#792](../../jackson-dataformats-text/pull/792): Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for CSV, YAML, TOML locations
 * [#820](../../jackson-dataformats-text/issues/820): `CsvParser` does not close itself (or release its `BufferRecycler`) at end-of-input
 
