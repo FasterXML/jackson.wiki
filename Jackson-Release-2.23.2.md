@@ -6,7 +6,7 @@ Following fixes will be included in this patch release.
 
 #### [Streaming](../../jackson-core)
 
-None
+* [#1933](../../jackson-core/pull/1933) Remove obsolete Boost attribution for shaded FastDoubleParser
 
 #### [Databind](../../jackson-databind)
 
