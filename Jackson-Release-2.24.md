@@ -104,6 +104,12 @@ Maintenance (bug fixes).
 
 * [#795](../../jackson-dataformats-text/pull/795): Add `CsvSchema.withMaxColumns(int)` to make header column limit configurable
 * [#814](../../jackson-dataformats-text/issues/814): `CsvParser` does not return its `BufferRecycler` to the pool after reaching end-of-input
+
+#### YAML
+
+* [#829](../../jackson-dataformats-text/issues/829): `YAMLAnchorReplayingParser` resolves aliases against anchors of earlier documents
+* [#834](../../jackson-dataformats-text/pull/834): Allow configuring limits of `YAMLAnchorReplayingParser` via `YAMLAnchorReplayingFactory.builder()` 
+
 ### Changes, other
 
 #### [Jackson-jr](../../jackson-jr)
