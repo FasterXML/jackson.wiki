@@ -31,3 +31,7 @@ Following fixes will be included in this patch release.
 #### CSV
 
 * [#816](../../jackson-dataformats-text/issues/816): `YAMLFactory` takes an extra `BufferRecycler` from the pool per parser and never gives it back
+
+#### YAML
+
+* [#829](../../jackson-dataformats-text/issues/829): `YAMLAnchorReplayingParser` resolves aliases against anchors of earlier documents
