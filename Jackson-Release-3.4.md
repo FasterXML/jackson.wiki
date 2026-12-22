@@ -161,10 +161,12 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 * [#798](../../jackson-dataformats-text/issues/798): `JavaPropsGenerator` does not escape path separator in property names, so output with `pathSeparatorEscapeChar` does not read back
 * [#813](../../jackson-dataformats-text/pull/813): `JPropPathSplitter`: honor schema prefix for all splitter types
+* [#828](../../jackson-dataformats-text/pull/828): TOML/Properties: escape or reject text given to `writeNumber(String)`
 
 #### TOML
 
 * [#792](../../jackson-dataformats-text/pull/792): Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for CSV, YAML, TOML locations
+* [#828](../../jackson-dataformats-text/pull/828): TOML/Properties: escape or reject text given to `writeNumber(String)`
 
 #### XML
 
