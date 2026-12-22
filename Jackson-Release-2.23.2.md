@@ -11,3 +11,7 @@ Following fixes will be included in this patch release.
 #### [Databind](../../jackson-databind)
 
 * [#6644](../../jackson-databind/pull/6644): Reduce stack frames per nesting level in `BeanDeserializer`
+
+#### YAML
+
+* [#829](../../jackson-dataformats-text/issues/829): `YAMLAnchorReplayingParser` resolves aliases against anchors of earlier documents
