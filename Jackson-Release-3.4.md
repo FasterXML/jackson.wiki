@@ -86,6 +86,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#1867](../../jackson-core/issues/1867): `JsonGeneratorDelegate` does not delegate `writeRawValue(SerializableString)`, `copyCurrentXxxExact()`, `writeBinary()` methods
 * [#1869](../../jackson-core/issues/1869): `JsonParserDelegate` does not delegate `releaseBuffered()`
 * [#1925](../../jackson-core/pull/1925): Fix `long` range check for floating-point values at 2^63
+* [#1934](../../jackson-core/issues/1934): `JsonParser.getDecimalValue()` fails for hex integer after `getDoubleValue()`/`getFloatValue()`
 
 #### [Databind](../../jackson-databind)
 
