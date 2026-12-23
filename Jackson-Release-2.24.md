@@ -58,6 +58,7 @@ Maintenance (bug fixes).
 #### [Annotations](../../jackson-annotations)
 
 * [#378](../../jackson-annotation/pull/378): Add `JsonFormat.Feature.FAIL_ON_DUPLICATE_SET_ELEMENTS`
+* [#380](../../jackson-annotation/pull/380): Make `ObjectIdGenerator.IdKey` implement `Comparable`
 
 #### [Streaming](../../jackson-core)
 
