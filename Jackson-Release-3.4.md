@@ -143,6 +143,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 * [#6702](../../jackson-databind/pull/6702): Inject value for Field/Setter with `@JacksonInject(useInput=TRUE)` if no input; use property definition for Creator injection
 * [#6712](../../jackson-databind/pull/6712): Reuse `StdDeserializer` helper methods from sub-classes; fail on nested Arrays when unwrapping single values
 * [#6713](../../jackson-databind/pull/6713): Reuse `StdSerializer` helper methods from sub-classes; unify content inclusion handling
+* [#6714](../../jackson-databind/pull/6714): Only suppress nulls and absent reference values with content `NON_ABSENT` for Collections, arrays
 
 ### Changes, data formats
 
