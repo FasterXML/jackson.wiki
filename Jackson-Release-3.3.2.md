@@ -26,6 +26,7 @@ Following fixes will be included in this patch release.
 * [#6656](../../jackson-databind/issues/6656): `NamedType.setName()` leaves the cached `hashCode` stale, breaking the `equals`/`hashCode` contract
 * [#6682](../../jackson-databind/pull/6682): Apply type ids, filters and inclusion to `null`-keyed Map entry with `ORDER_MAP_ENTRIES_BY_KEYS`
 * [#6698](../../jackson-databind/pull/6698): Fix `AnnotatedClass._fields()` to cache collected Fields
+* [#6715](../../jackson-databind/pull/6715): Fix serialization of `EnumSet` with unknown element type, content inclusion `NON_DEFAULT`
 
 ### Changes, data formats
 
