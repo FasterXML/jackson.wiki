@@ -186,6 +186,7 @@ No separate 3.x versions released, will use [jackson-annotations 2.24](Jackson-R
 
 * [#220](../../jackson-datatype-joda/issues/220): `@JsonFormat(pattern)` drops format time zone, making `DateTime`/`Instant` (de)serialization depend on JVM default zone
 * [#223](../../jackson-datatype-joda/issues/223): `@JsonFormat(locale)` equal to JVM default locale is not treated as explicit, gets replaced by context locale
+* [#225](../../jackson-datatype-joda/pull/225): Reject empty Map key instead of deserializing it as a null key
 
 #### org.json
 
