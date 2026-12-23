@@ -38,3 +38,4 @@ Following fixes will be included in this patch release.
 * [#829](../../jackson-dataformats-text/issues/829): `YAMLAnchorReplayingParser` resolves aliases against anchors of earlier documents
 * [#833](../../jackson-dataformats-text/pull/833): Limit total events replayed for aliases in `YAMLAnchorReplayingParser` [GHSA-69r6-pqjf-63xx]
 * [#834](../../jackson-dataformats-text/pull/834): Allow configuring limits of `YAMLAnchorReplayingParser` via `YAMLAnchorReplayingFactory.builder()` 
+* [#836](../../jackson-dataformats-text/issues/836): `YAMLFactory` constructed with builder is not JDK serializable (since 3.2)
