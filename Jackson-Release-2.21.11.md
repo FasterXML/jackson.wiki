@@ -8,6 +8,7 @@ Following fixes will be included in this patch release.
 
 * [#1933](../../jackson-core/pull/1933): Remove obsolete Boost attribution for shaded FastDoubleParser
 * [#1936](../../jackson-core/pull/1936): Improve `ByteQuadsCanonicalizer` hash mixing for 2-quad property names [GHSA-xxg7-vcww-wc3q] 
+* [#1938](../../jackson-core/pull/1938): Improve `ByteQuadsCanonicalizer` hash mixing for names of 3 or more quads
 
 #### [Databind](../../jackson-databind)
 
