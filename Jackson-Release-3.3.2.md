@@ -10,6 +10,7 @@ Following fixes will be included in this patch release.
 * [#1914](../../jackson-core/issues/1914): `TextBuffer` gives a smaller segment back to the `BufferRecycler` after trimming trailing spaces
 * [#1931](../../jackson-core/pull/1931): Enforce `maxDocumentLength` on every byte read for `DataInput` parser [GHSA-6m9w-vw28-xv3p]
 * [#1933](../../jackson-core/pull/1933): Remove obsolete Boost attribution for shaded FastDoubleParser
+* [#1936](../../jackson-core/pull/1936): Improve `ByteQuadsCanonicalizer` hash mixing for 2-quad property names [GHSA-xxg7-vcww-wc3q] 
 
 #### [Databind](../../jackson-databind)
 
